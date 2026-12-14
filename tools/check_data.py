@@ -161,9 +161,6 @@ def main():
                 for img in obj.get("img", []):
                     assert (DATA / img).exists(), f"{obj['id']}: thiếu ảnh {img}"
 
-    hot = load("hot_topics.json")
-    assert all(k in hot for k in ("r2", "r3", "l2", "l3", "w")), "hot_topics.json thiếu nhóm"
-
     assert len(all_ids) == len(set(all_ids)), "Phát hiện trùng id!"
     print(
         f"OK: {len(all_ids)} id duy nhất | "

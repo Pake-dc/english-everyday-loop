@@ -1,7 +1,6 @@
 import type {
   AnyItemData,
   ExamBundle,
-  HotTopics,
   ListeningP1Item,
   PartCode,
   SkillCode,
@@ -173,10 +172,6 @@ export async function loadExams(): Promise<ExamBundle[]> {
   return fetchJson<ExamBundle[]>('exams_writing_speaking.json');
 }
 
-export async function loadHotTopics(): Promise<HotTopics> {
-  return fetchJson<HotTopics>('hot_topics.json');
-}
-
 /** Gợi ý câu trả lời ngắn cho từng câu hỏi Nói (s1-s4), khoá theo norm() của câu hỏi gốc. */
 export async function loadSpeakingHints(): Promise<Record<string, string>> {
   return fetchJson<Record<string, string>>('speaking_hints.json');
@@ -301,7 +296,6 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
 export interface TopicGroup {
   n: string;
   items: AnyItemData[];
-  hot?: boolean;
   /** Part thật của các item trong nhóm (dùng khi 1 màn hình gộp nhiều Part, vd s5 gộp vào s2). */
   t: PartCode;
 }
@@ -348,23 +342,7 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
     if (!map.has(key)) map.set(key, { n, items: [], t });
     map.get(key)!.items.push(d);
   }
-  const groups = [...map.values()];
-  const hotData = await loadHotTopics();
-  const hotList =
-    t in hotData
-      ? hotData[t as keyof HotTopics]
-      : PART_META[t].k === 'w' && t !== 'w5'
-        ? hotData.w
-        : null;
-  if (hotList) {
-    const set = new Set(hotList.map(norm));
-    for (const g of groups) {
-      g.hot = g.n
-        .split('/')
-        .some((p) => set.has(norm(PART_META[t].k === 'w' ? p.replace(/ club$/i, '') : p)));
-    }
-  }
-  return groups;
+  return [...map.values()];
 }
 
 // Part 2 Nói gộp thêm chủ đề "Tả ảnh & nêu ý kiến" (s5); mỗi Part Viết 1-4 gộp thêm

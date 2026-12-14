@@ -246,14 +246,6 @@ export type AnyItemData =
   | WritingClubP3Item
   | WritingClubP4Item;
 
-export interface HotTopics {
-  r2: string[];
-  r3: string[];
-  l2: string[];
-  l3: string[];
-  w: string[];
-}
-
 export interface RunItem {
   t: PartCode;
   d: AnyItemData;

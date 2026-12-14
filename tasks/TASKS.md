@@ -37,6 +37,8 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 
 | 21 | Animation mượt hơn (easing dùng chung, nút bấm "lún" + tối nhẹ khi nhấn, đáp án/tab nhích nhẹ khi chọn, lưới kỹ năng & thang CEFR bật lên lần lượt), nút dạng kính (glass) cho `.btn`/`.play`, hợp nhất màu thương hiệu (bỏ mã màu xanh/đỏ viết cứng rải rác, suy ra từ `--brand`/`--practice`/`--danger`) | [dot21-glass-ui-animation-mau-dong-nhat.md](dot21-glass-ui-animation-mau-dong-nhat.md) | Chờ chủ dự án xem cảm nhận thật trên điện thoại (ảnh tĩnh không thể hiện hết animation) | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Chỉ sửa `styles.css`, không đổi HTML/dữ liệu. tsc+build+check_data PASS (1608 id). Test chụp ảnh qua Chrome headless (CDP): phát hiện & tự sửa lỗi "bóng ma" khi kết hợp backdrop-filter với `.top` (position:sticky) — bỏ backdrop-filter ở đó, giữ nền đặc để tránh lỗi đã biết trên WebKit/Safari iPhone. |
 
+| 22 | Bỏ khái niệm tab "🔥 Đang ra thi" / "Luyện thêm" ở màn chủ đề — gộp hết vào 1 danh sách duy nhất trong Kỹ năng | [dot22-bo-tab-dang-ra-thi-luyen-them.md](dot22-bo-tab-dang-ra-thi-luyen-them.md) | Chờ chủ dự án xem cảm nhận thật trên điện thoại | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Xoá hẳn khái niệm `hot` khỏi `TopicGroup`/`getTopics`/`HotTopics`, xoá `hot_topics.json` và phần kiểm tra tương ứng. tsc+build+check_data PASS (1608 id). Test Chrome headless (CDP): Viết Phần 4 hiện thẳng 63 chủ đề trong 1 danh sách, không còn tab nào. |
+
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
   gộp 1 file) — không bắt buộc tách `SPEC.md`/`QC.md` riêng như 2 task cũ nữa.

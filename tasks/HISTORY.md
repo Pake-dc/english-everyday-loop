@@ -214,3 +214,12 @@ thêm dòng mới ở trên cùng.
   cho `.top` để tránh rủi ro lỗi hiển thị thật trên iPhone. tsc+build+check_data PASS (1608 id,
   không đổi dữ liệu). Test chụp ảnh qua CDP (xoá cache/SW/localStorage trước mỗi lần) xác nhận
   Home, màn câu hỏi, trạng thái đúng/sai đều hiển thị đúng, không còn lỗi.
+
+- 2026-12-15: Task 22 — Chủ dự án yêu cầu bỏ khái niệm "Đang ra thi"/"Luyện tập thêm", gom hết
+  bài và chủ đề vào 1 danh sách duy nhất trong Kỹ năng. Xoá cơ chế đánh dấu `hot` cho từng
+  `TopicGroup` (đọc `hot_topics.json` so khớp tên chủ đề), xoá hàm `loadHotTopics()`, trường
+  `hot?` và kiểu `HotTopics`; bỏ state `topicTab` + khối tab UI trong `App.tsx`; xoá file
+  `hot_topics.json` và đoạn kiểm tra tương ứng trong `check_data.py`. Không đụng tới "Luyện trộn
+  ngẫu nhiên" (tỉ lệ đề thực tế/tự soạn) vì là tính năng khác. tsc+build+check_data PASS (1608 id,
+  không đổi dữ liệu). Test Chrome headless (CDP) xác nhận màn chủ đề Viết Phần 4 hiện thẳng 63
+  chủ đề liền mạch, không còn tab nào.

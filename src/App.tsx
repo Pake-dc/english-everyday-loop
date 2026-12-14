@@ -66,7 +66,6 @@ export const App: React.FC = () => {
   const [tab, setTab] = useState<Tab>('home');
   const [sk, setSk] = useState<SkillCode | null>(null);
   const [part, setPart] = useState<PartCode | null>(null);
-  const [topicTab, setTopicTab] = useState<'hot' | 'more'>('hot');
   const [topics, setTopics] = useState<TopicGroup[]>([]);
   const [partCounts, setPartCounts] = useState<Partial<Record<PartCode, number>>>({});
   const [cfg, setCfg] = useState<{ t: PartCode; n: number; ownLen: number; realLen: number } | null>(
@@ -113,10 +112,7 @@ export const App: React.FC = () => {
     setLoading(true);
     setErrMsg(null);
     getTopics(part)
-      .then((list) => {
-        setTopics(list);
-        setTopicTab('hot');
-      })
+      .then((list) => setTopics(list))
       .catch((e) => setErrMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu'))
       .finally(() => setLoading(false));
   }, [part]);
@@ -541,9 +537,6 @@ export const App: React.FC = () => {
 
     if (part) {
       const skill = SKILL_LIST.find((s) => s.k === PART_META[part].k)!;
-      const hot = topics.filter((x) => x.hot);
-      const other = topics.filter((x) => !x.hot);
-      const shown = hot.length ? (topicTab === 'hot' ? hot : other) : topics;
       return (
         <>
           <PageHeader
@@ -559,24 +552,6 @@ export const App: React.FC = () => {
               }
             }}
           />
-          {hot.length ? (
-            <div className="tabs">
-              <button
-                type="button"
-                className={topicTab === 'hot' ? 'sel' : ''}
-                onClick={() => setTopicTab('hot')}
-              >
-                🔥 Đang ra thi ({hot.length})
-              </button>
-              <button
-                type="button"
-                className={topicTab === 'more' ? 'sel' : ''}
-                onClick={() => setTopicTab('more')}
-              >
-                Luyện thêm ({other.length})
-              </button>
-            </div>
-          ) : null}
           {part !== 'w5' ? (
             <button
               type="button"
@@ -589,7 +564,7 @@ export const App: React.FC = () => {
           ) : null}
           {loading ? <div className="card m">Đang tải dữ liệu…</div> : null}
           {errMsg ? <div className="card m">{errMsg}</div> : null}
-          {shown.map((x) => {
+          {topics.map((x) => {
             const doneKey = `${x.t}:${x.n}`;
             const isBatch = part === 'g' || part === 'l1';
             // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): bấm thẻ chủ đề
