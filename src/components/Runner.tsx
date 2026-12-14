@@ -89,16 +89,39 @@ export const Runner: React.FC<{
     updateItem({ a: nextA, checked: shouldAutoCheck ? true : it.checked });
   };
 
+  // 5 ô cố định theo vị trí (không dồn lại khi 1 ô bị bỏ trống) — để kéo thả vào đúng ô
+  // bất kỳ, và đổi chỗ 2 câu đã xếp cho nhau mà không xáo trộn các câu còn lại.
+  const normalizePlacedR2 = (): (number | undefined)[] => {
+    const base = it.placed || [];
+    return [0, 1, 2, 3, 4].map((i) => base[i]);
+  };
+
   const handlePlaceR2 = (origIdx: number) => {
-    const placed = [...(it.placed || [])];
-    if (placed.includes(origIdx) || placed.length >= 5) return;
-    placed.push(origIdx);
+    const placed = normalizePlacedR2();
+    if (placed.includes(origIdx)) return;
+    const slot = placed.findIndex((v) => v === undefined);
+    if (slot === -1) return;
+    placed[slot] = origIdx;
     updateItem({ placed });
   };
 
   const handleRemoveR2 = (pos: number) => {
-    const placed = [...(it.placed || [])];
-    placed.splice(pos, 1);
+    const placed = normalizePlacedR2();
+    placed[pos] = undefined;
+    updateItem({ placed });
+  };
+
+  const handlePlaceAtR2 = (slot: number, origIdx: number) => {
+    const placed = normalizePlacedR2();
+    const prevSlot = placed.indexOf(origIdx);
+    if (prevSlot !== -1) placed[prevSlot] = undefined;
+    placed[slot] = origIdx;
+    updateItem({ placed });
+  };
+
+  const handleSwapR2 = (a: number, b: number) => {
+    const placed = normalizePlacedR2();
+    [placed[a], placed[b]] = [placed[b], placed[a]];
     updateItem({ placed });
   };
 
@@ -190,6 +213,8 @@ export const Runner: React.FC<{
             onAnswer={handleAnswer}
             onPlaceR2={handlePlaceR2}
             onRemoveR2={handleRemoveR2}
+            onPlaceAtR2={handlePlaceAtR2}
+            onSwapR2={handleSwapR2}
             onPlayCount={() => updateItem({ plays: (it.plays || 0) + 1 })}
           />
 

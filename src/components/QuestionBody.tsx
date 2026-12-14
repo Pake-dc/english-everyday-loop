@@ -29,8 +29,9 @@ import {
 } from './WritingClubPractice';
 
 /** Nút "Gợi ý câu trả lời" cho đề Nói thật (s1-s4) — chỉ hiện sau khi đã nhập điểm AI,
- * để người luyện tự trả lời trước, tránh nhìn thấy gợi ý rồi học thuộc. */
-const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
+ * để người luyện tự trả lời trước, tránh nhìn thấy gợi ý rồi học thuộc. Ở "Thi thử" không
+ * hiện ngay lúc làm bài nữa — chuyển hẳn sang màn "Kết quả" (xem ResultView). */
+export const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
   const [show, setShow] = useState(false);
   const [hints, setHints] = useState<Record<string, string> | null>(null);
 
@@ -399,6 +400,170 @@ const ScoreInput: React.FC<{
   </label>
 );
 
+type R2DragMeta = { kind: 'pool' | 'slot'; v: number; from?: number };
+
+/** Đọc Part 2: kéo thả thật (Pointer Events + listener gắn trên window khi đang kéo, không
+ * dùng setPointerCapture vì một số thiết bị/trình duyệt từ chối bắt con trỏ ở phần tử không
+ * phải input gốc — và không dùng HTML5 Drag API vì không chạy tốt trên cảm ứng điện thoại).
+ * Kéo 1 câu trong pool thả vào ô bất kỳ, hoặc kéo 2 ô đã xếp đổi chỗ cho nhau để dễ sửa khi
+ * lỡ xếp sai. Chạm nhẹ (không di chuyển) vẫn hoạt động như cũ: chạm câu trong pool để xếp vào
+ * ô trống kế tiếp, chạm ô đã xếp để gỡ ra. */
+const R2Board: React.FC<{
+  d: ReadingP2Item;
+  placed: (number | undefined)[];
+  pool: number[];
+  rev: boolean;
+  effRev: boolean;
+  onPlaceR2?: (origIdx: number) => void;
+  onRemoveR2?: (pos: number) => void;
+  onPlaceAtR2?: (slot: number, origIdx: number) => void;
+  onSwapR2?: (a: number, b: number) => void;
+}> = ({ d, placed, pool, rev, effRev, onPlaceR2, onRemoveR2, onPlaceAtR2, onSwapR2 }) => {
+  const [dragMeta, setDragMeta] = useState<R2DragMeta | null>(null);
+  const [pos, setPos] = useState({ x: 0, y: 0 });
+  const [overSlot, setOverSlot] = useState<number | null>(null);
+  const [overPool, setOverPool] = useState(false);
+  const movedRef = useRef(false);
+  const startRef = useRef({ x: 0, y: 0 });
+  const dragMetaRef = useRef<R2DragMeta | null>(null);
+  dragMetaRef.current = dragMeta;
+
+  const beginDrag = (e: React.PointerEvent, kind: 'pool' | 'slot', v: number, from?: number) => {
+    if (effRev) return;
+    movedRef.current = false;
+    startRef.current = { x: e.clientX, y: e.clientY };
+    setPos({ x: e.clientX, y: e.clientY });
+    setDragMeta({ kind, v, from });
+  };
+
+  useEffect(() => {
+    if (!dragMeta) return;
+    const hitTest = (x: number, y: number) => {
+      const el = document.elementFromPoint(x, y);
+      const slotEl = el?.closest('[data-r2-slot]') as HTMLElement | null;
+      const poolEl = el?.closest('[data-r2-pool]') as HTMLElement | null;
+      return { slotEl, poolEl };
+    };
+    const onMove = (e: PointerEvent) => {
+      if (!movedRef.current) {
+        const dx = e.clientX - startRef.current.x;
+        const dy = e.clientY - startRef.current.y;
+        if (Math.hypot(dx, dy) > 6) movedRef.current = true;
+      }
+      setPos({ x: e.clientX, y: e.clientY });
+      if (!movedRef.current) return;
+      const { slotEl, poolEl } = hitTest(e.clientX, e.clientY);
+      setOverSlot(slotEl ? Number(slotEl.dataset.r2Slot) : null);
+      setOverPool(Boolean(poolEl) && !slotEl);
+    };
+    const onUp = (e: PointerEvent) => {
+      const meta = dragMetaRef.current;
+      if (meta) {
+        if (!movedRef.current) {
+          if (meta.kind === 'pool') onPlaceR2?.(meta.v);
+          else if (meta.from !== undefined) onRemoveR2?.(meta.from);
+        } else {
+          const { slotEl, poolEl } = hitTest(e.clientX, e.clientY);
+          if (slotEl) {
+            const slot = Number(slotEl.dataset.r2Slot);
+            if (meta.kind === 'pool') onPlaceAtR2?.(slot, meta.v);
+            else if (meta.from !== undefined && meta.from !== slot) onSwapR2?.(meta.from, slot);
+          } else if (poolEl && meta.kind === 'slot' && meta.from !== undefined) {
+            onRemoveR2?.(meta.from);
+          }
+        }
+      }
+      setDragMeta(null);
+      setOverSlot(null);
+      setOverPool(false);
+    };
+    window.addEventListener('pointermove', onMove);
+    window.addEventListener('pointerup', onUp);
+    window.addEventListener('pointercancel', onUp);
+    return () => {
+      window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('pointerup', onUp);
+      window.removeEventListener('pointercancel', onUp);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dragMeta?.kind, dragMeta?.v, dragMeta?.from]);
+
+  return (
+    <>
+      {[0, 1, 2, 3, 4].map((i) => {
+        const v = placed[i];
+        if (v === undefined) {
+          return (
+            <div
+              className={`card ord empty ${!effRev && overSlot === i ? 'over' : ''}`}
+              key={i}
+              data-r2-slot={i}
+            >
+              <span className="n">{i + 1}</span>
+              <span className="grow m">Chạm hoặc kéo câu bên dưới để xếp vào đây</span>
+            </div>
+          );
+        }
+        const cls = rev ? (v === i ? 'ok' : 'no') : !effRev && overSlot === i ? 'over' : '';
+        const content = (
+          <>
+            <span className="n">{i + 1}</span>
+            <span className="grow">{d.s[v]}</span>
+            {rev ? (
+              <span className="st">{v === i ? '✓' : '✕'}</span>
+            ) : effRev ? null : (
+              <span className="handle">⠿</span>
+            )}
+          </>
+        );
+        if (effRev) {
+          return (
+            <div className={`card ord ${cls}`} key={i}>
+              {content}
+            </div>
+          );
+        }
+        return (
+          <div
+            className={`card ord ${cls} ${dragMeta?.kind === 'slot' && dragMeta.from === i ? 'dragging' : ''}`}
+            key={i}
+            data-r2-slot={i}
+            onPointerDown={(e) => beginDrag(e, 'slot', v, i)}
+            style={{ touchAction: 'none' }}
+          >
+            {content}
+          </div>
+        );
+      })}
+      {!effRev && pool.length ? (
+        <div className={`card ${overPool ? 'over' : ''}`} data-r2-pool>
+          <p className="m" style={{ marginBottom: 8 }}>
+            Chạm hoặc kéo câu đúng thứ tự để xếp vào ô trống bên trên:
+          </p>
+          <div className="r2pool">
+            {pool.map((v) => (
+              <div
+                key={v}
+                className={`r2chip ${dragMeta?.kind === 'pool' && dragMeta.v === v ? 'dragging' : ''}`}
+                onPointerDown={(e) => beginDrag(e, 'pool', v)}
+                style={{ touchAction: 'none' }}
+              >
+                <span className="handle">⠿</span>
+                {d.s[v]}
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
+      {dragMeta && movedRef.current ? (
+        <div className="r2ghost" style={{ left: pos.x, top: pos.y }}>
+          {d.s[dragMeta.v]}
+        </div>
+      ) : null}
+    </>
+  );
+};
+
 export const QuestionBody: React.FC<{
   it: RunItem;
   rev: boolean;
@@ -407,12 +572,28 @@ export const QuestionBody: React.FC<{
   onAnswer: (key: string, val: number | string | undefined) => void;
   onPlaceR2?: (origIdx: number) => void;
   onRemoveR2?: (pos: number) => void;
+  /** r2: kéo 1 câu còn trong pool thả thẳng vào đúng ô (không cần ô trước đó phải trống). */
+  onPlaceAtR2?: (slot: number, origIdx: number) => void;
+  /** r2: kéo 1 ô đã xếp thả lên ô khác — đổi chỗ 2 câu cho nhau để dễ sửa khi lỡ xếp sai. */
+  onSwapR2?: (a: number, b: number) => void;
   onPlayCount?: () => void;
   /** Chỉ xem lại câu đã làm (quay lại từ "Câu trước" sau khi đã bấm Tiếp theo) —
    * khoá mọi thao tác chỉnh sửa như rev, nhưng KHÔNG hiện đáp án đúng/giải thích
    * (khác với rev thật, vốn dùng khi đã "Kiểm tra đáp án"/nộp bài). */
   locked?: boolean;
-}> = ({ it, rev, mock, playerKey, onAnswer, onPlaceR2, onRemoveR2, onPlayCount, locked }) => {
+}> = ({
+  it,
+  rev,
+  mock,
+  playerKey,
+  onAnswer,
+  onPlaceR2,
+  onRemoveR2,
+  onPlaceAtR2,
+  onSwapR2,
+  onPlayCount,
+  locked,
+}) => {
   const t = it.t;
   const effRev = rev || Boolean(locked);
 
@@ -523,50 +704,17 @@ export const QuestionBody: React.FC<{
           </span>
         ) : null}
         <div className="card fixed">{d.f}</div>
-        {[0, 1, 2, 3, 4].map((i) => {
-          const v = placed[i];
-          const cls = rev && v !== undefined ? (v === i ? 'ok' : 'no') : '';
-          if (v === undefined) {
-            return (
-              <div className="card ord empty" key={i}>
-                <span className="n">{i + 1}</span>
-                <span className="grow m">Chạm câu bên dưới để xếp vào đây</span>
-              </div>
-            );
-          }
-          return (
-            <button
-              type="button"
-              className={`card ord ${cls}`}
-              key={i}
-              disabled={effRev}
-              onClick={() => onRemoveR2?.(i)}
-            >
-              <span className="n">{i + 1}</span>
-              <span className="grow">{d.s[v]}</span>
-              {rev ? (
-                <span className="st">{v === i ? '✓' : '✕'}</span>
-              ) : effRev ? null : (
-                <span className="handle">⠿</span>
-              )}
-            </button>
-          );
-        })}
-        {!effRev && pool.length ? (
-          <div className="card">
-            <p className="m" style={{ marginBottom: 8 }}>
-              Chạm câu đúng thứ tự để xếp vào ô trống bên trên:
-            </p>
-            <div className="r2pool">
-              {pool.map((v) => (
-                <button type="button" key={v} className="r2chip" onClick={() => onPlaceR2?.(v)}>
-                  <span className="handle">⠿</span>
-                  {d.s[v]}
-                </button>
-              ))}
-            </div>
-          </div>
-        ) : null}
+        <R2Board
+          d={d}
+          placed={placed}
+          pool={pool}
+          rev={rev}
+          effRev={effRev}
+          onPlaceR2={onPlaceR2}
+          onRemoveR2={onRemoveR2}
+          onPlaceAtR2={onPlaceAtR2}
+          onSwapR2={onSwapR2}
+        />
         {rev ? (
           <div className="why">
             <div>
@@ -939,7 +1087,8 @@ export const QuestionBody: React.FC<{
         </div>
         {effRev ? null : <AiSendHelp />}
         <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
-        {typeof it.a.score === 'number' ? <SpeakingHints lines={ws.x} /> : null}
+        {/* Thi thử: gợi ý chuyển hẳn sang màn Kết quả cuối bài, không hiện ngay lúc làm. */}
+        {!mock && typeof it.a.score === 'number' ? <SpeakingHints lines={ws.x} /> : null}
       </div>
       <SpeakingTimer prep={prep} speak={speak} />
     </>

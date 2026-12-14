@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { audioCtrl } from './audio';
-import { FontSizeControl, SkillIcon } from './components/Icons';
+import { ConfirmDialog, FontSizeControl, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
 import {
@@ -77,6 +77,7 @@ export const App: React.FC = () => {
   // màn chọn V1/V2/...VN — không hiện thẳng các nút phiên bản trong danh sách chủ đề.
   const [verChoice, setVerChoice] = useState<TopicGroup | null>(null);
   const [showScoreInfo, setShowScoreInfo] = useState(false);
+  const [confirmClearHist, setConfirmClearHist] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
   const [loading, setLoading] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
@@ -123,7 +124,12 @@ export const App: React.FC = () => {
   const startSession = (
     name: string,
     secs: RunSection[],
-    opts: { mock?: boolean; key?: string; mockId?: MockConfig['id'] } = {}
+    opts: {
+      mock?: boolean;
+      key?: string;
+      mockId?: MockConfig['id'];
+      nav?: RunState['nav'];
+    } = {}
   ) => {
     const firstSec = secs[0];
     const now = Date.now();
@@ -164,6 +170,7 @@ export const App: React.FC = () => {
       mockId: opts.mockId,
       pend: [],
       sum: {},
+      nav: opts.nav,
     };
     saveActiveSession(nextRun);
     setRun(nextRun);
@@ -404,6 +411,42 @@ export const App: React.FC = () => {
       (t) => PART_META[t].k === k && !MERGED_PARTS.includes(t)
     );
 
+  // "g" (Ngữ pháp) và "l1" (Nghe Part 1) gộp cả đề thi thật + tự soạn thành 1 nhóm/chủ đề duy
+  // nhất (không có "phiên bản" riêng) — mọi mã khác, nhóm có >1 mục mới coi là nhiều phiên bản.
+  const isBatchPart = (t: PartCode) => t === 'g' || t === 'l1';
+
+  // Bắt đầu luyện 1 chủ đề (đã bấm thẻ chủ đề ở màn danh sách, hoặc "Bài tập tiếp theo" từ màn
+  // kết quả). Nếu có nhiều phiên bản và chưa chỉ rõ bản nào (verIdx) thì mở màn chọn phiên bản
+  // trước, giống hệt khi bấm trực tiếp từ danh sách chủ đề.
+  const startTopicSession = (x: TopicGroup, verIdx?: number) => {
+    const doneKey = `${x.t}:${x.n}`;
+    const hasVersions = !isBatchPart(x.t) && x.items.length > 1;
+    if (hasVersions && verIdx === undefined) {
+      setVerChoice(x);
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (hasVersions) {
+      const d = x.items[verIdx!];
+      startSession(
+        `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
+        [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min), items: [{ t: x.t, d, a: {} }] }],
+        {
+          key: `${doneKey}:${verIdx}`,
+          nav: { t: x.t, topicN: x.n, verIdx, verCount: x.items.length },
+        }
+      );
+      setVerChoice(null);
+      return;
+    }
+    const list: RunItem[] = x.items.map((d) => ({ t: x.t, d, a: {} }));
+    startSession(
+      `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
+      [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min * list.length), items: list }],
+      { key: doneKey, nav: { t: x.t, topicN: x.n } }
+    );
+  };
+
   const fmtMin = (mins: number) => {
     if (mins >= 60) {
       const h = Math.floor(mins / 60);
@@ -422,21 +465,14 @@ export const App: React.FC = () => {
         <>
           <PageHeader title={x.n} onBack={() => setVerChoice(null)} />
           <p className="m">{x.items.length} phiên bản — chọn 1 để luyện</p>
-          {x.items.map((d, i) => {
+          {x.items.map((_, i) => {
             const vKey = `${doneKey}:${i}`;
             return (
               <button
                 key={i}
                 type="button"
                 className="card"
-                onClick={() => {
-                  startSession(
-                    `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
-                    [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min), items: [{ t: x.t, d, a: {} }] }],
-                    { key: vKey }
-                  );
-                  setVerChoice(null);
-                }}
+                onClick={() => startTopicSession(x, i)}
               >
                 <SkillIcon k={skill.k} color={skill.c} />
                 <span className="grow">
@@ -565,19 +601,7 @@ export const App: React.FC = () => {
                 key={x.n}
                 type="button"
                 className="card"
-                onClick={() => {
-                  if (hasVersions) {
-                    setVerChoice(x);
-                    window.scrollTo(0, 0);
-                    return;
-                  }
-                  const list: RunItem[] = x.items.map((d) => ({ t: x.t, d, a: {} }));
-                  startSession(
-                    `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
-                    [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min * list.length), items: list }],
-                    { key: doneKey }
-                  );
-                }}
+                onClick={() => startTopicSession(x)}
               >
                 <SkillIcon k={skill.k} color={skill.c} />
                 <span className="grow">
@@ -819,6 +843,16 @@ export const App: React.FC = () => {
         ) : (
           <div className="card m">Chưa có lần kiểm tra nào.</div>
         )}
+        {state.hist.length ? (
+          <button
+            type="button"
+            className="btn alt"
+            style={{ marginTop: 10 }}
+            onClick={() => setConfirmClearHist(true)}
+          >
+            Xoá toàn bộ kết quả
+          </button>
+        ) : null}
       </>
     );
   };
@@ -837,6 +871,41 @@ export const App: React.FC = () => {
               onOpenHistory={openHistory}
               onGoResults={() => goTab('res')}
               onUpdateScore={onUpdateScore}
+              practiceNav={
+                run.mock
+                  ? undefined
+                  : (() => {
+                      let onNext: (() => void) | undefined;
+                      let versions:
+                        | { count: number; current?: number; onPick: (i: number) => void }
+                        | undefined;
+                      const nav = run.nav;
+                      if (nav && part === nav.t) {
+                        const idx = topics.findIndex((x) => x.n === nav.topicN);
+                        if (idx >= 0) {
+                          const x = topics[idx];
+                          if (nav.verCount && nav.verCount > 1) {
+                            versions = {
+                              count: nav.verCount,
+                              current: nav.verIdx,
+                              onPick: (i: number) => {
+                                setRun(null);
+                                startTopicSession(x, i);
+                              },
+                            };
+                          }
+                          const nextTopic = topics[idx + 1];
+                          if (nextTopic) {
+                            onNext = () => {
+                              setRun(null);
+                              startTopicSession(nextTopic);
+                            };
+                          }
+                        }
+                      }
+                      return { onHome: () => goTab('home'), onNext, versions };
+                    })()
+              }
             />
           ) : (
             <Runner
@@ -885,6 +954,16 @@ export const App: React.FC = () => {
           </div>
         </nav>
       ) : null}
+
+      <ConfirmDialog
+        message={confirmClearHist ? 'Xoá toàn bộ kết quả đã kiểm tra? Không thể hoàn tác.' : null}
+        danger
+        onCancel={() => setConfirmClearHist(false)}
+        onConfirm={() => {
+          setConfirmClearHist(false);
+          updateState((prev) => ({ ...prev, hist: [] }));
+        }}
+      />
     </>
   );
 };

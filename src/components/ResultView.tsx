@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { SKILL_NAMES } from '../data';
+import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
 import { grade, LV, lvl, onlyG, rank, total } from '../scoring';
-import type { HistoryEntry, RunState, SkillCode } from '../types';
-import { QuestionBody } from './QuestionBody';
+import type { HistoryEntry, RunState, SkillCode, WritingSpeakingTask } from '../types';
+import { QuestionBody, SpeakingHints } from './QuestionBody';
 
 export const ResultView: React.FC<{
   run: RunState;
@@ -10,7 +10,14 @@ export const ResultView: React.FC<{
   onOpenHistory: (h: HistoryEntry) => void;
   onGoResults: () => void;
   onUpdateScore: (k: SkillCode, score: number) => void;
-}> = ({ run, hist, onOpenHistory, onGoResults, onUpdateScore }) => {
+  /** Chỉ có khi đây là bài luyện tập Kỹ năng (không phải Thi thử) — thay nút "Xem tất cả kết
+   * quả" bằng điều hướng "Bài tập tiếp theo" / "Trang chủ" / chọn phiên bản khác. */
+  practiceNav?: {
+    onHome: () => void;
+    onNext?: () => void;
+    versions?: { count: number; current?: number; onPick: (i: number) => void };
+  };
+}> = ({ run, hist, onOpenHistory, onGoResults, onUpdateScore, practiceNav }) => {
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
   const [draftScore, setDraftScore] = useState<Partial<Record<SkillCode, string>>>({});
 
@@ -40,6 +47,10 @@ export const ResultView: React.FC<{
     const g = grade(it)!;
     return g[0] < g[1];
   });
+  // Thi thử: gợi ý câu trả lời Nói không hiện lúc làm bài nữa — gom lại hết ở đây.
+  const speakingTasks = run.mock
+    ? allItems.filter((it) => PART_META[it.t].k === 's' && PART_FILE[it.t] === undefined)
+    : [];
 
   return (
     <>
@@ -197,6 +208,28 @@ export const ResultView: React.FC<{
         <div className="card m">Không có câu sai nào trong phần đã chấm tự động 🎉</div>
       ) : null}
 
+      {speakingTasks.length ? (
+        <>
+          <h2>Gợi ý câu trả lời — Nói</h2>
+          {speakingTasks.map((it, i) => {
+            const ws = it.d as WritingSpeakingTask;
+            return (
+              <div className="card" key={i}>
+                <span className="tag" style={{ marginBottom: 6, display: 'inline-block' }}>
+                  Đề {ws.n} · {PART_META[it.t].n}
+                </span>
+                {ws.x.map((line, idx) => (
+                  <p key={idx} style={{ marginTop: 4 }}>
+                    {line}
+                  </p>
+                ))}
+                <SpeakingHints lines={ws.x} />
+              </div>
+            );
+          })}
+        </>
+      ) : null}
+
       {prev.length ? (
         <>
           <h2>Những lần trước</h2>
@@ -228,9 +261,36 @@ export const ResultView: React.FC<{
       ) : null}
 
       <br />
-      <button type="button" className="btn" onClick={onGoResults}>
-        Xem tất cả kết quả
-      </button>
+      {practiceNav ? (
+        <div className="dock" style={{ flexDirection: 'column', position: 'static', padding: 0 }}>
+          {practiceNav.versions ? (
+            <div className="seg">
+              {Array.from({ length: practiceNav.versions.count }).map((_, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  className={practiceNav.versions!.current === i ? 'sel' : ''}
+                  onClick={() => practiceNav.versions!.onPick(i)}
+                >
+                  Phiên bản {i + 1}
+                </button>
+              ))}
+            </div>
+          ) : null}
+          {practiceNav.onNext ? (
+            <button type="button" className="btn" onClick={practiceNav.onNext}>
+              Bài tập tiếp theo
+            </button>
+          ) : null}
+          <button type="button" className="btn alt" onClick={practiceNav.onHome}>
+            Trang chủ
+          </button>
+        </div>
+      ) : (
+        <button type="button" className="btn" onClick={onGoResults}>
+          Xem tất cả kết quả
+        </button>
+      )}
     </>
   );
 };

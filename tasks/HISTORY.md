@@ -170,3 +170,18 @@ thêm dòng mới ở trên cùng.
   cho tương lai: nội dung từ `Suu tam` giống cấu trúc `Source App` thì sắp xếp bổ sung tương
   ứng (khác quy tắc "bỏ nếu trùng hoàn toàn" đã áp dụng cho Nghe trước đây) — chờ chủ dự án giao
   nội dung cụ thể.
+
+- 2026-12-15: Task 19 — Chủ dự án gửi ảnh màn Đọc Part 2 hỏi có làm kéo thả thật được không (để
+  dễ sửa khi lỡ xếp sai), và yêu cầu 3 việc thêm: đổi "Nộp bài" ở bài luyện Kỹ năng thành "Bài
+  tập tiếp theo"/"Trang chủ" (+ nút chọn phiên bản nếu có ≥2), bỏ điều hướng sang "Kết quả" từ
+  màn luyện tập; ở Thi thử bỏ nút gợi ý Nói lúc đang làm, dồn hết sang màn Kết quả cuối bài; thêm
+  nút xoá toàn bộ kết quả. Viết lại Đọc Part 2 bằng Pointer Events thật (kéo đặt vào ô bất kỳ,
+  kéo đổi chỗ 2 ô, kéo gỡ về pool), đổi `placed` sang 5 ô cố định vị trí thay vì mảng dồn-khi-xoá
+  cũ. Thêm `RunState.nav` + `startTopicSession()` dùng chung trong `App.tsx` để màn Kết quả biết
+  đường điều hướng "tiếp theo"/"phiên bản khác". `ResultView.tsx` tách 2 kiểu chân trang: luyện
+  tập (điều hướng mới, không còn sang Kết quả) và Thi thử (giữ "Xem tất cả kết quả" như cũ, thêm
+  mục "Gợi ý câu trả lời — Nói" ở cuối). Tự phát hiện và sửa 1 lỗi trong lúc test: kiểm bằng
+  Chrome headless mặc định có khung hình quá nhỏ (chỉ 756×469) khiến toạ độ phần tử kéo thả nằm
+  ngoài vùng xem được, kéo thả tưởng lỗi — thực ra chỉ cần đặt khung hình điện thoại (430×1400)
+  qua CDP Emulation là đúng. tsc+build+check_data PASS (1608 id, không đổi dữ liệu). Test Chrome
+  headless xác nhận cả 4 yêu cầu hoạt động đúng.

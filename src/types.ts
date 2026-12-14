@@ -260,7 +260,7 @@ export interface RunItem {
   a: Record<string, number | string | undefined>;
   ord?: number[];
   /** r2: thứ tự câu người dùng đã chạm xếp vào ô (chỉ số gốc trong d.s), theo đúng vị trí ô. */
-  placed?: number[];
+  placed?: (number | undefined)[];
   checked?: boolean;
   plays?: number;
 }
@@ -276,7 +276,7 @@ export interface StoredItem {
   id: string;
   a: Record<string, number | string | undefined>;
   ord?: number[];
-  placed?: number[];
+  placed?: (number | undefined)[];
 }
 
 export interface HistoryEntry {
@@ -310,7 +310,7 @@ export interface ActiveSession {
       id: string;
       a: Record<string, number | string | undefined>;
       ord?: number[];
-      placed?: number[];
+      placed?: (number | undefined)[];
       checked?: boolean;
       plays?: number;
     }>;
@@ -341,4 +341,7 @@ export interface RunState {
   h?: HistoryEntry;
   pend: SkillCode[];
   sum: Partial<Record<SkillCode, [number, number]>>;
+  /** Chủ đề đang luyện (bài luyện tập Kỹ năng, không dùng cho Thi thử) — để màn kết quả
+   * biết đường điều hướng "Bài tập tiếp theo" / chọn phiên bản khác của cùng chủ đề. */
+  nav?: { t: PartCode; topicN: string; verIdx?: number; verCount?: number };
 }

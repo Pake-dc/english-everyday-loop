@@ -933,6 +933,32 @@ details.ts p {
   box-shadow: none;
 }
 
+/* Kéo thả Đọc Part 2 */
+.ord.over,
+.card.over {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 14%, var(--card));
+}
+
+.ord.dragging,
+.r2chip.dragging {
+  opacity: 0.35;
+}
+
+.r2ghost {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  transform: translate(-50%, -120%);
+  max-width: 80vw;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.8rem;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 12px 28px -12px rgba(15, 23, 42, 0.45);
+}
+
 .handle {
   margin-left: auto;
   flex: none;
