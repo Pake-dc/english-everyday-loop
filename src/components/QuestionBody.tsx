@@ -800,9 +800,7 @@ export const QuestionBody: React.FC<{
   if (t === 'l2' || t === 'l3') {
     const d = it.d as ListeningP2Item | ListeningP3Item;
     const labels =
-      t === 'l2'
-        ? ['Person A', 'Person B', 'Person C', 'Person D']
-        : (d as ListeningP3Item).labels || ['Man', 'Woman', 'Both'];
+      t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D'] : ['Man', 'Woman', 'Both'];
     return (
       <>
         <h2>{d.t.replace(/^Topic:\s*/i, '')}</h2>

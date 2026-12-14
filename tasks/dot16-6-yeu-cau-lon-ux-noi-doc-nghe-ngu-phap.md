@@ -12,15 +12,11 @@
 
 **1. Bỏ "›"**: xoá 2 chỗ còn lại trong `App.tsx` (thẻ chủ đề và thẻ Part).
 
-**2. Nghe Part 3 — thêm giọng cùng giới tính**: `ListeningP3Item` thêm `labels?:
-[string,string,string]` và `voicePair?: 'MM'|'WW'`; `d` nới kiểu từ `['M'|'W',string]`
-sang `[string,string]` (tag chỉ còn là "người nói thứ nhất/thứ hai" theo thứ tự xuất
-hiện, không bắt buộc là M/W nữa). `audio.ts`'s `getLines` và `QuestionBody.tsx`'s
-chọn nhãn đọc `labels` khi có. `gen_audio.py` thêm `VOICE_MAN2` (ThomasNeural),
-`VOICE_WOMAN2` (LibbyNeural), chọn theo `voicePair`. Thêm 4 hội thoại mới tự soạn
-(`l3_0015`-`l3_0018`): 2 bài nam-nam (thuê nhà vs mua nhà, du học) + 2 bài nữ-nữ
-(làm việc tại nhà, mua sắm online vs tại cửa hàng), mỗi bài 8 lượt thoại + 5 câu hỏi
-ghép ý kiến, sinh audio bằng `tools/gen_audio.py` (chuẩn 24kHz/36kbps như cũ).
+**2. Nghe Part 3 — ĐÃ SỬA LẠI, xem mục "Sửa sai" cuối file**: hiểu nhầm ban đầu
+("2 kiểu" = nam-nam/nữ-nữ) đã bị gỡ bỏ hoàn toàn. Thực tế Aptis Part 3 chỉ có hội
+thoại nam+nữ, khác nhau ở **ai nói trước** (nam nói trước hoặc nữ nói trước) — và dữ
+liệu có sẵn (14 bài) đã có cả 2 kiểu đó rồi (9 bài nam nói trước, 5 bài nữ nói trước),
+nên không cần soạn thêm nội dung mới.
 
 **3. Version switcher**: các màn hình chủ đề (trừ `g`/`l1` vốn là gộp nhiều câu, không
 phải "version") nay kiểm tra `x.items.length > 1` → hiện 1 thẻ với hàng nút "V1 V2 ...
@@ -73,6 +69,18 @@ l3=18 tăng từ 14). Test bằng Chrome headless (CDP) cho từng ý:
   "Woman A/Woman B/Both" thay vì "Man/Woman/Both" cố định.
 - "Luyện trộn ngẫu nhiên" ở Part 2 Nói vẫn chạy đúng (chỉ trộn trong 16 đề s2 thật,
   chưa gộp thêm pool s5 — xem Phạm vi chưa làm bên dưới).
+
+## Sửa sai (sau khi chủ dự án phản hồi)
+Chủ dự án xác nhận: Aptis Part 3 **chỉ có 2 kiểu nam-nữ/nữ-nam** (khác nhau ở thứ tự
+nói trước), không có kiểu 2 người cùng giới tính như tôi hiểu nhầm ban đầu. Đã:
+- Xoá 4 bài tự soạn sai (`l3_0015`-`l3_0018`) và 4 file audio tương ứng.
+- Revert toàn bộ hạ tầng `labels`/`voicePair` đã thêm cho tính năng sai này:
+  `types.ts` (`ListeningP3Item.d` về lại đúng kiểu `['M'|'W', string]`), `audio.ts`
+  (`getLines`), `QuestionBody.tsx` (nhãn lựa chọn luôn `['Man','Woman','Both']`),
+  `gen_audio.py` (bỏ `VOICE_MAN2`/`VOICE_WOMAN2`, về lại logic gốc M→Ryan/W→Sonia).
+- Kiểm tra lại 14 bài gốc: đã có sẵn **9 bài nam nói trước + 5 bài nữ nói trước** —
+  tức là cả 2 "kiểu" người dùng nói tới đã tồn tại từ trước, không thiếu gì để soạn
+  thêm. `l3=14` trở lại như cũ, `tsc`+`build`+`check_data` PASS.
 
 ## Phạm vi đã thu hẹp có chủ đích (báo lại chủ dự án)
 - **"Luyện trộn ngẫu nhiên" ở Part 2 Nói chưa trộn chung với pool s5** — vẫn chỉ

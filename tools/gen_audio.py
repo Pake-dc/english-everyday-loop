@@ -30,8 +30,6 @@ AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 VOICE_MAIN = "en-GB-SoniaNeural"  # giọng chính, dùng cho bài 1 người nói
 VOICE_MAN = "en-GB-RyanNeural"
 VOICE_WOMAN = "en-GB-SoniaNeural"
-VOICE_MAN2 = "en-GB-ThomasNeural"  # giọng nam thứ 2, dùng cho hội thoại 2 nam (l3 voicePair=MM)
-VOICE_WOMAN2 = "en-GB-LibbyNeural"  # giọng nữ thứ 2, dùng cho hội thoại 2 nữ (l3 voicePair=WW)
 VOICES_4 = [
     "en-GB-SoniaNeural",
     "en-GB-RyanNeural",
@@ -127,20 +125,7 @@ async def process_p3():
     items = json.loads(p.read_text(encoding="utf-8"))
     tasks = []
     for item in items:
-        pair = item.get("voicePair")
-        if pair == "MM":
-            v1, v2 = VOICE_MAN, VOICE_MAN2
-        elif pair == "WW":
-            v1, v2 = VOICE_WOMAN, VOICE_WOMAN2
-        else:
-            v1, v2 = VOICE_MAN, VOICE_WOMAN
-        order = []
-        lines = []
-        for who, text in item["d"]:
-            if who not in order:
-                order.append(who)
-            voice = v1 if order.index(who) == 0 else v2
-            lines.append((voice, text))
+        lines = [(VOICE_MAN if who == "M" else VOICE_WOMAN, text) for who, text in item["d"]]
         out = AUDIO_DIR / f"{item['id']}.m4a"
         tasks.append(build_and_log("l3: " + item["id"], lines, out))
         item["audio"] = f"audio/{item['id']}.m4a"
