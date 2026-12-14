@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
-import { norm, PART_META, loadSpeakingHints } from '../data';
+import { norm, PART_META, loadSpeakingHints, loadWritingHints } from '../data';
 import { fields } from '../scoring';
 import type {
   GrammarItem,
@@ -38,6 +38,54 @@ export const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
   useEffect(() => {
     if (show && !hints) {
       loadSpeakingHints()
+        .then(setHints)
+        .catch(() => setHints({}));
+    }
+  }, [show, hints]);
+
+  const matched = hints
+    ? lines
+        .map((l) => ({ l, h: hints[norm(l)] }))
+        .filter((x): x is { l: string; h: string } => Boolean(x.h))
+    : [];
+
+  return (
+    <>
+      <button
+        type="button"
+        className="btn alt"
+        style={{ marginTop: 8 }}
+        onClick={() => setShow((v) => !v)}
+      >
+        {show ? 'Ẩn gợi ý câu trả lời' : '💡 Gợi ý câu trả lời'}
+      </button>
+      {show ? (
+        hints === null ? (
+          <div className="m">Đang tải…</div>
+        ) : matched.length ? (
+          matched.map((m, i) => (
+            <div className="why" key={i} style={{ marginTop: 6 }}>
+              <b>{m.l}</b>
+              <div>{m.h}</div>
+            </div>
+          ))
+        ) : (
+          <div className="m">Chưa có gợi ý cho câu này.</div>
+        )
+      ) : null}
+    </>
+  );
+};
+
+/** Nút "Gợi ý câu trả lời" cho đề Viết thật (w1-w4) — luôn hiện khi luyện tập (giống Thư viện
+ * Club), không cần nhập điểm trước. Ở "Thi thử" không hiện, giữ đề sạch để gửi ảnh chấm AI. */
+const WritingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
+  const [show, setShow] = useState(false);
+  const [hints, setHints] = useState<Record<string, string> | null>(null);
+
+  useEffect(() => {
+    if (show && !hints) {
+      loadWritingHints()
         .then(setHints)
         .catch(() => setHints({}));
     }
@@ -1050,6 +1098,7 @@ export const QuestionBody: React.FC<{
         </div>
         {effRev ? null : <AiSendHelp />}
         <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
+        {!mock ? <WritingHints lines={ws.x} /> : null}
       </div>
     );
   }

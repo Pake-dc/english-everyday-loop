@@ -182,6 +182,11 @@ export async function loadSpeakingHints(): Promise<Record<string, string>> {
   return fetchJson<Record<string, string>>('speaking_hints.json');
 }
 
+/** Gợi ý trả lời cho các đề Viết thật (w1-w4), khoá theo norm() của câu hỏi/đoạn đề gốc. */
+export async function loadWritingHints(): Promise<Record<string, string>> {
+  return fetchJson<Record<string, string>>('writing_hints.json');
+}
+
 export async function loadPartCounts(): Promise<Partial<Record<PartCode, number>>> {
   return fetchJson<Partial<Record<PartCode, number>>>('part_counts.json');
 }

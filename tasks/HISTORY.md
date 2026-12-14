@@ -185,3 +185,16 @@ thêm dòng mới ở trên cùng.
   ngoài vùng xem được, kéo thả tưởng lỗi — thực ra chỉ cần đặt khung hình điện thoại (430×1400)
   qua CDP Emulation là đúng. tsc+build+check_data PASS (1608 id, không đổi dữ liệu). Test Chrome
   headless xác nhận cả 4 yêu cầu hoạt động đúng.
+
+- 2026-12-15: Task 20 — Chủ dự án báo "không tìm thấy gợi ý trong kĩ năng nói và viết, chỉ yêu
+  cầu tắt gợi ý ở Thi thử thôi". Điều tra CDP phát hiện 2 nguyên nhân khác nhau: Nói vẫn có gợi ý
+  nhưng đề thật bị khoá sau điểm AI (đúng yêu cầu dot16, không phải lỗi); Viết thật (w1-4) chưa
+  từng có gợi ý, chỉ Thư viện Club mới có — khoảng trống nội dung có từ trước, lộ ra sau khi
+  dot18 gộp 2 nhóm chung màn hình. Hỏi lại chủ dự án 2 câu: giữ quy tắc gợi ý Nói cần điểm trước
+  (giữ nguyên) và có soạn thêm gợi ý Viết không (có, giống Thư viện Club). Soạn 132 mục gợi ý cho
+  w1-w4 toàn bộ 16 đề thi vào `writing_hints.json`, quét 2 vòng để không sót câu hỏi nào (vòng 1
+  theo "chứa dấu ?"; vòng 2 đối chiếu từng dòng thật trong dữ liệu, phát hiện và vá 8 chỗ sót do
+  câu hỏi bị ngắt dòng hoặc không có dấu ?). Thêm `loadWritingHints()` + component `WritingHints`
+  (điều kiện chỉ `!mock`, không cần điểm trước, khác `SpeakingHints`). tsc+build+check_data PASS
+  (1608 id, không đổi dữ liệu câu hỏi). Test Chrome headless (CDP) xác nhận gợi ý Viết hiện đúng,
+  khớp đúng câu hỏi gốc, không cần nhập điểm trước.
