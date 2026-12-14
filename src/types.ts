@@ -114,9 +114,16 @@ export interface ListeningP3Sub {
 
 export interface ListeningP3Item extends BaseMeta {
   t: string;
-  d: Array<['M' | 'W', string]>;
+  // Hội thoại thật của Aptis có thể là nam+nữ, 2 nam, hoặc 2 nữ. Tag chỉ đánh dấu
+  // "người nói thứ nhất/thứ hai" theo thứ tự xuất hiện — không nhất thiết là M/W.
+  d: Array<[string, string]>;
   q: ListeningP3Sub[];
   audio?: string;
+  /** Nhãn hiển thị cho 3 lựa chọn (mặc định ['Man','Woman','Both']) — dùng khi 2
+   * người nói cùng giới tính (vd ['Man A','Man B','Both']). */
+  labels?: [string, string, string];
+  /** Cặp giọng đọc cho audio khi 2 người nói cùng giới tính. */
+  voicePair?: 'MM' | 'WW';
 }
 
 export interface ListeningP4Sub {

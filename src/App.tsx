@@ -227,7 +227,9 @@ export const App: React.FC = () => {
       const nextDone = current.key ? { ...prev.done, [current.key]: 1 as const } : prev.done;
       return {
         ...prev,
-        hist: [h, ...prev.hist].slice(0, 60),
+        // Chỉ lưu vào "Kết quả" khi là Thi thử — bài luyện tập nhỏ trong phần Kỹ
+        // năng chỉ hiện điểm ngay lúc đó, không tính vào lịch sử/xếp hạng.
+        hist: current.mock ? [h, ...prev.hist].slice(0, 60) : prev.hist,
         done: nextDone,
       };
     });
@@ -390,6 +392,10 @@ export const App: React.FC = () => {
     full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR. Bài dài, có thể thoát ra làm tiếp sau.',
   };
 
+  // s5 gộp vào s2 nên không tính là 1 Part riêng khi đếm số Part của kỹ năng "Nói".
+  const partsOf = (k: SkillCode): PartCode[] =>
+    (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === k && t !== 's5');
+
   const fmtMin = (mins: number) => {
     if (mins >= 60) {
       const h = Math.floor(mins / 60);
@@ -460,7 +466,19 @@ export const App: React.FC = () => {
       const shown = hot.length ? (topicTab === 'hot' ? hot : other) : topics;
       return (
         <>
-          <PageHeader title={PART_META[part].n.replace('Part', 'Phần')} onBack={() => setPart(null)} />
+          <PageHeader
+            title={PART_META[part].n.replace('Part', 'Phần')}
+            onBack={() => {
+              // Kỹ năng chỉ có đúng 1 Part (vd Ngữ pháp): đã bỏ qua màn hình trung
+              // gian lúc vào, nên lúc quay lại cũng về thẳng Trang chủ Kỹ năng.
+              if (partsOf(PART_META[part].k).length === 1) {
+                setPart(null);
+                setSk(null);
+              } else {
+                setPart(null);
+              }
+            }}
+          />
           {hot.length ? (
             <div className="tabs">
               <button
@@ -492,17 +510,52 @@ export const App: React.FC = () => {
           {loading ? <div className="card m">Đang tải dữ liệu…</div> : null}
           {errMsg ? <div className="card m">{errMsg}</div> : null}
           {shown.map((x) => {
-            const doneKey = `${part}:${x.n}`;
+            const doneKey = `${x.t}:${x.n}`;
+            const isBatch = part === 'g' || part === 'l1';
+            const startOne = (d: (typeof x.items)[number], key: string) => {
+              startSession(
+                `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
+                [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min), items: [{ t: x.t, d, a: {} }] }],
+                { key }
+              );
+            };
+            // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): cho chọn đúng 1
+            // phiên bản để luyện, thay vì gộp hết chạy nối tiếp không báo trước.
+            if (!isBatch && x.items.length > 1) {
+              return (
+                <div key={x.n} className="card">
+                  <span className="grow">
+                    <b>{x.n}</b>
+                    <div className="m">{x.items.length} phiên bản — chọn 1 để luyện</div>
+                  </span>
+                  <div className="seg" style={{ marginTop: 8 }}>
+                    {x.items.map((d, i) => {
+                      const vKey = `${doneKey}:${i}`;
+                      return (
+                        <button
+                          key={i}
+                          type="button"
+                          className={state.done[vKey] ? 'sel' : ''}
+                          onClick={() => startOne(d, vKey)}
+                        >
+                          {state.done[vKey] ? '✓ ' : ''}V{i + 1}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            }
             return (
               <button
                 key={x.n}
                 type="button"
                 className="card"
                 onClick={() => {
-                  const list: RunItem[] = x.items.map((d) => ({ t: part, d, a: {} }));
+                  const list: RunItem[] = x.items.map((d) => ({ t: x.t, d, a: {} }));
                   startSession(
-                    `${SKILL_NAMES[PART_META[part].k]} · ${x.n}`,
-                    [{ k: PART_META[part].k, min: Math.ceil(PART_META[part].min * list.length), items: list }],
+                    `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
+                    [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min * list.length), items: list }],
                     { key: doneKey }
                   );
                 }}
@@ -510,13 +563,9 @@ export const App: React.FC = () => {
                 <SkillIcon k={skill.k} color={skill.c} />
                 <span className="grow">
                   <b>{x.n}</b>
-                  {x.items.length > 1 ? (
-                    <div className="m">
-                      {x.items.length} {part === 'g' || part === 'l1' ? 'câu' : 'phiên bản'}
-                    </div>
-                  ) : null}
+                  {x.items.length > 1 ? <div className="m">{x.items.length} câu</div> : null}
                 </span>
-                {state.done[doneKey] ? <span className="chk">✓</span> : <span className="m">›</span>}
+                {state.done[doneKey] ? <span className="chk">✓</span> : null}
               </button>
             );
           })}
@@ -526,7 +575,7 @@ export const App: React.FC = () => {
 
     if (sk) {
       const skill = SKILL_LIST.find((s) => s.k === sk)!;
-      const ps = (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === sk);
+      const ps = partsOf(sk);
       return (
         <>
           <PageHeader title={`Luyện tập kỹ năng ${skill.n}`} onBack={() => setSk(null)} />
@@ -547,7 +596,6 @@ export const App: React.FC = () => {
                   {partCounts[t] != null ? `${partCounts[t]} chủ đề` : 'Đang tải…'}
                 </div>
               </span>
-              <span className="m">›</span>
             </button>
           ))}
         </>
@@ -574,7 +622,11 @@ export const App: React.FC = () => {
               type="button"
               className="card sk"
               onClick={() => {
+                // Kỹ năng chỉ có đúng 1 Part (vd Ngữ pháp): vào thẳng danh sách chủ
+                // đề luôn, bỏ qua màn hình trung gian chỉ có 1 nút để bấm tiếp.
+                const parts = partsOf(s.k);
                 setSk(s.k);
+                if (parts.length === 1) setPart(parts[0]);
                 window.scrollTo(0, 0);
               }}
             >

@@ -15,11 +15,14 @@ export function getLines(t: PartCode, d: AnyItemData): AudioLine[] {
     return (d as ListeningP2Item).sp.map((s, i) => [i, `Person ${'ABCD'[i]}`, s]);
   }
   if (t === 'l3') {
-    return (d as ListeningP3Item).d.map(([who, s]) => [
-      who === 'M' ? 0 : 1,
-      who === 'M' ? 'Man' : 'Woman',
-      s,
-    ]);
+    const item = d as ListeningP3Item;
+    const labels = item.labels || ['Man', 'Woman', 'Both'];
+    const order: string[] = [];
+    return item.d.map(([who, s]) => {
+      if (!order.includes(who)) order.push(who);
+      const idx = order.indexOf(who);
+      return [idx, labels[idx] ?? who, s];
+    });
   }
   if (t === 'l1') {
     const p1 = d as ListeningP1Item;

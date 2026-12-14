@@ -1,6 +1,6 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
-import { PART_META } from '../data';
+import { norm, PART_META, loadSpeakingHints } from '../data';
 import { fields } from '../scoring';
 import type {
   GrammarItem,
@@ -27,6 +27,54 @@ import {
   WritingClubP3Practice,
   WritingClubP4Practice,
 } from './WritingClubPractice';
+
+/** Nút "Gợi ý câu trả lời" cho đề Nói thật (s1-s4) — chỉ hiện sau khi đã nhập điểm AI,
+ * để người luyện tự trả lời trước, tránh nhìn thấy gợi ý rồi học thuộc. */
+const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
+  const [show, setShow] = useState(false);
+  const [hints, setHints] = useState<Record<string, string> | null>(null);
+
+  useEffect(() => {
+    if (show && !hints) {
+      loadSpeakingHints()
+        .then(setHints)
+        .catch(() => setHints({}));
+    }
+  }, [show, hints]);
+
+  const matched = hints
+    ? lines
+        .map((l) => ({ l, h: hints[norm(l)] }))
+        .filter((x): x is { l: string; h: string } => Boolean(x.h))
+    : [];
+
+  return (
+    <>
+      <button
+        type="button"
+        className="btn alt"
+        style={{ marginTop: 8 }}
+        onClick={() => setShow((v) => !v)}
+      >
+        {show ? 'Ẩn gợi ý câu trả lời' : '💡 Gợi ý câu trả lời'}
+      </button>
+      {show ? (
+        hints === null ? (
+          <div className="m">Đang tải…</div>
+        ) : matched.length ? (
+          matched.map((m, i) => (
+            <div className="why" key={i} style={{ marginTop: 6 }}>
+              <b>{m.l}</b>
+              <div>{m.h}</div>
+            </div>
+          ))
+        ) : (
+          <div className="m">Chưa có gợi ý cho câu này.</div>
+        )
+      ) : null}
+    </>
+  );
+};
 
 const AudioPlayer: React.FC<{
   playerKey: string;
@@ -752,7 +800,9 @@ export const QuestionBody: React.FC<{
   if (t === 'l2' || t === 'l3') {
     const d = it.d as ListeningP2Item | ListeningP3Item;
     const labels =
-      t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D'] : ['Man', 'Woman', 'Both'];
+      t === 'l2'
+        ? ['Person A', 'Person B', 'Person C', 'Person D']
+        : (d as ListeningP3Item).labels || ['Man', 'Woman', 'Both'];
     return (
       <>
         <h2>{d.t.replace(/^Topic:\s*/i, '')}</h2>
@@ -891,6 +941,7 @@ export const QuestionBody: React.FC<{
         </div>
         {effRev ? null : <AiSendHelp />}
         <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
+        {typeof it.a.score === 'number' ? <SpeakingHints lines={ws.x} /> : null}
       </div>
       <SpeakingTimer prep={prep} speak={speak} />
     </>

@@ -124,3 +124,26 @@ thêm dòng mới ở trên cùng.
   khối hiển thị đồng hồ trong `Runner.tsx` khi `!run.mock`. tsc+build+check_data PASS, test Chrome
   headless: luyện tập nhỏ không còn phần tử `.timer` nào, "Thi thử" Nhanh vẫn đếm đúng `01:00` +
   `Tổng 05:00` như cũ. Đã commit và deploy.
+- **2026-12-14** — Task 16: người dùng gửi 6 yêu cầu lớn trong 1 lần. (1) Bỏ nốt 2 chỗ còn lại
+  của ký hiệu "›". (2) Nghe Part 3: phát hiện trước giờ chỉ có đúng 1 "kiểu" giọng (luôn 1 nam +
+  1 nữ, do `gen_audio.py` mặc định M→Ryan/khác→Sonia) — thêm `labels`/`voicePair` vào
+  `ListeningP3Item`, nới kiểu tag `d` từ `'M'|'W'` cố định sang chuỗi tự do, thêm
+  `VOICE_MAN2`/`VOICE_WOMAN2` (Thomas/Libby) vào `gen_audio.py`, tự soạn 4 hội thoại mới
+  (`l3_0015`-`l3_0018`): 2 bài nam-nam + 2 bài nữ-nữ, đủ 5 câu hỏi ghép ý kiến mỗi bài, sinh audio
+  chuẩn 24kHz/36kbps. (3) Phát hiện mọi màn hình chủ đề có "N phiên bản" trước giờ chỉ gộp chạy
+  nối tiếp (Mục 1/2, Mục 2/2) chứ không có nút chọn — thêm UI chọn phiên bản dạng "V1 V2 ... VN"
+  (tự co giãn theo số lượng thật), áp dụng tự động cho Đọc P2 (13 nhóm), Đọc P4 (13 nhóm), Nghe
+  P4 (15 nhóm), và các chủ đề s5 trùng tên. (4) Gộp s5 ("Tả ảnh & nêu ý kiến") vào Part 2 Nói —
+  `getTopics('s2')` nối thêm `getTopicsRaw('s5')`, `TopicGroup` thêm field `t` để biết đúng Part
+  gốc của từng nhóm khi 1 màn hình gộp 2 nguồn; kỹ năng Nói còn đúng 4 Part. Soạn
+  `speaking_hints.json` (145 gợi ý câu trả lời ngắn, khớp theo `norm()` câu hỏi) cho gần hết 135
+  câu hỏi thật khác nhau trong s1-s4 của 16 đề (câu "Describe the/2 picture(s)" chỉ gợi ý cấu
+  trúc chung, không bịa chi tiết ảnh vì chưa xem hết ảnh); thêm nút "💡 Gợi ý câu trả lời" ở
+  `QuestionBody.tsx`, chỉ hiện sau khi đã nhập điểm AI đúng như yêu cầu. Tiện thể sửa 1 lỗi chính
+  tả dữ liệu (câu hỏi s3 đề 6 dính ký tự thừa "picturesjkfvfvv"). (5) Ngữ pháp là kỹ năng duy nhất
+  chỉ có 1 Part — thêm `partsOf()`, bấm thẻ kỹ năng đi thẳng vào danh sách chủ đề, bỏ màn trung
+  gian chỉ có 1 nút. (6) `finishRun` chỉ đẩy vào `state.hist` khi `current.mock` true — bài luyện
+  nhỏ trong Kỹ năng không còn tính vào tab "Kết quả"/xếp hạng CEFR nữa. Thu hẹp phạm vi có chủ ý,
+  báo lại trong file task: "Luyện trộn ngẫu nhiên" ở Part 2 Nói chưa gộp pool s5 (rủi ro cấu trúc
+  dữ liệu cao hơn lợi ích). tsc+build+check_data PASS (1612 id, l3=18), test từng ý bằng Chrome
+  headless (CDP) đều PASS.

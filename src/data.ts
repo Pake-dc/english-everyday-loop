@@ -177,6 +177,11 @@ export async function loadHotTopics(): Promise<HotTopics> {
   return fetchJson<HotTopics>('hot_topics.json');
 }
 
+/** Gợi ý câu trả lời ngắn cho từng câu hỏi Nói (s1-s4), khoá theo norm() của câu hỏi gốc. */
+export async function loadSpeakingHints(): Promise<Record<string, string>> {
+  return fetchJson<Record<string, string>>('speaking_hints.json');
+}
+
 export async function loadPartCounts(): Promise<Partial<Record<PartCode, number>>> {
   return fetchJson<Partial<Record<PartCode, number>>>('part_counts.json');
 }
@@ -292,9 +297,11 @@ export interface TopicGroup {
   n: string;
   items: AnyItemData[];
   hot?: boolean;
+  /** Part thật của các item trong nhóm (dùng khi 1 màn hình gộp nhiều Part, vd s5 gộp vào s2). */
+  t: PartCode;
 }
 
-export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
+async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
   const { own, real } = await loadPartData(t);
   const all = [...own, ...real];
   if (t === 'g') {
@@ -304,7 +311,7 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
       if (!seen.has(topic)) seen.set(topic, []);
       seen.get(topic)!.push(q);
     }
-    return [...seen.entries()].map(([n, items]) => ({ n, items }));
+    return [...seen.entries()].map(([n, items]) => ({ n, items, t }));
   }
   if (t === 'l1') {
     const withAudio = all.filter((d) => Boolean((d as ListeningP1Item).audio));
@@ -314,6 +321,7 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
       groups.push({
         n: `🔊 Có audio · Bộ ${groups.length + 1}`,
         items: withAudio.slice(i, i + 13),
+        t,
       });
     }
     const audioGroups = groups.length;
@@ -321,6 +329,7 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
       groups.push({
         n: `Bộ câu hỏi ${groups.length - audioGroups + 1} (chưa có audio)`,
         items: noAudio.slice(i, i + 13),
+        t,
       });
     }
     return groups;
@@ -329,9 +338,9 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
   const map = new Map<string, TopicGroup>();
   for (const d of all) {
     let n = titleOf(t, d, exams);
-    if (PART_META[t].k === 's') n = `${n} (đề ${(d as WritingSpeakingTask).n})`;
+    if (PART_META[t].k === 's' && t !== 's5') n = `${n} (đề ${(d as WritingSpeakingTask).n})`;
     const key = norm(n);
-    if (!map.has(key)) map.set(key, { n, items: [] });
+    if (!map.has(key)) map.set(key, { n, items: [], t });
     map.get(key)!.items.push(d);
   }
   const groups = [...map.values()];
@@ -351,6 +360,16 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
     }
   }
   return groups;
+}
+
+export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
+  // Part 2 Nói gộp thêm chủ đề "Tả ảnh & nêu ý kiến" (s5) — không còn là 1 Part
+  // riêng trong danh sách Part của kỹ năng Nói nữa, nhưng vẫn luyện được ở đây.
+  if (t === 's2') {
+    const [s2, s5] = await Promise.all([getTopicsRaw('s2'), getTopicsRaw('s5')]);
+    return [...s2, ...s5];
+  }
+  return getTopicsRaw(t);
 }
 
 export function pickFromPool(own: AnyItemData[], real: AnyItemData[], n: number, ratio: number): AnyItemData[] {
