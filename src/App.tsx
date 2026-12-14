@@ -396,9 +396,13 @@ export const App: React.FC = () => {
     full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR. Bài dài, có thể thoát ra làm tiếp sau.',
   };
 
-  // s5 gộp vào s2 nên không tính là 1 Part riêng khi đếm số Part của kỹ năng "Nói".
+  // s5 gộp vào s2 (Nói), wc1-4 gộp vào w1-4 (Viết), w5 chưa có ảnh nguồn nên ẩn —
+  // không tính các mã này là 1 Part riêng khi đếm số Part của từng kỹ năng.
+  const MERGED_PARTS: PartCode[] = ['s5', 'w5', 'wc1', 'wc2', 'wc3', 'wc4'];
   const partsOf = (k: SkillCode): PartCode[] =>
-    (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === k && t !== 's5');
+    (Object.keys(PART_META) as PartCode[]).filter(
+      (t) => PART_META[t].k === k && !MERGED_PARTS.includes(t)
+    );
 
   const fmtMin = (mins: number) => {
     if (mins >= 60) {

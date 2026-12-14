@@ -157,3 +157,16 @@ thêm dòng mới ở trên cùng.
   thường → màn "chọn phiên bản" riêng) thay vì nút nhúng trong card. Thêm class
   `practice`/`mock` + badge chữ cho header `.top` ở `Runner.tsx`/`styles.css`. tsc+build+
   check_data PASS (1608 id, l3=14). Test Chrome headless (CDP) xác nhận cả 3 điểm đều đúng.
+
+- 2026-12-14: Task 18 — Chủ dự án gửi ảnh tham khảo layout Nghe (4 Part gọn) + báo kỹ năng
+  Viết bị lỗi hiển thị dư Part so với `Writing.docx` (chỉ có 4 Part thật). Kiểm tra: đúng là
+  danh sách Part của Viết hiện 9 mục (Phần 1-4 thật + "Viết theo hình" w5 luôn 0 chủ đề + 4
+  Part "Thư viện Club" wc1-4 lẽ ra phải gộp vào Phần 1-4 tương ứng, giống lỗi đã sửa ở Nói task
+  16). Tổng quát hoá cơ chế gộp Part (trước chỉ áp dụng s5→s2) thành bảng `MERGE_EXTRA` trong
+  `data.ts`, áp dụng thêm wc1→w1, wc2→w2, wc3→w3, wc4→w4; `App.tsx` ẩn cả w5+wc1-4 khỏi danh
+  sách Part qua `MERGED_PARTS`. Dữ liệu không đổi (1608 id), chỉ đổi cách hiển thị/gộp nhóm chủ
+  đề. tsc+build+check_data PASS, test Chrome headless (CDP) xác nhận Viết còn đúng 4 Part, nội
+  dung Thư viện Club chạy đúng khi gộp, Nói không bị ảnh hưởng. Ghi nhận thêm yêu cầu quy trình
+  cho tương lai: nội dung từ `Suu tam` giống cấu trúc `Source App` thì sắp xếp bổ sung tương
+  ứng (khác quy tắc "bỏ nếu trùng hoàn toàn" đã áp dụng cho Nghe trước đây) — chờ chủ dự án giao
+  nội dung cụ thể.

@@ -362,12 +362,22 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
   return groups;
 }
 
+// Part 2 Nói gộp thêm chủ đề "Tả ảnh & nêu ý kiến" (s5); mỗi Part Viết 1-4 gộp thêm
+// "Thư viện Club" tương ứng (wc1-4) — các mã này không còn là 1 Part riêng trong
+// danh sách Part của kỹ năng, nhưng chủ đề của chúng vẫn xuất hiện và luyện được ở đây.
+const MERGE_EXTRA: Partial<Record<PartCode, PartCode>> = {
+  s2: 's5',
+  w1: 'wc1',
+  w2: 'wc2',
+  w3: 'wc3',
+  w4: 'wc4',
+};
+
 export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
-  // Part 2 Nói gộp thêm chủ đề "Tả ảnh & nêu ý kiến" (s5) — không còn là 1 Part
-  // riêng trong danh sách Part của kỹ năng Nói nữa, nhưng vẫn luyện được ở đây.
-  if (t === 's2') {
-    const [s2, s5] = await Promise.all([getTopicsRaw('s2'), getTopicsRaw('s5')]);
-    return [...s2, ...s5];
+  const extra = MERGE_EXTRA[t];
+  if (extra) {
+    const [main, extraGroups] = await Promise.all([getTopicsRaw(t), getTopicsRaw(extra)]);
+    return [...main, ...extraGroups];
   }
   return getTopicsRaw(t);
 }
