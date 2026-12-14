@@ -6,6 +6,7 @@
   --mute: #566077;
   --line: #e3e8f2;
   --brand: #2563eb;
+  --practice: #0d9488;
   --on: #fff;
   --soft: #e8effe;
   --softink: #1d4ed8;
@@ -28,6 +29,7 @@
     --mute: #9aa6bf;
     --line: #262e45;
     --brand: #4f7fff;
+    --practice: #2dd4bf;
     --on: #fff;
     --soft: #1b2a52;
     --softink: #aac4ff;
@@ -362,6 +364,24 @@ nav.bottom-nav button[aria-current="true"] b {
   padding: calc(env(safe-area-inset-top) + 0.875rem) 1rem 0.875rem;
   background: var(--brand);
   color: #fff;
+}
+
+/* Phân biệt rõ màn luyện tập (phần Kỹ năng) với màn Thi thử: 2 màu nền khác nhau. */
+.top.practice {
+  background: var(--practice);
+}
+
+.top .kind {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.22);
+  padding: 0.1rem 0.45rem;
+  border-radius: 99px;
+  margin-left: 0.4rem;
+  vertical-align: middle;
 }
 
 .top .row > button:first-child {

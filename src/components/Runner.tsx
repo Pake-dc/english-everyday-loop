@@ -129,7 +129,7 @@ export const Runner: React.FC<{
 
   return (
     <>
-      <div className="top">
+      <div className={`top ${run.mock ? 'mock' : 'practice'}`}>
         <div className="row">
           <button
             type="button"
@@ -143,7 +143,10 @@ export const Runner: React.FC<{
             ✕
           </button>
           <div className="grow">
-            <b>{SKILL_NAMES[partKind]}</b>
+            <b>
+              {SKILL_NAMES[partKind]}
+              <span className="kind">{run.mock ? 'Thi thử' : 'Luyện tập'}</span>
+            </b>
             <div className="m">
               {run.mock ? `Phần ${run.s + 1}/${run.secs.length} · ` : ''}
               {reviewIdx === null ? (

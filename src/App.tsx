@@ -73,6 +73,9 @@ export const App: React.FC = () => {
     null
   );
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
+  // Chủ đề có nhiều phiên bản (vd "· v1"/"· v2"): bấm thẻ chủ đề trước, rồi mới hiện
+  // màn chọn V1/V2/...VN — không hiện thẳng các nút phiên bản trong danh sách chủ đề.
+  const [verChoice, setVerChoice] = useState<TopicGroup | null>(null);
   const [showScoreInfo, setShowScoreInfo] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
   const [loading, setLoading] = useState(false);
@@ -380,6 +383,7 @@ export const App: React.FC = () => {
     setCfg(null);
     setSk(null);
     setPart(null);
+    setVerChoice(null);
     setMockDetail(null);
     setTab(next);
     window.scrollTo(0, 0);
@@ -406,6 +410,42 @@ export const App: React.FC = () => {
   };
 
   const renderHome = () => {
+    if (verChoice) {
+      const x = verChoice;
+      const skill = SKILL_LIST.find((s) => s.k === PART_META[x.t].k)!;
+      const doneKey = `${x.t}:${x.n}`;
+      return (
+        <>
+          <PageHeader title={x.n} onBack={() => setVerChoice(null)} />
+          <p className="m">{x.items.length} phiên bản — chọn 1 để luyện</p>
+          {x.items.map((d, i) => {
+            const vKey = `${doneKey}:${i}`;
+            return (
+              <button
+                key={i}
+                type="button"
+                className="card"
+                onClick={() => {
+                  startSession(
+                    `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
+                    [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min), items: [{ t: x.t, d, a: {} }] }],
+                    { key: vKey }
+                  );
+                  setVerChoice(null);
+                }}
+              >
+                <SkillIcon k={skill.k} color={skill.c} />
+                <span className="grow">
+                  <b>Phiên bản {i + 1}</b>
+                </span>
+                {state.done[vKey] ? <span className="chk">✓</span> : null}
+              </button>
+            );
+          })}
+        </>
+      );
+    }
+
     if (cfg) {
       const meta = PART_META[cfg.t];
       const unit = cfg.t === 'g' || cfg.t === 'l1' ? 'câu' : 'bài';
@@ -512,46 +552,21 @@ export const App: React.FC = () => {
           {shown.map((x) => {
             const doneKey = `${x.t}:${x.n}`;
             const isBatch = part === 'g' || part === 'l1';
-            const startOne = (d: (typeof x.items)[number], key: string) => {
-              startSession(
-                `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
-                [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min), items: [{ t: x.t, d, a: {} }] }],
-                { key }
-              );
-            };
-            // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): cho chọn đúng 1
-            // phiên bản để luyện, thay vì gộp hết chạy nối tiếp không báo trước.
-            if (!isBatch && x.items.length > 1) {
-              return (
-                <div key={x.n} className="card">
-                  <span className="grow">
-                    <b>{x.n}</b>
-                    <div className="m">{x.items.length} phiên bản — chọn 1 để luyện</div>
-                  </span>
-                  <div className="seg" style={{ marginTop: 8 }}>
-                    {x.items.map((d, i) => {
-                      const vKey = `${doneKey}:${i}`;
-                      return (
-                        <button
-                          key={i}
-                          type="button"
-                          className={state.done[vKey] ? 'sel' : ''}
-                          onClick={() => startOne(d, vKey)}
-                        >
-                          {state.done[vKey] ? '✓ ' : ''}V{i + 1}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              );
-            }
+            // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): bấm thẻ chủ đề
+            // trước, rồi mới sang màn chọn đúng 1 phiên bản để luyện — không gộp hết
+            // chạy nối tiếp không báo trước, và không hiện sẵn nút phiên bản ở đây.
+            const hasVersions = !isBatch && x.items.length > 1;
             return (
               <button
                 key={x.n}
                 type="button"
                 className="card"
                 onClick={() => {
+                  if (hasVersions) {
+                    setVerChoice(x);
+                    window.scrollTo(0, 0);
+                    return;
+                  }
                   const list: RunItem[] = x.items.map((d) => ({ t: x.t, d, a: {} }));
                   startSession(
                     `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
@@ -563,9 +578,17 @@ export const App: React.FC = () => {
                 <SkillIcon k={skill.k} color={skill.c} />
                 <span className="grow">
                   <b>{x.n}</b>
-                  {x.items.length > 1 ? <div className="m">{x.items.length} câu</div> : null}
+                  {hasVersions ? (
+                    <div className="m">{x.items.length} phiên bản</div>
+                  ) : x.items.length > 1 ? (
+                    <div className="m">{x.items.length} câu</div>
+                  ) : null}
                 </span>
-                {state.done[doneKey] ? <span className="chk">✓</span> : null}
+                {(hasVersions
+                  ? x.items.some((_, i) => state.done[`${doneKey}:${i}`])
+                  : state.done[doneKey]) ? (
+                  <span className="chk">✓</span>
+                ) : null}
               </button>
             );
           })}

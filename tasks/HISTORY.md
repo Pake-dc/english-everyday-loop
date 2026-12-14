@@ -147,3 +147,13 @@ thêm dòng mới ở trên cùng.
   báo lại trong file task: "Luyện trộn ngẫu nhiên" ở Part 2 Nói chưa gộp pool s5 (rủi ro cấu trúc
   dữ liệu cao hơn lợi ích). tsc+build+check_data PASS (1612 id, l3=18), test từng ý bằng Chrome
   headless (CDP) đều PASS.
+
+- 2026-12-14: Task 17 — Chủ dự án báo lỗi "bài test ở kĩ năng vẫn bị lưu kết quả vào tab kết
+  quả" + gửi ảnh chụp phàn nàn layout bộ chọn phiên bản bị kỳ + yêu cầu phân biệt style luyện
+  tập/thi thử. Đồng thời sửa sai nội dung task 16 (Nghe P3 không có cặp nam-nam/nữ-nữ, đã xoá
+  `l3_0015`-`l3_0018` và revert toàn bộ hạ tầng liên quan). Thêm migration trong `storage.ts`
+  lọc `hist` theo whitelist tên phiên Thi thử khi load, dọn sạch các mục luyện tập đã lỡ lưu
+  trước khi có quy định task 15/16. Redesign bộ chọn phiên bản thành 2 màn (thẻ chủ đề bình
+  thường → màn "chọn phiên bản" riêng) thay vì nút nhúng trong card. Thêm class
+  `practice`/`mock` + badge chữ cho header `.top` ở `Runner.tsx`/`styles.css`. tsc+build+
+  check_data PASS (1608 id, l3=14). Test Chrome headless (CDP) xác nhận cả 3 điểm đều đúng.

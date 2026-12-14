@@ -8,12 +8,21 @@ export function today(): string {
   return new Date().toLocaleDateString('sv');
 }
 
+// Tên đúng của các phiên "Thi thử" (xem MOCK_CONFIGS/startMock trong App.tsx) — dùng để
+// dọn các lượt luyện tập nhỏ trong phần Kỹ năng đã lỡ lưu vào lịch sử trước khi có quy
+// định "chỉ Thi thử mới lưu vào Kết quả". Mọi tên khác chắc chắn là bài luyện tập.
+const MOCK_NAMES = new Set(['Thi thử', 'Nhanh · 5 phút', 'Vừa · 30 phút', 'Dài · 60 phút']);
+
 export function loadState(): UserState {
   const def: UserState = { hist: [], done: {}, ratio: 30, lastPos: {} };
   try {
     const raw = localStorage.getItem(STATE_KEY);
     if (raw) {
-      return { ...def, ...JSON.parse(raw) };
+      const parsed = JSON.parse(raw);
+      const hist = Array.isArray(parsed.hist)
+        ? parsed.hist.filter((h: { n?: string }) => MOCK_NAMES.has(h.n || ''))
+        : def.hist;
+      return { ...def, ...parsed, hist };
     }
     const legacy = localStorage.getItem('aptis_v1');
     if (legacy) {
