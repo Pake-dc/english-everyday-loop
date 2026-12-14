@@ -19,6 +19,20 @@
   --glass: rgba(243, 245, 250, .82);
   --sh: 0 1px 2px rgba(15, 23, 42, .05), 0 10px 28px -14px rgba(15, 23, 42, .18);
   --sb: env(safe-area-inset-bottom, 0px);
+  --danger: #dc2626;
+  /* Mọi gradient/đổ bóng màu thương hiệu đều tự suy ra từ 3 màu gốc này (--brand/--practice/
+     --danger), để sáng/tối và mọi nút/khối dùng đúng 1 tông màu nhất quán thay vì rải rác
+     nhiều mã hex xanh khác nhau trong file. */
+  --brand-l: color-mix(in srgb, var(--brand) 70%, white 30%);
+  --brand-d: color-mix(in srgb, var(--brand) 80%, black 20%);
+  --brand-glow: color-mix(in srgb, var(--brand) 55%, transparent);
+  --practice-l: color-mix(in srgb, var(--practice) 70%, white 30%);
+  --practice-glow: color-mix(in srgb, var(--practice) 55%, transparent);
+  --danger-l: color-mix(in srgb, var(--danger) 75%, white 25%);
+  --danger-d: color-mix(in srgb, var(--danger) 82%, black 18%);
+  --danger-glow: color-mix(in srgb, var(--danger) 55%, transparent);
+  --ease: cubic-bezier(.22, .9, .3, 1);
+  --easeback: cubic-bezier(.34, 1.45, .4, 1);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,6 +55,7 @@
     --nos: #3a1a1d;
     --glass: rgba(11, 16, 32, .82);
     --sh: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px -14px rgba(0, 0, 0, .6);
+    --danger: #f0565a;
   }
 }
 
@@ -99,11 +114,12 @@ button {
   border: 0;
   background: none;
   touch-action: manipulation;
-  transition: transform .16s cubic-bezier(.2, .8, .2, 1), background-color .2s, opacity .2s;
+  transition: transform .18s var(--ease), background-color .25s var(--ease), box-shadow .25s var(--ease), opacity .2s, filter .2s;
 }
 
 button:not(:disabled):active {
-  transform: scale(.97);
+  transform: scale(.96);
+  filter: brightness(.96);
 }
 
 button:disabled {
@@ -220,6 +236,7 @@ button.card {
 }
 
 .btn {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -227,12 +244,29 @@ button.card {
   width: 100%;
   min-height: 3.375rem;
   border-radius: 1.05rem;
-  background: linear-gradient(180deg, #3d7bf2, #2563eb);
+  background: linear-gradient(165deg, var(--brand-l), var(--brand) 55%, var(--brand-d));
   color: #fff;
   font-weight: 700;
-  box-shadow: 0 10px 22px -10px rgba(37, 99, 235, .75), inset 0 1px 0 rgba(255, 255, 255, .2);
+  box-shadow: 0 10px 24px -10px var(--brand-glow), inset 0 1px 0 rgba(255, 255, 255, .35), inset 0 -1px 0 rgba(0, 0, 0, .08);
   text-align: center;
   margin-bottom: 0.5rem;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Lớp kính mờ phủ trên nút: viền sáng chéo phía trên tạo cảm giác nút bằng kính (glass). */
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .4) 0%, rgba(255, 255, 255, 0) 40%);
+  -webkit-backdrop-filter: saturate(1.3);
+  backdrop-filter: saturate(1.3);
+}
+
+.btn:not(:disabled):active {
+  box-shadow: 0 4px 14px -8px var(--brand-glow), inset 0 1px 0 rgba(255, 255, 255, .3), inset 0 -1px 0 rgba(0, 0, 0, .08);
 }
 
 .btn:disabled {
@@ -242,10 +276,16 @@ button.card {
 }
 
 .btn.alt {
-  background: var(--soft);
+  background: color-mix(in srgb, var(--brand) 10%, var(--card) 90%);
   color: var(--softink);
-  box-shadow: none;
-  border: 1.5px solid var(--softink);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3);
+  border: 1.5px solid color-mix(in srgb, var(--softink) 55%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+}
+
+.btn.alt::before {
+  display: none;
 }
 
 .btn.alt:disabled {
@@ -264,8 +304,12 @@ button.card {
 }
 
 .btn.danger {
-  background: linear-gradient(180deg, #ef4444, #dc2626);
-  box-shadow: 0 10px 22px -10px rgba(220, 38, 38, .7);
+  background: linear-gradient(165deg, var(--danger-l), var(--danger) 55%, var(--danger-d));
+  box-shadow: 0 10px 24px -10px var(--danger-glow), inset 0 1px 0 rgba(255, 255, 255, .35);
+}
+
+.btn.danger:not(:disabled):active {
+  box-shadow: 0 4px 14px -8px var(--danger-glow), inset 0 1px 0 rgba(255, 255, 255, .3);
 }
 
 .btn.ghost {
@@ -323,8 +367,9 @@ nav.bottom-nav .ind {
   width: calc(100% / 3);
   border-radius: 1.4rem;
   background: var(--soft);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 4px 14px -6px var(--brand-glow);
   transform: translateX(calc(var(--ix, 0) * 100%));
-  transition: transform .42s cubic-bezier(.3, 1.25, .4, 1);
+  transition: transform .42s var(--easeback);
 }
 
 nav.bottom-nav button {
@@ -364,9 +409,14 @@ nav.bottom-nav button[aria-current="true"] b {
   padding: calc(env(safe-area-inset-top) + 0.875rem) 1rem 0.875rem;
   background: var(--brand);
   color: #fff;
+  transition: background-color .3s var(--ease);
 }
 
-/* Phân biệt rõ màn luyện tập (phần Kỹ năng) với màn Thi thử: 2 màu nền khác nhau. */
+/* Phân biệt rõ màn luyện tập (phần Kỹ năng) với màn Thi thử: 2 màu nền khác nhau.
+   Lưu ý: không dùng backdrop-filter ở đây dù muốn hiệu ứng kính mờ — vì đây là
+   position:sticky, và backdrop-filter + sticky có lỗi "bóng ma" (ảnh mờ đứng yên,
+   không theo kịp khi cuộn) đã biết trên WebKit/Safari iPhone, đã tự kiểm chứng lại
+   lỗi này xuất hiện trong môi trường test rồi mới bỏ, không phải chỉ đoán. */
 .top.practice {
   background: var(--practice);
 }
@@ -440,8 +490,8 @@ nav.bottom-nav button[aria-current="true"] b {
   display: block;
   height: 100%;
   border-radius: 9px;
-  background: linear-gradient(90deg, #60a5fa, #2563eb);
-  transition: width .55s cubic-bezier(.2, .8, .2, 1);
+  background: linear-gradient(90deg, var(--brand-l), var(--brand));
+  transition: width .55s var(--ease);
 }
 
 /* ---------- lựa chọn trắc nghiệm ---------- */
@@ -465,6 +515,7 @@ nav.bottom-nav button[aria-current="true"] b {
   margin-top: 0.625rem;
   min-height: 3.625rem;
   box-shadow: var(--sh);
+  transition: border-color .22s var(--ease), background-color .22s var(--ease), box-shadow .22s var(--ease), transform .22s var(--ease);
 }
 
 .opt .ltr {
@@ -498,6 +549,8 @@ nav.bottom-nav button[aria-current="true"] b {
 .opt.sel {
   border-color: var(--brand);
   background: color-mix(in srgb, var(--soft) 60%, var(--card));
+  box-shadow: var(--sh), inset 0 1px 0 rgba(255, 255, 255, .4);
+  transform: translateY(-1px);
 }
 
 .opt.sel .ltr {
@@ -605,12 +658,14 @@ textarea:focus, input:focus, select:focus {
   gap: 0.375rem;
   border-radius: 0.75rem;
   white-space: nowrap;
+  transition: color .25s var(--ease), background-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease);
 }
 
 .seg button.sel, .tabs button.sel {
   color: var(--ink);
   background: var(--card);
-  box-shadow: var(--sh);
+  box-shadow: var(--sh), inset 0 1px 0 rgba(255, 255, 255, .4);
+  transform: scale(1.02);
 }
 
 input[type="range"] {
@@ -657,8 +712,8 @@ img.pic {
   border-radius: 1.6rem;
   padding: 1.25rem;
   margin: 0.875rem 0;
-  background: radial-gradient(120% 140% at 0% 0%, #4f8cff 0%, #2563eb 45%, #1e3a8a 100%);
-  box-shadow: 0 22px 40px -22px rgba(37, 99, 235, .9);
+  background: radial-gradient(120% 140% at 0% 0%, var(--brand-l) 0%, var(--brand) 45%, var(--brand-d) 100%);
+  box-shadow: 0 22px 40px -22px var(--brand-glow);
 }
 
 .hero::after {
@@ -818,16 +873,27 @@ img.pic {
 }
 
 .play {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   border: 0;
-  background: linear-gradient(145deg, #3b82f6, #1d4ed8);
+  background: linear-gradient(165deg, var(--brand-l), var(--brand) 60%, var(--brand-d));
   color: #fff;
   font-weight: 700;
   border-radius: 99px;
   padding: 0.7rem 1.25rem;
-  box-shadow: 0 12px 24px -10px rgba(37, 99, 235, .8);
+  box-shadow: 0 12px 24px -10px var(--brand-glow), inset 0 1px 0 rgba(255, 255, 255, .35);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.play::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .4) 0%, rgba(255, 255, 255, 0) 45%);
 }
 
 .track {
@@ -895,9 +961,9 @@ details.ts p {
 }
 
 .ladder span.sel {
-  background: var(--brand);
+  background: linear-gradient(165deg, var(--brand-l), var(--brand));
   color: #fff;
-  box-shadow: 0 10px 22px -10px rgba(37, 99, 235, .75);
+  box-shadow: 0 10px 22px -10px var(--brand-glow);
 }
 
 .lv {
@@ -1110,10 +1176,28 @@ details.ts p {
 
 /* ---------- chuyển màn (animation) ---------- */
 @keyframes rise {
-  from { opacity: 0; transform: translate3d(0, 10px, 0); }
+  from { opacity: 0; transform: translate3d(0, 14px, 0) scale(.99); }
   to { opacity: 1; transform: none; }
 }
 
 #app > * {
-  animation: rise .4s cubic-bezier(.2, .8, .2, 1) both;
+  animation: rise .45s var(--ease) both;
 }
+
+/* Lưới kỹ năng & thang CEFR: từng ô bật lên lần lượt (cascade) thay vì cùng lúc, cho
+   cảm giác chuyển động mượt và có chiều sâu hơn khi vào màn hình. */
+@keyframes pop {
+  from { opacity: 0; transform: scale(.9) translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.grid2 .sk, .ladder span {
+  animation: pop .5s var(--easeback) both;
+}
+
+.grid2 .sk:nth-child(1), .ladder span:nth-child(1) { animation-delay: 0ms; }
+.grid2 .sk:nth-child(2), .ladder span:nth-child(2) { animation-delay: 40ms; }
+.grid2 .sk:nth-child(3), .ladder span:nth-child(3) { animation-delay: 80ms; }
+.grid2 .sk:nth-child(4), .ladder span:nth-child(4) { animation-delay: 120ms; }
+.grid2 .sk:nth-child(5), .ladder span:nth-child(5) { animation-delay: 160ms; }
+.grid2 .sk:nth-child(6), .ladder span:nth-child(6) { animation-delay: 200ms; }

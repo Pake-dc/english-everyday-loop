@@ -198,3 +198,19 @@ thêm dòng mới ở trên cùng.
   (điều kiện chỉ `!mock`, không cần điểm trước, khác `SpeakingHints`). tsc+build+check_data PASS
   (1608 id, không đổi dữ liệu câu hỏi). Test Chrome headless (CDP) xác nhận gợi ý Viết hiện đúng,
   khớp đúng câu hỏi gốc, không cần nhập điểm trước.
+
+- 2026-12-15: Task 21 — Chủ dự án yêu cầu tăng cường animation, nút dạng kính (glass), màu sắc
+  đồng nhất hơn. Chỉ sửa `src/styles.css`. Thêm 3 nhóm biến suy ra bằng `color-mix()` từ
+  `--brand`/`--practice`/`--danger` (biến `--danger` mới, tách khỏi `--no`), thay toàn bộ gradient/
+  box-shadow màu xanh/đỏ viết cứng rải rác (nút chính, nút phát audio, khối hero, thanh tiến
+  trình, thang CEFR) sang dùng chung các biến này — giờ đổi 1 chỗ là đồng bộ cả sáng/tối. `.btn`
+  và `.play` thêm lớp phủ sáng chéo (sheen) mô phỏng mặt kính; `.btn.alt` đổi hẳn sang kính mờ
+  thật (`backdrop-filter: blur`). Thêm easing dùng chung `--ease`/`--easeback`, nút bấm có hiệu
+  ứng tối nhẹ khi nhấn, đáp án/tab nhích nhẹ khi chọn, lưới kỹ năng & thang CEFR bật lên lần lượt
+  thay vì cùng lúc. Test bằng Chrome headless (CDP) chụp ảnh thật: phát hiện lỗi "bóng ma" khi thử
+  thêm backdrop-filter cho `.top` (header sticky lúc làm bài) — xác nhận đây là lỗi đã biết của
+  WebKit/Safari (sticky + backdrop-filter để lại ảnh mờ cũ kẹt lại), không phải lỗi môi trường
+  test (tắt backdrop-filter thì hết ngay, lặp lại ổn định) — nên đã bỏ hẳn phần đó, giữ nền đặc
+  cho `.top` để tránh rủi ro lỗi hiển thị thật trên iPhone. tsc+build+check_data PASS (1608 id,
+  không đổi dữ liệu). Test chụp ảnh qua CDP (xoá cache/SW/localStorage trước mỗi lần) xác nhận
+  Home, màn câu hỏi, trạng thái đúng/sai đều hiển thị đúng, không còn lỗi.
