@@ -10,14 +10,7 @@ export const ResultView: React.FC<{
   onOpenHistory: (h: HistoryEntry) => void;
   onGoResults: () => void;
   onUpdateScore: (k: SkillCode, score: number) => void;
-  /** Chỉ có khi đây là bài luyện tập Kỹ năng (không phải Thi thử) — thay nút "Xem tất cả kết
-   * quả" bằng điều hướng "Bài tập tiếp theo" / "Trang chủ" / chọn phiên bản khác. */
-  practiceNav?: {
-    onHome: () => void;
-    onNext?: () => void;
-    versions?: { count: number; current?: number; onPick: (i: number) => void };
-  };
-}> = ({ run, hist, onOpenHistory, onGoResults, onUpdateScore, practiceNav }) => {
+}> = ({ run, hist, onOpenHistory, onGoResults, onUpdateScore }) => {
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
   const [draftScore, setDraftScore] = useState<Partial<Record<SkillCode, string>>>({});
 
@@ -261,36 +254,9 @@ export const ResultView: React.FC<{
       ) : null}
 
       <br />
-      {practiceNav ? (
-        <div className="dock" style={{ flexDirection: 'column', position: 'static', padding: 0 }}>
-          {practiceNav.versions ? (
-            <div className="seg">
-              {Array.from({ length: practiceNav.versions.count }).map((_, i) => (
-                <button
-                  key={i}
-                  type="button"
-                  className={practiceNav.versions!.current === i ? 'sel' : ''}
-                  onClick={() => practiceNav.versions!.onPick(i)}
-                >
-                  Phiên bản {i + 1}
-                </button>
-              ))}
-            </div>
-          ) : null}
-          {practiceNav.onNext ? (
-            <button type="button" className="btn" onClick={practiceNav.onNext}>
-              Bài tập tiếp theo
-            </button>
-          ) : null}
-          <button type="button" className="btn alt" onClick={practiceNav.onHome}>
-            Trang chủ
-          </button>
-        </div>
-      ) : (
-        <button type="button" className="btn" onClick={onGoResults}>
-          Xem tất cả kết quả
-        </button>
-      )}
+      <button type="button" className="btn" onClick={onGoResults}>
+        Xem tất cả kết quả
+      </button>
     </>
   );
 };

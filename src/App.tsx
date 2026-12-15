@@ -265,8 +265,39 @@ export const App: React.FC = () => {
       saveActiveSession(nextRun);
       setRun(nextRun);
       window.scrollTo(0, 0);
-    } else {
+    } else if (run.mock) {
       finishRun(run);
+    } else {
+      finishPractice(run);
+    }
+  };
+
+  // Tìm chủ đề kế tiếp trong cùng danh sách (nav.topicN) để điều hướng "Bài tập tiếp theo"
+  // mà không cần qua màn Kết quả — dùng cho bài luyện tập (không phải Thi thử).
+  const getNextTopic = (nav?: RunState['nav']): TopicGroup | undefined => {
+    if (!nav || part !== nav.t) return undefined;
+    const idx = topics.findIndex((x) => x.n === nav.topicN);
+    if (idx < 0) return undefined;
+    return topics[idx + 1];
+  };
+
+  // Bài luyện tập Kỹ năng: không hiện màn Kết quả (CEFR/điểm) nữa — đánh dấu hoàn thành rồi đi
+  // thẳng sang chủ đề kế tiếp, hoặc về lại màn danh sách chủ đề nếu đã hết. Luôn bỏ `run` trước
+  // (dù có chủ đề kế tiếp hay không): nếu chủ đề kế tiếp có nhiều phiên bản, startTopicSession
+  // chỉ mở màn "chọn phiên bản" (không tạo run mới ngay) — màn đó chỉ hiện được khi run là null.
+  const finishPractice = (current: RunState) => {
+    audioCtrl.stop();
+    clearActiveSession();
+    if (current.key) {
+      const key = current.key;
+      updateState((prev) => ({ ...prev, done: { ...prev.done, [key]: 1 as const } }));
+    }
+    const next = getNextTopic(current.nav);
+    setRun(null);
+    if (next) {
+      startTopicSession(next);
+    } else {
+      window.scrollTo(0, 0);
     }
   };
 
@@ -846,41 +877,6 @@ export const App: React.FC = () => {
               onOpenHistory={openHistory}
               onGoResults={() => goTab('res')}
               onUpdateScore={onUpdateScore}
-              practiceNav={
-                run.mock
-                  ? undefined
-                  : (() => {
-                      let onNext: (() => void) | undefined;
-                      let versions:
-                        | { count: number; current?: number; onPick: (i: number) => void }
-                        | undefined;
-                      const nav = run.nav;
-                      if (nav && part === nav.t) {
-                        const idx = topics.findIndex((x) => x.n === nav.topicN);
-                        if (idx >= 0) {
-                          const x = topics[idx];
-                          if (nav.verCount && nav.verCount > 1) {
-                            versions = {
-                              count: nav.verCount,
-                              current: nav.verIdx,
-                              onPick: (i: number) => {
-                                setRun(null);
-                                startTopicSession(x, i);
-                              },
-                            };
-                          }
-                          const nextTopic = topics[idx + 1];
-                          if (nextTopic) {
-                            onNext = () => {
-                              setRun(null);
-                              startTopicSession(nextTopic);
-                            };
-                          }
-                        }
-                      }
-                      return { onHome: () => goTab('home'), onNext, versions };
-                    })()
-              }
             />
           ) : (
             <Runner

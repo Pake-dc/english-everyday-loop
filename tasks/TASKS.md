@@ -41,6 +41,8 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 
 | 23 | Nút cuối bài luyện tập đổi "Nộp bài" → "Bài tập tiếp theo", sửa lỗi header không dính khi cuộn (toàn site), đồng bộ mũi tên dropdown giữa iPhone/iPad | [dot23-header-dinh-sticky-chevron-select-dong-bo.md](dot23-header-dinh-sticky-chevron-select-dong-bo.md) | Chờ chủ dự án xem cảm nhận thật, đặc biệt header dính khi cuộn | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Phát hiện lỗi thật bằng CDP (không phải đoán): `html, body { overflow-x: hidden }` khiến `<body>` vô tình thành vùng cuộn độc lập thứ 2 (quy tắc CSS ép overflow-y:auto), làm `position:sticky` của header bám nhầm vùng không cuộn. Sửa: chỉ đặt trên `<html>`. tsc+build+check_data PASS (1608 id). |
 
+| 24 | Bỏ hẳn màn "Kết quả" (CEFR/xem câu sai) khỏi luồng luyện tập — bấm "Bài tập tiếp theo" đi thẳng sang chủ đề kế tiếp hoặc về danh sách, không qua màn trung gian nữa | [dot24-bo-man-ket-qua-luyen-tap.md](dot24-bo-man-ket-qua-luyen-tap.md) | Chờ chủ dự án xem cảm nhận thật | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Thêm `finishPractice()` thay `finishRun()` cho luyện tập; xoá prop `practiceNav` chết khỏi `ResultView.tsx`. tsc+build+check_data PASS (1608 id). Test CDP: làm hết 20 câu, bấm "Bài tập tiếp theo" chuyển thẳng sang chủ đề kế tiếp, không hề qua màn CEFR. |
+
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
   gộp 1 file) — không bắt buộc tách `SPEC.md`/`QC.md` riêng như 2 task cũ nữa.

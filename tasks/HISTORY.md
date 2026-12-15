@@ -239,3 +239,16 @@ thêm dòng mới ở trên cùng.
   Soát lại: không còn ký hiệu "›" nào trong mã nguồn, các control HTML khác (range, checkbox) đã
   tự đồng bộ qua `accent-color`. tsc+build+check_data PASS (1608 id, không đổi dữ liệu). Test CDP
   xác nhận cả 3 điểm đều đúng sau khi sửa.
+
+- 2026-12-15: Task 24 — Chủ dự án báo sau khi bấm "Bài tập tiếp theo" vẫn hiện màn CEFR/điểm tạm
+  (dù không còn nút "Bài tập tiếp theo" trên đó với vài chủ đề là cuối danh sách), không cần màn
+  này nữa — muốn đi thẳng ra trang chủ/bài tập tiếp theo/màn đổi kỹ năng khác. Thêm `finishPractice()`
+  trong `App.tsx`: luyện tập xong câu cuối không gọi `finishRun()` (tạo màn Kết quả) nữa, đánh dấu
+  hoàn thành rồi tìm chủ đề kế tiếp (`getNextTopic()`, tái dùng logic nav có sẵn từ dot19) — có
+  thì mở thẳng, không có thì về màn danh sách chủ đề đang đứng sau lưng. Luôn gọi `setRun(null)`
+  trước khi mở chủ đề kế tiếp để màn "chọn phiên bản" (nếu chủ đề đó có nhiều bản) hiện được đúng
+  (chỉ hiện khi `run` là null). Dọn code chết: xoá prop `practiceNav` + toàn bộ phần render nút
+  điều hướng khỏi `ResultView.tsx` (không còn đường nào gọi tới cho luyện tập). tsc+build+check_data
+  PASS (1608 id, không đổi dữ liệu). Test CDP tự động làm hết 20 câu rồi bấm "Bài tập tiếp theo":
+  xác nhận chuyển thẳng sang chủ đề kế tiếp ngay lập tức, không hề xuất hiện màn CEFR trong suốt
+  ~50 lượt bấm qua 3 chủ đề liên tiếp.
