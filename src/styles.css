@@ -57,6 +57,10 @@
     --sh: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px -14px rgba(0, 0, 0, .6);
     --danger: #f0565a;
   }
+
+  select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%239aa6bf' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5 10 13 15 7.5'/%3E%3C/svg%3E");
+  }
 }
 
 * {
@@ -72,8 +76,17 @@
   }
 }
 
-html, body {
+/* Chỉ đặt overflow-x trên <html> (không phải cả <html> lẫn <body>): CSS có quy tắc nếu
+   overflow-x khác "visible" mà overflow-y không khai báo thì overflow-y bị ép thành "auto" —
+   đặt trên cả 2 phần tử sẽ biến <body> thành 1 vùng cuộn độc lập thứ 2 song song với <html>,
+   khiến các khối `position: sticky` (vd thanh tiêu đề lúc làm bài) theo dõi nhầm vùng cuộn của
+   <body> (luôn đứng yên ở 0) thay vì vùng cuộn thật của trang, nên không dính lại khi cuộn nữa.
+   Đã tự phát hiện lỗi này khi test (header biến mất lúc cuộn) rồi mới sửa. */
+html {
   overflow-x: hidden;
+}
+
+html, body {
   touch-action: manipulation;
 }
 
@@ -609,6 +622,19 @@ select, input[type="text"], input[type="number"], textarea {
   padding: 0.8rem 0.9rem;
   font-size: 1rem;
   transition: border-color .2s, box-shadow .2s;
+}
+
+/* Bỏ mũi tên dropdown mặc định của hệ điều hành (trên iPad thường vẽ dạng ">" hoặc khác iPhone)
+   và vẽ lại 1 mũi tên xuống dùng chung 1 kiểu cho mọi thiết bị, đồng bộ với phần còn lại của
+   giao diện thay vì phụ thuộc trình duyệt/hệ điều hành. */
+select {
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23566077' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.5 10 13 15 7.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  background-size: 1.1rem;
 }
 
 select.ok, input.ok {

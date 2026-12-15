@@ -39,6 +39,8 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 
 | 22 | Bỏ khái niệm tab "🔥 Đang ra thi" / "Luyện thêm" ở màn chủ đề — gộp hết vào 1 danh sách duy nhất trong Kỹ năng | [dot22-bo-tab-dang-ra-thi-luyen-them.md](dot22-bo-tab-dang-ra-thi-luyen-them.md) | Chờ chủ dự án xem cảm nhận thật trên điện thoại | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Xoá hẳn khái niệm `hot` khỏi `TopicGroup`/`getTopics`/`HotTopics`, xoá `hot_topics.json` và phần kiểm tra tương ứng. tsc+build+check_data PASS (1608 id). Test Chrome headless (CDP): Viết Phần 4 hiện thẳng 63 chủ đề trong 1 danh sách, không còn tab nào. |
 
+| 23 | Nút cuối bài luyện tập đổi "Nộp bài" → "Bài tập tiếp theo", sửa lỗi header không dính khi cuộn (toàn site), đồng bộ mũi tên dropdown giữa iPhone/iPad | [dot23-header-dinh-sticky-chevron-select-dong-bo.md](dot23-header-dinh-sticky-chevron-select-dong-bo.md) | Chờ chủ dự án xem cảm nhận thật, đặc biệt header dính khi cuộn | QC | 2026-12-15 | Claude code trực tiếp (Codex đang bận). Phát hiện lỗi thật bằng CDP (không phải đoán): `html, body { overflow-x: hidden }` khiến `<body>` vô tình thành vùng cuộn độc lập thứ 2 (quy tắc CSS ép overflow-y:auto), làm `position:sticky` của header bám nhầm vùng không cuộn. Sửa: chỉ đặt trên `<html>`. tsc+build+check_data PASS (1608 id). |
+
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
   gộp 1 file) — không bắt buộc tách `SPEC.md`/`QC.md` riêng như 2 task cũ nữa.

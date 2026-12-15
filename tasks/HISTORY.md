@@ -223,3 +223,19 @@ thêm dòng mới ở trên cùng.
   ngẫu nhiên" (tỉ lệ đề thực tế/tự soạn) vì là tính năng khác. tsc+build+check_data PASS (1608 id,
   không đổi dữ liệu). Test Chrome headless (CDP) xác nhận màn chủ đề Viết Phần 4 hiện thẳng 63
   chủ đề liền mạch, không còn tab nào.
+
+- 2026-12-15: Task 23 — Chủ dự án báo 3 việc: (1) nút cuối bài luyện tập vẫn ghi "Nộp bài" thay
+  vì "Bài tập tiếp theo"; (2) header lúc làm bài không giữ nguyên khi cuộn, mất phương hướng đang
+  làm bài nào; (3) trên iPad vẫn thấy ký hiệu ">", không đồng bộ với iPhone. (1) Sửa
+  `Runner.tsx`: nút ở câu cuối chỉ hiện "Nộp bài" khi `run.mock`, luyện tập hiện "Bài tập tiếp
+  theo". (2) Test bằng CDP đo `getBoundingClientRect()` của `.top` trước/sau khi cuộn, xác nhận
+  `position: sticky` hoàn toàn không hoạt động (top đi từ 52 xuống -272 khi lẽ ra phải dừng ở 0).
+  Truy ra nguyên nhân: `html, body { overflow-x: hidden }` kích hoạt quy tắc CSS ép `overflow-y:
+  auto` trên cả 2 phần tử do không khai báo overflow-y, biến `<body>` thành vùng cuộn độc lập
+  song song với `<html>` (nơi cuộn thật sự diễn ra) — `.top` dò "tổ tiên cuộn gần nhất" gặp
+  `<body>` (đứng yên) trước nên không dính được. Sửa: chỉ đặt `overflow-x: hidden` trên `<html>`.
+  (3) Ký hiệu ">" là mũi tên dropdown mặc định của hệ điều hành cho `<select>`, vẽ khác nhau giữa
+  iPhone/iPad — thêm `appearance: none` + vẽ lại 1 mũi tên SVG chung (có bản riêng cho dark mode).
+  Soát lại: không còn ký hiệu "›" nào trong mã nguồn, các control HTML khác (range, checkbox) đã
+  tự đồng bộ qua `accent-color`. tsc+build+check_data PASS (1608 id, không đổi dữ liệu). Test CDP
+  xác nhận cả 3 điểm đều đúng sau khi sửa.

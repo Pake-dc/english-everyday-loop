@@ -238,7 +238,9 @@ export const Runner: React.FC<{
                 ? 'Tiếp theo'
                 : run.s < run.secs.length - 1
                   ? `Sang phần ${SKILL_NAMES[run.secs[run.s + 1].k]}`
-                  : 'Nộp bài'}
+                  : run.mock
+                    ? 'Nộp bài'
+                    : 'Bài tập tiếp theo'}
             </button>
             {run.i > 0 ? (
               <button
