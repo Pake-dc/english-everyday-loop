@@ -343,3 +343,34 @@ thêm dòng mới ở trên cùng.
   `git push` lên `main`, GitHub Actions tự deploy. Còn lại (chưa làm, để đợt sau nếu chủ dự án muốn
   tiếp tục): màn Thi thử/màn làm bài/Kết quả theo đúng bố cục mockup, khối "Học từ mới" theo phong
   cách minh hoạ mới, avatar góc trên (app chưa có hệ thống tài khoản).
+
+- 2026-12-18 (tiếp 4): Chủ dự án xem bản layout mới (đợt 26) trên web, nhận xét nhiều màn thể hiện
+  tốt, yêu cầu mở rộng thêm: (1) thêm banner cho màn "Thi thử" nhưng giữ nguyên 4 chế độ Nhanh/Vừa/
+  Dài/Thi thử đã setup từ đầu; (2) đổi nội dung banner ở màn "Kỹ năng" sang quảng bá học từ vựng,
+  đồng thời gộp "Học từ mới" (đợt 25) thành 1 nhóm duy nhất (bỏ tách từ đơn/cụm từ), chỉ còn 2 nút
+  chọn lô 20 từ hoặc 40 từ; (3) màn "Kết quả" giữ nguyên bản cũ, không áp theo layout mới; (4) kho
+  từ vựng còn ít, yêu cầu quét lại toàn bộ nội dung đề — không chỉ riêng mục luyện "Từ vựng" mà cả
+  Nghe/Viết/Nói/Ngữ pháp/Đọc — để bổ sung từ mới.
+  Claude Code (Codex vẫn lỗi, tiếp tục code trực tiếp) thực hiện: thêm `.hero-banner.mini` + đổi 4 ô
+  chế độ Thi thử từ `.card.mk` sang `.examRow` (icon tròn + mô tả ngắn lấy từ `MOCK_DESC` có sẵn +
+  nhãn phút), không đụng `MOCK_CONFIGS` hay logic chọn chế độ/màn chi tiết. Đổi nội dung banner trang
+  chủ, bỏ thẻ "Học thêm" phía dưới (trùng chức năng với CTA mới trên banner). Viết lại
+  `VocabLearn.tsx`: gộp pool từ đơn + cụm từ thành 1, màn đầu chỉ còn 2 nút 20 từ (40 câu)/40 từ (80
+  câu) thay vì màn chọn nhóm cũ; viết thêm logic tự chuyển đổi `localStorage` từ shape cũ (tách theo
+  nhóm) sang shape mới (gộp) để giữ nguyên tiến trình "đã thuộc" của người đã dùng bản trước, tránh
+  mất dữ liệu khi đổi cấu trúc lưu trữ.
+  Về từ vựng: viết lại script quét **toàn bộ** `public/data/*.json` (trừ các file tự sinh/metadata:
+  `vocab_learn.json`, `vocab_synonym_links.json`, `part_counts.json`) — lần này gồm đầy đủ cả
+  `listening_p1-4.json`, `listening_extra.json`, `writing_club_p1-4.json`, `writing_hints.json`,
+  `speaking_hints.json`, `speaking_p2_topics.json`, `exams_writing_speaking.json` chứ không chỉ các
+  file đọc/ngữ pháp như trước — đúng yêu cầu "quét cả những phần còn lại". Lọc bỏ từ chức năng quá cơ
+  bản (mạo từ, đại từ, trợ động từ...) và các mảnh tiếng Việt lẫn vào do cách quét theo tín hiệu "có
+  từ tiếng Anh phổ biến" (một số câu song ngữ lẫn cả 2 thứ tiếng), loại trùng với 616 mục đã có ở đợt
+  25, rồi soạn tay thêm 352 từ đơn + 17 cụm động từ/cụm từ mới — ưu tiên từ có tần suất thật cao mà
+  đợt trước bỏ sót, nhiều từ chỉ xuất hiện trong Nghe/Viết/Nói (faithfully, due to, look forward to,
+  theo according to, make a living, well-being, convenience, ingredient, volunteer, exhibition...).
+  Tổng kho từ vựng sau đợt này: 985 mục (862 từ đơn + 123 cụm từ), tăng từ 616.
+  Kiểm tra: `check_data.py` PASS (2593 id duy nhất, không trùng (từ, loại)), `tsc`+`build` PASS. Test
+  CDP chụp ảnh Light+Dark: trang chủ (banner từ vựng mới), màn chọn 20/40 từ (đúng 985 mục, đúng 2
+  nút), màn làm bài lô 40 từ (đúng "Câu 1/80"), màn Thi thử danh sách + chi tiết 1 chế độ (banner
+  mới, đủ 4 chế độ cũ, bấm vào vẫn đúng hành vi) — không lỗi hiển thị/console ở cả 2 theme.

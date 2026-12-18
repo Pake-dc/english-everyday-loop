@@ -678,11 +678,21 @@ export const App: React.FC = () => {
       <>
         <div className="hero-banner">
           <div>
-            <p className="eyebrow2">Aptis ESOL General</p>
+            <p className="eyebrow2">Sổ tay từ vựng</p>
             <h1>
-              Chào bạn, <em>mình học nhé!</em>
+              Học từ mới <em>mỗi ngày</em>
             </h1>
-            <p>Khởi động với 5 câu Đọc trong 2 phút.</p>
+            <p>Từ đơn & cụm động từ lấy từ chính đề thi, học theo lô 20-40 từ, 2 chiều Anh ⇄ Việt.</p>
+            <button
+              type="button"
+              className="cta"
+              onClick={() => {
+                setVocabLearnOpen(true);
+                window.scrollTo(0, 0);
+              }}
+            >
+              Học ngay →
+            </button>
           </div>
         </div>
         <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
@@ -712,20 +722,6 @@ export const App: React.FC = () => {
             </button>
           ))}
         </div>
-        <h2>Học thêm</h2>
-        <button
-          type="button"
-          className="card sk"
-          onClick={() => {
-            setVocabLearnOpen(true);
-            window.scrollTo(0, 0);
-          }}
-        >
-          <span className="grow">
-            <b>Học từ mới</b>
-            <div className="m">Sổ tay từ vựng: kiểm tra ngẫu nhiên theo lô 20 từ, 2 chiều Anh-Việt</div>
-          </span>
-        </button>
       </>
     );
   };
@@ -771,15 +767,22 @@ export const App: React.FC = () => {
     }
     return (
       <>
-        <h1 style={{ marginBottom: 14 }}>Thi thử</h1>
+        <div className="hero-banner mini">
+          <div>
+            <p className="eyebrow2">Mô phỏng đề thi</p>
+            <h1>
+              Chọn thời lượng <em>phù hợp</em>
+            </h1>
+            <p>4 chế độ, từ 5 phút làm nhanh tới thi thử đầy đủ đúng cấu trúc Aptis.</p>
+          </div>
+        </div>
         {MOCK_CONFIGS.map((m) => (
-          <button
-            key={m.id}
-            type="button"
-            className="card mk"
-            onClick={() => setMockDetail(m)}
-          >
-            <b className="grow">{m.n}</b>
+          <button key={m.id} type="button" className="examRow" onClick={() => setMockDetail(m)}>
+            <span className="round">⏱</span>
+            <span className="grow">
+              <strong>{m.n}</strong>
+              <small>{MOCK_DESC[m.id]}</small>
+            </span>
             <span className="tag">{m.label}</span>
           </button>
         ))}

@@ -1,0 +1,74 @@
+# Đợt 27 — Mở rộng layout mới sang "Thi thử" + gộp "Học từ mới" + mở rộng kho từ vựng
+
+> Claude Code code trực tiếp (Codex đang lỗi, tiếp tục ngoại lệ như đợt 25-26).
+
+## 1. Yêu cầu chủ dự án (nguyên văn, tóm tắt theo từng ý)
+1. Nhiều màn ở "layout mới" (đợt 26) thể hiện tốt — áp dụng tiếp cho các màn còn lại.
+2. Màn "Thi thử" chưa có banner — thêm banner kiểu mới, **giữ nguyên 4 chế độ** đã setup từ đầu
+   (Nhanh 5p / Vừa 30p / Dài 60p / Thi thử đầy đủ).
+3. Ở màn "Kỹ năng", đổi nội dung banner thành quảng bá **Học từ vựng**; gộp toàn bộ từ vựng (từ đơn +
+   cụm từ) thành **1 nhóm duy nhất**, chỉ còn 2 nút chọn: **20 từ** / **40 từ**.
+4. Màn "Kết quả" **giữ nguyên bản cũ** (không áp layout mới) — chủ dự án thấy giao diện hiện tại ổn hơn.
+5. Số từ vựng còn ít — quét lại **toàn bộ** nội dung đề (không chỉ riêng phần luyện "Từ vựng" mà cả
+   Nghe/Viết/Nói/Ngữ pháp/Đọc), bổ sung từ mới.
+
+## 2. Đã làm
+
+### 2.1 Màn "Thi thử" — thêm banner, giữ nguyên 4 chế độ
+- Thêm `.hero-banner.mini` phía trên danh sách (dùng chung ảnh nền/án màu với banner trang chủ,
+  biến thể thấp hơn) — nội dung: "Mô phỏng đề thi / Chọn thời lượng phù hợp".
+- Đổi 4 ô chế độ từ `.card.mk` (hàng ngang đơn giản) sang `.examRow` (icon tròn ⏱ + tiêu đề + mô tả
+  ngắn lấy từ `MOCK_DESC` có sẵn + nhãn thời gian) — **không đổi** `MOCK_CONFIGS`/logic chọn chế độ,
+  bấm vào vẫn vào đúng màn chi tiết như cũ.
+- Màn chi tiết (bấm vào 1 chế độ) giữ nguyên, không sửa.
+
+### 2.2 Màn "Kỹ năng" — banner đổi thành quảng bá từ vựng
+- Nội dung banner cũ ("Chào bạn, mình học nhé!") đổi thành "Học từ mới mỗi ngày" + mô tả ngắn + nút
+  CTA "Học ngay →" bấm thẳng vào "Học từ mới".
+- Bỏ khối "Học thêm" + thẻ "Học từ mới" phía dưới lưới kỹ năng (trùng chức năng với CTA trên banner,
+  gộp lại cho gọn, tránh 2 điểm vào trùng nhau).
+- Lưới 6 thẻ kỹ năng giữ nguyên như đợt 26.
+
+### 2.3 Gộp "Học từ mới" thành 1 nhóm, chọn lô 20/40
+- Viết lại `src/components/VocabLearn.tsx`:
+  - Bỏ khái niệm 2 nhóm `words`/`phrases` tách riêng — gộp thành 1 pool duy nhất (từ đơn + cụm động
+    từ/cụm từ trộn chung), vẫn hiển thị loại từ (danh/động/tính/.../cụm động từ) trên từng thẻ.
+  - Màn đầu ("start") chỉ còn **2 nút**: **20 từ** (40 câu) và **40 từ** (80 câu) — không còn màn
+    "chọn nhóm" như trước.
+  - `localStorage` (`aptis_vocab_learn_v1`): đổi shape từ `{learned:{words,phrases}, batch:{words,
+    phrases}}` sang `{learned: string[], batch: string[]|null}` — có code **tự chuyển đổi dữ liệu cũ**
+    (gộp 2 mảng `learned.words`/`learned.phrases` cũ thành 1 mảng) để người đã dùng bản trước không bị
+    mất tiến trình "đã thuộc".
+  - Luồng làm bài/tổng kết/danh sách tra cứu (bao gồm gợi ý từ đồng nghĩa liên kết `vocab_v1-v4.json`)
+    giữ nguyên hành vi, chỉ bỏ tham số "nhóm".
+
+### 2.4 Mở rộng kho từ vựng — quét toàn bộ (không chỉ riêng mục luyện "Từ vựng")
+- Quét lại **toàn bộ** `public/data/*.json` (trừ `vocab_learn.json`/`vocab_synonym_links.json`/
+  `part_counts.json` do đây là file tự sinh/metadata): gồm cả `listening_p1-4.json`,
+  `listening_extra.json`, `writing_club_p1-4.json`, `writing_hints.json`, `speaking_hints.json`,
+  `speaking_p2_topics.json`, `exams_writing_speaking.json`, `reading_p1-4.json`, `grammar.json`,
+  `vocab_v1-4.json` — đúng yêu cầu "không chỉ quét riêng phần từ vựng".
+- Lọc bỏ từ chức năng/ngữ pháp quá cơ bản (the, and, is, to...), bỏ các mảnh tiếng Việt lẫn vào do
+  cách quét theo tín hiệu "có từ tiếng Anh phổ biến trong câu" (một số câu song ngữ lẫn cả 2 thứ
+  tiếng), loại trùng với 616 mục đã có ở đợt 25.
+- Soạn tay thêm **352 từ đơn + 17 cụm động từ/cụm từ mới** (ưu tiên tần suất xuất hiện thật cao trong
+  toàn bộ đề, bao gồm nhiều từ chỉ xuất hiện trong Nghe/Viết/Nói mà đợt trước chưa có, ví dụ:
+  `faithfully`, `due to`, `look forward to`, `according to`, `make a living`, `well-being`,
+  `convenience`, `ingredient`, `volunteer`, `exhibition`...).
+- **Tổng sau đợt 4: 862 từ đơn + 123 cụm động từ/cụm từ = 985 mục** (tăng từ 616).
+
+## 3. Kiểm tra trước khi deploy
+- `python3 tools/check_data.py`: `OK: 2593 id duy nhất | ... vocab_learn.words=862,
+  vocab_learn.phrases=123` — không trùng `(từ, loại)`, không trùng id toàn cục.
+- `npx tsc --noEmit`: sạch.
+- `npm run build`: thành công.
+- Test bằng Chrome headless (CDP), chụp ảnh Light + Dark mode cho: trang chủ (banner từ vựng mới),
+  màn chọn 20/40 từ (xác nhận đúng 985 mục, đúng 2 nút), màn làm bài lô 40 từ (xác nhận "Câu 1/80"),
+  màn "Thi thử" (banner mới + đủ 4 chế độ cũ), bấm vào 1 chế độ vẫn ra đúng màn chi tiết như cũ.
+  Không phát hiện lỗi hiển thị/console.
+
+## 4. Chưa làm (ngoài phạm vi lần này)
+- Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
+  cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro
+  cao nếu đổi vì ảnh hưởng trực tiếp lúc luyện thi thật, như đã nêu ở đợt 26.
+- Nghĩa tiếng Việt của 369 mục mới vẫn là bản tự soạn (`draft`), đợi chủ dự án rà lại.
