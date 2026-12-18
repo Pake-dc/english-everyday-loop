@@ -3,6 +3,7 @@ import { audioCtrl } from './audio';
 import { ConfirmDialog, FontSizeControl, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
+import { VocabLearn } from './components/VocabLearn';
 import {
   findItemById,
   getTopics,
@@ -78,6 +79,7 @@ export const App: React.FC = () => {
   const [showScoreInfo, setShowScoreInfo] = useState(false);
   const [confirmClearHist, setConfirmClearHist] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
+  const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
 
@@ -695,6 +697,20 @@ export const App: React.FC = () => {
             </button>
           ))}
         </div>
+        <h2>Học thêm</h2>
+        <button
+          type="button"
+          className="card sk"
+          onClick={() => {
+            setVocabLearnOpen(true);
+            window.scrollTo(0, 0);
+          }}
+        >
+          <span className="grow">
+            <b>Học từ mới</b>
+            <div className="m">Sổ tay từ vựng: kiểm tra ngẫu nhiên theo lô 20 từ, 2 chiều Anh-Việt</div>
+          </span>
+        </button>
       </>
     );
   };
@@ -869,7 +885,9 @@ export const App: React.FC = () => {
     <>
       <main id="app">
         <FontSizeControl />
-        {run ? (
+        {vocabLearnOpen ? (
+          <VocabLearn onClose={() => setVocabLearnOpen(false)} />
+        ) : run ? (
           run.done ? (
             <ResultView
               run={run}
@@ -901,7 +919,7 @@ export const App: React.FC = () => {
         )}
       </main>
 
-      {!run ? (
+      {!run && !vocabLearnOpen ? (
         <nav className="bottom-nav">
           <div style={{ '--ix': tabIndex } as React.CSSProperties}>
             <i className="ind" />

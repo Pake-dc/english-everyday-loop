@@ -222,6 +222,21 @@ export interface WritingSpeakingTask extends BaseMeta {
   frame?: boolean;
 }
 
+/** Mục từ vựng của tính năng "Học từ mới" — độc lập với VocabItem (v1-v4, luyện thi). */
+export interface VocabLearnEntry {
+  id: string;
+  w: string;
+  pos: 'n' | 'v' | 'adj' | 'adv' | 'conj' | 'prep' | 'phr.v' | 'expr';
+  vi: string;
+  topic: string;
+  ex?: string;
+}
+
+export interface VocabLearnData {
+  words: VocabLearnEntry[];
+  phrases: VocabLearnEntry[];
+}
+
 export interface ExamBundle extends BaseMeta {
   n: number;
   w: Record<string, WritingSpeakingTask>;

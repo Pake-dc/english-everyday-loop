@@ -161,6 +161,22 @@ def main():
                 for img in obj.get("img", []):
                     assert (DATA / img).exists(), f"{obj['id']}: thiếu ảnh {img}"
 
+    vl = load("vocab_learn.json")
+    vl_total = 0
+    for grp in ("words", "phrases"):
+        items = vl.get(grp, [])
+        assert isinstance(items, list) and items, f"vocab_learn.{grp}: thiếu dữ liệu"
+        seen_keys = set()
+        for idx, it in enumerate(items):
+            ctx = f"vocab_learn.{grp}[{idx}]"
+            assert isinstance(it.get("id"), str) and it["id"], f"{ctx}: thiếu id"
+            assert it.get("w") and it.get("pos") and it.get("vi"), f"{ctx}: thiếu w/pos/vi"
+            key = (it["w"].strip().lower(), it["pos"])
+            assert key not in seen_keys, f"{ctx}: trùng (w, pos) = {key}"
+            seen_keys.add(key)
+            all_ids.append(it["id"])
+        vl_total += len(items)
+
     assert len(all_ids) == len(set(all_ids)), "Phát hiện trùng id!"
     print(
         f"OK: {len(all_ids)} id duy nhất | "
@@ -168,7 +184,8 @@ def main():
         f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, "
         f"v1={len(vocab['v1'])}, v2={len(vocab['v2'])}, v3={len(vocab['v3'])}, v4={len(vocab['v4'])}, "
         f"s5={len(s5)}, ex={len(ex)}, "
-        f"wc1={len(wc1)}, wc2={len(wc2)}, wc3={len(wc3)}, wc4={len(wc4)}"
+        f"wc1={len(wc1)}, wc2={len(wc2)}, wc3={len(wc3)}, wc4={len(wc4)}, "
+        f"vocab_learn.words={len(vl.get('words', []))}, vocab_learn.phrases={len(vl.get('phrases', []))}"
     )
 
 

@@ -4,6 +4,7 @@ import type {
   ListeningP1Item,
   PartCode,
   SkillCode,
+  VocabLearnData,
   WritingSpeakingTask,
 } from './types';
 
@@ -184,6 +185,17 @@ export async function loadWritingHints(): Promise<Record<string, string>> {
 
 export async function loadPartCounts(): Promise<Partial<Record<PartCode, number>>> {
   return fetchJson<Partial<Record<PartCode, number>>>('part_counts.json');
+}
+
+/** Tính năng "Học từ mới" (sổ tay từ vựng, độc lập với v1-v4 luyện thi). */
+export async function loadVocabLearn(): Promise<VocabLearnData> {
+  return fetchJson<VocabLearnData>('vocab_learn.json');
+}
+
+/** Bảng tra cứu từ đồng nghĩa dựng sẵn từ vocab_v1-v4.json (chỉ đọc, không sửa 4 file đó) —
+ * dùng để gợi ý "từ đồng nghĩa hay gặp trong đề" ở màn "Học từ mới". */
+export async function loadVocabSynonymLinks(): Promise<Record<string, string[]>> {
+  return fetchJson<Record<string, string[]>>('vocab_synonym_links.json');
 }
 
 export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; real: AnyItemData[] }> {

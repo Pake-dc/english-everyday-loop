@@ -252,3 +252,67 @@ thêm dòng mới ở trên cùng.
   PASS (1608 id, không đổi dữ liệu). Test CDP tự động làm hết 20 câu rồi bấm "Bài tập tiếp theo":
   xác nhận chuyển thẳng sang chủ đề kế tiếp ngay lập tức, không hề xuất hiện màn CEFR trong suốt
   ~50 lượt bấm qua 3 chủ đề liên tiếp.
+
+- 2026-12-18: Task 25 — Chủ dự án báo tự đánh giá yếu từ vựng, muốn thêm tính năng học từ vựng
+  chia 2 nhóm: từ đơn và cụm động từ/cụm từ (vd. cut in, cut out, get up, get over), mỗi mục có
+  từ | loại từ | nghĩa. Lưu ý mục "Từ vựng" hiện có (`v1-v4`) là 4 dạng bài luyện thi APTIS (ghép
+  từ đồng nghĩa, hoàn thành định nghĩa/câu, kết hợp từ), không phải chỗ để học từ mới — nên đặc tả
+  tính năng mới hoàn toàn tách biệt, không đụng `id`/dữ liệu/localStorage key cũ (`aptis_v2`,
+  `aptis_active_v1`). Claude Code (BA/UI-UX) viết AC, đề xuất schema `vocab_learn.json`
+  (words/phrases, id `vw_000N`/`vp_000N`), spec màn hình 2 tab + tìm kiếm + lọc chủ đề + thẻ lật +
+  đánh dấu "đã thuộc" (localStorage key mới) + chế độ ôn nhanh dạng flashcard, kèm lệnh giao Dev
+  (Codex) soạn sẵn. Đồng thời biên soạn bản thảo 180 mục (100 từ đơn + 80 cụm động từ/cụm từ,
+  `source: own`, `status: draft`) theo đúng format chủ dự án yêu cầu. Chưa giao Dev — chờ chủ dự
+  án duyệt nội dung và trả lời 4 câu hỏi mở (tên màn hình, audio/IPA đợt 1 hay không, số lượng từ
+  đợt 1 đã đủ chưa, có gắn vào thống kê tiến độ chung không).
+
+- 2026-12-18 (tiếp): Chủ dự án phản hồi thêm cho Task 25 — muốn soạn tiếp dựa trên việc rà toàn bộ
+  từ có trong bài (không chỉ bịa theo chủ đề), và đổi cơ chế học chính thành kiểm tra ngẫu nhiên
+  theo lô ~20 từ/lần (giống Duolingo), test 2 chiều Anh-Việt và Việt-Anh, không tự động chuyển lô —
+  chỉ chuyển khi người dùng chủ động yêu cầu lô mới. Cũng yêu cầu tách bạch với nhóm từ đồng nghĩa
+  (`v1-v4`) để tránh lẫn nhưng vẫn muốn biết từ đồng nghĩa liên quan khi học từ mới.
+  Claude Code (BA) đã: (1) viết script Python quét toàn bộ text tiếng Anh trong 18 file
+  `public/data/*.json` (loại trừ các trường `vi`/metadata), đếm tần suất — ra 8.797 từ khác nhau,
+  ~2.870 từ nếu lọc tần suất ≥6; dùng kết quả này làm nguồn ưu tiên soạn "Đợt 2" (~150 từ đơn + 24
+  cụm động từ, mục 7.3-7.4 trong file task) thay cho cách bịa theo chủ đề chung chung của đợt 1;
+  (2) quét riêng ~120 cụm động từ thông dụng xem cụm nào thực sự xuất hiện trong đề (72/123 cụm có
+  xuất hiện) để ưu tiên đúng cụm thật sự cần học; (3) viết lại mục 3 (cơ chế lô 20 từ/40 câu 2
+  chiều, không tự động chuyển lô, nút "Làm lại lô này"/"Lấy nhóm từ mới" tường minh) và mục 4 (AC
+  mới khớp cơ chế này); (4) thêm mục 5.1 đặc tả cách Dev dựng bảng tra cứu đồng nghĩa từ
+  `vocab_v1-v4.json` (chỉ đọc, không sửa) để hiện gợi ý 1 chiều mà không gộp dữ liệu 2 tính năng;
+  (5) cập nhật câu hỏi mở (mục 8) hỏi lại size lô, cách hiện gợi ý đồng nghĩa, và số mục đã đủ giao
+  Dev chưa. Tổng cộng ~330 mục từ vựng bản thảo (`status: draft`), vẫn chưa giao Dev — chờ chủ dự án
+  duyệt nội dung và trả lời các câu hỏi mở.
+
+- 2026-12-18 (tiếp 2): Chủ dự án báo Codex đang gặp lỗi, nhờ Claude Code trực tiếp triển khai Task
+  25 luôn (ngoại lệ so với vai trò BA/QC thường ngày, đã có tiền lệ ở nhiều task trước khi Codex bận),
+  đồng thời yêu cầu soạn từ vựng "nhiều nhất có thể" và tự lo toàn bộ phần kỹ thuật tới khi deploy
+  xong (chủ dự án không rành code, sẽ tự review trên web). Đã làm:
+  1. Soạn thêm Đợt 3 (~230 từ, mục 7.5 trong task file) tiếp tục theo đúng hướng tần suất thực tế
+     trong đề (hạng ~400-900) — tổng cộng sau khi gộp & khử trùng: 510 từ đơn + 106 cụm động từ/cụm
+     từ trong `vocab_learn.json`.
+  2. Viết script build `vocab_synonym_links.json` quét `vocab_v1-v4.json` (chỉ đọc, không sửa) dựng
+     bảng tra cứu đồng nghĩa 687 từ khoá, dùng để hiện gợi ý ở màn "Học từ mới".
+  3. Code tính năng trong `src/components/VocabLearn.tsx` (màn mới, độc lập hoàn toàn với hệ thống
+     Skill/Part/Run hiện có — gắn vào `App.tsx` qua 1 state `vocabLearnOpen` giống cách `run` chiếm
+     toàn màn hình, không đụng luồng luyện thi/Thi thử cũ): chọn nhóm → lô 20 từ ngẫu nhiên (ưu tiên
+     chưa thuộc) → 40 câu trắc nghiệm 2 chiều Anh→Việt/Việt→Anh (nhiễu lấy trong cùng lô) → màn tổng
+     kết với "Làm lại lô này"/"Lấy nhóm từ mới" (không tự động chuyển) → màn "Xem danh sách" tìm
+     kiếm + đánh dấu "Đã thuộc" + gợi ý từ đồng nghĩa. Lưu `localStorage` key riêng
+     `aptis_vocab_learn_v1` (không đụng `aptis_v2`/`aptis_active_v1`).
+  4. Cập nhật `tools/check_data.py` chặn trùng (w, pos) và bắt buộc đủ w/pos/vi cho `vocab_learn.json`.
+  5. `npx tsc --noEmit` + `npm run build` + `python3 tools/check_data.py` đều PASS (2224 id duy nhất,
+     vocab_learn.words=510, vocab_learn.phrases=106).
+  6. Test bằng Chrome headless điều khiển qua CDP (cài tạm `websocket-client` qua pip, không ảnh
+     hưởng dự án): giả lập chạm hết 40 câu của 1 lô, xem đúng điểm, bấm "Lấy nhóm từ mới" sinh lô
+     mới, vào "Xem danh sách" gõ tìm kiếm lọc đúng — toàn bộ PASS, 0 lỗi console. Chụp ảnh màn hình
+     ở khổ 430×932 phát hiện 2 lỗi giao diện thật (tiêu đề "Từ đơn" và nút tròn "★ Đã thuộc" bị bóp
+     chữ theo chiều dọc do lỡ dùng `className="btn ghost"` — class `.btn` của dự án mặc định
+     `width:100%`, đặt trong hàng ngang cạnh phần tử `grow` khác làm bóp hết chỗ) — đã sửa bằng cách
+     đổi sang class `.tag` (pill nhỏ có sẵn), chụp lại xác nhận đúng ở cả Dark Mode và Light Mode.
+  7. `git push` lên nhánh `main` của repo `Pake-dc/english-everyday-loop` — GitHub Actions
+     (`.github/workflows/pages.yml`) tự động build & deploy lên GitHub Pages khi push `main`.
+  Vẫn còn hạn chế đã báo trước: `topic` tạm gắn `general` cho mọi mục (chưa phân loại chủ đề chi
+  tiết → dropdown lọc chủ đề ở đặc tả gốc chưa triển khai, vì không có cột chủ đề trong bảng đã
+  soạn); "thẻ lật" làm dưới dạng mở rộng/thu gọn trong danh sách (không phải hiệu ứng lật 3D); nghĩa
+  tiếng Việt vẫn `status: draft`, cần chủ dự án xem trên web và góp ý từ/nghĩa nào chưa ổn.
