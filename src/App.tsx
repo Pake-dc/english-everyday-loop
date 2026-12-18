@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { audioCtrl } from './audio';
-import { ConfirmDialog, FontSizeControl, SkillIcon } from './components/Icons';
+import { ConfirmDialog, FontSizeControl, SkillIcon, ThemeToggle } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
 import { SkillArt } from './components/SkillArt';
@@ -957,7 +957,10 @@ export const App: React.FC = () => {
   return (
     <>
       <main id="app">
-        <FontSizeControl />
+        <div className="headerUtils">
+          <FontSizeControl />
+          <ThemeToggle />
+        </div>
         {vocabLearnOpen ? (
           <VocabLearn onClose={() => setVocabLearnOpen(false)} />
         ) : run ? (

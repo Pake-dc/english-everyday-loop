@@ -434,3 +434,20 @@ thêm dòng mới ở trên cùng.
   tông nên đổi ý) — không phải lỗi thực hiện sai, chỉ để tránh lặp lại nhầm lẫn nếu có yêu cầu tương
   tự sau này. Test lại bằng dữ liệu Nhanh 0/11 giống hệt ảnh chủ dự án gửi — xác nhận card giờ màu
   tím khớp với nút/banner còn lại, Light+Dark đều nhất quán. `tsc`+`build`+`check_data` PASS.
+
+- 2026-12-19 (tiếp 3): Chủ dự án: "giao diện mẫu có 2 chế độ sáng và tối, có button nhỏ để chọn cỡ
+  chữ, fix theo 2 icon đó đi". Chuyển toàn bộ dark-mode từ `@media (prefers-color-scheme: dark)`
+  (chỉ theo hệ điều hành, 6 khối trong `styles.css`) sang class `.dark` trên `<html>` để hỗ trợ nút
+  bấm thủ công — mặc định lần đầu vẫn theo hệ điều hành (không đổi hành vi cũ), nhưng giờ nhớ lựa
+  chọn qua `localStorage` khoá `aptis_theme_v1` (file mới `src/theme.ts`). Thêm script chặn đầu
+  `<head>` trong `index.html` để gắn class trước khi React render, tránh nháy sáng→tối. Thêm
+  `ThemeToggle` (nút tròn mặt trời/mặt trăng) và đổi `FontSizeControl` từ dải 4 pill luôn mở sang
+  `<details>/<summary>` "Aa ⌄" mở popover có dấu tick — đúng kiểu 2 icon trong mockup, gộp vào
+  `.headerUtils` ở đầu mỗi màn. Phát hiện lỗi khi tự kiểm tra bằng ảnh chụp: mở popover ra không
+  thấy gì — do `.hero-banner` (có `isolation:isolate` + animation `rise`, cả 2 đều tự tạo stacking
+  context riêng) vẽ đè lên trên dù chính popover đã có `z-index:20`; khắc phục bằng cách gắn
+  `position:relative; z-index:30` cho `.headerUtils` để nâng cả khối lên trên `.hero-banner`. Xác
+  nhận lại bằng `elementFromPoint` + ảnh chụp: popover hiện đúng, chọn cỡ chữ áp dụng ngay, bấm nút
+  sáng/tối đổi theme ngay lập tức và giữ nguyên sau khi tải lại trang. Test cả 2 kịch bản khởi động
+  (sáng mặc định, tối mặc định qua `--force-dark-mode`) đều qua. `tsc`+`npm run build` (41 module,
+  thêm `theme.ts`)+`check_data.py` đều PASS.

@@ -16,6 +16,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+  <script>
+    // Áp ngay class "dark" trước khi React render, để tránh nháy sáng->tối khi người
+    // dùng đã tự chọn giao diện (nút sáng/tối ở header) khác với mặc định hệ thống.
+    (function () {
+      try {
+        var saved = localStorage.getItem('aptis_theme_v1');
+        var dark = saved === 'dark' || saved === 'light'
+          ? saved === 'dark'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <div id="root"></div>

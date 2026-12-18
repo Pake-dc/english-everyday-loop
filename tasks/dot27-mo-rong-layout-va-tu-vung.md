@@ -125,6 +125,32 @@ ghi chú cam bị lạc tông) — chủ dự án chọn: **card xanh dương kh
   phiên làm việc (lúc đầu muốn giữ xanh dương riêng, sau xem lại thấy lệch tông nên đổi ý) — không
   phải Claude Code làm sai, chỉ ghi lại để nếu có yêu cầu đổi màu Kết quả lần nữa thì hỏi kỹ trước.
 
+## 3.5 Thêm: nút sáng/tối thủ công + popover chọn cỡ chữ (theo 2 icon của mockup)
+Chủ dự án: "giao diện mẫu có 2 chế độ sáng và tối, có button nhỏ để chọn cỡ chữ, fix theo 2 icon đó
+đi". Trước đây app chỉ đổi màu theo `@media (prefers-color-scheme: dark)` (hệ điều hành quyết định,
+người dùng không tự chọn được), và nút cỡ chữ là 1 dải 4 pill luôn mở (A/A+/A++/A+++).
+- **Chuyển toàn bộ dark-mode sang class `.dark` trên `<html>`** thay vì `@media`: rà soát thấy đúng
+  6 khối `@media (prefers-color-scheme: dark)` trong `styles.css` (biến `:root`, icon mũi tên
+  `<select>`, `.hero-banner` + 3 phần con, `.skillTile` + 2 phần con) — đổi cả 6 thành `html.dark ...`.
+  Mặc định lần ghé đầu vẫn theo đúng hệ điều hành (không đổi hành vi cũ), chỉ khác là giờ người dùng
+  bấm nút có thể tự chọn, ghi nhớ lại cho lần sau.
+- Thêm script nhỏ chặn ở `<head>` của `index.html` (chạy trước khi React render) để gắn class
+  `.dark` ngay từ đầu, tránh nháy sáng→tối.
+- File mới `src/theme.ts`: `isDark()`/`toggleTheme()`, lưu lựa chọn vào `localStorage` khoá
+  `aptis_theme_v1` (không đụng `aptis_v2`/`aptis_active_v1` theo quy định `CLAUDE.md`).
+- `ThemeToggle` (nút tròn hình mặt trời/mặt trăng) + `FontSizeControl` đổi từ dải pill luôn mở sang
+  `<details>/<summary>` dạng "Aa ⌄" mở popover 4 lựa chọn có dấu tick — đúng kiểu 2 icon trong
+  mockup — thêm ở `src/components/Icons.tsx`, đặt chung trong `.headerUtils` ở đầu mỗi màn.
+- **Lỗi phát hiện khi tự kiểm tra bằng ảnh chụp**: popover cỡ chữ mở ra nhưng bị `.hero-banner` (có
+  `isolation: isolate` + animation `rise` — cả 2 đều tự tạo stacking context riêng) vẽ đè lên trên,
+  dù chính popover đã đặt `z-index: 20`. Khắc phục bằng cách gắn `position: relative; z-index: 30`
+  thẳng vào `.headerUtils` để toàn bộ khối (gồm popover bên trong) được nâng lên 1 stacking context
+  cao hơn `.hero-banner`, không chỉ riêng popover. Đã xác nhận lại bằng ảnh chụp: popover hiện đúng
+  đè lên banner, không còn bị ẩn.
+- Đã kiểm tra: mở popover + chọn từng cỡ chữ (áp dụng ngay), bấm nút sáng/tối (đổi ngay cả app),
+  tải lại trang (lựa chọn theme được nhớ lại qua `localStorage`) — cả giao diện sáng và tối ban đầu.
+  `tsc`+`npm run build`+`check_data.py` đều PASS (41 module, có thêm `theme.ts`).
+
 ## 4. Chưa làm (ngoài phạm vi lần này)
 - Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
   cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro
