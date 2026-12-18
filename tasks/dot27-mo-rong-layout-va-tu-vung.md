@@ -99,6 +99,18 @@ cả Nhanh/Vừa/Dài**, chỉ đổi nội dung cho phù hợp (không có bậ
   Thi thử đầy đủ, và Thi thử đầy đủ mới hơn Nhanh cũ hơn (kiểm tra đúng thứ tự ưu tiên lượt mới
   nhất) — cả 3 đều hiện đúng card tương ứng, Light + Dark đều ổn.
 
+## 3.3 Sửa thêm: thêm bậc CEFR ước tính thô cho Nhanh/Vừa/Dài
+Sau khi xem bản "Số câu đúng" (mục 3.2), chủ dự án phản hồi vẫn muốn thấy 1 chữ bậc (A0-C) chứ
+không chỉ số câu đúng, dù biết bài rút gọn sẽ chỉ là ước tính thô.
+- Viết hàm `roughLevel(correct, total)` (App.tsx, tách biệt hoàn toàn khỏi `rank()`/`lvl()` gốc
+  trong `scoring.ts` — không đụng cách tính điểm Thi thử đầy đủ): quy đổi % câu đúng sang 1 trong 6
+  bậc theo mốc 10/30/50/70/90%.
+- Card Nhanh/Vừa/Dài giờ có đủ: vòng tròn bậc ước tính + dải A0-C (tô đậm bậc ước tính) + số câu
+  đúng/tổng bên phải, giống hệt bố cục card Thi thử đầy đủ — kèm 1 dòng ghi chú nhỏ "chỉ là ước tính
+  rất thô" để không gây hiểu lầm đây là bậc chính xác như Thi thử thật.
+- Test: dựng 2 kịch bản (0/11 đúng như ảnh chủ dự án gửi → ra A0; 8/11 đúng ~73% → ra B2) xác nhận
+  bậc đổi đúng theo tỷ lệ, Light+Dark đều hiển thị rõ ràng.
+
 ## 4. Chưa làm (ngoài phạm vi lần này)
 - Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
   cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro

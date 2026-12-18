@@ -409,3 +409,14 @@ thêm dòng mới ở trên cùng.
   cũ. Test 3 kịch bản bằng `localStorage` giả lập (chỉ Nhanh, chỉ Thi thử đầy đủ, Thi thử mới hơn
   Nhanh cũ) — đều hiện đúng card tương ứng, đúng thứ tự ưu tiên lượt mới nhất, Light+Dark ổn.
   `tsc`+`build`+`check_data` PASS (không đổi dữ liệu).
+
+- 2026-12-19 (tiếp): Chủ dự án xác nhận card "Số câu đúng" đã đúng bản mới, nhưng muốn đổi lại: vẫn
+  muốn thấy 1 chữ bậc CEFR (A0-C) cho Nhanh/Vừa/Dài chứ không chỉ số câu đúng — Claude Code hỏi lại
+  xác nhận đây sẽ là ước tính rất thô (vì quá ít câu), chủ dự án đồng ý.
+  Viết thêm hàm `roughLevel(correct, total)` trong App.tsx (tách biệt hoàn toàn khỏi `rank()`/`lvl()`
+  gốc ở `scoring.ts` dùng cho Thi thử đầy đủ — không đụng cách tính điểm thật): quy đổi % câu đúng
+  sang 1 trong 6 bậc theo mốc 10/30/50/70/90%. Card Nhanh/Vừa/Dài giờ hiển thị đủ: vòng tròn bậc ước
+  tính + dải A0-C tô đậm bậc đó + số câu đúng/tổng, giống bố cục card Thi thử đầy đủ, kèm 1 dòng ghi
+  chú nhỏ nói rõ đây chỉ là ước tính thô, không chính xác như Thi thử thật. Test 2 kịch bản (0/11 →
+  A0 đúng như ảnh chủ dự án gửi; 8/11 ~73% → B2) xác nhận đổi bậc đúng tỷ lệ, Light+Dark rõ ràng.
+  `tsc`+`build`+`check_data` PASS.

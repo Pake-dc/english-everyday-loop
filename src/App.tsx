@@ -790,6 +790,20 @@ export const App: React.FC = () => {
     );
   };
 
+  // Ước tính rất thô bậc CEFR cho bài Nhanh/Vừa/Dài từ % câu đúng — khác hẳn `rank()` (quy đổi
+  // điểm/50 theo từng kỹ năng) vì bài rút gọn không đủ câu để quy đổi đáng tin; chỉ dùng để hiển
+  // thị tham khảo kèm ghi chú rõ "ước tính thô", không dùng để tính "Bậc gần nhất" ở trang chủ.
+  const roughLevel = (correct: number, total: number): (typeof LV)[number] => {
+    if (!total) return LV[0];
+    const pct = correct / total;
+    if (pct >= 0.9) return 'C';
+    if (pct >= 0.7) return 'B2';
+    if (pct >= 0.5) return 'B1';
+    if (pct >= 0.3) return 'A2';
+    if (pct >= 0.1) return 'A1';
+    return 'A0';
+  };
+
   const renderResults = () => {
     // state.hist chỉ chứa các lượt Thi thử/Nhanh/Vừa/Dài (lọc theo MOCK_NAMES khi tải state),
     // nên phần tử đầu luôn là lượt mock gần nhất — không phân biệt đầy đủ hay rút gọn.
@@ -813,16 +827,30 @@ export const App: React.FC = () => {
       <>
         <h1 style={{ marginBottom: 14 }}>Kết quả</h1>
         {last && isQuickLast ? (
-          <div className="hero row">
-            <span className="grow">
-              <b>Số câu đúng gần nhất</b>
-              <div>{last.n}</div>
-            </span>
-            <span style={{ textAlign: 'right' }}>
-              <b style={{ fontSize: 22 }}>{rawAutoLast[1] ? rawAutoLast[0] : '–'}</b>
-              <span>/{rawAutoLast[1]}</span>
-            </span>
-          </div>
+          <>
+            <div className="hero row">
+              <span className="rank">{roughLevel(rawAutoLast[0], rawAutoLast[1])}</span>
+              <span className="grow">
+                <b>Bậc ước tính (thô)</b>
+                <div>{last.n}</div>
+              </span>
+              <span style={{ textAlign: 'right' }}>
+                <b style={{ fontSize: 22 }}>{rawAutoLast[1] ? rawAutoLast[0] : '–'}</b>
+                <span>/{rawAutoLast[1]}</span>
+              </span>
+            </div>
+            <div className="ladder">
+              {LV.map((l) => (
+                <span key={l} className={l === roughLevel(rawAutoLast[0], rawAutoLast[1]) ? 'sel' : ''}>
+                  {l}
+                </span>
+              ))}
+            </div>
+            <div className="why" style={{ marginBottom: 10 }}>
+              Bài Nhanh/Vừa/Dài chỉ có vài câu mỗi kỹ năng nên bậc này chỉ là ước tính rất thô theo
+              % câu đúng, không chính xác như "Thi thử" đầy đủ (162 phút).
+            </div>
+          </>
         ) : last && lastRank ? (
           <>
             <div className="hero row">
