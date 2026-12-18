@@ -389,3 +389,23 @@ thêm dòng mới ở trên cùng.
   Test: seed dữ liệu lịch sử giả qua `localStorage` (1 lượt Thi thử đủ 4 kỹ năng, bậc B2) để màn Kết
   quả có nội dung hiển thị, chụp ảnh Light + Dark xác nhận banner/vòng tròn/ô bậc chọn đã về đúng
   xanh dương gốc. `tsc`+`build`+`check_data` PASS (2593 id, không đổi dữ liệu).
+
+- 2026-12-19: Chủ dự án hỏi lại về màn "Kết quả" kèm ảnh chụp cũ (card xanh "Xếp hạng CEFR (ước
+  tính)" + nút "Xem lại câu sai"/"Bài tập tiếp theo"/"Trang chủ"). Claude Code xác định đây không
+  phải tab "Kết quả" (danh sách) mà là màn xem chi tiết 1 lượt Thi thử cụ thể (`ResultView.tsx`,
+  mở ra khi bấm vào 1 dòng lịch sử) — dùng chung class CSS `.hero`/`.rank`/`.ladder` đã sửa màu
+  xanh dương ở lượt trước nên đã tự khớp đúng, test lại bằng dữ liệu giả lập xác nhận đúng.
+  Sau đó chủ dự án gửi tiếp ảnh chụp thật trên web: lượt làm gần nhất là "Nhanh · 5 phút" thì card
+  xanh đầu tab "Kết quả" (danh sách) không hiện ra — khác ảnh trước. Claude Code giải thích đây là
+  thiết kế có từ trước (card CEFR chỉ hiện khi có Thi thử đầy đủ, Nhanh/Vừa/Dài không đủ câu để tính
+  bậc đáng tin) chứ không phải lỗi/chưa deploy (đã xác nhận bundle trên site khớp đúng commit mới
+  nhất). Hỏi lại chủ dự án có muốn hiện thêm card này cho cả Nhanh/Vừa/Dài hay giữ nguyên — chủ dự
+  án chọn **hiện thêm**.
+  Sửa `renderResults` (App.tsx): đổi cách lấy "lượt gần nhất" từ tìm-theo-điều-kiện-rank sang lấy
+  thẳng `state.hist[0]` (mảng này vốn đã được `loadState` lọc chỉ còn 4 loại Nhanh/Vừa/Dài/Thi thử
+  nên phần tử đầu luôn là lượt mock mới nhất). Nếu lượt đó là Nhanh/Vừa/Dài: hiện card xanh "Số câu
+  đúng gần nhất" kèm tổng câu đúng Ngữ pháp+Đọc+Nghe (không hiện dải CEFR A0-C vì không áp dụng cho
+  bài rút gọn); nếu là Thi thử đầy đủ đã đủ điểm: giữ nguyên card "Xếp hạng gần nhất" + dải CEFR như
+  cũ. Test 3 kịch bản bằng `localStorage` giả lập (chỉ Nhanh, chỉ Thi thử đầy đủ, Thi thử mới hơn
+  Nhanh cũ) — đều hiện đúng card tương ứng, đúng thứ tự ưu tiên lượt mới nhất, Light+Dark ổn.
+  `tsc`+`build`+`check_data` PASS (không đổi dữ liệu).

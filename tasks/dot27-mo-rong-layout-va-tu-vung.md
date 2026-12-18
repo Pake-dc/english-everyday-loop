@@ -81,6 +81,24 @@ chủ động sửa chúng. Chủ dự án thấy màu xanh dương cũ đẹp h
 - Test: seed dữ liệu lịch sử giả (1 lượt Thi thử đủ 4 kỹ năng, bậc B2) qua `localStorage`, chụp ảnh
   Light + Dark — xác nhận banner/vòng tròn/ô bậc chọn đã về đúng xanh dương gốc.
 
+## 3.2 Sửa thêm: card xanh "Xếp hạng" không hiện khi lượt gần nhất là Nhanh/Vừa/Dài
+Chủ dự án gửi ảnh thực tế trên web: lượt gần nhất là "Nhanh · 5 phút" thì card xanh đầu trang "Kết
+quả" không hiện (chỉ có nút "Kiểm tra ngay" + danh sách) — khác với ảnh mẫu trước đó. Đây **không
+phải lỗi** mà đúng thiết kế cũ (card CEFR chỉ hiện khi có lượt "Thi thử" đầy đủ, vì Nhanh/Vừa/Dài
+không đủ câu để tính bậc CEFR đáng tin) — nhưng khi hỏi lại, chủ dự án chọn **hiện thêm card này cho
+cả Nhanh/Vừa/Dài**, chỉ đổi nội dung cho phù hợp (không có bậc CEFR, chỉ hiện số câu đúng).
+- Đổi `renderResults` (App.tsx): lấy lượt gần nhất là `state.hist[0]` (mảng này vốn chỉ chứa 4 loại
+  Nhanh/Vừa/Dài/Thi thử do `loadState` đã lọc theo tên, nên phần tử đầu luôn là lượt mock mới nhất,
+  không cần lọc theo `mockId` như code cũ nữa).
+- Nếu lượt gần nhất là Nhanh/Vừa/Dài (rút gọn): hiện card xanh "Số câu đúng gần nhất" + tên lượt +
+  số câu đúng/tổng (cộng từ Ngữ pháp+Đọc+Nghe, giống cách tính ở màn chi tiết `ResultView.tsx`),
+  **không hiện dải A0-C** (không áp dụng CEFR cho bài rút gọn).
+- Nếu lượt gần nhất là Thi thử đầy đủ và đã đủ điểm xếp bậc: giữ nguyên card "Xếp hạng gần nhất" +
+  dải A0-C như trước.
+- Test: dựng 3 kịch bản bằng `localStorage` giả lập — chỉ có Nhanh (đúng ảnh chủ dự án gửi), chỉ có
+  Thi thử đầy đủ, và Thi thử đầy đủ mới hơn Nhanh cũ hơn (kiểm tra đúng thứ tự ưu tiên lượt mới
+  nhất) — cả 3 đều hiện đúng card tương ứng, Light + Dark đều ổn.
+
 ## 4. Chưa làm (ngoài phạm vi lần này)
 - Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
   cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro

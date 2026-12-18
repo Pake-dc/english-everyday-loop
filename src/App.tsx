@@ -791,12 +791,39 @@ export const App: React.FC = () => {
   };
 
   const renderResults = () => {
-    const last = state.hist.find((h) => (!h.mockId || h.mockId === 'full') && rank(h));
+    // state.hist chỉ chứa các lượt Thi thử/Nhanh/Vừa/Dài (lọc theo MOCK_NAMES khi tải state),
+    // nên phần tử đầu luôn là lượt mock gần nhất — không phân biệt đầy đủ hay rút gọn.
+    const last = state.hist[0];
     const lastRank = last ? rank(last) : null;
+    const isQuickLast = last ? Boolean(last.mockId) && last.mockId !== 'full' : false;
+    const rawAutoLast = last
+      ? (['g', 'r', 'l'] as SkillCode[]).reduce(
+          (acc, k) => {
+            const m = last.sum[k];
+            if (m) {
+              acc[0] += m[0];
+              acc[1] += m[1];
+            }
+            return acc;
+          },
+          [0, 0] as [number, number]
+        )
+      : ([0, 0] as [number, number]);
     return (
       <>
         <h1 style={{ marginBottom: 14 }}>Kết quả</h1>
-        {last && lastRank ? (
+        {last && isQuickLast ? (
+          <div className="hero row">
+            <span className="grow">
+              <b>Số câu đúng gần nhất</b>
+              <div>{last.n}</div>
+            </span>
+            <span style={{ textAlign: 'right' }}>
+              <b style={{ fontSize: 22 }}>{rawAutoLast[1] ? rawAutoLast[0] : '–'}</b>
+              <span>/{rawAutoLast[1]}</span>
+            </span>
+          </div>
+        ) : last && lastRank ? (
           <>
             <div className="hero row">
               <span className="rank">{lastRank}</span>
