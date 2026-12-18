@@ -420,3 +420,17 @@ thêm dòng mới ở trên cùng.
   chú nhỏ nói rõ đây chỉ là ước tính thô, không chính xác như Thi thử thật. Test 2 kịch bản (0/11 →
   A0 đúng như ảnh chủ dự án gửi; 8/11 ~73% → B2) xác nhận đổi bậc đúng tỷ lệ, Light+Dark rõ ràng.
   `tsc`+`build`+`check_data` PASS.
+
+- 2026-12-19 (tiếp 2): Chủ dự án phản hồi ngược lại yêu cầu lúc đầu (mục 3.1): các phần thuộc màn
+  Kết quả (card bậc/xếp hạng, dải A0-C) đang màu xanh dương riêng, lệch tông với toàn bộ phần còn
+  lại của app (đã đổi sang tím ở đợt 26) — yêu cầu fix cho thống nhất. Claude Code hỏi lại xác nhận
+  đúng ý "card xanh dương khác màu tím chung" (so với phương án khác là ô ghi chú cam lạc tông) —
+  chủ dự án xác nhận đúng.
+  Bỏ phần cố định màu xanh dương (`#2563eb`/`#4f7fff`) đã thêm trước đó cho `.hero`/`.rank`/
+  `.ladder span.sel`, trả lại dùng chung `var(--brand)`/`var(--brand-l)`/`var(--brand-d)`/
+  `var(--brand-glow)` như mọi nơi khác trong app — card bậc, vòng tròn, dải A0-C và nút "Kiểm tra
+  ngay" giờ cùng 1 tông tím nhất quán ở cả 2 theme. Ghi chú lại trong file task: đây là 2 yêu cầu
+  trái ngược từ chính chủ dự án trong cùng phiên (ban đầu muốn giữ xanh dương riêng, sau thấy lệch
+  tông nên đổi ý) — không phải lỗi thực hiện sai, chỉ để tránh lặp lại nhầm lẫn nếu có yêu cầu tương
+  tự sau này. Test lại bằng dữ liệu Nhanh 0/11 giống hệt ảnh chủ dự án gửi — xác nhận card giờ màu
+  tím khớp với nút/banner còn lại, Light+Dark đều nhất quán. `tsc`+`build`+`check_data` PASS.

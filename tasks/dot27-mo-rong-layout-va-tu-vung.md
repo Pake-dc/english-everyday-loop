@@ -111,6 +111,20 @@ không chỉ số câu đúng, dù biết bài rút gọn sẽ chỉ là ước 
 - Test: dựng 2 kịch bản (0/11 đúng như ảnh chủ dự án gửi → ra A0; 8/11 đúng ~73% → ra B2) xác nhận
   bậc đổi đúng theo tỷ lệ, Light+Dark đều hiển thị rõ ràng.
 
+## 3.4 Đảo ngược: bỏ màu xanh dương riêng, quay lại dùng chung màu tím thương hiệu
+Sau khi xem bản có cả bậc ước tính (mục 3.3), chủ dự án phản hồi ngược lại mục 3.1: card
+"Bậc"/"Xếp hạng" + dải A0-C ở trang Kết quả đang lệch tông màu xanh dương so với phần còn lại của
+app (toàn bộ dùng tông tím từ đợt 26). Hỏi lại xác nhận đúng ý này (so với phương án khác là chỉ ô
+ghi chú cam bị lạc tông) — chủ dự án chọn: **card xanh dương khác màu tím chung**.
+- Bỏ phần cố định màu xanh dương (`#2563eb`/`#4f7fff`) đã thêm ở mục 3.1 cho `.hero`, `.rank`,
+  `.ladder span.sel` — trả lại dùng chung `var(--brand)`/`var(--brand-l)`/`var(--brand-d)`/
+  `var(--brand-glow)` như mọi nơi khác trong app.
+- Kết quả: card "Bậc ước tính"/"Xếp hạng gần nhất", vòng tròn bậc, dải A0-C và nút "Kiểm tra ngay"
+  giờ cùng 1 tông tím nhất quán trong cả 2 theme sáng/tối.
+- **Lưu ý cho lần sau**: mục 3.1 và 3.4 là 2 yêu cầu trái ngược nhau từ chính chủ dự án trong cùng 1
+  phiên làm việc (lúc đầu muốn giữ xanh dương riêng, sau xem lại thấy lệch tông nên đổi ý) — không
+  phải Claude Code làm sai, chỉ ghi lại để nếu có yêu cầu đổi màu Kết quả lần nữa thì hỏi kỹ trước.
+
 ## 4. Chưa làm (ngoài phạm vi lần này)
 - Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
   cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro
