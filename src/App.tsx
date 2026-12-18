@@ -3,6 +3,7 @@ import { audioCtrl } from './audio';
 import { ConfirmDialog, FontSizeControl, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
+import { SkillArt } from './components/SkillArt';
 import { VocabLearn } from './components/VocabLearn';
 import {
   findItemById,
@@ -44,6 +45,15 @@ import type {
 } from './types';
 
 type Tab = 'home' | 'mock' | 'res';
+
+const SKILL_EN: Record<SkillCode, string> = {
+  r: 'Reading',
+  l: 'Listening',
+  w: 'Writing',
+  s: 'Speaking',
+  g: 'Grammar',
+  v: 'Vocabulary',
+};
 
 // Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật, bù thời gian chụp màn
 // hình/gửi AI chấm; đồng hồ hiển thị (Runner.tsx) tự trừ lại đúng 2 phút đó.
@@ -666,20 +676,25 @@ export const App: React.FC = () => {
     const lastRanked = state.hist.find((h) => (!h.mockId || h.mockId === 'full') && rank(h));
     return (
       <>
-        <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
+        <div className="hero-banner">
           <div>
-            <p className="eyebrow">Aptis ESOL General</p>
-            <h1>Kỹ năng</h1>
+            <p className="eyebrow2">Aptis ESOL General</p>
+            <h1>
+              Chào bạn, <em>mình học nhé!</em>
+            </h1>
+            <p>Khởi động với 5 câu Đọc trong 2 phút.</p>
           </div>
+        </div>
+        <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
+          <h2 style={{ margin: 0 }}>Luyện theo kỹ năng</h2>
           {lastRanked ? <span className="tag">Bậc gần nhất · {rank(lastRanked)}</span> : null}
         </div>
-        <p className="sub">Chọn kỹ năng bạn muốn luyện hôm nay.</p>
-        <div className="grid2">
+        <div className="skillGrid">
           {SKILL_LIST.map((s) => (
             <button
               key={s.k}
               type="button"
-              className="card sk"
+              className={`skillTile ${s.k}`}
               onClick={() => {
                 // Kỹ năng chỉ có đúng 1 Part (vd Ngữ pháp): vào thẳng danh sách chủ
                 // đề luôn, bỏ qua màn hình trung gian chỉ có 1 nút để bấm tiếp.
@@ -689,11 +704,11 @@ export const App: React.FC = () => {
                 window.scrollTo(0, 0);
               }}
             >
-              <SkillIcon k={s.k} color={s.c} />
-              <span className="grow">
-                <b>{s.n}</b>
-                <div className="m">{s.d}</div>
+              <span>
+                <strong>{s.n}</strong>
+                <small lang="en">{SKILL_EN[s.k]}</small>
               </span>
+              <SkillArt k={s.k} />
             </button>
           ))}
         </div>

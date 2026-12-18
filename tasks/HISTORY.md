@@ -316,3 +316,30 @@ thêm dòng mới ở trên cùng.
   tiết → dropdown lọc chủ đề ở đặc tả gốc chưa triển khai, vì không có cột chủ đề trong bảng đã
   soạn); "thẻ lật" làm dưới dạng mở rộng/thu gọn trong danh sách (không phải hiệu ứng lật 3D); nghĩa
   tiếng Việt vẫn `status: draft`, cần chủ dự án xem trên web và góp ý từ/nghĩa nào chưa ổn.
+
+- 2026-12-18 (tiếp 3): Chủ dự án gửi link mockup tĩnh (*.chatgpt.site, ban đầu yêu cầu đăng nhập,
+  sau mở công khai mới quét được) giới thiệu "layout mới" cho app — hỏi Claude Code có xem được
+  không. Quét bằng Chrome headless (CDP), chụp ảnh và trích xuất style/markup thật (không chỉ đoán
+  theo ảnh): mockup hoá ra là 1 bộ giao diện HTML/CSS/JS tĩnh tải nguyên bộ asset
+  (styles.css 23KB, app.js, art.js, lessons.js, logo.svg, london.webp, font Manrope) dựng lại toàn
+  bộ app (trang chủ, Thi thử, màn làm bài, kết quả) theo phong cách màu pastel + minh hoạ SVG riêng
+  từng kỹ năng, khác hẳn kiến trúc `Runner.tsx`/`QuestionBody.tsx` thật (mockup dùng bố cục sidebar
+  kiểu desktop). Hỏi chủ dự án phạm vi áp dụng, chọn "Áp dụng toàn bộ giao diện".
+  Vì áp y hệt mọi màn (đặc biệt màn làm bài thật) rủi ro cao trong 1 lần, Claude Code (Codex vẫn
+  đang lỗi, tiếp tục code trực tiếp) chọn cách chia giai đoạn — đợt 1 (Task 26): đổi toàn bộ biến
+  màu/font CSS gốc (`--bg/--ink/--mute/--line/--brand/--soft/--softink`, font Manrope) đúng theo mã
+  màu lấy được từ mockup, nhờ kiến trúc biến CSS ngữ nghĩa có sẵn (chuẩn hoá từ đợt 21) nên toàn bộ
+  màn hình khác tự động đổi theo mà không cần sửa từng file; dựng riêng màn "Kỹ năng" (trang chủ)
+  theo đúng mockup: banner chào "Chào bạn, mình học nhé!" với ảnh nền London, lưới 6 thẻ kỹ năng
+  đổi từ icon tròn đơn sắc sang nền gradient pastel + minh hoạ SVG riêng (lấy nguyên từ mockup, đặt
+  `src/components/SkillArt.tsx`) kèm tên tiếng Anh phụ. Phát hiện 1 lỗi build nhỏ (Vite không resolve
+  `url(./london.webp)` khi để ảnh trong `public/` do CSS được emit ra thư mục khác — sửa bằng cách
+  chuyển ảnh vào `src/` để Vite xử lý/hash đúng) và tự chỉnh màu `--brand` dark mode (không copy y
+  hệt màu `--accent` nhạt của mockup cho nút CTA, vì kiến trúc hiện tại dùng chung 1 biến cho nút
+  chính — nếu copy y hệt sẽ lặp lại lỗi "chữ chìm nền" đã sửa ở đợt 4, nên chọn tông đậm hơn thay
+  thế). tsc+build+check_data PASS (2224 id, không đổi dữ liệu). Test CDP chụp ảnh ở 430×932 cả
+  Light/Dark Mode cho 5 màn (Kỹ năng, luyện tập Ngữ pháp, Thi thử, Kết quả, Học từ mới) — xác nhận
+  màu mới lên đúng, nhất quán, không chữ chìm nền, 0 lỗi console, click vẫn đúng hành vi cũ. Đã
+  `git push` lên `main`, GitHub Actions tự deploy. Còn lại (chưa làm, để đợt sau nếu chủ dự án muốn
+  tiếp tục): màn Thi thử/màn làm bài/Kết quả theo đúng bố cục mockup, khối "Học từ mới" theo phong
+  cách minh hoạ mới, avatar góc trên (app chưa có hệ thống tài khoản).
