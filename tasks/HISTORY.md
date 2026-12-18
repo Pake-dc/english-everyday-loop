@@ -374,3 +374,18 @@ thêm dòng mới ở trên cùng.
   CDP chụp ảnh Light+Dark: trang chủ (banner từ vựng mới), màn chọn 20/40 từ (đúng 985 mục, đúng 2
   nút), màn làm bài lô 40 từ (đúng "Câu 1/80"), màn Thi thử danh sách + chi tiết 1 chế độ (banner
   mới, đủ 4 chế độ cũ, bấm vào vẫn đúng hành vi) — không lỗi hiển thị/console ở cả 2 theme.
+
+- 2026-12-18 (tiếp 5): Chủ dự án xem bản deploy đợt 27, phản hồi màn "Kết quả" trông giống "bản
+  mới" dù không ai chủ động sửa màn này — yêu cầu trả về màu bản cũ vì đẹp hơn.
+  Claude Code rà lại: `renderResults` (App.tsx) đúng là không đổi 1 dòng nào ở đợt 26-27, nhưng 3
+  chỗ CSS của màn này (`.hero` banner xếp hạng, `.rank` vòng tròn bậc, `.ladder span.sel` ô bậc đang
+  chọn) đều dùng chung biến toàn cục `--brand` — nên khi đợt 26 đổi `--brand` từ xanh dương
+  (`#2563eb`/`#4f7fff`) sang tím/indigo (`#5054dc`/`#7b7ef0`) để khớp mockup, 3 chỗ này bị ăn theo
+  ngoài ý muốn dù giữ nguyên markup. Fix bằng cách gắn cứng lại đúng mã xanh dương gốc trực tiếp vào
+  3 rule đó (không còn phụ thuộc `--brand` nữa), để từ nay dù đổi tông màu thương hiệu toàn app, màn
+  Kết quả vẫn giữ nguyên màu xanh dương như bản gốc — đúng ý "giữ bản cũ, bản cũ ok hơn". Nút "Kiểm
+  tra ngay" trên cùng màn vẫn dùng `--brand` chung (tím mới) như các nút khác trong app, không đổi
+  riêng, giữ đồng bộ phần còn lại giao diện.
+  Test: seed dữ liệu lịch sử giả qua `localStorage` (1 lượt Thi thử đủ 4 kỹ năng, bậc B2) để màn Kết
+  quả có nội dung hiển thị, chụp ảnh Light + Dark xác nhận banner/vòng tròn/ô bậc chọn đã về đúng
+  xanh dương gốc. `tsc`+`build`+`check_data` PASS (2593 id, không đổi dữ liệu).

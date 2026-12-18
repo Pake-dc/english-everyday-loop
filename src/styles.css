@@ -738,8 +738,16 @@ img.pic {
   border-radius: 1.6rem;
   padding: 1.25rem;
   margin: 0.875rem 0;
-  background: radial-gradient(120% 140% at 0% 0%, var(--brand-l) 0%, var(--brand) 45%, var(--brand-d) 100%);
-  box-shadow: 0 22px 40px -22px var(--brand-glow);
+  /* Cố định màu xanh bản gốc (không ăn theo --brand đổi màu ở đợt 26-27) — chủ dự án
+     thấy màn Kết quả giữ nguyên bản cũ đẹp hơn. */
+  background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, #2563eb 70%, white 30%) 0%, #2563eb 45%, color-mix(in srgb, #2563eb 80%, black 20%) 100%);
+  box-shadow: 0 22px 40px -22px color-mix(in srgb, #2563eb 55%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  .hero {
+    background: radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, #4f7fff 70%, white 30%) 0%, #4f7fff 45%, color-mix(in srgb, #4f7fff 80%, black 20%) 100%);
+    box-shadow: 0 22px 40px -22px color-mix(in srgb, #4f7fff 55%, transparent);
+  }
 }
 
 .hero::after {
@@ -960,13 +968,14 @@ details.ts p {
   height: 4.75rem;
   border-radius: 50%;
   background: #fff;
-  color: var(--brand);
+  color: #2563eb;
   display: grid;
   place-items: center;
   font-size: 1.75rem;
   font-weight: 800;
   flex: none;
 }
+@media (prefers-color-scheme: dark) { .rank { color: #4f7fff; } }
 
 .ladder {
   display: grid;
@@ -987,9 +996,15 @@ details.ts p {
 }
 
 .ladder span.sel {
-  background: linear-gradient(165deg, var(--brand-l), var(--brand));
+  background: linear-gradient(165deg, color-mix(in srgb, #2563eb 70%, white 30%), #2563eb);
   color: #fff;
-  box-shadow: 0 10px 22px -10px var(--brand-glow);
+  box-shadow: 0 10px 22px -10px color-mix(in srgb, #2563eb 55%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  .ladder span.sel {
+    background: linear-gradient(165deg, color-mix(in srgb, #4f7fff 70%, white 30%), #4f7fff);
+    box-shadow: 0 10px 22px -10px color-mix(in srgb, #4f7fff 55%, transparent);
+  }
 }
 
 .lv {

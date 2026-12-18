@@ -67,6 +67,20 @@
   màn "Thi thử" (banner mới + đủ 4 chế độ cũ), bấm vào 1 chế độ vẫn ra đúng màn chi tiết như cũ.
   Không phát hiện lỗi hiển thị/console.
 
+## 3.1 Sửa thêm: màn "Kết quả" bị ăn theo màu mới ngoài ý muốn
+Sau khi xem bản deploy, chủ dự án phản hồi màn "Kết quả" "giống bản mới" — dù markup của
+`renderResults` không hề bị đổi ở đợt 26-27, nhưng mảng màu banner (`.hero`), vòng tròn xếp hạng
+(`.rank`) và ô bậc đang chọn (`.ladder span.sel`) đều đang **dùng chung biến `--brand`** toàn cục —
+nên khi đợt 26 đổi `--brand` từ xanh dương sang tím/indigo, 3 chỗ này cũng đổi màu theo dù không ai
+chủ động sửa chúng. Chủ dự án thấy màu xanh dương cũ đẹp hơn ở riêng màn này.
+- Fix: gắn cứng lại màu xanh dương gốc (`#2563eb` sáng / `#4f7fff` tối) trực tiếp vào 3 rule đó
+  (`.hero`, `.rank`, `.ladder span.sel`), không còn phụ thuộc biến `--brand` nữa — để dù sau này có
+  đổi tông màu thương hiệu toàn app, màn Kết quả vẫn giữ nguyên màu xanh dương như bản gốc.
+- Nút "Kiểm tra ngay" (`.btn`) vẫn dùng `--brand` chung (tím mới) như mọi nút khác trong app — không
+  đổi riêng, để đồng bộ với phần còn lại của giao diện.
+- Test: seed dữ liệu lịch sử giả (1 lượt Thi thử đủ 4 kỹ năng, bậc B2) qua `localStorage`, chụp ảnh
+  Light + Dark — xác nhận banner/vòng tròn/ô bậc chọn đã về đúng xanh dương gốc.
+
 ## 4. Chưa làm (ngoài phạm vi lần này)
 - Các màn làm bài thực tế (Đọc/Nghe/Viết/Nói/Ngữ pháp) và màn chi tiết 1 chế độ Thi thử vẫn dùng bố
   cục cũ (chỉ ăn theo tông màu chung) — mockup có bố cục sidebar riêng cho các màn này nhưng rủi ro
