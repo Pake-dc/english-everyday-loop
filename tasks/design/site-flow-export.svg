@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1180" width="1100" height="1180" font-family="Be Vietnam Pro, system-ui, -apple-system, sans-serif" font-size="12.5">
+  <rect x="0" y="0" width="1100" height="1180" fill="#f3f5fa"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f172a"/></marker>
+    <marker id="arG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f9d58"/></marker>
+    <marker id="arP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333ea"/></marker>
+    <marker id="arM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a93a6"/></marker>
+  </defs>
+  <g fill="#0f172a">
+
+    <!-- ===== Bottom nav bar, 3 tabs ===== -->
+    <rect x="430" y="20" width="260" height="56" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="560" y="42" text-anchor="middle" font-weight="700">Thanh điều hướng dưới</text>
+    <text x="560" y="60" text-anchor="middle" fill="#8a93a6" font-size="11">◉ Kỹ năng · ◷ Thi thử · ★ Kết quả</text>
+
+    <line x1="500" y1="76" x2="200" y2="120" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <line x1="560" y1="76" x2="560" y2="120" stroke="#9333ea" stroke-width="1.6" marker-end="url(#arP)"/>
+    <line x1="630" y1="76" x2="960" y2="120" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ar)"/>
+
+    <!-- ===================== NHÁNH KỸ NĂNG (xanh lá) ===================== -->
+    <rect x="60" y="122" width="280" height="76" rx="12" fill="#e5f6ec" stroke="#0f9d58" stroke-width="1.8"/>
+    <text x="200" y="148" text-anchor="middle" font-weight="700" fill="#0f9d58">Trang chủ · Kỹ năng</text>
+    <text x="200" y="166" text-anchor="middle" fill="#0f9d58" font-size="11">Banner "Sổ tay từ vựng" + lưới 6 Kỹ năng</text>
+    <text x="200" y="182" text-anchor="middle" fill="#8a93a6" font-size="10.5">(Ngữ pháp/Đọc/Nghe/Viết/Nói/Từ vựng)</text>
+
+    <line x1="200" y1="198" x2="200" y2="234" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="215" y="222" fill="#8a93a6" font-size="11">bấm 1 kỹ năng</text>
+
+    <rect x="60" y="236" width="280" height="64" rx="12" fill="#ffffff" stroke="#0f9d58" stroke-width="1.6"/>
+    <text x="200" y="260" text-anchor="middle" font-weight="700" fill="#0f9d58">Chọn Part</text>
+    <text x="200" y="278" text-anchor="middle" fill="#8a93a6" font-size="10.5">chỉ hiện nếu kỹ năng có &gt;1 Part</text>
+    <text x="200" y="292" text-anchor="middle" fill="#8a93a6" font-size="10.5">(Ngữ pháp chỉ 1 Part → bỏ qua màn này)</text>
+
+    <line x1="200" y1="300" x2="200" y2="336" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+
+    <rect x="60" y="338" width="280" height="76" rx="12" fill="#e5f6ec" stroke="#0f9d58" stroke-width="1.8"/>
+    <text x="200" y="362" text-anchor="middle" font-weight="700" fill="#0f9d58">Danh sách chủ đề</text>
+    <text x="200" y="380" text-anchor="middle" fill="#0f9d58" font-size="11">1 danh sách duy nhất · nút "Luyện trộn"</text>
+    <text x="200" y="396" text-anchor="middle" fill="#8a93a6" font-size="10.5">(đề thật + tự soạn + Thư viện Club gộp chung)</text>
+
+    <line x1="200" y1="414" x2="200" y2="450" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="258" y="436" fill="#8a93a6" font-size="11">bấm 1 chủ đề</text>
+
+    <polygon points="200,452 260,486 200,520 140,486" fill="#ffffff" stroke="#0f9d58" stroke-width="1.6"/>
+    <text x="200" y="482" text-anchor="middle" font-size="11">≥2 phiên</text>
+    <text x="200" y="496" text-anchor="middle" font-size="11">bản?</text>
+
+    <line x1="140" y1="486" x2="80" y2="486" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="110" y="476" text-anchor="middle" fill="#8a93a6" font-size="10.5">có</text>
+    <rect x="10" y="488" width="130" height="56" rx="10" fill="#ffffff" stroke="#0f9d58" stroke-width="1.5"/>
+    <text x="75" y="512" text-anchor="middle" font-weight="700" fill="#0f9d58" font-size="12">Chọn phiên bản</text>
+    <text x="75" y="528" text-anchor="middle" fill="#8a93a6" font-size="10">PB 1 / 2 / 3…</text>
+    <line x1="75" y1="544" x2="75" y2="580" stroke="#0f9d58" stroke-width="1.5"/>
+    <line x1="75" y1="580" x2="200" y2="580" stroke="#0f9d58" stroke-width="1.5" marker-end="url(#arG)"/>
+
+    <line x1="260" y1="486" x2="200" y2="556" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="280" y="476" text-anchor="middle" fill="#8a93a6" font-size="10.5">không</text>
+
+    <!-- Runner (practice) -->
+    <rect x="60" y="582" width="280" height="80" rx="12" fill="#e5f6ec" stroke="#0f9d58" stroke-width="2"/>
+    <text x="200" y="606" text-anchor="middle" font-weight="700" fill="#0f9d58">Màn làm bài (Runner)</text>
+    <text x="200" y="624" text-anchor="middle" fill="#0f9d58" font-size="11">Mục i/N · không đếm giờ</text>
+    <text x="200" y="640" text-anchor="middle" fill="#8a93a6" font-size="10.5">header dính khi cuộn · "Tiếp theo" lặp</text>
+
+    <line x1="200" y1="662" x2="200" y2="700" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="260" y="686" text-anchor="middle" fill="#8a93a6" font-size="10.5">mục cuối: "Bài tập tiếp theo"</text>
+
+    <rect x="60" y="702" width="280" height="56" rx="12" fill="#ffffff" stroke="#0f9d58" stroke-width="1.6"/>
+    <text x="200" y="726" text-anchor="middle" font-weight="700" fill="#0f9d58" font-size="12">finishPractice()</text>
+    <text x="200" y="742" text-anchor="middle" fill="#8a93a6" font-size="10.5">✓ đánh dấu xong · tìm chủ đề kế tiếp</text>
+
+    <!-- loop back: còn chủ đề kế tiếp -->
+    <path d="M 60 730 C -40 730, -40 490, 138 486" fill="none" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arG)"/>
+    <text x="-15" y="610" text-anchor="middle" fill="#0f9d58" font-size="10.5" font-weight="700" transform="rotate(-90 -15 610)">còn chủ đề kế tiếp → tự mở luôn</text>
+
+    <!-- fallback: hết -> về danh sách -->
+    <path d="M 340 724 C 420 700, 420 420, 342 378" fill="none" stroke="#8a93a6" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arM)"/>
+    <text x="420" y="560" text-anchor="middle" fill="#8a93a6" font-size="10.5" transform="rotate(-90 420 560)">hết danh sách → quay về</text>
+
+    <!-- ===================== NHÁNH THI THỬ (tím) ===================== -->
+    <rect x="820" y="122" width="260" height="68" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="950" y="146" text-anchor="middle" font-weight="700">Chọn thời lượng</text>
+    <text x="950" y="164" text-anchor="middle" fill="#8a93a6" font-size="11">Nhanh 5' / Vừa / Dài / Thi thử 162'</text>
+
+    <line x1="950" y1="190" x2="950" y2="226" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ar)"/>
+
+    <rect x="820" y="228" width="260" height="84" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+    <text x="950" y="252" text-anchor="middle" font-weight="700">Chi tiết đề</text>
+    <text x="950" y="270" text-anchor="middle" fill="#8a93a6" font-size="11">số câu, thời gian, các phần thi</text>
+    <text x="950" y="286" text-anchor="middle" fill="#8a93a6" font-size="11">nút "Bắt đầu thi"</text>
+
+    <line x1="950" y1="312" x2="950" y2="348" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ar)"/>
+
+    <rect x="820" y="350" width="260" height="76" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <text x="950" y="374" text-anchor="middle" font-weight="700">Màn làm bài (Runner, mock)</text>
+    <text x="950" y="392" text-anchor="middle" fill="#8a93a6" font-size="11">có đồng hồ từng phần + đồng hồ tổng</text>
+    <text x="950" y="406" text-anchor="middle" fill="#8a93a6" font-size="11">Nói/Viết: khung đề + prompt gửi AI</text>
+
+    <line x1="950" y1="426" x2="950" y2="462" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ar)"/>
+    <text x="1010" y="448" text-anchor="middle" fill="#8a93a6" font-size="10.5">hết phần → "Nộp bài"</text>
+
+    <rect x="820" y="464" width="260" height="90" rx="12" fill="#f3e8fd" stroke="#9333ea" stroke-width="2"/>
+    <text x="950" y="488" text-anchor="middle" font-weight="700" fill="#9333ea">finishRun() → Màn Kết quả</text>
+    <text x="950" y="506" text-anchor="middle" fill="#9333ea" font-size="11">CEFR + điểm/200 · lưu vào lịch sử</text>
+    <text x="950" y="522" text-anchor="middle" fill="#9333ea" font-size="11">nhập điểm Nói/Viết (AI chấm)</text>
+    <text x="950" y="538" text-anchor="middle" fill="#9333ea" font-size="11">gợi ý trả lời · "Xem lại câu sai"</text>
+
+    <line x1="950" y1="554" x2="950" y2="590" stroke="#9333ea" stroke-width="1.6" marker-end="url(#arP)"/>
+    <text x="1030" y="576" text-anchor="middle" fill="#8a93a6" font-size="10.5">"Xem tất cả kết quả"</text>
+
+    <!-- ===================== TAB KẾT QUẢ (tím) ===================== -->
+    <rect x="820" y="592" width="260" height="76" rx="12" fill="#f3e8fd" stroke="#9333ea" stroke-width="1.8"/>
+    <text x="950" y="616" text-anchor="middle" font-weight="700" fill="#9333ea">Tab Kết quả</text>
+    <text x="950" y="634" text-anchor="middle" fill="#9333ea" font-size="11">bậc CEFR gần nhất + lịch sử các lượt</text>
+    <text x="950" y="650" text-anchor="middle" fill="#8a93a6" font-size="10.5">nút "Kiểm tra ngay" · "Xoá toàn bộ kết quả"</text>
+
+    <path d="M 820 630 C 760 630, 760 540, 820 505" fill="none" stroke="#9333ea" stroke-width="1.5" marker-start="url(#arP)"/>
+    <text x="760" y="570" text-anchor="middle" fill="#9333ea" font-size="10.5" transform="rotate(-90 760 570)">lưu lịch sử sau khi nộp bài</text>
+
+    <line x1="950" y1="630" x2="950" y2="505" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="975" y="570" text-anchor="middle" fill="#9333ea" font-size="10.5" transform="rotate(-90 975 570)">bấm thẻ lịch sử → mở lại cùng màn Kết quả</text>
+
+    <!-- cross-link Tab Thi thử <-> Tab Kết quả nút "Kiểm tra ngay" -->
+    <path d="M 820 616 C 700 580, 700 190, 822 156" fill="none" stroke="#9333ea" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#arP)"/>
+    <text x="700" y="380" text-anchor="middle" fill="#9333ea" font-size="10.5" transform="rotate(-90 700 380)">nút "Kiểm tra ngay" → sang tab Thi thử</text>
+
+    <!-- ===================== MÀN TOÀN TRANG RIÊNG: Sổ tay từ vựng ===================== -->
+    <rect x="430" y="700" width="260" height="78" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <text x="560" y="724" text-anchor="middle" font-weight="700">Sổ tay từ vựng (VocabLearn)</text>
+    <text x="560" y="742" text-anchor="middle" fill="#8a93a6" font-size="11">học theo lô, lật thẻ Anh ⇄ Việt</text>
+    <text x="560" y="758" text-anchor="middle" fill="#8a93a6" font-size="11">che cả 3 tab khi đang mở</text>
+
+    <path d="M 200 198 C 420 220, 480 400, 560 696" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+    <text x="420" y="330" text-anchor="middle" fill="#8a93a6" font-size="10.5">bấm banner "Học ngay" ở Trang chủ Kỹ năng</text>
+
+    <line x1="560" y1="700" x2="200" y2="200" stroke="#8a93a6" stroke-width="1.3" stroke-dasharray="2 4" marker-end="url(#arM)"/>
+    <text x="300" y="470" text-anchor="middle" fill="#8a93a6" font-size="10">"×" đóng → quay lại đúng tab trước đó</text>
+
+    <!-- ===================== "Luyện trộn ngẫu nhiên" nhánh phụ ===================== -->
+    <rect x="60" y="810" width="280" height="64" rx="12" fill="#ffffff" stroke="#0f9d58" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text x="200" y="834" text-anchor="middle" font-weight="700" fill="#0f9d58" font-size="12">Màn "Luyện trộn"</text>
+    <text x="200" y="852" text-anchor="middle" fill="#8a93a6" font-size="10.5">chọn số câu + tỉ lệ đề thật/tự soạn</text>
+
+    <line x1="200" y1="414" x2="80" y2="700" stroke="#0f9d58" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <line x1="80" y1="700" x2="80" y2="812" stroke="#0f9d58" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arG)"/>
+    <text x="30" y="600" text-anchor="middle" fill="#8a93a6" font-size="10" transform="rotate(-90 30 600)">nút "Luyện trộn ngẫu nhiên" ở màn Danh sách chủ đề</text>
+
+    <line x1="340" y1="842" x2="400" y2="700" stroke="#0f9d58" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <line x1="400" y1="700" x2="200" y2="622" stroke="#0f9d58" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arG)"/>
+    <text x="440" y="760" text-anchor="middle" fill="#8a93a6" font-size="10">"Bắt đầu" → vào Runner (kiểu Thi thử rút gọn, lưu vào lịch sử)</text>
+
+    <!-- legend -->
+    <rect x="60" y="1080" width="14" height="14" fill="#0f9d58"/>
+    <text x="82" y="1092" font-size="12">Kỹ năng (luyện tập)</text>
+    <rect x="260" y="1080" width="14" height="14" fill="#9333ea"/>
+    <text x="282" y="1092" font-size="12">Thi thử / Kết quả</text>
+    <rect x="440" y="1080" width="14" height="14" fill="#8a93a6"/>
+    <text x="462" y="1092" font-size="12">Đường quay lui / màn phụ (nét đứt)</text>
+
+  </g>
+</svg>
