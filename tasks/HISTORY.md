@@ -451,3 +451,18 @@ thêm dòng mới ở trên cùng.
   sáng/tối đổi theme ngay lập tức và giữ nguyên sau khi tải lại trang. Test cả 2 kịch bản khởi động
   (sáng mặc định, tối mặc định qua `--force-dark-mode`) đều qua. `tsc`+`npm run build` (41 module,
   thêm `theme.ts`)+`check_data.py` đều PASS.
+
+- 2026-12-21: Chủ dự án báo "có cập nhật bài tập mới của phần ngữ pháp, tìm đúng nhóm phù hợp rồi
+  ghép vào bài tập hiện có" + "sau đó nâng cấp nhóm bài tập ngữ pháp hiện có" (Đợt 28). Quét
+  `Source de thi/` không thấy file nguồn mới, hỏi lại chủ dự án — xác nhận Codex đã ghi thẳng vào
+  `aptis-grammar-app/public/data/grammar.json` (598→2.612 câu, 29→139 chủ đề, thêm 110 chủ đề
+  "Nâng cao · <điểm ngữ pháp> · Bộ N"). Xác nhận `getTopicsRaw('g')` (src/data.ts) đã tự nhóm theo
+  trường `t` có sẵn nên không cần sửa code để "ghép nhóm" — chỉ cần kiểm tra thứ tự JSON đúng ý
+  (đã đúng: cơ bản trước, nâng cao nhóm liền kề theo từng điểm ngữ pháp). Hỏi lại ý "nâng cấp" cụ
+  thể — chủ dự án chọn: chia màn danh sách "Ngữ pháp" thành 2 khu Cơ bản/Nâng cao bằng tiêu đề nhỏ
+  (thay vì thêm ô tìm kiếm), vì 139 chủ đề liệt kê thẳng sẽ rất dài khó cuộn. Sửa `src/App.tsx`:
+  chèn `<h2>Cơ bản</h2>`/`<h2>Nâng cao</h2>` tự động theo thứ tự `topics`, rút gọn tên thẻ trong
+  khu Nâng cao (bỏ tiền tố lặp "Nâng cao ·"). Không đổi logic chọn bài/trộn ngẫu nhiên/Thi thử.
+  `tsc`+`npm run build`+`check_data.py` đều PASS (4607 id). Test CDP Light+Dark: đúng 2 tiêu đề,
+  bấm vào 1 chủ đề Nâng cao (Trật tự tính từ · Bộ 4) vào đúng bài 16 câu, không lỗi console. Commit
+  + push `main`, deploy GitHub Pages thành công, xác nhận bundle live khớp bản mới nhất.

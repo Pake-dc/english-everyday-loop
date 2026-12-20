@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { Fragment, useEffect, useState } from 'react';
 import { audioCtrl } from './audio';
 import { ConfirmDialog, FontSizeControl, SkillIcon, ThemeToggle } from './components/Icons';
 import { ResultView } from './components/ResultView';
@@ -607,35 +607,43 @@ export const App: React.FC = () => {
           ) : null}
           {loading ? <div className="card m">Đang tải dữ liệu…</div> : null}
           {errMsg ? <div className="card m">{errMsg}</div> : null}
-          {topics.map((x) => {
+          {topics.map((x, i) => {
             const doneKey = `${x.t}:${x.n}`;
             const isBatch = part === 'g' || part === 'l1';
             // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): bấm thẻ chủ đề
             // trước, rồi mới sang màn chọn đúng 1 phiên bản để luyện — không gộp hết
             // chạy nối tiếp không báo trước, và không hiện sẵn nút phiên bản ở đây.
             const hasVersions = !isBatch && x.items.length > 1;
+            // Ngữ pháp có 139 chủ đề (29 cơ bản + 110 "Nâng cao · <điểm ngữ pháp> · Bộ N"):
+            // tách 2 khu bằng tiêu đề nhỏ thay vì 1 danh sách thẳng rất dài, đỡ phải cuộn tìm.
+            const isAdv = part === 'g' && x.n.startsWith('Nâng cao · ');
+            const prevIsAdv = i > 0 && part === 'g' && topics[i - 1].n.startsWith('Nâng cao · ');
+            const showHeader = part === 'g' && (i === 0 || isAdv !== prevIsAdv);
+            const label = isAdv ? x.n.slice('Nâng cao · '.length) : x.n;
             return (
-              <button
-                key={x.n}
-                type="button"
-                className="card"
-                onClick={() => startTopicSession(x)}
-              >
-                <SkillIcon k={skill.k} color={skill.c} />
-                <span className="grow">
-                  <b>{x.n}</b>
-                  {hasVersions ? (
-                    <div className="m">{x.items.length} phiên bản</div>
-                  ) : x.items.length > 1 ? (
-                    <div className="m">{x.items.length} câu</div>
+              <Fragment key={x.n}>
+                {showHeader ? <h2 style={{ marginTop: i === 0 ? 0 : undefined }}>{isAdv ? 'Nâng cao' : 'Cơ bản'}</h2> : null}
+                <button
+                  type="button"
+                  className="card"
+                  onClick={() => startTopicSession(x)}
+                >
+                  <SkillIcon k={skill.k} color={skill.c} />
+                  <span className="grow">
+                    <b>{label}</b>
+                    {hasVersions ? (
+                      <div className="m">{x.items.length} phiên bản</div>
+                    ) : x.items.length > 1 ? (
+                      <div className="m">{x.items.length} câu</div>
+                    ) : null}
+                  </span>
+                  {(hasVersions
+                    ? x.items.some((_, vi) => state.done[`${doneKey}:${vi}`])
+                    : state.done[doneKey]) ? (
+                    <span className="chk">✓</span>
                   ) : null}
-                </span>
-                {(hasVersions
-                  ? x.items.some((_, i) => state.done[`${doneKey}:${i}`])
-                  : state.done[doneKey]) ? (
-                  <span className="chk">✓</span>
-                ) : null}
-              </button>
+                </button>
+              </Fragment>
             );
           })}
         </>

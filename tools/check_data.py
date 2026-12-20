@@ -25,8 +25,10 @@ def main():
     for idx, q in enumerate(g):
         check_meta(q, f"grammar[{idx}]")
         assert q.get("t") and q.get("q"), f"{q['id']}: thiếu t hoặc q"
-        assert isinstance(q.get("o"), list) and len(q["o"]) == 3, f"{q['id']}: cần 3 lựa chọn"
-        assert q.get("a") in (0, 1, 2), f"{q['id']}: đáp án a={q.get('a')} không hợp lệ"
+        assert isinstance(q.get("o"), list) and len(q["o"]) in (3, 4), f"{q['id']}: cần 3 hoặc 4 lựa chọn"
+        assert all(isinstance(v, str) and v.strip() for v in q["o"]), f"{q['id']}: lựa chọn trống"
+        assert len(set(v.strip().casefold() for v in q["o"])) == len(q["o"]), f"{q['id']}: lựa chọn trùng"
+        assert type(q.get("a")) is int and 0 <= q["a"] < len(q["o"]), f"{q['id']}: đáp án a={q.get('a')} không hợp lệ"
 
     r1 = load("reading_p1.json")
     for idx, item in enumerate(r1):

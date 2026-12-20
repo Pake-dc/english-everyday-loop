@@ -37,8 +37,8 @@ export interface BaseMeta {
 export interface GrammarItem extends BaseMeta {
   t: string;
   q: string;
-  o: [string, string, string];
-  a: 0 | 1 | 2;
+  o: [string, string, string, string] | [string, string, string];
+  a: 0 | 1 | 2 | 3;
   e?: string;
 }
 
