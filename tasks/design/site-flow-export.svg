@@ -124,17 +124,47 @@
     <path d="M 820 616 C 700 580, 700 190, 822 156" fill="none" stroke="#9333ea" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#arP)"/>
     <text x="700" y="380" text-anchor="middle" fill="#9333ea" font-size="10.5" transform="rotate(-90 700 380)">nút "Kiểm tra ngay" → sang tab Thi thử</text>
 
-    <!-- ===================== MÀN TOÀN TRANG RIÊNG: Sổ tay từ vựng ===================== -->
-    <rect x="430" y="700" width="260" height="78" rx="12" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 3"/>
-    <text x="560" y="724" text-anchor="middle" font-weight="700">Sổ tay từ vựng (VocabLearn)</text>
-    <text x="560" y="742" text-anchor="middle" fill="#8a93a6" font-size="11">học theo lô, lật thẻ Anh ⇄ Việt</text>
-    <text x="560" y="758" text-anchor="middle" fill="#8a93a6" font-size="11">che cả 3 tab khi đang mở</text>
+    <!-- ===================== MÀN TOÀN TRANG RIÊNG: Sổ tay từ vựng — 4 màn con ===================== -->
+    <text x="575" y="692" text-anchor="middle" font-weight="700" font-size="11" fill="#8a93a6">Sổ tay từ vựng (VocabLearn) — che cả 3 tab khi đang mở</text>
 
-    <path d="M 200 198 C 420 220, 480 400, 560 696" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+    <rect x="400" y="700" width="160" height="62" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="480" y="722" text-anchor="middle" font-weight="700" font-size="12">start</text>
+    <text x="480" y="738" text-anchor="middle" fill="#8a93a6" font-size="10">chọn số lượng (20/40…)</text>
+    <text x="480" y="752" text-anchor="middle" fill="#8a93a6" font-size="10">· đang thuộc N/M từ</text>
+
+    <rect x="400" y="784" width="160" height="56" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="480" y="806" text-anchor="middle" font-weight="700" font-size="12">browse</text>
+    <text x="480" y="822" text-anchor="middle" fill="#8a93a6" font-size="10">xem toàn bộ danh sách</text>
+
+    <rect x="590" y="700" width="160" height="62" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="670" y="722" text-anchor="middle" font-weight="700" font-size="12">quiz</text>
+    <text x="670" y="738" text-anchor="middle" fill="#8a93a6" font-size="10">trắc nghiệm 2 chiều</text>
+    <text x="670" y="752" text-anchor="middle" fill="#8a93a6" font-size="10">Anh ⇄ Việt, từng câu</text>
+
+    <rect x="590" y="784" width="160" height="56" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <text x="670" y="806" text-anchor="middle" font-weight="700" font-size="12">summary</text>
+    <text x="670" y="822" text-anchor="middle" fill="#8a93a6" font-size="10">điểm + từ cần ôn lại</text>
+
+    <line x1="560" y1="722" x2="586" y2="722" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="573" y="712" text-anchor="middle" fill="#8a93a6" font-size="9">chọn số lượng</text>
+
+    <line x1="670" y1="762" x2="670" y2="780" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="700" y="774" text-anchor="middle" fill="#8a93a6" font-size="9">làm hết câu</text>
+
+    <path d="M 670 784 C 670 860, 480 860, 480 766" fill="none" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+    <text x="575" y="872" text-anchor="middle" fill="#8a93a6" font-size="9.5">"Lấy nhóm từ mới" / "Làm lại lô này" → về start</text>
+
+    <line x1="480" y1="762" x2="480" y2="780" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="2 2" marker-end="url(#ar)"/>
+    <text x="505" y="774" text-anchor="middle" fill="#8a93a6" font-size="9">"Xem toàn bộ danh sách" ⇄ back</text>
+
+    <line x1="590" y1="730" x2="564" y2="800" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="2 2" marker-end="url(#arM)"/>
+    <text x="610" y="790" text-anchor="middle" fill="#8a93a6" font-size="9">nút "Xem danh sách" trong quiz</text>
+
+    <path d="M 200 198 C 420 220, 480 400, 480 696" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar)"/>
     <text x="420" y="330" text-anchor="middle" fill="#8a93a6" font-size="10.5">bấm banner "Học ngay" ở Trang chủ Kỹ năng</text>
 
-    <line x1="560" y1="700" x2="200" y2="200" stroke="#8a93a6" stroke-width="1.3" stroke-dasharray="2 4" marker-end="url(#arM)"/>
-    <text x="300" y="470" text-anchor="middle" fill="#8a93a6" font-size="10">"×" đóng → quay lại đúng tab trước đó</text>
+    <line x1="480" y1="700" x2="200" y2="200" stroke="#8a93a6" stroke-width="1.3" stroke-dasharray="2 4" marker-end="url(#arM)"/>
+    <text x="300" y="470" text-anchor="middle" fill="#8a93a6" font-size="10">"×" ở màn start đóng → quay lại đúng tab trước đó</text>
 
     <!-- ===================== "Luyện trộn ngẫu nhiên" nhánh phụ ===================== -->
     <rect x="60" y="810" width="280" height="64" rx="12" fill="#ffffff" stroke="#0f9d58" stroke-width="1.4" stroke-dasharray="4 3"/>
