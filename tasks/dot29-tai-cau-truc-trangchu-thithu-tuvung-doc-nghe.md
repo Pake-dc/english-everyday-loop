@@ -1,6 +1,6 @@
 # dot29 — Tái cấu trúc Trang chủ, Thi thử, Từ vựng mỗi ngày, Kỹ năng Đọc/Nghe
 
-**Trạng thái:** QC (Dev đã triển khai, chờ nghiệm thu trên iPhone thật) · Mở ngày 2026-12-21
+**Trạng thái:** QC (Dev đã triển khai, Claude Code QC + đã deploy, chờ nghiệm thu trên iPhone thật) · Mở ngày 2026-12-21
 
 ## Nguồn yêu cầu
 

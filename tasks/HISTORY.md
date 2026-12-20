@@ -481,3 +481,21 @@ thêm dòng mới ở trên cùng.
 - 2026-12-21: Codex kiểm tra hiện trạng Đợt 29 trước khi triển khai. Chrome 430×932 Light/Dark xác nhận footer mất ở cả 4 Part Đọc, nút/thanh tiến độ tông tím lệch header luyện tập xanh ngọc. Rà JSON xác nhận 391/391 bài Nghe có audio và lời thoại, chưa có timestamp/bản dịch lời thoại; pool từ vựng 985 mục có trùng từ/giải nghĩa; có nhóm 5 phiên bản thật. Ghi phát hiện và phương án đề xuất trong SPEC dot29, gửi chủ dự án chốt các lựa chọn nghiệp vụ. Chưa sửa mã ứng dụng.
 
 - 2026-12-21: Chủ dự án chốt Đợt 29 (Dev Codex): Từ vựng mỗi ngày 30/50 câu chọn chiều Anh→Việt hoặc Việt→Anh, 6 đáp án và không lặp từ; Nhanh 30 phút, Rút gọn 150 phút bỏ Nói, Thi Thử 162 phút; Nghe đổi yêu cầu nhanh thành chậm, phát 0,75× giữ cao độ audio đã có, transcript tô sáng theo tiến độ (mốc câu ước tính). Triển khai banner trang chủ, CEFR Level, footer trên màn luyện, đồng nhất màu Đọc và nhãn/bộ chọn phiên bản Đọc/Nghe. Giữ id, localStorage, lịch sử Vừa/Dài. `npm run check:data` và `npm run build` PASS (4607 id). Chrome 430×932 kiểm thử từ vựng 30/50, 3 cấu hình thi, Đọc P1–4 sáng/tối, version 5, Nghe chậm + transcript, lịch sử cũ PASS. Chuyển QC, chờ nghiệm thu iPhone thật.
+
+- 2026-12-21: Claude Code (BA/QC) kiểm tra lại code Dev vừa báo xong cho Đợt 29 trước khi deploy.
+  `npm run check:data` PASS (4607 id), `npm run build` PASS (không lỗi tsc). Dựng `npm run preview`
+  cục bộ + lái Chrome headless qua CDP (viewport 430×932) để tự tay thao tác lại thay vì chỉ tin
+  báo cáo của Dev: trang chủ hiện banner "Từ vựng mỗi ngày" (30/50 câu, chọn chiều) + lưới 6 kỹ
+  năng + tab "CEFR Level"; mở "Học ngay" → đúng 2 nút 30 câu/50 câu + 2 nút chiều Anh→Việt/Việt→Anh,
+  vào bài có đúng 6 lựa chọn (A-F) mỗi câu; tab Thi thử chỉ còn đúng 3 ô Nhanh (30 phút) / Rút gọn
+  (150 phút, mô tả không có phần Nói) / Thi Thử (162 phút); Đọc "Extreme Sports" hiện đủ 4 nút
+  Phiên bản 1-4, Nghe "Protect the environment" hiện đủ 5 nút phiên bản (đúng nhóm nhiều bản nhất
+  mà Dev đã nêu); vào bài Nghe có 2 nút tốc độ "Bình thường"/"Chậm · 0.75×" và nút "Transcript" —
+  bấm vào hiện đúng lời thoại kèm ghi chú "Tô sáng theo tiến độ âm thanh (ước tính theo câu)",
+  không lộ đáp án câu hỏi nào; đo toạ độ DOM xác nhận thanh điều hướng dưới cùng (bottom-nav, tức
+  "footer" trong code) vẫn hiện khi đang luyện tập Đọc và nằm tách bạch phía dưới dock nút hành
+  động, không đè lên nhau. Không đụng tới các file `tasks/design/*` (sơ đồ Figma) đang dở dang
+  không liên quan task này — chỉ `git add` đúng các file nguồn + tài liệu task của Đợt 29, commit
+  và `git push` lên `main`. GitHub Actions "Deploy GitHub Pages" chạy xong PASS (run 50680490184,
+  28s). Đã deploy lên `pake-dc.github.io/english-everyday-loop`, chờ chủ dự án xác nhận cảm nhận
+  thật trên điện thoại.
