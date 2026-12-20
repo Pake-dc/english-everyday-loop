@@ -145,6 +145,9 @@ export const Runner: React.FC<{
   };
 
   const partKind = PART_META[it.t].k;
+  const topicTitle = !run.mock && run.nav && (partKind === 'r' || partKind === 'l')
+    ? `${run.nav.topicN} — Phiên bản ${(run.nav.verIdx ?? 0) + 1}`
+    : undefined;
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
   const isExamTask = PART_FILE[it.t] === undefined && (partKind === 'w' || partKind === 's');
   const hasScore = typeof it.a.score === 'number';
@@ -207,6 +210,7 @@ export const Runner: React.FC<{
         <>
           <QuestionBody
             it={it}
+            topicTitle={topicTitle}
             rev={Boolean(it.checked)}
             mock={run.mock}
             playerKey={`run_${run.s}_${run.i}_${it.d.id}`}
@@ -265,6 +269,7 @@ export const Runner: React.FC<{
           <QuestionBody
             key={reviewIdx}
             it={sec.items[reviewIdx]}
+            topicTitle={topicTitle}
             rev={false}
             locked
             mock={run.mock}

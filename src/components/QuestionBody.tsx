@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
 import { norm, PART_META, loadSpeakingHints, loadWritingHints } from '../data';
 import { fields } from '../scoring';
@@ -133,94 +133,114 @@ const AudioPlayer: React.FC<{
   onPlayCount?: () => void;
 }> = ({ playerKey, it, rev, mock, onPlayCount }) => {
   const est = estimateSecs(it.t, it.d);
-  const hasAudio = Boolean((it.d as { audio?: string }).audio) || est > 0;
+  const hasRealAudio = Boolean((it.d as { audio?: string }).audio);
+  const hasAudio = hasRealAudio || est > 0;
+  const allowTranscript = !mock || rev;
   const [pos, setPos] = useState(0);
   const [dur, setDur] = useState(est);
   const [err, setErr] = useState('');
+  const [slow, setSlow] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [showTranscript, setShowTranscript] = useState(false);
+  const transcriptRef = useRef<HTMLDivElement>(null);
+  const rate = slow ? 0.75 : 1;
+  const lines = useMemo(() => getLines(it.t, it.d).flatMap(([, speaker, text]) =>
+    text.split(/(?<=[.!?])\s+/)
+      .map((sentence, index) => ({ speaker: index === 0 ? speaker : '', text: sentence.trim() }))
+      .filter((line) => line.text)
+  ), [it.t, it.d]);
+  // Audio chưa có mốc thời gian theo câu. Ước lượng theo lượng lời thoại và thời lượng file thực.
+  const weights = useMemo(() => lines.map((line) => Math.max(1, line.text.split(/\s+/).length) +
+    (it.t === 'l2' && line.speaker ? 2 : 0)), [lines, it.t]);
+  const totalWeight = weights.reduce((a, b) => a + b, 0);
+  let elapsedWeight = 0;
+  const activeLine = playing && dur > 0 ? weights.findIndex((weight) => {
+    elapsedWeight += weight;
+    return pos / dur * totalWeight < elapsedWeight;
+  }) : -1;
 
+  useEffect(() => () => {
+    if (audioCtrl.activeKey === playerKey) audioCtrl.stop();
+  }, [playerKey]);
   useEffect(() => {
+    const container = transcriptRef.current;
+    const active = container?.querySelector<HTMLElement>('.transcript-line.active');
+    if (container && active) {
+      container.scrollTop = active.offsetTop - container.clientHeight / 3;
+    }
+  }, [activeLine, showTranscript]);
+
+  const reset = () => {
+    setPlaying(false);
     setPos(0);
-    setDur(est);
-    setErr('');
-  }, [playerKey, est]);
-
-  const out = !rev && mock && (it.plays || 0) >= 2;
-  const hasRealAudio = Boolean((it.d as { audio?: string }).audio);
-
+  };
+  const chooseSpeed = (next: boolean) => {
+    if (slow === next) return;
+    if (audioCtrl.activeKey === playerKey) audioCtrl.stop();
+    reset();
+    setSlow(next);
+  };
+  const out = !rev && mock && ((it.plays || 0) >= 2 || !onPlayCount);
   const handlePlay = () => {
     if (audioCtrl.activeKey === playerKey) {
-      audioCtrl.stop(() => setPos(0));
+      audioCtrl.stop(reset);
       return;
     }
-    if (mock && !rev) {
-      onPlayCount?.();
-    }
+    if (out) return;
+    if (mock && !rev) onPlayCount?.();
+    setPlaying(true);
+    setErr('');
     audioCtrl.play(
-      playerKey,
-      it.t,
-      it.d,
-      (sec, totalDur) => {
-        setPos(sec);
-        setDur(totalDur || est || 1);
-      },
-      () => setPos(0),
-      (msg) => setErr(msg)
+      playerKey, it.t, it.d,
+      (sec, totalDur) => { setPos(sec); setDur(totalDur || est || 1); },
+      reset,
+      (msg) => { reset(); setErr(msg); },
+      rate
     );
   };
 
   return (
-    <div className="card pl">
-      <button
-        type="button"
-        className="play"
-        disabled={!hasAudio || out}
-        onClick={handlePlay}
-      >
-        ▶ Play/Stop
-      </button>
-      <div className="track">
-        <span className="now">{mmss(pos)}</span>
-        <input
-          type="range"
-          value={pos}
-          max={dur || 1}
-          readOnly
-          disabled
-          aria-label="Tiến độ nghe"
-        />
-        <span>{mmss(dur)}</span>
+    <>
+      {allowTranscript && hasAudio ? (
+        <div className="seg audio-speed" aria-label="Tốc độ đọc">
+          <button type="button" className={!slow ? 'sel' : ''} aria-pressed={!slow} onClick={() => chooseSpeed(false)}>Bình thường</button>
+          <button type="button" className={slow ? 'sel' : ''} aria-pressed={slow} onClick={() => chooseSpeed(true)}>Chậm · 0.75×</button>
+        </div>
+      ) : null}
+      <div className="card pl">
+        <button type="button" className="play" disabled={!hasAudio || (out && !playing)} onClick={handlePlay}>
+          {playing ? '■ Stop' : '▶ Play'}
+        </button>
+        <div className="track">
+          <span className="now">{mmss(pos / rate)}</span>
+          <input type="range" value={pos} max={dur || 1} readOnly disabled aria-label="Tiến độ nghe" />
+          <span>{mmss(dur / rate)}</span>
+        </div>
+        <div className="m">
+          {err || (!hasAudio ? 'Chưa có file nghe' : mock && !rev
+            ? `Còn ${Math.max(0, 2 - (it.plays || 0))} lượt nghe`
+            : hasRealAudio ? 'Audio chuẩn' : 'Giọng đọc máy (tạm thời)')}
+        </div>
       </div>
-      <div className="m">
-        {err
-          ? err
-          : !hasAudio
-            ? 'Chưa có file nghe'
-            : mock && !rev
-              ? `Còn ${Math.max(0, 2 - (it.plays || 0))} lượt nghe`
-              : hasRealAudio
-                ? 'Audio chuẩn'
-                : 'Giọng đọc máy (tạm thời)'}
-      </div>
-    </div>
-  );
-};
-
-const TranscriptBox: React.FC<{ it: RunItem }> = ({ it }) => {
-  const ls = getLines(it.t, it.d);
-  return (
-    <details className="card ts">
-      <summary>Transcript</summary>
-      {ls.length ? (
-        ls.map((l, idx) => (
-          <p key={idx}>
-            {l[1] ? <b>{l[1]}: </b> : null}
-            {l[2]}
-          </p>
-        ))
-      ) : (
-        <p className="m">Chưa có transcript cho câu này.</p>
-      )}
-    </details>
+      {allowTranscript ? (
+        <>
+          <button type="button" className="btn alt transcript-toggle" aria-expanded={showTranscript}
+            onClick={() => setShowTranscript((value) => !value)}>
+            {showTranscript ? 'Ẩn Transcript' : 'Transcript'}
+          </button>
+          {showTranscript ? (
+            <div className="card transcript-lines" ref={transcriptRef}>
+              <p className="m">Tô sáng theo tiến độ âm thanh (ước tính theo câu).</p>
+              {lines.length ? lines.map((line, index) => (
+                <p key={index} className={`transcript-line ${index === activeLine ? 'active' : ''}`}>
+                  {line.speaker ? <b>{line.speaker}: </b> : null}{line.text}
+                </p>
+              )) : <p className="m">Chưa có transcript cho câu này.</p>}
+            </div>
+          ) : null}
+        </>
+      ) : null}
+    </>
   );
 };
 
@@ -629,6 +649,7 @@ export const QuestionBody: React.FC<{
    * khoá mọi thao tác chỉnh sửa như rev, nhưng KHÔNG hiện đáp án đúng/giải thích
    * (khác với rev thật, vốn dùng khi đã "Kiểm tra đáp án"/nộp bài). */
   locked?: boolean;
+  topicTitle?: string;
 }> = ({
   it,
   rev,
@@ -641,6 +662,7 @@ export const QuestionBody: React.FC<{
   onSwapR2,
   onPlayCount,
   locked,
+  topicTitle,
 }) => {
   const t = it.t;
   const effRev = rev || Boolean(locked);
@@ -650,14 +672,16 @@ export const QuestionBody: React.FC<{
     const ord = it.ord && it.ord.length === d.o.length ? it.ord : d.o.map((_, idx) => idx);
     return (
       <>
+        {topicTitle ? <h2>{topicTitle}</h2> : null}
         <div className="card">
           <b className="q">{d.q}</b>
         </div>
         {t === 'l1' && (
           <AudioPlayer
+          key={playerKey}
             playerKey={playerKey}
             it={it}
-            rev={effRev}
+            rev={rev}
             mock={mock}
             onPlayCount={onPlayCount}
           />
@@ -687,12 +711,6 @@ export const QuestionBody: React.FC<{
           );
         })}
         {rev && 'e' in d && d.e ? <div className="why">{d.e}</div> : null}
-        {rev && t === 'l1' ? (
-          <>
-            <br />
-            <TranscriptBox it={it} />
-          </>
-        ) : null}
       </>
     );
   }
@@ -701,6 +719,7 @@ export const QuestionBody: React.FC<{
     const d = it.d as ReadingP1Item;
     return (
       <>
+        {topicTitle ? <h2>{topicTitle}</h2> : null}
         {d.i.map((q, i) => {
           const val = it.a[i];
           const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
@@ -745,7 +764,7 @@ export const QuestionBody: React.FC<{
     const pool = poolOrd.filter((v) => !placed.includes(v));
     return (
       <>
-        <h2 style={{ marginTop: 4 }}>{d.t}</h2>
+        <h2 style={{ marginTop: 4 }}>{topicTitle || d.t}</h2>
         {d.prov ? (
           <span className="tag h" style={{ marginBottom: 10, display: 'inline-block' }}>
             ⚠ Đáp án tạm, cần kiểm tra
@@ -792,7 +811,7 @@ export const QuestionBody: React.FC<{
     const labels = ['Person A', 'Person B', 'Person C', 'Person D'];
     return (
       <>
-        <h2>{d.t.replace(/^\d+ \| /, '')}</h2>
+        <h2>{topicTitle || d.t.replace(/^\d+ \| /, '')}</h2>
         {d.p.map((p, i) => (
           <div className="card" key={i}>
             <b>Person {'ABCD'[i]}</b>
@@ -839,7 +858,7 @@ export const QuestionBody: React.FC<{
     const d = it.d as ReadingP4Item;
     return (
       <>
-        <h2>{d.title}</h2>
+        <h2>{topicTitle || d.title}</h2>
         <div className="card m">{d.instr}</div>
         {d.p.map((p, i) => {
           const val = it.a[i];
@@ -883,11 +902,12 @@ export const QuestionBody: React.FC<{
     const d = it.d as ListeningP4Item;
     return (
       <>
-        <h2 style={{ marginTop: 4 }}>{d.t}</h2>
+        <h2 style={{ marginTop: 4 }}>{topicTitle || d.t}</h2>
         <AudioPlayer
+          key={playerKey}
           playerKey={playerKey}
           it={it}
-          rev={effRev}
+          rev={rev}
           mock={mock}
           onPlayCount={onPlayCount}
         />
@@ -923,7 +943,6 @@ export const QuestionBody: React.FC<{
             </div>
           );
         })}
-        {rev ? <TranscriptBox it={it} /> : null}
       </>
     );
   }
@@ -999,11 +1018,12 @@ export const QuestionBody: React.FC<{
       t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D'] : ['Man', 'Woman', 'Both'];
     return (
       <>
-        <h2>{d.t.replace(/^Topic:\s*/i, '')}</h2>
+        <h2>{topicTitle || d.t.replace(/^Topic:\s*/i, '')}</h2>
         <AudioPlayer
+          key={playerKey}
           playerKey={playerKey}
           it={it}
-          rev={effRev}
+          rev={rev}
           mock={mock}
           onPlayCount={onPlayCount}
         />
@@ -1039,7 +1059,6 @@ export const QuestionBody: React.FC<{
             </div>
           );
         })}
-        {rev ? <TranscriptBox it={it} /> : null}
       </>
     );
   }

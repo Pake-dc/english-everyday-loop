@@ -2,6 +2,7 @@ import type {
   AnyItemData,
   ExamBundle,
   ListeningP1Item,
+  MockId,
   PartCode,
   SkillCode,
   VocabLearnData,
@@ -66,28 +67,24 @@ export const PART_META: Record<PartCode, PartMeta> = {
 };
 
 export interface MockConfig {
-  id: '5' | '30' | '60' | 'full';
+  id: Extract<MockId, 'quick' | 'short' | 'full'>;
   n: string;
   label: string;
   sec: Array<[SkillCode, number, Partial<Record<PartCode, number>>]>;
 }
 
+const FULL_SECTIONS: MockConfig['sec'] = [
+  ['g', 25, { g: 25 }],
+  ['r', 35, { r1: 1, r2: 2, r3: 1 }],
+  ['l', 40, { l1: 13, l2: 1, l3: 1 }],
+  ['w', 50, { w1: 1, w2: 1, w3: 1, w4: 1 }],
+  ['s', 12, { s1: 1, s2: 1, s3: 1, s4: 1 }],
+];
+
 export const MOCK_CONFIGS: MockConfig[] = [
   {
-    id: '5',
+    id: 'quick',
     n: 'Nhanh',
-    label: '5 phút',
-    sec: [
-      ['g', 1, { g: 4 }],
-      ['r', 1, { r1: 1 }],
-      ['l', 1, { l1: 2 }],
-      ['w', 1, { w1: 1 }],
-      ['s', 1, { s1: 1 }],
-    ],
-  },
-  {
-    id: '30',
-    n: 'Vừa',
     label: '30 phút',
     sec: [
       ['g', 6, { g: 15 }],
@@ -98,28 +95,16 @@ export const MOCK_CONFIGS: MockConfig[] = [
     ],
   },
   {
-    id: '60',
-    n: 'Dài',
-    label: '60 phút',
-    sec: [
-      ['g', 12, { g: 25 }],
-      ['r', 18, { r1: 1, r2: 2, r3: 1 }],
-      ['l', 13, { l1: 10, l2: 1, l3: 1 }],
-      ['w', 12, { w3: 1 }],
-      ['s', 5, { s2: 1, s3: 1 }],
-    ],
+    id: 'short',
+    n: 'Rút gọn',
+    label: '150 phút',
+    sec: FULL_SECTIONS.filter(([skill]) => skill !== 's'),
   },
   {
     id: 'full',
-    n: 'Thi thử',
+    n: 'Thi Thử',
     label: '162 phút',
-    sec: [
-      ['g', 25, { g: 25 }],
-      ['r', 35, { r1: 1, r2: 2, r3: 1 }],
-      ['l', 40, { l1: 13, l2: 1, l3: 1 }],
-      ['w', 50, { w1: 1, w2: 1, w3: 1, w4: 1 }],
-      ['s', 12, { s1: 1, s2: 1, s3: 1, s4: 1 }],
-    ],
+    sec: FULL_SECTIONS,
   },
 ];
 

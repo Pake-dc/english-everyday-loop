@@ -54,6 +54,9 @@ export class AudioController {
       this.timer = null;
     }
     if (this.audioEl) {
+      this.audioEl.ontimeupdate = null;
+      this.audioEl.onended = null;
+      this.audioEl.onerror = null;
       this.audioEl.pause();
       this.audioEl.src = '';
       this.audioEl = null;
@@ -71,7 +74,8 @@ export class AudioController {
     d: AnyItemData,
     onTick: (sec: number, dur: number) => void,
     onEnd: () => void,
-    onError: (msg: string) => void
+    onError: (msg: string) => void,
+    rate = 1
   ): void {
     if (this.activeKey === key) {
       this.stop(onEnd);
@@ -84,6 +88,8 @@ export class AudioController {
     if (audioPath) {
       const el = new Audio(`./data/${audioPath}`);
       this.audioEl = el;
+      el.playbackRate = rate;
+      el.preservesPitch = true;
       el.ontimeupdate = () => onTick(el.currentTime, el.duration || 1);
       el.onended = () => this.stop(onEnd);
       el.onerror = () => {
@@ -91,6 +97,7 @@ export class AudioController {
         onError('Không phát được file âm thanh');
       };
       el.play().catch(() => {
+        if (this.audioEl !== el) return;
         this.stop();
         onError('Trình duyệt chặn tự phát âm thanh');
       });
@@ -116,7 +123,7 @@ export class AudioController {
     ls.forEach(([who, name, s], idx) => {
       const u = new SpeechSynthesisUtterance((t === 'l2' ? `${name}. ` : '') + s);
       u.lang = 'en-GB';
-      u.rate = 0.95;
+      u.rate = 0.95 * rate;
       if (voices.length) u.voice = voices[who % voices.length];
       u.pitch = who % 2 ? 1.2 : 0.85;
       if (idx === ls.length - 1) {
@@ -132,7 +139,7 @@ export class AudioController {
     const t0 = Date.now();
     this.timer = window.setInterval(() => {
       if (this.activeKey !== key) return;
-      const elapsed = Math.min(dur, (Date.now() - t0) / 1000);
+      const elapsed = Math.min(dur, (Date.now() - t0) / 1000 * rate);
       onTick(elapsed, dur);
     }, 250);
   }

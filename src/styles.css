@@ -1447,3 +1447,63 @@ html.dark .skillTile {
 }
 html.dark .skillTile strong { color: var(--ink); }
 html.dark .skillTile small { color: color-mix(in srgb, var(--tint2) 75%, white); }
+
+/* Khoảng trống riêng cho dock hành động trên các màn có thanh điều hướng. */
+.with-footer .dock {
+  bottom: calc(5.5rem + var(--sb));
+  background: var(--card);
+}
+
+/* Màu luyện Đọc đồng nhất cho cả danh sách, chọn phiên bản và bài làm. */
+.reading-practice {
+  --brand: #0f766e;
+  --brand-l: color-mix(in srgb, var(--brand) 70%, white 30%);
+  --brand-d: color-mix(in srgb, var(--brand) 80%, black 20%);
+  --brand-glow: color-mix(in srgb, var(--brand) 55%, transparent);
+  --soft: #e2f5f1;
+  --softink: #11685f;
+  --practice: #0f766e;
+}
+html.dark .reading-practice {
+  --brand: #0f766e;
+  --soft: #193d3a;
+  --softink: #9ceee0;
+  --practice: #0f766e;
+}
+.reading-practice .bar i {
+  background: color-mix(in srgb, var(--practice) 20%, white);
+}
+.reading-practice .fixed {
+  color: var(--softink);
+}
+
+.daily-choices .card {
+  background: var(--soft);
+  color: var(--softink);
+  min-height: 5rem;
+}
+.daily-choices b { font-size: 1.25rem; }
+.transcript-toggle { margin-top: 0.25rem; }
+.transcript-lines {
+  position: relative;
+  max-height: 19rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+.transcript-line {
+  padding: 0.65rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  margin-bottom: 0.25rem;
+  overflow-wrap: anywhere;
+}
+.transcript-line.active {
+  background: var(--soft);
+  color: var(--softink);
+  border-color: var(--brand);
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: reduce) {
+  .transcript-lines { scroll-behavior: auto; }
+}

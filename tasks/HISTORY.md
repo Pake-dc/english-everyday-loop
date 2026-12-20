@@ -466,3 +466,18 @@ thêm dòng mới ở trên cùng.
   `tsc`+`npm run build`+`check_data.py` đều PASS (4607 id). Test CDP Light+Dark: đúng 2 tiêu đề,
   bấm vào 1 chủ đề Nâng cao (Trật tự tính từ · Bộ 4) vào đúng bài 16 câu, không lỗi console. Commit
   + push `main`, deploy GitHub Pages thành công, xác nhận bundle live khớp bản mới nhất.
+
+- 2026-12-21: Chủ dự án gửi 1 loạt yêu cầu lớn (Đợt 29): rút gọn Thi thử còn 3 dạng, đổi tên "Kết
+  quả" → "CEFR Level", footer luôn hiện ở trang con Kỹ năng, tách/sửa "Từ vựng mỗi ngày" (2 banner
+  30/50 câu, 6 đáp án, không lặp từ, không đảo chiều Anh-Việt/Việt-Anh), đồng nhất màu Đọc + bộ
+  chọn phiên bản 1/2/3/4 (ẩn thao tác chọn nếu chỉ có 1 bản), Nghe thêm nút Transcript + 2 tốc độ
+  đọc (hiệu ứng chữ chạy kiểu karaoke khi đọc nhanh, tham khảo 1 video TikTok shadowing gửi kèm) +
+  đồng bộ bộ chọn phiên bản với Đọc. Claude Code (BA/QC) đối chiếu hiện trạng code (`MOCK_CONFIGS`,
+  `VocabLearn.tsx`, logic chọn phiên bản dot17, chưa có tính năng transcript Nghe) và 2 ảnh chụp
+  màn hình + 1 video tham khảo chủ dự án gửi, viết SPEC chi tiết kèm 11 câu hỏi cần chốt trước khi
+  giao Dev (vd số câu "Nhanh" 30 phút, "Từ vựng mỗi ngày" có phải sửa trực tiếp "Học từ mới" hiện
+  có không, dữ liệu transcript/timestamp đã có chưa). Chưa code gì — chờ chủ dự án trả lời.
+
+- 2026-12-21: Codex kiểm tra hiện trạng Đợt 29 trước khi triển khai. Chrome 430×932 Light/Dark xác nhận footer mất ở cả 4 Part Đọc, nút/thanh tiến độ tông tím lệch header luyện tập xanh ngọc. Rà JSON xác nhận 391/391 bài Nghe có audio và lời thoại, chưa có timestamp/bản dịch lời thoại; pool từ vựng 985 mục có trùng từ/giải nghĩa; có nhóm 5 phiên bản thật. Ghi phát hiện và phương án đề xuất trong SPEC dot29, gửi chủ dự án chốt các lựa chọn nghiệp vụ. Chưa sửa mã ứng dụng.
+
+- 2026-12-21: Chủ dự án chốt Đợt 29 (Dev Codex): Từ vựng mỗi ngày 30/50 câu chọn chiều Anh→Việt hoặc Việt→Anh, 6 đáp án và không lặp từ; Nhanh 30 phút, Rút gọn 150 phút bỏ Nói, Thi Thử 162 phút; Nghe đổi yêu cầu nhanh thành chậm, phát 0,75× giữ cao độ audio đã có, transcript tô sáng theo tiến độ (mốc câu ước tính). Triển khai banner trang chủ, CEFR Level, footer trên màn luyện, đồng nhất màu Đọc và nhãn/bộ chọn phiên bản Đọc/Nghe. Giữ id, localStorage, lịch sử Vừa/Dài. `npm run check:data` và `npm run build` PASS (4607 id). Chrome 430×932 kiểm thử từ vựng 30/50, 3 cấu hình thi, Đọc P1–4 sáng/tối, version 5, Nghe chậm + transcript, lịch sử cũ PASS. Chuyển QC, chờ nghiệm thu iPhone thật.

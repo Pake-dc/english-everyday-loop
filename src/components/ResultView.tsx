@@ -18,7 +18,7 @@ export const ResultView: React.FC<{
   const allItems = run.secs.flatMap((s) => s.items);
   // Bài luyện nhanh/vừa/dài chỉ có vài câu mỗi kỹ năng (không như "Thi thử" đầy đủ
   // 162 phút) nên không đủ độ tin cậy để quy đổi ra điểm/50 hay bậc CEFR như thật.
-  const isQuickMock = Boolean(h.mockId) && h.mockId !== 'full';
+  const isQuickMock = Boolean(h.mockId) && h.mockId !== 'full' && h.mockId !== 'short';
   // Thay vì quy ra thang 0-50/kỹ năng rồi cộng thành /200 (sai lệch nhiều khi mỗi
   // kỹ năng chỉ có 1-2 câu), bài luyện nhanh hiển thị thẳng số câu làm đúng thật.
   const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
@@ -51,14 +51,16 @@ export const ResultView: React.FC<{
       <p className="m">{h.at || h.d}</p>
 
       <div className="hero row">
-        {!onlyG(h) && !isQuickMock ? <span className="rank">{r || '?'}</span> : null}
+        {!onlyG(h) && !isQuickMock && h.mockId !== 'short' ? <span className="rank">{r || '?'}</span> : null}
         <span className="grow">
           <b>
             {onlyG(h)
               ? 'Ngữ pháp không xếp bậc'
               : isQuickMock
                 ? 'Số câu làm đúng (Ngữ pháp + Đọc + Nghe)'
-                : r
+                : h.mockId === 'short'
+                  ? 'Điểm 3 kỹ năng'
+                  : r
                   ? 'Xếp hạng CEFR (ước tính)'
                   : 'Chờ đủ điểm để xếp hạng'}
           </b>
@@ -87,7 +89,7 @@ export const ResultView: React.FC<{
         </div>
       ) : null}
 
-      {!onlyG(h) && !isQuickMock ? (
+      {!onlyG(h) && !isQuickMock && h.mockId !== 'short' ? (
         <div className="ladder">
           {LV.map((l) => (
             <span key={l} className={l === r ? 'sel' : ''}>
@@ -255,7 +257,7 @@ export const ResultView: React.FC<{
 
       <br />
       <button type="button" className="btn" onClick={onGoResults}>
-        Xem tất cả kết quả
+        Xem CEFR Level
       </button>
     </>
   );

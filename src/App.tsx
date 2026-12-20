@@ -89,13 +89,22 @@ export const App: React.FC = () => {
   const [showScoreInfo, setShowScoreInfo] = useState(false);
   const [confirmClearHist, setConfirmClearHist] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
+  const [pendingTab, setPendingTab] = useState<Tab | null>(null);
   const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
 
   useEffect(() => {
     restoreActiveSession().then((restored) => {
-      if (restored) setRun(restored);
+      if (restored) {
+        setRun(restored);
+        if (restored.mock) setTab('mock');
+        if (restored.nav) {
+          setSk(PART_META[restored.nav.t].k);
+          const t = restored.nav.t;
+          setPart(t === 's5' ? 's2' : t.startsWith('wc') ? `w${t[2]}` as PartCode : t);
+        }
+      }
     });
   }, []);
 
@@ -119,14 +128,18 @@ export const App: React.FC = () => {
   useEffect(() => {
     if (!part) {
       setTopics([]);
+      setLoading(false);
       return;
     }
+    let active = true;
+    setTopics([]);
     setLoading(true);
     setErrMsg(null);
     getTopics(part)
-      .then((list) => setTopics(list))
-      .catch((e) => setErrMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu'))
-      .finally(() => setLoading(false));
+      .then((list) => { if (active) setTopics(list); })
+      .catch((e) => { if (active) setErrMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu'); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
   }, [part]);
 
   const startSession = (
@@ -353,7 +366,7 @@ export const App: React.FC = () => {
         const items: RunItem[] = [];
         for (const [t, count] of Object.entries(partMap) as Array<[PartCode, number]>) {
           const { own, real } = await loadPartData(t);
-          if (m.id === 'full' && k === 'w' && fullExam) {
+          if ((m.id === 'full' || m.id === 'short') && k === 'w' && fullExam) {
             const match = real.find((d) => (d as { n?: number }).n === fullExam.n);
             if (match) {
               items.push({ t, d: match, a: {} });
@@ -426,6 +439,7 @@ export const App: React.FC = () => {
     audioCtrl.stop();
     clearActiveSession();
     setRun(null);
+    setVocabLearnOpen(false);
     setCfg(null);
     setSk(null);
     setPart(null);
@@ -436,10 +450,9 @@ export const App: React.FC = () => {
   };
 
   const MOCK_DESC: Record<MockConfig['id'], string> = {
-    '5': 'Làm nhanh 5 câu rút gọn của cả 5 kỹ năng, phù hợp khi ít thời gian.',
-    '30': 'Làm liền mạch 5 kỹ năng với thời lượng vừa phải để kiểm tra nhanh trình độ.',
-    '60': 'Bài luyện dài hơn, cấu trúc sát với đề thi thật hơn.',
-    full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR. Bài dài, có thể thoát ra làm tiếp sau.',
+    quick: 'Luyện cả 5 phần trong 30 phút.',
+    short: 'Cấu trúc bài thi đầy đủ, gồm Ngữ pháp, Đọc, Nghe và Viết.',
+    full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR.',
   };
 
   // s5 gộp vào s2 (Nói), wc1-4 gộp vào w1-4 (Viết), w5 chưa có ảnh nguồn nên ẩn —
@@ -688,9 +701,9 @@ export const App: React.FC = () => {
           <div>
             <p className="eyebrow2">Sổ tay từ vựng</p>
             <h1>
-              Học từ mới <em>mỗi ngày</em>
+              Từ vựng <em>mỗi ngày</em>
             </h1>
-            <p>Từ đơn & cụm động từ lấy từ chính đề thi, học theo lô 20-40 từ, 2 chiều Anh ⇄ Việt.</p>
+            <p>Luyện 30 hoặc 50 câu từ vựng, chọn chiều Anh → Việt hoặc Việt → Anh.</p>
             <button
               type="button"
               className="cta"
@@ -781,7 +794,7 @@ export const App: React.FC = () => {
             <h1>
               Chọn thời lượng <em>phù hợp</em>
             </h1>
-            <p>4 chế độ, từ 5 phút làm nhanh tới thi thử đầy đủ đúng cấu trúc Aptis.</p>
+            <p>3 chế độ, từ 30 phút làm nhanh tới thi thử đầy đủ.</p>
           </div>
         </div>
         {MOCK_CONFIGS.map((m) => (
@@ -817,7 +830,7 @@ export const App: React.FC = () => {
     // nên phần tử đầu luôn là lượt mock gần nhất — không phân biệt đầy đủ hay rút gọn.
     const last = state.hist[0];
     const lastRank = last ? rank(last) : null;
-    const isQuickLast = last ? Boolean(last.mockId) && last.mockId !== 'full' : false;
+    const isQuickLast = last ? Boolean(last.mockId) && last.mockId !== 'full' && last.mockId !== 'short' : false;
     const rawAutoLast = last
       ? (['g', 'r', 'l'] as SkillCode[]).reduce(
           (acc, k) => {
@@ -833,7 +846,7 @@ export const App: React.FC = () => {
       : ([0, 0] as [number, number]);
     return (
       <>
-        <h1 style={{ marginBottom: 14 }}>Kết quả</h1>
+        <h1 style={{ marginBottom: 14 }}>CEFR Level</h1>
         {last && isQuickLast ? (
           <>
             <div className="hero row">
@@ -855,10 +868,18 @@ export const App: React.FC = () => {
               ))}
             </div>
             <div className="why" style={{ marginBottom: 10 }}>
-              Bài Nhanh/Vừa/Dài chỉ có vài câu mỗi kỹ năng nên bậc này chỉ là ước tính rất thô theo
+              Bài thi thời lượng ngắn có ít câu hơn nên bậc này chỉ là ước tính rất thô theo
               % câu đúng, không chính xác như "Thi thử" đầy đủ (162 phút).
             </div>
           </>
+        ) : last?.mockId === 'short' ? (
+          <div className="hero row">
+            <span className="grow"><b>Điểm 3 kỹ năng</b><div>{last.n}</div></span>
+            <span style={{ textAlign: 'right' }}>
+              <b>{total(last).v ?? '–'}/{total(last).max}</b>
+              {total(last).wait ? <div className="m">tạm tính</div> : null}
+            </span>
+          </div>
         ) : last && lastRank ? (
           <>
             <div className="hero row">
@@ -900,7 +921,7 @@ export const App: React.FC = () => {
         <br />
         {state.hist.length ? (
           state.hist.map((h, idx) => {
-            const isQuick = Boolean(h.mockId) && h.mockId !== 'full';
+            const isQuick = Boolean(h.mockId) && h.mockId !== 'full' && h.mockId !== 'short';
             const t = total(h);
             const r = rank(h);
             const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
@@ -925,7 +946,7 @@ export const App: React.FC = () => {
                   <b>{h.n}</b>
                   <div className="m">{h.at || h.d}</div>
                 </span>
-                {!onlyG(h) && !isQuick ? <span className="lv">{r || 'Chờ điểm'}</span> : null}
+                {!onlyG(h) && !isQuick ? <span className="lv">{r || (h.mockId === 'short' ? '3 kỹ năng' : 'Chờ điểm')}</span> : null}
                 <span style={{ textAlign: 'right' }}>
                   {isQuick ? (
                     <>
@@ -953,18 +974,20 @@ export const App: React.FC = () => {
             style={{ marginTop: 10 }}
             onClick={() => setConfirmClearHist(true)}
           >
-            Xoá toàn bộ kết quả
+            Xoá toàn bộ lịch sử CEFR Level
           </button>
         ) : null}
       </>
     );
   };
 
+  const hasFooter = !run || (!run.mock && !run.done && tab === 'home');
+  const readingPractice = tab === 'home' && (sk === 'r' || run?.secs[run.s]?.k === 'r') && !run?.mock;
   const tabIndex = (['home', 'mock', 'res'] as const).indexOf(tab);
 
   return (
     <>
-      <main id="app">
+      <main id="app" className={`${hasFooter ? 'with-footer' : ''} ${readingPractice ? 'reading-practice' : ''}`}>
         <div className="headerUtils">
           <FontSizeControl />
           <ThemeToggle />
@@ -1003,7 +1026,7 @@ export const App: React.FC = () => {
         )}
       </main>
 
-      {!run && !vocabLearnOpen ? (
+      {hasFooter ? (
         <nav className="bottom-nav">
           <div style={{ '--ix': tabIndex } as React.CSSProperties}>
             <i className="ind" />
@@ -1011,14 +1034,17 @@ export const App: React.FC = () => {
               [
                 ['home', '◉', 'Kỹ năng'],
                 ['mock', '◷', 'Thi thử'],
-                ['res', '★', 'Kết quả'],
+                ['res', '★', 'CEFR Level'],
               ] as const
             ).map(([id, ico, label]) => (
               <button
                 key={id}
                 type="button"
                 aria-current={tab === id}
-                onClick={() => goTab(id)}
+                onClick={() => {
+                  if (run && !run.done) setPendingTab(id);
+                  else goTab(id);
+                }}
               >
                 <b>{ico}</b>
                 {label}
@@ -1028,6 +1054,15 @@ export const App: React.FC = () => {
         </nav>
       ) : null}
 
+      <ConfirmDialog
+        message={pendingTab ? 'Thoát bài? Bài đang làm sẽ không được lưu.' : null}
+        danger
+        onCancel={() => setPendingTab(null)}
+        onConfirm={() => {
+          if (pendingTab) goTab(pendingTab);
+          setPendingTab(null);
+        }}
+      />
       <ConfirmDialog
         message={confirmClearHist ? 'Xoá toàn bộ kết quả đã kiểm tra? Không thể hoàn tác.' : null}
         danger

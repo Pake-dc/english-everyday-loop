@@ -11,7 +11,7 @@ export function today(): string {
 // Tên đúng của các phiên "Thi thử" (xem MOCK_CONFIGS/startMock trong App.tsx) — dùng để
 // dọn các lượt luyện tập nhỏ trong phần Kỹ năng đã lỡ lưu vào lịch sử trước khi có quy
 // định "chỉ Thi thử mới lưu vào Kết quả". Mọi tên khác chắc chắn là bài luyện tập.
-const MOCK_NAMES = new Set(['Thi thử', 'Nhanh · 5 phút', 'Vừa · 30 phút', 'Dài · 60 phút']);
+const MOCK_NAMES = new Set(['Thi thử', 'Nhanh · 5 phút', 'Vừa · 30 phút', 'Dài · 60 phút', 'Nhanh · 30 phút', 'Rút gọn · 150 phút']);
 
 export function loadState(): UserState {
   const def: UserState = { hist: [], done: {}, ratio: 30, lastPos: {} };
@@ -63,6 +63,7 @@ export function saveActiveSession(run: RunState | null): void {
       mock: run.mock,
       key: run.key,
       mockId: run.mockId,
+      nav: run.nav,
       secs: run.secs.map((sec) => ({
         k: sec.k,
         min: sec.min,
@@ -127,6 +128,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
       mock: saved.mock,
       key: saved.key,
       mockId: saved.mockId,
+      nav: saved.nav,
       pend: [],
       sum: {},
     };

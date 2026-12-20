@@ -1,9 +1,9 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { loadVocabLearn, loadVocabSynonymLinks, shuf } from '../data';
+import { loadVocabLearn, loadVocabSynonymLinks, norm, shuf } from '../data';
 import type { VocabLearnData, VocabLearnEntry } from '../types';
 
 const STORE_KEY = 'aptis_vocab_learn_v1';
-const SIZES = [20, 40] as const;
+const SIZES = [30, 50] as const;
 
 type Screen = 'start' | 'quiz' | 'summary' | 'browse';
 type Dir = 'enVi' | 'viEn';
@@ -60,22 +60,48 @@ function saveStore(s: Store): void {
 }
 
 function pickBatch(pool: VocabLearnEntry[], learnedIds: Set<string>, size: number): string[] {
-  if (pool.length <= size) return shuf(pool).map((x) => x.id);
   const fresh = shuf(pool.filter((x) => !learnedIds.has(x.id)));
   const done = shuf(pool.filter((x) => learnedIds.has(x.id)));
-  return [...fresh, ...done].slice(0, size).map((x) => x.id);
+  const words = new Set<string>();
+  const meanings = new Set<string>();
+  const ids: string[] = [];
+  for (const entry of [...fresh, ...done]) {
+    const word = norm(entry.w);
+    const meaning = norm(entry.vi);
+    if (words.has(word) || meanings.has(meaning)) continue;
+    words.add(word);
+    meanings.add(meaning);
+    ids.push(entry.id);
+    if (ids.length === size) break;
+  }
+  return ids;
 }
 
-function buildQuestions(batchItems: VocabLearnEntry[]): Question[] {
-  const qs: Question[] = [];
-  for (const entry of batchItems) {
-    for (const dir of ['enVi', 'viEn'] as Dir[]) {
-      const others = shuf(batchItems.filter((x) => x.id !== entry.id)).slice(0, 3);
-      const options = shuf([entry, ...others]);
-      qs.push({ entry, dir, options, correctIdx: options.findIndex((o) => o.id === entry.id) });
+function meaningKeys(entry: VocabLearnEntry): string[] {
+  return entry.vi.replace(/\([^)]*\)/g, '').split(/[,;\/]/).map(norm).filter(Boolean);
+}
+
+function buildQuestions(
+  batchItems: VocabLearnEntry[], pool: VocabLearnEntry[], dir: Dir,
+  synonyms: Record<string, string[]>,
+): Question[] {
+  return shuf(batchItems).map((entry) => {
+    const options = [entry];
+    const words = new Set([norm(entry.w), ...(synonyms[entry.w.toLowerCase()] || []).map(norm)]);
+    const meanings = new Set(meaningKeys(entry));
+    for (const candidate of shuf(pool)) {
+      const word = norm(candidate.w);
+      const keys = meaningKeys(candidate);
+      if (words.has(word) || keys.some((key) => meanings.has(key))) continue;
+      if ((synonyms[candidate.w.toLowerCase()] || []).some((syn) => words.has(norm(syn)))) continue;
+      options.push(candidate);
+      words.add(word);
+      keys.forEach((key) => meanings.add(key));
+      if (options.length === 6) break;
     }
-  }
-  return shuf(qs);
+    const shuffled = shuf(options);
+    return { entry, dir, options: shuffled, correctIdx: shuffled.findIndex((o) => o.id === entry.id) };
+  });
 }
 
 const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
@@ -94,7 +120,8 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [store, setStore] = useState<Store>(loadStore);
 
   const [screen, setScreen] = useState<Screen>('start');
-  const [batchSize, setBatchSize] = useState<number>(20);
+  const [batchSize, setBatchSize] = useState<number>(30);
+  const [dir, setDir] = useState<Dir>('enVi');
   const [questions, setQuestions] = useState<Question[]>([]);
   const [qi, setQi] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -134,7 +161,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
   const startQuizFor = (batchIds: string[]) => {
     const items = pool.filter((x) => batchIds.includes(x.id));
-    setQuestions(buildQuestions(items));
+    setQuestions(buildQuestions(items, pool, dir, synonyms));
     setQi(0);
     setPicked(null);
     setScore(0);
@@ -192,7 +219,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   if (err) {
     return (
       <>
-        <PageHeader title="Học từ mới" onBack={onClose} />
+        <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
         <div className="card m">{err}</div>
       </>
     );
@@ -201,7 +228,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   if (!data) {
     return (
       <>
-        <PageHeader title="Học từ mới" onBack={onClose} />
+        <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
         <p className="sub">Đang tải…</p>
       </>
     );
@@ -211,20 +238,26 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     const learnedCount = store.learned.length;
     return (
       <>
-        <PageHeader title="Học từ mới" onBack={onClose} />
+        <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
         <p className="eyebrow">Sổ tay từ vựng</p>
         <h1>Chọn số lượng để luyện</h1>
         <p className="sub">
-          {pool.length} mục (từ đơn + cụm động từ/cụm từ) · Đã thuộc {learnedCount}/{pool.length}. Mỗi
-          lượt kiểm tra ngẫu nhiên 2 chiều Anh ⇄ Việt, khác với mục "Từ vựng" (luyện ghép từ đồng
-          nghĩa).
+          {pool.length} mục (từ đơn + cụm động từ/cụm từ) · Đã thuộc {learnedCount}/{pool.length}. Mỗi lượt có một chiều dịch cố định và 6 đáp án mỗi câu.
         </p>
-        <div className="grid2">
+        <div className="seg" aria-label="Chiều dịch">
+          {(['enVi', 'viEn'] as const).map((value) => (
+            <button key={value} type="button" className={dir === value ? 'sel' : ''}
+              aria-pressed={dir === value} onClick={() => setDir(value)}>
+              {value === 'enVi' ? 'Anh → Việt' : 'Việt → Anh'}
+            </button>
+          ))}
+        </div>
+        <div className="grid2 daily-choices">
           {SIZES.map((size) => (
             <button key={size} type="button" className="card sk" onClick={() => openSize(size)}>
               <span className="grow">
-                <b>{size} từ</b>
-                <div className="m">{size * 2} câu trắc nghiệm</div>
+                <b>{size} câu</b>
+                <div className="m">Trắc nghiệm</div>
               </span>
             </button>
           ))}
@@ -245,7 +278,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     if (!questions.length) {
       return (
         <>
-          <PageHeader title="Học từ mới" onBack={() => setScreen('start')} />
+          <PageHeader title="Từ vựng mỗi ngày" onBack={() => setScreen('start')} />
           <div className="card m">Chưa có từ nào.</div>
         </>
       );
@@ -255,7 +288,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     const isLearned = learnedSet.has(q.entry.id);
     return (
       <>
-        <PageHeader title="Học từ mới" onBack={() => setScreen('start')} />
+        <PageHeader title="Từ vựng mỗi ngày" onBack={() => setScreen('start')} />
         <div className="row" style={{ justifyContent: 'space-between', alignItems: 'center' }}>
           <p className="m" style={{ margin: 0 }}>
             Câu {qi + 1}/{questions.length} · {q.dir === 'enVi' ? 'Anh → Việt' : 'Việt → Anh'}
@@ -285,7 +318,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
               disabled={picked !== null}
               onClick={() => answer(i)}
             >
-              <span className="ltr">{'ABCD'[i]}</span>
+              <span className="ltr">{'ABCDEF'[i]}</span>
               <span className="tx">{label}</span>
               {cls === 'ok' ? <span className="st">✓</span> : cls === 'no' ? <span className="st">✕</span> : null}
             </button>
@@ -317,7 +350,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
       .filter(Boolean) as VocabLearnEntry[];
     return (
       <>
-        <PageHeader title="Học từ mới" onBack={() => setScreen('start')} />
+        <PageHeader title="Từ vựng mỗi ngày" onBack={() => setScreen('start')} />
         <h1>
           Kết quả: {score}/{total}
         </h1>
@@ -357,7 +390,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   return (
     <>
       <PageHeader
-        title="Học từ mới · Danh sách"
+        title="Từ vựng mỗi ngày · Danh sách"
         onBack={() => setScreen(questions.length ? 'quiz' : 'start')}
       />
       {allLearned ? <p className="card m">Bạn đã thuộc hết, có thể ôn lại ngẫu nhiên 🎉</p> : null}
