@@ -931,7 +931,7 @@
     {
       "w": "received",
       "pos": "v",
-      "vi": "đã nhận được (receive)",
+      "vi": "đã nhận được",
       "topic": "general",
       "ex": "",
       "id": "vw_0117"
@@ -1011,7 +1011,7 @@
     {
       "w": "activities",
       "pos": "n",
-      "vi": "các hoạt động (activity)",
+      "vi": "các hoạt động",
       "topic": "general",
       "ex": "",
       "id": "vw_0127"
@@ -1163,7 +1163,7 @@
     {
       "w": "skills",
       "pos": "n",
-      "vi": "kỹ năng (skill)",
+      "vi": "kỹ năng",
       "topic": "general",
       "ex": "",
       "id": "vw_0146"
@@ -1171,7 +1171,7 @@
     {
       "w": "visitors",
       "pos": "n",
-      "vi": "khách tham quan (visitor)",
+      "vi": "khách tham quan",
       "topic": "general",
       "ex": "",
       "id": "vw_0147"
@@ -1251,7 +1251,7 @@
     {
       "w": "individuals",
       "pos": "n",
-      "vi": "cá nhân, từng người (individual)",
+      "vi": "cá nhân, từng người",
       "topic": "general",
       "ex": "",
       "id": "vw_0157"
@@ -1459,7 +1459,7 @@
     {
       "w": "course",
       "pos": "n",
-      "vi": "khoá học; (of course: dĩ nhiên)",
+      "vi": "khoá học; dĩ nhiên",
       "topic": "general",
       "ex": "",
       "id": "vw_0183"
@@ -1507,7 +1507,7 @@
     {
       "w": "experiences",
       "pos": "n",
-      "vi": "trải nghiệm (experience)",
+      "vi": "trải nghiệm",
       "topic": "general",
       "ex": "",
       "id": "vw_0189"
@@ -1819,7 +1819,7 @@
     {
       "w": "products",
       "pos": "n",
-      "vi": "sản phẩm (product)",
+      "vi": "sản phẩm",
       "topic": "general",
       "ex": "",
       "id": "vw_0228"
@@ -1827,7 +1827,7 @@
     {
       "w": "benefits",
       "pos": "n",
-      "vi": "lợi ích (benefit)",
+      "vi": "lợi ích",
       "topic": "general",
       "ex": "",
       "id": "vw_0229"
@@ -1875,7 +1875,7 @@
     {
       "w": "allows",
       "pos": "v",
-      "vi": "cho phép (allow)",
+      "vi": "cho phép",
       "topic": "general",
       "ex": "",
       "id": "vw_0235"
@@ -1915,7 +1915,7 @@
     {
       "w": "means",
       "pos": "n",
-      "vi": "phương tiện; có nghĩa là (mean)",
+      "vi": "phương tiện; có nghĩa là",
       "topic": "general",
       "ex": "",
       "id": "vw_0240"
@@ -2019,7 +2019,7 @@
     {
       "w": "challenges",
       "pos": "n",
-      "vi": "thử thách (challenge)",
+      "vi": "thử thách",
       "topic": "general",
       "ex": "",
       "id": "vw_0253"
@@ -2035,7 +2035,7 @@
     {
       "w": "meals",
       "pos": "n",
-      "vi": "bữa ăn (meal)",
+      "vi": "bữa ăn",
       "topic": "general",
       "ex": "",
       "id": "vw_0255"
@@ -2067,7 +2067,7 @@
     {
       "w": "messages",
       "pos": "n",
-      "vi": "tin nhắn (message)",
+      "vi": "tin nhắn",
       "topic": "general",
       "ex": "",
       "id": "vw_0259"
@@ -3123,7 +3123,7 @@
     {
       "w": "addition",
       "pos": "n",
-      "vi": "sự bổ sung (in addition: ngoài ra)",
+      "vi": "sự bổ sung; ngoài ra",
       "topic": "general",
       "ex": "",
       "id": "vw_0391"
@@ -4684,7 +4684,7 @@
       "id": "vw_0586",
       "w": "faithfully",
       "pos": "adv",
-      "vi": "chân thành (Yours faithfully, cuối thư trang trọng)",
+      "vi": "chân thành (dùng trong cách kết thư trang trọng)",
       "topic": "general",
       "ex": ""
     },
@@ -7787,14 +7787,6 @@
       "ex": ""
     },
     {
-      "id": "vp_0112",
-      "w": "take part in",
-      "pos": "phr.v",
-      "vi": "tham gia vào",
-      "topic": "general",
-      "ex": ""
-    },
-    {
       "id": "vp_0113",
       "w": "focus on",
       "pos": "phr.v",
@@ -7881,6 +7873,1478 @@
       "vi": "ví dụ như",
       "topic": "general",
       "ex": ""
+    },
+    {
+      "w": "Third time is a charm",
+      "pos": "idiom",
+      "vi": "lần thứ ba sẽ thành công, quá tam ba bận",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0124"
+    },
+    {
+      "w": "through thick and thin",
+      "pos": "idiom",
+      "vi": "bất chấp mọi hoàn cảnh khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0125"
+    },
+    {
+      "w": "take sb for a ride",
+      "pos": "idiom",
+      "vi": "lừa gạt, chơi xỏ ai đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0126"
+    },
+    {
+      "w": "set someone straight",
+      "pos": "idiom",
+      "vi": "nói cho ai đó sự thật về một tình huống mà người đó chưa hiểu",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0127"
+    },
+    {
+      "w": "give sb a run for his/her/their money",
+      "pos": "idiom",
+      "vi": "không cho phép ai đó chiến thắng dễ dàng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0128"
+    },
+    {
+      "w": "head start",
+      "pos": "idiom",
+      "vi": "thuận lợi, ưu thế có trước",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0129"
+    },
+    {
+      "w": "strike while the iron is hot",
+      "pos": "idiom",
+      "vi": "tận dụng cơ hội đang có",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0130"
+    },
+    {
+      "w": "the light at the end of the tunnel",
+      "pos": "idiom",
+      "vi": "dấu hiệu cho biết việc gì sẽ sớm thoát khỏi hoàn cảnh khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0131"
+    },
+    {
+      "w": "read between the lines",
+      "pos": "idiom",
+      "vi": "cố gắng hiểu cảm xúc hoặc ý định thực sự của ai đó từ những gì họ nói hoặc viết",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0132"
+    },
+    {
+      "w": "walking on thin ice",
+      "pos": "idiom",
+      "vi": "hoàn cảnh khó khăn dễ dẫn đến thất bại",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0133"
+    },
+    {
+      "w": "off the hook",
+      "pos": "idiom",
+      "vi": "thoát khỏi trở ngại, khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0134"
+    },
+    {
+      "w": "the time is ripe",
+      "pos": "idiom",
+      "vi": "thời điểm thích hợp",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0135"
+    },
+    {
+      "w": "leave sb out in the cold",
+      "pos": "idiom",
+      "vi": "không cho phép ai trở thành một phần của nhóm, phớt lờ ai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0136"
+    },
+    {
+      "w": "boil the ocean",
+      "pos": "idiom",
+      "vi": "lãng phí thời gian, không đáng làm, không thể làm được",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0137"
+    },
+    {
+      "w": "Cool one's heels",
+      "pos": "idiom",
+      "vi": "đứng chờ mỏi chân",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0138"
+    },
+    {
+      "w": "The in thing",
+      "pos": "idiom",
+      "vi": "thứ thịnh hành, thời thượng, đang được ưa chuộng, đang là mốt",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0139"
+    },
+    {
+      "w": "sit on the fence",
+      "pos": "idiom",
+      "vi": "trì hoãn đưa ra quyết định, trung lập, không theo phe nào",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0140"
+    },
+    {
+      "w": "paint the town red",
+      "pos": "idiom",
+      "vi": "đi chơi, đi đến các quán rượu, câu lạc bộ đi bar",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0141"
+    },
+    {
+      "w": "Best thing since sliced bread",
+      "pos": "idiom",
+      "vi": "một cái gì/ người nào đó rất tốt, quan trọng hay hữu ích",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0142"
+    },
+    {
+      "w": "flat out",
+      "pos": "idiom",
+      "vi": "hoàn toàn, hết sức",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0143"
+    },
+    {
+      "w": "out of the frying pan into the fire",
+      "pos": "idiom",
+      "vi": "tránh vỏ dưa gặp vỏ dừa",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0144"
+    },
+    {
+      "w": "slippery slope",
+      "pos": "idiom",
+      "vi": "chiều hướng có thể dễ dàng dẫn đến thất bại, tai họa",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0145"
+    },
+    {
+      "w": "Take sth with a grain/pinch of salt",
+      "pos": "idiom",
+      "vi": "không hoàn toàn tin tưởng cái gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0146"
+    },
+    {
+      "w": "a wolf in sheep's clothing",
+      "pos": "idiom",
+      "vi": "cáo già đóng giả cừu non, người có lòng dạ xấu xa bên trong nhưng bề ngoài lại đàng hoàng, tử tế",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0147"
+    },
+    {
+      "w": "spill the beans",
+      "pos": "idiom",
+      "vi": "tiết lộ bí mật",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0148"
+    },
+    {
+      "w": "have egg on your face",
+      "pos": "idiom",
+      "vi": "cảm thấy xấu hổ, ngượng vì những điều đã làm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0149"
+    },
+    {
+      "w": "bite off more than you can chew",
+      "pos": "idiom",
+      "vi": "cố gắng làm điều gì đó mà quá khó với bạn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0150"
+    },
+    {
+      "w": "storm in a teacup",
+      "pos": "idiom",
+      "vi": "việc bé xé ra to, chuyện đại sự việc",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0151"
+    },
+    {
+      "w": "bite the bullet",
+      "pos": "idiom",
+      "vi": "nhẫn nhục chịu đựng, ngậm đắng nuốt cay",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0152"
+    },
+    {
+      "w": "every cloud has a silver lining",
+      "pos": "idiom",
+      "vi": "dù hoàn cảnh có khó khăn, tồi tệ như thế nào thì cũng có một điều tốt đẹp hơn, trong cái rủi cũng có cái may",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0153"
+    },
+    {
+      "w": "green thumb",
+      "pos": "idiom",
+      "vi": "người giỏi về trồng trọt, làm vườn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0154"
+    },
+    {
+      "w": "go the extra mile",
+      "pos": "idiom",
+      "vi": "nỗ lực nhiều hơn mong đợi của bạn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0155"
+    },
+    {
+      "w": "get/start the ball rolling",
+      "pos": "idiom",
+      "vi": "bắt đầu điều gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0156"
+    },
+    {
+      "w": "fill in for someone",
+      "pos": "idiom",
+      "vi": "làm hết sức có thể để thay thế (lấp chỗ trống) cho ai đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0157"
+    },
+    {
+      "w": "a breath of fresh air",
+      "pos": "idiom",
+      "vi": "một luồng sinh khí mới",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0158"
+    },
+    {
+      "w": "early bird",
+      "pos": "idiom",
+      "vi": "người luôn thức dậy sớm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0159"
+    },
+    {
+      "w": "no hard feelings",
+      "pos": "idiom",
+      "vi": "Không giận chứ, không buồn chứ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0160"
+    },
+    {
+      "w": "hit the hay",
+      "pos": "idiom",
+      "vi": "đi ngủ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0161"
+    },
+    {
+      "w": "sick to death",
+      "pos": "idiom",
+      "vi": "chán, ngán, ngấy",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0162"
+    },
+    {
+      "w": "give sth your best shot",
+      "pos": "idiom",
+      "vi": "làm điều gì đó tốt nhất có thể",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0163"
+    },
+    {
+      "w": "explore all avenues",
+      "pos": "idiom",
+      "vi": "suy tính đến các hướng/bước để tránh xảy ra vấn đề/hậu quả xấu",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0164"
+    },
+    {
+      "w": "throw in the towel",
+      "pos": "idiom",
+      "vi": "thừa nhận thất bại",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0165"
+    },
+    {
+      "w": "let sleeping dogs lie",
+      "pos": "idiom",
+      "vi": "tránh nhắc lại chuyện gì đã qua, chuyện gì đã qua hãy để nó qua",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0166"
+    },
+    {
+      "w": "the whole nine yards",
+      "pos": "idiom",
+      "vi": "toàn bộ mọi cái gì đó, bao gồm tất cả mọi thứ có liên quan đến nó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0167"
+    },
+    {
+      "w": "off the top of your head",
+      "pos": "idiom",
+      "vi": "nói ngay không cần suy nghĩ, đã biết sẵn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0168"
+    },
+    {
+      "w": "down in the dumps",
+      "pos": "idiom",
+      "vi": "không vui",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0169"
+    },
+    {
+      "w": "miss the boat",
+      "pos": "idiom",
+      "vi": "đánh mất cơ hội",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0170"
+    },
+    {
+      "w": "white elephant",
+      "pos": "idiom",
+      "vi": "một cái gì đó tốn rất nhiều tiền nhưng không hữu ích",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0171"
+    },
+    {
+      "w": "flat broke",
+      "pos": "idiom",
+      "vi": "rỗng túi, cháy túi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0172"
+    },
+    {
+      "w": "wee hours",
+      "pos": "idiom",
+      "vi": "lúc nửa đêm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0173"
+    },
+    {
+      "w": "keep your nose to the grindstone",
+      "pos": "idiom",
+      "vi": "làm việc chăm chỉ mà không nghỉ ngơi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0174"
+    },
+    {
+      "w": "stab sb in the back",
+      "pos": "idiom",
+      "vi": "làm điều gì đó có hại cho người đã tin tưởng bạn, đâm sau lưng người nào đó.",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0175"
+    },
+    {
+      "w": "break out in a cold sweat",
+      "pos": "idiom",
+      "vi": "đột nhiên trở nên lo lắng, sợ hãi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0176"
+    },
+    {
+      "w": "shoot yourself in the foot",
+      "pos": "idiom",
+      "vi": "một người cố ý làm hại người khác, nhưng rốt cuộc lại làm hại chính mình, gây ông đập lưng ông",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0177"
+    },
+    {
+      "w": "be as fresh as a daisy",
+      "pos": "idiom",
+      "vi": "tràn đầy năng lượng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0178"
+    },
+    {
+      "w": "be in the dark",
+      "pos": "idiom",
+      "vi": "không được thông báo về những điều cần biết, mù tịt",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0179"
+    },
+    {
+      "w": "put sb in the picture",
+      "pos": "idiom",
+      "vi": "nói với ai về một sự thật",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0180"
+    },
+    {
+      "w": "a month of Sundays",
+      "pos": "idiom",
+      "vi": "rất lâu, hiếm khi xảy ra",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0181"
+    },
+    {
+      "w": "seize the day",
+      "pos": "idiom",
+      "vi": "quý trọng ngày tháng, nắm bắt thời cơ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0182"
+    },
+    {
+      "w": "time is money",
+      "pos": "idiom",
+      "vi": "thời gian là vàng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0183"
+    },
+    {
+      "w": "twenty-four seven",
+      "pos": "idiom",
+      "vi": "24 trên 7, mọi lúc",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0184"
+    },
+    {
+      "w": "pass the baton",
+      "pos": "idiom",
+      "vi": "trao lại trọng trách hoặc công việc cho người khác.",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0185"
+    },
+    {
+      "w": "work like a beaver",
+      "pos": "idiom",
+      "vi": "làm việc đầu tắt mặt tối",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0186"
+    },
+    {
+      "w": "bed of nails",
+      "pos": "idiom",
+      "vi": "một tình huống khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0187"
+    },
+    {
+      "w": "a whole new ball game",
+      "pos": "idiom",
+      "vi": "một tình huống hoàn toàn khác lúc trước, cục diện hoàn toàn mới",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0188"
+    },
+    {
+      "w": "make a beeline for sb/sth",
+      "pos": "idiom",
+      "vi": "đi thẳng đến ai/cái gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0189"
+    },
+    {
+      "w": "be out of your depth",
+      "pos": "idiom",
+      "vi": "trong tình thế khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0190"
+    },
+    {
+      "w": "do (sb) a good turn",
+      "pos": "idiom",
+      "vi": "làm điều gì đó giúp đỡ người khác",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0191"
+    },
+    {
+      "w": "beauty is only skin deep",
+      "pos": "idiom",
+      "vi": "tốt gỗ hơn tốt nước sơn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0192"
+    },
+    {
+      "w": "easier said than done",
+      "pos": "idiom",
+      "vi": "nói thì dễ làm thì khó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0193"
+    },
+    {
+      "w": "while there's life, there's hope",
+      "pos": "idiom",
+      "vi": "còn nước còn tát",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0194"
+    },
+    {
+      "w": "take sth as amiss",
+      "pos": "idiom",
+      "vi": "không hiểu cái gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0195"
+    },
+    {
+      "w": "It strikes someone as strange/funny/odd (that)",
+      "pos": "idiom",
+      "vi": "điều gì đó khiến ai là lạ lùng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0196"
+    },
+    {
+      "w": "sleep on it",
+      "pos": "idiom",
+      "vi": "suy nghĩ kĩ từ trước khi đưa ra quyết định",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0197"
+    },
+    {
+      "w": "hard of hearing",
+      "pos": "idiom",
+      "vi": "nghễnh ngãng, hơi lãng tai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0198"
+    },
+    {
+      "w": "the more the merrier",
+      "pos": "idiom",
+      "vi": "càng đông càng vui",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0199"
+    },
+    {
+      "w": "cut corners",
+      "pos": "idiom",
+      "vi": "đi tắt, đốt cháy giai đoạn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0200"
+    },
+    {
+      "w": "drive a hard bargain",
+      "pos": "idiom",
+      "vi": "mặc cả nhiều lần với nhau để hai bên đều có lợi, thương lượng gay gắt",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0201"
+    },
+    {
+      "w": "let the cat out of the bag",
+      "pos": "idiom",
+      "vi": "để lộ bí mật",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0202"
+    },
+    {
+      "w": "stay the course",
+      "pos": "idiom",
+      "vi": "tiếp tục làm một cái gì đó cho đến khi nó kết thúc hoặc cho đến khi bạn đạt được mục tiêu",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0203"
+    },
+    {
+      "w": "hit the bottle",
+      "pos": "idiom",
+      "vi": "uống nhiều rượu, nhậu nhẹt",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0204"
+    },
+    {
+      "w": "make a mountain out of a molehill",
+      "pos": "idiom",
+      "vi": "làm cho một vấn đề nhỏ có vẻ như là một vấn đề nghiêm trọng, việc bé xé ra to",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0205"
+    },
+    {
+      "w": "hit the nail on the head",
+      "pos": "idiom",
+      "vi": "nói đúng trọng tâm vấn đề",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0206"
+    },
+    {
+      "w": "the dust settles",
+      "pos": "idiom",
+      "vi": "mọi chuyện dịu lại, bình tĩnh lại, lắng xuống",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0207"
+    },
+    {
+      "w": "put sth to sleep",
+      "pos": "idiom",
+      "vi": "giết động vật bị ốm hoặc quá già",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0208"
+    },
+    {
+      "w": "put/throw a spanner in the works",
+      "pos": "idiom",
+      "vi": "làm gì đó ngăn cái gì thành công, thọc gậy bánh xe",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0209"
+    },
+    {
+      "w": "walk/tread a tightrope",
+      "pos": "idiom",
+      "vi": "xem xét cẩn thận các quyết định hoặc rủi ro mà bạn thực hiện để giải quyết thành công một tình huống khó khăn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0210"
+    },
+    {
+      "w": "get a/your foot in the door",
+      "pos": "idiom",
+      "vi": "bước vào công việc kinh doanh ở quy mô nhỏ nhưng có cơ hội thành công trong tương lai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0211"
+    },
+    {
+      "w": "turn the tables on sb",
+      "pos": "idiom",
+      "vi": "giành lại ưu thế so với ai, làm đảo lộn lại tình thế đối với ai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0212"
+    },
+    {
+      "w": "twist someone's arm",
+      "pos": "idiom",
+      "vi": "thuyết phục ai làm việc gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0213"
+    },
+    {
+      "w": "be off the mark",
+      "pos": "idiom",
+      "vi": "không đúng, sai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0214"
+    },
+    {
+      "w": "back the wrong horse",
+      "pos": "idiom",
+      "vi": "đưa ra quyết định sai, ủng hộ sai người/ cái gì",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0215"
+    },
+    {
+      "w": "Be barking up the wrong tree",
+      "pos": "idiom",
+      "vi": "sai lầm khi tìm cách giải quyết một vấn đề hoặc cách thức để đạt được điều gì.",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0216"
+    },
+    {
+      "w": "in a nutshell",
+      "pos": "idiom",
+      "vi": "nói tóm lại",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0217"
+    },
+    {
+      "w": "under oath",
+      "pos": "idiom",
+      "vi": "thề nói thật trước tòa án",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0218"
+    },
+    {
+      "w": "dressed to kill",
+      "pos": "idiom",
+      "vi": "ăn mặc rất đẹp, sành điệu",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0219"
+    },
+    {
+      "w": "birds of a feather",
+      "pos": "idiom",
+      "vi": "người tầm người mà tầm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0220"
+    },
+    {
+      "w": "Money laundering",
+      "pos": "idiom",
+      "vi": "hoạt động rửa tiền",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0221"
+    },
+    {
+      "w": "a streak of luck",
+      "pos": "idiom",
+      "vi": "một chuỗi may mắn liên tiếp",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0222"
+    },
+    {
+      "w": "have bigger/other fish to fry",
+      "pos": "idiom",
+      "vi": "có một điều gì quan trọng hơn để làm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0223"
+    },
+    {
+      "w": "knock on wood",
+      "pos": "idiom",
+      "vi": "trộm vía, cầu may mắn (khi sự dụng câu trên, bạn cần gõ tay vào vật gì đó bằng gỗ)",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0224"
+    },
+    {
+      "w": "get/have your ducks in a row",
+      "pos": "idiom",
+      "vi": "chuẩn bị tốt hoặc tổ chức tốt cho điều gì đó sắp xảy ra",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0225"
+    },
+    {
+      "w": "take a back seat",
+      "pos": "idiom",
+      "vi": "chỉ tham gia một phần ít nổi bật trong việc gì",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0226"
+    },
+    {
+      "w": "turn a blind eye",
+      "pos": "idiom",
+      "vi": "vờ như không thấy, nhắm mắt làm ngơ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0227"
+    },
+    {
+      "w": "have/keep your ear to the ground",
+      "pos": "idiom",
+      "vi": "lắng nghe hay chú ý đến những xu hướng mới",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0228"
+    },
+    {
+      "w": "break new ground",
+      "pos": "idiom",
+      "vi": "phát hiện ra cái gì mới",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0229"
+    },
+    {
+      "w": "close/shut the door on sth",
+      "pos": "idiom",
+      "vi": "không xét đến việc gì, làm cho không có khả năng thực hiện được",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0230"
+    },
+    {
+      "w": "pour/throw cold water on sth",
+      "pos": "idiom",
+      "vi": "chỉ trích ý kiến hoặc ý tưởng của ai đó và ngăn mọi người tin họ hoặc hào hứng với họ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0231"
+    },
+    {
+      "w": "come to a head",
+      "pos": "idiom",
+      "vi": "đạt đến đỉnh điểm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0232"
+    },
+    {
+      "w": "run its course",
+      "pos": "idiom",
+      "vi": "phát triển và kết thúc một cách tự nhiên",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0233"
+    },
+    {
+      "w": "face the music",
+      "pos": "idiom",
+      "vi": "chịu trận",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0234"
+    },
+    {
+      "w": "move heaven and earth",
+      "pos": "idiom",
+      "vi": "làm mọi thứ bạn có thể để, xoay sở đủ trò",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0235"
+    },
+    {
+      "w": "hit the jackpot",
+      "pos": "idiom",
+      "vi": "trúng mánh, trúng số, đột nhiên kiếm được rất nhiều tiền",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0236"
+    },
+    {
+      "w": "hold your tongue",
+      "pos": "idiom",
+      "vi": "đừng nói, không nói nữa",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0237"
+    },
+    {
+      "w": "pour one's heart out to someone",
+      "pos": "idiom",
+      "vi": "dốc bầu tâm sự",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0238"
+    },
+    {
+      "w": "swallow your pride",
+      "pos": "idiom",
+      "vi": "kìm nén tự ái, đẹp tự ái, nén sự kiêu hãnh",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0239"
+    },
+    {
+      "w": "on the ropes",
+      "pos": "idiom",
+      "vi": "làm một cách tệ hại và có khả năng thất bại",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0240"
+    },
+    {
+      "w": "shut one's eye",
+      "pos": "idiom",
+      "vi": "nhắm mắt làm ngơ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0241"
+    },
+    {
+      "w": "eat your words",
+      "pos": "idiom",
+      "vi": "thừa nhận điều bạn nói trước đây là sai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0242"
+    },
+    {
+      "w": "change hands",
+      "pos": "idiom",
+      "vi": "đổi chủ, đổi quyền sở hữu",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0243"
+    },
+    {
+      "w": "like a cat on a hot tin roof",
+      "pos": "idiom",
+      "vi": "đứng để chỉ người hay bồn chồn, lo lắng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0244"
+    },
+    {
+      "w": "Throw caution to the wind/winds",
+      "pos": "idiom",
+      "vi": "làm cái gì mà không lo lắng về hệ quả, liều lĩnh làm một điều gì đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0245"
+    },
+    {
+      "w": "the apple doesn't fall far from the tree",
+      "pos": "idiom",
+      "vi": "con nhà tông không giống lông cũng giống cánh, hổ phụ sinh hổ tử",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0246"
+    },
+    {
+      "w": "tempt fate",
+      "pos": "idiom",
+      "vi": "liều mạng, hành động liều lĩnh",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0247"
+    },
+    {
+      "w": "throw sb under the bus",
+      "pos": "idiom",
+      "vi": "làm điều gì đó có hại cho người khác để giành lợi thế cho mình",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0248"
+    },
+    {
+      "w": "grease sb's palm",
+      "pos": "idiom",
+      "vi": "bí mật đưa tiền cho ai đó để thuyết phục họ làm điều gì đó cho bạn, hối lộ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0249"
+    },
+    {
+      "w": "give sb the green light",
+      "pos": "idiom",
+      "vi": "cho phép ai hành động, bật đèn xanh cho ai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0250"
+    },
+    {
+      "w": "the pros and cons",
+      "pos": "idiom",
+      "vi": "ưu điểm và khuyết điểm, lợi ích và tác hại",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0251"
+    },
+    {
+      "w": "in your salad days",
+      "pos": "idiom",
+      "vi": "khoảng thời gian còn trẻ, thiếu trải nghiệm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0252"
+    },
+    {
+      "w": "drown your sorrows",
+      "pos": "idiom",
+      "vi": "uống rượu để quên đi vấn đề của bạn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0253"
+    },
+    {
+      "w": "under the table",
+      "pos": "idiom",
+      "vi": "bí mật",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0254"
+    },
+    {
+      "w": "reap what you sow",
+      "pos": "idiom",
+      "vi": "gieo gió gặt bão, thắng hay thua do kết quả của việc bạn đã làm trong quá khứ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0255"
+    },
+    {
+      "w": "think outside the box",
+      "pos": "idiom",
+      "vi": "suy nghĩ một cách sáng tạo, không đi theo lối cũ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0256"
+    },
+    {
+      "w": "the blind leading the blind",
+      "pos": "idiom",
+      "vi": "người mù dẫn người mù đi, chỉ kẻ không biết gì mà lại bảo người khác làm theo mình",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0257"
+    },
+    {
+      "w": "Peeping Tom (n)",
+      "pos": "idiom",
+      "vi": "người hay nhìn trộm phụ nữ thay quần áo",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0258"
+    },
+    {
+      "w": "tear your hair out",
+      "pos": "idiom",
+      "vi": "vò đầu bứt tóc",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0259"
+    },
+    {
+      "w": "sweep sb off their feet",
+      "pos": "idiom",
+      "vi": "làm cho ai cực kì xúc động",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0260"
+    },
+    {
+      "w": "time bomb",
+      "pos": "idiom",
+      "vi": "bom hẹn giờ, bom nổ chậm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0261"
+    },
+    {
+      "w": "skeleton in the/your closet",
+      "pos": "idiom",
+      "vi": "bí mật đáng xấu hổ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0262"
+    },
+    {
+      "w": "a sweet tooth",
+      "pos": "idiom",
+      "vi": "một người hảo ngọt, rất thích đồ ăn ngọt",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0263"
+    },
+    {
+      "w": "let sb in on a secret",
+      "pos": "idiom",
+      "vi": "cho phép ai đó biết điều gì đó mà bạn chưa nói với ai khác",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0264"
+    },
+    {
+      "w": "pop the question",
+      "pos": "idiom",
+      "vi": "cầu hôn",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0265"
+    },
+    {
+      "w": "temper tantrum",
+      "pos": "idiom",
+      "vi": "cơn thị hờn giận dữ, khóc mếu, ầm ĩ (trẻ em)",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0266"
+    },
+    {
+      "w": "pull the rug out (from under someone)",
+      "pos": "idiom",
+      "vi": "đột nhiên lấy đi sự hỗ trợ quan trọng từ ai đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0267"
+    },
+    {
+      "w": "let bygones be bygones",
+      "pos": "idiom",
+      "vi": "cái gì qua hãy để nó qua, bỏ qua chuyện cũ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0268"
+    },
+    {
+      "w": "the night's young",
+      "pos": "idiom",
+      "vi": "vẫn còn sớm mà",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0269"
+    },
+    {
+      "w": "toss a coin",
+      "pos": "idiom",
+      "vi": "tung đồng xu, lấy hên xui",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0270"
+    },
+    {
+      "w": "smell a rat",
+      "pos": "idiom",
+      "vi": "hoài nghi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0271"
+    },
+    {
+      "w": "blow sb a kiss",
+      "pos": "idiom",
+      "vi": "hôn lên tay",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0272"
+    },
+    {
+      "w": "give sb food for thought",
+      "pos": "idiom",
+      "vi": "đưa một ý kiến đáng được xem xét",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0273"
+    },
+    {
+      "w": "child support",
+      "pos": "idiom",
+      "vi": "trợ cấp nuôi con",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0274"
+    },
+    {
+      "w": "Rome wasn't built in a day",
+      "pos": "idiom",
+      "vi": "thành Rome không được xây trong 1 ngày, những việc phức tạp cần thời gian và tính kiên nhẫn mới hoàn thành được.",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0275"
+    },
+    {
+      "w": "occupational hazard",
+      "pos": "idiom",
+      "vi": "sự nguy hiểm nghề nghiệp",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0276"
+    },
+    {
+      "w": "put the cart before the horse",
+      "pos": "idiom",
+      "vi": "làm những việc không đúng thứ tự, cầm đèn chạy trước ô tô",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0277"
+    },
+    {
+      "w": "bull's eye",
+      "pos": "idiom",
+      "vi": "điểm đen (môn bắn súng)",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0278"
+    },
+    {
+      "w": "lame excuse",
+      "pos": "idiom",
+      "vi": "cái cớ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0279"
+    },
+    {
+      "w": "get even with sb",
+      "pos": "idiom",
+      "vi": "trả thù ai, trả đũa ai",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0280"
+    },
+    {
+      "w": "cook the books",
+      "pos": "idiom",
+      "vi": "thay đổi số liệu một cách bất hợp pháp",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0281"
+    },
+    {
+      "w": "meet a deadline",
+      "pos": "idiom",
+      "vi": "hoàn thành một công việc nào đó đúng thời hạn (được giao)",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0282"
+    },
+    {
+      "w": "bare one's teeth",
+      "pos": "idiom",
+      "vi": "nhe răng như một lúc giận dữ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0283"
+    },
+    {
+      "w": "blood is thicker than water",
+      "pos": "idiom",
+      "vi": "một giọt máu đào hơn ao nước lã",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0284"
+    },
+    {
+      "w": "apples and oranges",
+      "pos": "idiom",
+      "vi": "ý nói hai vật so sánh rất khác nhau, khác một trời một vực",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0285"
+    },
+    {
+      "w": "bachelor party",
+      "pos": "idiom",
+      "vi": "bữa tiệc dành cho những người đàn ông sắp tây vợ, tiệc độc thân",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0286"
+    },
+    {
+      "w": "get cold feet",
+      "pos": "idiom",
+      "vi": "lo lắng, sợ hãi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0287"
+    },
+    {
+      "w": "do time",
+      "pos": "idiom",
+      "vi": "ngồi tù",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0288"
+    },
+    {
+      "w": "the big picture",
+      "pos": "idiom",
+      "vi": "toàn cảnh, bức tranh toàn cảnh",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0289"
+    },
+    {
+      "w": "down-and-out",
+      "pos": "idiom",
+      "vi": "sa cơ thất thế",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0290"
+    },
+    {
+      "w": "drop the ball",
+      "pos": "idiom",
+      "vi": "gây ra lỗi, mắc lỗi do làm điều gì ngu ngốc",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0291"
+    },
+    {
+      "w": "kick back",
+      "pos": "idiom",
+      "vi": "nghỉ ngơi",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0292"
+    },
+    {
+      "w": "big guns",
+      "pos": "idiom",
+      "vi": "người quan trọng, hay có quyền lực",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0293"
+    },
+    {
+      "w": "be back on your feet",
+      "pos": "idiom",
+      "vi": "hồi phục, khỏe mạnh trở lại sau một thời gian đau ốm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0294"
+    },
+    {
+      "w": "don't let the fox guard the henhouse",
+      "pos": "idiom",
+      "vi": "giao trứng cho ác",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0295"
+    },
+    {
+      "w": "blow the whistle on sb/sth",
+      "pos": "idiom",
+      "vi": "tố giác, thưa, báo cáo",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0296"
+    },
+    {
+      "w": "shame on you",
+      "pos": "idiom",
+      "vi": "thật xấu hổ cho bạn, thật đáng xấu hổ",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0297"
+    },
+    {
+      "w": "go bananas",
+      "pos": "idiom",
+      "vi": "trở nên cực kì tức giận hoặc hào hứng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0298"
+    },
+    {
+      "w": "take sb under your wing",
+      "pos": "idiom",
+      "vi": "che chở và bảo bọc ai đó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0299"
+    },
+    {
+      "w": "shopping spree",
+      "pos": "idiom",
+      "vi": "mua sắm giải khoay, mua nhiều thứ một lúc nhưng đa số là những thứ bạn không cần",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0300"
+    },
+    {
+      "w": "jaw-dropped",
+      "pos": "idiom",
+      "vi": "ngạc nhiên, sốc",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0301"
+    },
+    {
+      "w": "party animal",
+      "pos": "idiom",
+      "vi": "người rất thích tiệc tùng",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0302"
+    },
+    {
+      "w": "hot off the press",
+      "pos": "idiom",
+      "vi": "vừa xuất hiện trên báo",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0303"
+    },
+    {
+      "w": "in knots",
+      "pos": "idiom",
+      "vi": "nếu dạ dày của bạn \"be in knots\" nó có cảm thấy căng và khó chịu vì bạn quá lo lắng hoặc phấn khích",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0304"
+    },
+    {
+      "w": "as drunk as drunk",
+      "pos": "idiom",
+      "vi": "uống say mèm",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0305"
+    },
+    {
+      "w": "hornet's nest",
+      "pos": "idiom",
+      "vi": "tình huống khó khăn, khó đối phó",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0306"
+    },
+    {
+      "w": "on tap",
+      "pos": "idiom",
+      "vi": "có sẵn để có thể dùng được ngay, giống như nước trong vòi chảy ra",
+      "topic": "idiom",
+      "ex": "",
+      "id": "vp_0307"
     }
   ]
 }

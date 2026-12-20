@@ -499,3 +499,27 @@ thêm dòng mới ở trên cùng.
   và `git push` lên `main`. GitHub Actions "Deploy GitHub Pages" chạy xong PASS (run 50680490184,
   28s). Đã deploy lên `pake-dc.github.io/english-everyday-loop`, chờ chủ dự án xác nhận cảm nhận
   thật trên điện thoại.
+
+- 2026-12-21: Chủ dự án gửi 2 link Google Docs ("chuyên đề 1-20", "chuyên đề 21-25" — 25 chuyên đề
+  ôn ngữ pháp tiếng Anh, ~60.897 dòng) yêu cầu trực tiếp "update vào hệ thống đề đang có... nếu trùng
+  thì không cần hiển thị lại" + "update luôn cả phần từ vựng" + "check lại kho từ vựng, 1 số nhóm từ
+  vẫn còn lẫn tiếng việt và tiếng anh" (Đợt 30). Vì là yêu cầu trực tiếp "update giúp tôi", Claude
+  Code xử lý ngoại lệ thay vì chỉ viết SPEC. Giao 1 agent nền đọc toàn bộ 2 tài liệu, quy tắc bắt
+  buộc: chỉ lấy câu trắc nghiệm đã có sẵn đúng 4 đáp án A/B/C/D + đáp án đúng xác định rõ trong tài
+  liệu gốc, bỏ hẳn các bài điền-từ-không-có-lựa-chọn, không tự bịa đáp án nhiễu. Kết quả: 3331 câu
+  trích được → lọc trùng (2032 trùng dữ liệu cũ, 80 trùng nội bộ 2 tài liệu, 9 loại vì trùng lựa
+  chọn) → còn 1210 câu mới thật sự. QC (Claude Code, vai trò BA/QC) đối chiếu từng object JSON xác
+  nhận 2612 câu cũ giữ nguyên 100% không đổi nội dung; phát hiện và tự sửa 1 câu bị agent rò rỉ text
+  câu kế tiếp vào phần giải thích; định dạng lại 2 file JSON về đúng kiểu thụt lề gốc để tránh git
+  diff phồng to vô ích (agent ghi file bằng indent khác bản gốc). `grammar.json`: 2612→3822 câu,
+  139→219 chủ đề (gồm 5 chủ đề hoàn toàn mới: Cấu trúc tổng hợp/Thành ngữ/Cụm từ cố định/Cấu tạo
+  từ/Lượng từ, còn lại bổ sung vào chủ đề "Nâng cao" đã có). `vocab_learn.json`: sửa 16 mục có nghĩa
+  tiếng Việt kèm chú thích tiếng Anh dư thừa (vd "khách tham quan (visitor)"→"khách tham quan"), xoá
+  1 cặp trùng ("take part in"), thêm 184 thành ngữ mới trích từ chuyên đề 24 (đã có sẵn nghĩa tiếng
+  Việt trong tài liệu, vd "spill the beans" = tiết lộ bí mật) → phrases 123→306, words giữ nguyên
+  862. `npm run check:data`+`npm run build` PASS (6000 id). Phát hiện Codex đang làm việc song song
+  trên cùng thư mục (tính năng Dashboard/Navigation mới, chưa commit) — Claude Code cô lập commit,
+  chỉ `git add` đúng 3 file `grammar.json`/`vocab_learn.json`/`part_counts.json`, không đụng việc
+  Codex đang dở dang để tránh commit nhầm code chưa xong/chưa test của người khác. Push `main`,
+  GitHub Actions deploy PASS. Báo lại chủ dự án: phần đầu chuyên đề 1 (điền từ không lựa chọn) và
+  116 câu "Nâng cao" thiếu giải thích từ đợt dot28 trước — chưa xử lý, cần chốt hướng riêng.
