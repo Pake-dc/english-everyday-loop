@@ -643,3 +643,30 @@ thêm dòng mới ở trên cùng.
   Codex rà soát có hệ thống hơn: đọc lại toàn bộ CSS button (`styles.css`, các class `.btn/.opt/
   .dock/.examRow/.tag/.skillTile`), kiểm nhiều độ rộng (360-1920px) và cả 2 theme, báo lại cụ thể
   lỗi tìm thấy kèm ảnh, hoặc báo nếu không tìm thấy gì để xin chủ dự án chụp ảnh cụ thể hơn.
+- 2026-12-21: Đợt 38 (vòng 2-4). Codex bận task 37, chủ dự án nhờ Claude Code tự hỗ trợ nốt phần rà
+  soát button. Vòng 2: mở rộng kiểm tra qua Chrome headless (CDP) ra 360/375/768px, cả 2 theme, cỡ
+  chữ "Rất lớn" — chưa tìm thêm lỗi rõ ràng. Vòng 3: chủ dự án gửi 3 ảnh chụp desktop cụ thể, tìm ra
+  2 lỗi thật bằng số đo CDP (không chỉ nhìn ảnh): `.dock` dùng CSS Grid, cột trống không co lại khi
+  có phần tử chiếm trọn hàng (`grid-column:1/-1`) cùng cấp, để lại khoảng trắng chết ở màn rộng
+  (>1000px) — đổi sang Flexbox; `.why` bị chia 2 cột hẹp khi nhét 2 khối nội dung dài (gợi ý trả
+  lời/bản dịch/thứ tự đúng Đọc P2) — thêm class `.why.col` xếp dọc cho 5 chỗ bị ảnh hưởng. Đổi tên
+  nhóm chủ đề Đọc Part 1 từ "Bộ đề X – Bài Y" (số Bài lặp lại theo từng bộ, rối) sang "Bài 1..20"
+  tuần tự khớp huy hiệu. Vòng 4: chủ dự án gửi thêm 1 ảnh, phát hiện câu Từ vựng Phần 3 (điền từ vào
+  chỗ trống giữa câu) bị tách thành 3 khối xếp chồng do select dùng CSS chung `width:100%` — thêm
+  class `blank-select` co theo nội dung để câu chảy liền mạch 1 hàng. Mỗi vòng đều tsc+build+
+  check_data PASS, đã git push `main`, GitHub Actions deploy PASS.
+- 2026-12-22: Đợt 37 (deploy). Chủ dự án báo Codex đã xong, nhờ deploy. Claude Code QC độc lập trước
+  khi push (không chỉ tin báo cáo của Codex): chạy `check_data.py` với assertion mới PASS cho cả
+  3822 câu, đọc mẫu ngẫu nhiên xác nhận hết chữ cái A/B/C/D, test trực tiếp qua Chrome headless
+  (chọn đáp án Ngữ pháp sau khi đã bị xáo vị trí, xác nhận tô đúng màu + lời giải khớp nguyên văn
+  đáp án hiển thị, không phụ thuộc vị trí). tsc+build+check_data PASS (8034 id, chỉ field `e` đổi).
+  Đã git push `main`, GitHub Actions deploy PASS. Codex có ghi nhận 112 câu cần rà lại nội dung
+  chuyên môn (không phải lỗi định dạng đã sửa) — chưa phải lỗi, chờ chủ dự án xem khi rảnh.
+- 2026-12-22: chủ dự án đưa `BA_TONG_HOP_FIX_VA_NANG_CAP.md` (1 agent khác rà soát độc lập), nhờ lên
+  task fix. Claude Code (BA/QC) tự đọc lại code xác nhận từng claim trước khi viết task (không chép
+  nguyên văn tài liệu): xác nhận đúng cả 11 điểm (3 P0, 5 P1, 3 P2 + 1 UI) bằng cách đọc code/đếm số
+  liệu trực tiếp trong dữ liệu, phát hiện 1 điểm tài liệu nói hơi quá (`FIX-06`: app đã có sẵn 1 số
+  disclaimer "ước tính", không thiếu hoàn toàn). Mở 3 task mới: `dot39` (P0 — Thi thử thiếu cấu phần
+  đề thật/tỉ lệ đề thật thấp/khóa nút giữa giờ, ưu tiên cao), `dot40` (P1 — đồng hồ audio "Chậm" sai,
+  nhãn số từ Email 1 sai, rubric chấm AI, đề thiếu part, tài liệu lỗi thời), `dot41` (P2 — thiếu bản
+  dịch Đọc P3/P4, thiếu giải thích Nghe P1, file thừa, UX màn xem lại dài). Chưa code gì, chờ Codex.
