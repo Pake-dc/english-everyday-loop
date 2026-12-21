@@ -68,6 +68,17 @@ dọc đúng, chữ không còn bị bóp. Tên "Bài N" r1 khớp huy hiệu 01
 PASS (8034 id, không đổi dữ liệu nào). Chỉ sửa `styles.css` + `data.ts` + `QuestionBody.tsx`, không
 đụng logic chọn đáp án/điều hướng/lưu tiến trình.
 
+## Vòng 4 — lỗi cụ thể khác chủ dự án chỉ ra: câu Từ vựng Phần 3 bị tách 3 khối (2026-12-21)
+Ảnh chụp: câu "1. The soil in this valley is incredibly ___, allowing for abundant crops each year."
+(Từ vựng · Hoàn thành câu, v3) hiện thành 3 khối xếp chồng (chữ trước / ô chọn / chữ sau) thay vì 1
+câu liền mạch. Nguyên nhân: select dùng CSS chung `select { width:100% }` nên luôn chiếm trọn 1 hàng,
+đẩy phần chữ sau nó xuống dưới — dù JSX đã viết đúng ý định lồng chung 1 `<p>`.
+**Sửa:** thêm class `blank-select` (chỉ áp dụng cho select của v3, không đụng v1/v2/v4) với
+`display:inline-block; width:auto` để ô chọn chỉ rộng theo nội dung, chảy chung dòng với chữ trước/
+sau như văn bản bình thường, tự xuống dòng tự nhiên khi câu dài thay vì luôn ngắt cứng. Đã kiểm lại
+cả 5 câu mẫu ở 1920px/360px, sáng/tối, và cả trạng thái chấm đúng/sai (viền xanh/đỏ quanh select) —
+đều hiển thị đúng 1 câu liền mạch. tsc+build+check_data PASS (8034 id, không đổi dữ liệu).
+
 ## Yêu cầu gốc (chủ dự án, 2026-12-21)
 "Hiện tại toàn bộ website đang chưa cân đối kích thước các button, hiển thị bị lỗi." — yêu cầu xem
 lại toàn bộ các button trên site và sửa cho cân đối. Chủ dự án không đính kèm ảnh chụp cụ thể lần

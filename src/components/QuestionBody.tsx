@@ -1030,7 +1030,7 @@ export const QuestionBody: React.FC<{
           const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
           const select = (
             <select
-              className={cls}
+              className={t === 'v3' ? `blank-select ${cls}` : cls}
               disabled={effRev}
               value={val === undefined ? '' : String(val)}
               onChange={(e) =>
