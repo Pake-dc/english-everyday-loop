@@ -8372,7 +8372,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "We can go out now. It ___ anymore.",
   "o": [
    "isn’t raining",
@@ -8387,7 +8387,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "What ___ in your spare time? Do you have any hobbies?",
   "o": [
    "have you done",
@@ -8402,7 +8402,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Mary usually ___ me on Fridays, but she didn’t call last Friday.",
   "o": [
    "have been calling",
@@ -8417,7 +8417,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "I ___ hungry. Let’s have something to eat.",
   "o": [
    "am feeling",
@@ -8432,7 +8432,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "What is that noise? What ___?",
   "o": [
    "have been happening",
@@ -8447,7 +8447,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Look! That man over there ___ the same sweater as you.",
   "o": [
    "has worn",
@@ -8462,7 +8462,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "I wonder why Jim ___ so nice to me today. He isn’t usually like that.",
   "o": [
    "is being",
@@ -8477,7 +8477,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Mary wasn’t happy with her new job at first, but she ___ to like it now.",
   "o": [
    "begins",
@@ -8492,7 +8492,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "This is a nice restaurant, isn’t it? Is this the first time you ___ here?",
   "o": [
    "are",
@@ -8507,7 +8507,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "I need a new job. I ___ the same job for too long.",
   "o": [
    "are doing",
@@ -8522,7 +8522,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "“You look tired”. “Yes, I ___ basketball”.",
   "o": [
    "plays",
@@ -8537,7 +8537,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "I would like to see Tina again. It’s been a long time ___.",
   "o": [
    "that I didn’t see her",
@@ -8552,7 +8552,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "Bod and Alice have been married ___.",
   "o": [
    "that 20 years",
@@ -8567,7 +8567,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Unless she ___ extra, she will not complete the work.",
   "o": [
    "is paying",
@@ -8582,7 +8582,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "The house at the end of the street which ___ empty for years has been sold.",
   "o": [
    "is",
@@ -8597,7 +8597,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "All right, you’ll try to fix the television! But I ___ you know what you’re doing.",
   "o": [
    "hope",
@@ -8611,7 +8611,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "How long it ___ you to get to the library?",
   "o": [
    "does – take",
@@ -8626,7 +8626,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Many girls want to go to the pub while only a minority ___ to watch TV at home now.",
   "o": [
    "is wanting",
@@ -8641,7 +8641,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "They’ve faxed me I should stay till they ___ a replacement. Well, last time it took two weeks.",
   "o": [
    "found",
@@ -8656,7 +8656,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 1",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Let’s have some tea. It ___ chilly.",
   "o": [
    "gets",
@@ -8670,7 +8670,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Don’t talk to him while he ___.",
   "o": [
    "have been reading",
@@ -8684,7 +8684,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "Ann wants to see you. You ___ here for ages!",
   "o": [
    "have been",
@@ -8699,7 +8699,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "I ___ to the movies for ages. We used to go a lot.",
   "o": [
    "haven’t gone",
@@ -8713,7 +8713,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Why are you putting on your coat? You ___ out?",
   "o": [
    "Do – go",
@@ -8728,7 +8728,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Look! That plane ___ toward the airport. It is going to land.",
   "o": [
    "flies",
@@ -8742,7 +8742,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "Ann is very tired. She ___ tennis for three hours.",
   "o": [
    "is playing",
@@ -8756,7 +8756,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "He works in a bank, but he ___ it very much.",
   "o": [
    "doesn’t enjoy",
@@ -8771,7 +8771,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "I ___ well lately. Maybe I should go to the doctor.",
   "o": [
    "didn’t feel",
@@ -8786,7 +8786,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "I ___ my homework for two hours, but I ___ yet.",
   "o": [
    "have done – haven’t finished",
@@ -8800,7 +8800,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Let’s take our travel chess set in case we ___ bored on the train.",
   "o": [
    "get",
@@ -8814,7 +8814,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "I am sorry. I ___ that fellow’s name already.",
   "o": [
    "forgot",
@@ -8829,7 +8829,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "It usually ___ very much in that part of the United States.",
   "o": [
    "is raining",
@@ -8844,7 +8844,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Look! A man ___ after the train. He wants to catch it.",
   "o": [
    "runs",
@@ -8859,7 +8859,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Hoang ___ his email four times a week in order not to miss anything important.",
   "o": [
    "checks",
@@ -8874,7 +8874,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Nowadays, people ___ social networks with more and more caution.",
   "o": [
    "uses",
@@ -8889,7 +8889,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "At the moment, my sister ___ her homework, my brother ___ games.",
   "o": [
    "is making – is playing",
@@ -8904,7 +8904,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "It’s 7.00 p.m. now and we ___ meal together. We usually ___ dinner at that time.",
   "o": [
    "have – eat",
@@ -8919,7 +8919,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "I ___ a bike to school every day but today I ___ to school by bus because it was stolen yesterday.",
   "o": [
    "rode – went",
@@ -8934,7 +8934,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 2",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "That Hoa ___ in class affects other students around.",
   "o": [
    "always talk",
@@ -8949,7 +8949,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Hoang and Phong ___ football as they’re having class now.",
   "o": [
    "don’t play",
@@ -8964,7 +8964,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Hoa usually ___ charge of doing the washing-up in her family.",
   "o": [
    "takes",
@@ -8979,7 +8979,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Our friends ___ for the fashion show now.",
   "o": [
    "is preparing",
@@ -8994,7 +8994,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "All staff in this restaurant ___ an urgent meeting right now.",
   "o": [
    "are attending",
@@ -9009,7 +9009,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "After the physics lesson, the children know that water ___ at 100 degrees C.",
   "o": [
    "will boil",
@@ -9023,7 +9023,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "My mom ___ to the supermarket every Sunday for shopping.",
   "o": [
    "goes",
@@ -9038,7 +9038,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Look! Minh ___ on stage. She looks so beautiful.",
   "o": [
    "sings",
@@ -9053,7 +9053,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Bich sometimes ___ chicken noodle soup for breakfast.",
   "o": [
    "are having",
@@ -9068,7 +9068,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Who ___ the guitar in that room, Hoa?",
   "o": [
    "playing",
@@ -9083,7 +9083,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "Jenny often ___ jeans and T-shirt at school but she ___ a gorgeous dress today.",
   "o": [
    "wears – is wearing",
@@ -9097,7 +9097,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "First thing in the morning, I ___ a cup of milk tea.",
   "o": [
    "has",
@@ -9112,7 +9112,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại đơn",
   "q": "Ms. Kim ___ very well when she’s under pressure.",
   "o": [
    "not work",
@@ -9127,7 +9127,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "I’m sorry. Lan is busy now. She ___ her document on the second floor.",
   "o": [
    "are checking",
@@ -9142,7 +9142,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại tiếp diễn",
   "q": "Hurry up, Linh. Other friends ___ for us.",
   "o": [
    "are waiting",
@@ -9157,7 +9157,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Thì hiện tại hoàn thành",
   "q": "My clothes are not in the room. They ___ them away.",
   "o": [
    "take",
@@ -9172,7 +9172,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "She ___ for 10 hours! You must wake her up.",
   "o": [
    "sleeps",
@@ -9187,7 +9187,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "David ___ the TV set at the moment. He ___ at it for one hour or so.",
   "o": [
    "is repairing/ has worked",
@@ -9202,7 +9202,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "David ___ his hands. He just ___ the TV set.",
   "o": [
    "washes/has just repaired",
@@ -9217,7 +9217,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì hiện tại · Bộ 3",
+  "t": "Nâng cao · Các thì hiện tại (hỗn hợp)",
   "q": "Why ___? ___ you his anecdotes?",
   "o": [
    "are you laughing/has Jim told",
@@ -9232,7 +9232,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "She passed her examination because she ___ very hard.",
   "o": [
    "studied",
@@ -9247,7 +9247,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "You ___ out last night or were you tired?",
   "o": [
    "Did – went",
@@ -9262,7 +9262,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "This time yesterday I ___ tennis with my classmates.",
   "o": [
    "played",
@@ -9277,7 +9277,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Nicole ___ television a lot when she ___ sick last year.",
   "o": [
    "watched – was",
@@ -9292,7 +9292,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "Mary ___ home when she met Dave.",
   "o": [
    "came",
@@ -9307,7 +9307,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "The doorbell ___ while I ___ a shower.",
   "o": [
    "was ringing – took",
@@ -9322,7 +9322,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "When I was young, I ___ to be a pilot.",
   "o": [
    "wanted",
@@ -9337,7 +9337,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "The war ___ out three years ago.",
   "o": [
    "was breaking",
@@ -9352,7 +9352,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "When he was young, he ___ in the army.",
   "o": [
    "had been serving",
@@ -9367,7 +9367,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "She often goes to school by bike but yesterday she ___ by bus.",
   "o": [
    "travelled",
@@ -9382,7 +9382,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "He ___ a cup of coffee every morning many years ago.",
   "o": [
    "have been drinking",
@@ -9397,7 +9397,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Yesterday she ___ to pay me for my helping her but I didn’t accept.",
   "o": [
    "will offer",
@@ -9412,7 +9412,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "There ___ a lot of grasses in the garden last summer.",
   "o": [
    "had been",
@@ -9427,7 +9427,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "It’s time we ___ something to help him.",
   "o": [
    "will do",
@@ -9442,7 +9442,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "Mr Brown ___ in Paris when the Second World War broke out.",
   "o": [
    "lived",
@@ -9457,7 +9457,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "I and my mom ___ comic at this time last night.",
   "o": [
    "read",
@@ -9472,7 +9472,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "At 10.pm last night, my younger brother ___ games online.",
   "o": [
    "had been playing",
@@ -9487,7 +9487,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "People ___ all trees along the streets at this time two years ago.",
   "o": [
    "are planting",
@@ -9502,7 +9502,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "She ___ her homework at this time yesterday morning?",
   "o": [
    "Was – doing",
@@ -9517,7 +9517,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 1",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "They ___ dinner when we ___.",
   "o": [
    "had – was coming",
@@ -9532,7 +9532,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "At 8.pm yesterday they ___ dinner while we ___ TV.",
   "o": [
    "will be having – will be watching",
@@ -9547,7 +9547,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "When I went out, the sun ___.",
   "o": [
    "will be shining",
@@ -9562,7 +9562,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "We ___ to the station when it ___ to rain.",
   "o": [
    "were walking – began",
@@ -9577,7 +9577,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "The servant dropped two cups while she ___ up last night.",
   "o": [
    "is washing",
@@ -9592,7 +9592,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "Almost everybody ___ by the time we arrived.",
   "o": [
    "have been leaving",
@@ -9607,7 +9607,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "The secretary ___ until she ___ her work.",
   "o": [
    "hadn’t left – finish",
@@ -9622,7 +9622,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "The teacher asked the boy why he ___ his homework.",
   "o": [
    "have done",
@@ -9637,7 +9637,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "She ___ the letter when she ___ she ___ it to the wrong address.",
   "o": [
    "posted – had realized – sent",
@@ -9652,7 +9652,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "Hardly ___ a mile when it had a flat tyre.",
   "o": [
    "had the car gone",
@@ -9667,7 +9667,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "The weather ___ far worse than we ___.",
   "o": [
    "is – have expected",
@@ -9682,7 +9682,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "They ___ for five years when they finally had a child.",
   "o": [
    "will have been married",
@@ -9697,7 +9697,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "When she ___ her work, she ___ to the cinema.",
   "o": [
    "finished – had gone",
@@ -9712,7 +9712,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "The house ___ to the ground by the time the firemen ___.",
   "o": [
    "burned – had arrived",
@@ -9727,7 +9727,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "I ___ the accident when I was waiting for the taxi.",
   "o": [
    "saw",
@@ -9742,7 +9742,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "I agree that while the soup was OK, the meat was too dry – We ___ it about 20 minutes too long.",
   "o": [
    "had roasted",
@@ -9757,7 +9757,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "At this time last night while people were talking to each other, he ___ his book.",
   "o": [
    "was reading",
@@ -9772,7 +9772,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ tiếp diễn",
   "q": "While we ___ in the park, Mary fell over.",
   "o": [
    "ran",
@@ -9787,7 +9787,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "___ I was listening to music, I heard the doorbell.",
   "o": [
    "When",
@@ -9802,7 +9802,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "How long ___ English before she went to London?",
   "o": [
    "did she learn",
@@ -9817,7 +9817,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 2",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "They ___ at the station for 90 minutes when the train finally arrived.",
   "o": [
    "were waiting",
@@ -9832,7 +9832,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "We ___ for her ring for two hours and then we found it in the bathroom.",
   "o": [
    "had been looking",
@@ -9847,7 +9847,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "Frank Sinatra caught the flu because he ___ in the rain too long.",
   "o": [
    "was singing",
@@ -9862,7 +9862,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "When police were investigating the road accident, they discovered that the driver ___ two road accidents before.",
   "o": [
    "had been involved in",
@@ -9877,7 +9877,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "They ___ anyone while they were walking home because it was raining.",
   "o": [
    "weren’t seeing",
@@ -9892,7 +9892,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Although at that time my knowledge of German was very poor, I ___ most of what they said.",
   "o": [
    "understood",
@@ -9907,7 +9907,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "We watched the film The Godfather last night. We had seen the film about 3 times before but we watched it again because John ___ it.",
   "o": [
    "had been seeing",
@@ -9922,7 +9922,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "We ___ for nearly 100 kilometres before we finally found a service station we could stop at.",
   "o": [
    "had driven",
@@ -9937,7 +9937,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "I ___ a student in Moloxop School in 1998.",
   "o": [
    "was",
@@ -9952,7 +9952,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "When I got home I realised that while I ___ someone had stolen my wallet.",
   "o": [
    "had walked",
@@ -9967,7 +9967,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "We ___ to the hospital to visit Mike when he ___ to say that he was fine.",
   "o": [
    "were driving – was calling",
@@ -9982,7 +9982,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "What ___ to you on Sunday night?",
   "o": [
    "happen",
@@ -9997,7 +9997,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Last night, we ___ for you for ages but you never ___ up.",
   "o": [
    "waited – showed",
@@ -10011,7 +10011,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "We ___ our quality time when the unexpected guest ___.",
   "o": [
    "had – came",
@@ -10025,7 +10025,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "Since they ___ us they ___ to visit us last Sunday, we ___ forward to the day.",
   "o": [
    "were telling – came – looked",
@@ -10040,7 +10040,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "I ___ out last night but at the last minute I ___ that I had a quiz this morning.",
   "o": [
    "was going – realized",
@@ -10054,7 +10054,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "She hasn’t paid as much attention to her children as she ___ since she ___ working.",
   "o": [
    "does – starts",
@@ -10069,7 +10069,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "My brother ___ at the road when he ___ into a hole.",
   "o": [
    "wasn’t looking – was falling",
@@ -10083,7 +10083,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Magellan ___ the first European who ___ through the strait.",
   "o": [
    "was – was sailing",
@@ -10097,7 +10097,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "The first self-sufficient village in Britain ___ the Norman’s idea. They were some strange invaders who ___ to change the country in a better way.",
   "o": [
    "was – hoped",
@@ -10111,7 +10111,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 3",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "Linda only ___ the film after she ___ the book.",
   "o": [
    "understood – read",
@@ -10125,7 +10125,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "___ you ever ___ on TV before you ___ in this reality show?",
   "o": [
    "Had … appeared – took part",
@@ -10139,7 +10139,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "I wasn’t sure how Belinda would react because I ___ her long.",
   "o": [
    "didn’t know",
@@ -10154,7 +10154,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "I wanted to say goodbye to Jerry, but he ___.",
   "o": [
    "was already left",
@@ -10168,7 +10168,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Các thì quá khứ (hỗn hợp)",
   "q": "When we ___ to the airport, I realized that I ___ my passport at home.",
   "o": [
    "got – had left",
@@ -10182,7 +10182,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "He ___ the umbrella in his right hand trying to keep his balance.",
   "o": [
    "hold",
@@ -10196,7 +10196,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "When I met Walters about two years before his death he didn’t seem satisfied. He ___ no major book since he settled in Uganda.",
   "o": [
    "has published",
@@ -10211,7 +10211,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Throughout the campaign we ___ our candidate’s photographs on the walls of public buildings, hoping to attract women’s votes.",
   "o": [
    "have been hanging",
@@ -10226,7 +10226,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Many of the people who attended Major Gordon’s funeral ___ him for many years.",
   "o": [
    "didn’t see",
@@ -10241,7 +10241,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Seeing Peter’s handwriting on the envelope, she ___ the letter without reading it. She has not mentioned it ever since.",
   "o": [
    "was tearing",
@@ -10256,7 +10256,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "We were both very excited about the visit, as we ___ each other for ages.",
   "o": [
    "never saw",
@@ -10271,7 +10271,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "What made you think he ___ in the Royal Air Force?",
   "o": [
    "must have to be",
@@ -10286,7 +10286,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "Without turning my head in the direction of the gate I ___ a small object just under the fence.",
   "o": [
    "spotted",
@@ -10301,7 +10301,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "With just one exception, the report says, each of the trees that was cut down ___ very expensive treatment for periods of up to ten years.",
   "o": [
    "had to be undergone",
@@ -10316,7 +10316,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành",
   "q": "They ___ married for two years or so when Roy employed a very attractive Indian secretary in his Glasgow office.",
   "o": [
    "only have been",
@@ -10331,7 +10331,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "I know too little Dutch to have understood what they were talking about. What I ___ was that their boss would be there the next morning.",
   "o": [
    "understood",
@@ -10346,7 +10346,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "The driver ___ violently and managed to stop the car just inches from the body lying on the road.",
   "o": [
    "was braking",
@@ -10361,7 +10361,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ hoàn thành tiếp diễn",
   "q": "They stopped to take a rest because they ___ long enough.",
   "o": [
    "have worked",
@@ -10376,7 +10376,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "The performance ___ at 7 o’clock and ___ for three hours. We all ___ it.",
   "o": [
    "had begun/lasted/enjoyed",
@@ -10391,7 +10391,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì quá khứ · Bộ 4",
+  "t": "Nâng cao · Thì quá khứ đơn",
   "q": "By the time you ___ cooking, they had done their homework.",
   "o": [
    "finished",
@@ -10406,7 +10406,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "He ___ to the theatre tonight. He has got a free ticket.",
   "o": [
    "goes",
@@ -10421,7 +10421,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "Not a cloud in the sky. It ___ another warm day.",
   "o": [
    "may be",
@@ -10436,7 +10436,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "When I retire, I ___ to Barbados to live.",
   "o": [
    "am going to come back",
@@ -10451,7 +10451,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "What time ___ tomorrow?",
   "o": [
    "are you going to leave",
@@ -10466,7 +10466,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "Who ___ the next World Cup?",
   "o": [
    "is going to win",
@@ -10481,7 +10481,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "The traffic is terrible. We ___ our flight.",
   "o": [
    "miss",
@@ -10496,7 +10496,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "I ___ my books for my readers in a book exhibition at this time tomorrow.",
   "o": [
    "am going to sign",
@@ -10511,7 +10511,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "We ___ her the truth when she ___ home.",
   "o": [
    "are going to tell – will come",
@@ -10526,7 +10526,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "In two months’ time, Raymond ___ from the college with a degree and will be expecting a respected and well-paid job.",
   "o": [
    "will be graduating",
@@ -10541,7 +10541,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "They ___ our winter house by the time we ___ from our summer house.",
   "o": [
    "painted – had returned",
@@ -10556,7 +10556,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "Next Saturday at this time, we ___ on the beach in Mexico.",
   "o": [
    "will relax",
@@ -10571,7 +10571,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "Let’s take her some pizza and Coke. I’m sure she will be tired when we get home, because she ___ the flat all afternoon.",
   "o": [
    "will have been cleaning",
@@ -10586,7 +10586,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "In six months’ time, she ___ from the university.",
   "o": [
    "is going to graduate",
@@ -10601,7 +10601,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "If you need to reach us, we ___ at the Fairmont Hotel that time.",
   "o": [
    "have been staying",
@@ -10616,7 +10616,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "We ___ you as soon as we arrive in Paris.",
   "o": [
    "will call",
@@ -10631,7 +10631,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "You ___ yourselves in the Caribbean, while we’re stuck here in New York with this cold weather.",
   "o": [
    "are staying",
@@ -10646,7 +10646,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 1",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "Susan ___ credit card payments until her debt is all paid off.",
   "o": [
    "make",
@@ -10661,7 +10661,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "The sky is very black. It ___.",
   "o": [
    "snows",
@@ -10676,7 +10676,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "But all these things ___ if you marry me.",
   "o": [
    "will happen only",
@@ -10691,7 +10691,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "I haven’t made up my mind yet. But I think I ___ something nice in my mum’s wardrobe.",
   "o": [
    "am going to",
@@ -10706,7 +10706,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "My horoscope says that I ___ an old friend this week.",
   "o": [
    "meet",
@@ -10721,7 +10721,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "At this time next Friday evening Mrs. Almanac ___ refreshments for her son’s engagement party and ___ her future daughter-in-law.",
   "o": [
    "will prepare – will be helping",
@@ -10736,7 +10736,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "By the end of next year, Geoge ___ English for 2 years.",
   "o": [
    "will have learned",
@@ -10751,7 +10751,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "Here is the weather forecast. Tomorrow ___ dry and sunny.",
   "o": [
    "is going to be",
@@ -10766,7 +10766,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "I know by the time they come to my house this evening, I ___ out for a walk.",
   "o": [
    "will have gone",
@@ -10781,7 +10781,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "These machines ___ very well by the time you come back next month.",
   "o": [
    "will be working",
@@ -10796,7 +10796,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "I hope they ___ building the road by the time we come back next summer.",
   "o": [
    "are finishing",
@@ -10811,7 +10811,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "By 2020, the number of schools in our country ___.",
   "o": [
    "will double",
@@ -10826,7 +10826,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "They ___ the classroom by the end of the hour.",
   "o": [
    "are going to leave",
@@ -10841,7 +10841,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "They ___ pingpong when their father comes back home.",
   "o": [
    "will play",
@@ -10856,7 +10856,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "I’m going on holiday on Saturday. This time next week I ___ on a beach in the sea.",
   "o": [
    "will lie",
@@ -10871,7 +10871,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "At 8 o’clock this evening my friends and I ___ a famous film at the cinema.",
   "o": [
    "were watching",
@@ -10886,7 +10886,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 2",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "They ___ their presentation at this time tomorrow morning.",
   "o": [
    "are making",
@@ -10901,7 +10901,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "When they ___ tomorrow, we ___ in the sea.",
   "o": [
    "come – swim",
@@ -10916,7 +10916,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "She ___ from the excursion by 6 o’clock.",
   "o": [
    "will have returned",
@@ -10931,7 +10931,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "We ___ working for ten days when they pay our wages tomorrow.",
   "o": [
    "were going to be",
@@ -10946,7 +10946,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "By the end of next month, I ___ the project to the committee.",
   "o": [
    "will have presented",
@@ -10961,7 +10961,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "She ___ the movie before you bring the DVD.",
   "o": [
    "is seeing",
@@ -10976,7 +10976,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "When you look through the small window, you ___ that the safe is in its usual place.",
   "o": [
    "would discover",
@@ -10991,7 +10991,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "Tell him I ___ anything with him until I have spoken with my wife.",
   "o": [
    "won’t discuss",
@@ -11006,7 +11006,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "When I finish this course, I ___ to the next level.",
   "o": [
    "have gone",
@@ -11021,7 +11021,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "She is really worried that she ___ to the exam because she doesn’t have her identity card on her.",
   "o": [
    "haven’t admitted",
@@ -11036,7 +11036,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "My mom ___ for two days by the time I see her.",
   "o": [
    "will have been travelling",
@@ -11051,7 +11051,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "That cat ___ you if you pull its tail.",
   "o": [
    "scratches",
@@ -11066,7 +11066,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "I ___ Alex your letter when I see her tomorrow.",
   "o": [
    "will send",
@@ -11081,7 +11081,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "“Your face ___ dirty, Tom.” – “All right I ___ it.”",
   "o": [
    "is/am going to wash",
@@ -11095,7 +11095,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "They ___ the results tomorrow morning at nine o’clock.",
   "o": [
    "announce",
@@ -11110,7 +11110,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "I suppose when I ___ back in two years’ time, they ___ down all these old buildings.",
   "o": [
    "come/will pull",
@@ -11125,7 +11125,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 3",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "Thousands of people ___ this exhibition by the end of next month.",
   "o": [
    "will see",
@@ -11140,7 +11140,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "By the time you finish cooking they ___ their homework.",
   "o": [
    "do",
@@ -11155,7 +11155,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "Come to see me at 5 this afternoon. I ___ home until 4:30.",
   "o": [
    "don’t arrive",
@@ -11170,7 +11170,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "No one ___ when he ___ tomorrow, or whether he will come at all.",
   "o": [
    "knows/will come",
@@ -11185,7 +11185,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "I ___ back as soon as I get through with my business.",
   "o": [
    "will come",
@@ -11200,7 +11200,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "The police hope they ___ the mystery soon.",
   "o": [
    "will have solved",
@@ -11215,7 +11215,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "What ___ at 10:20 pm tomorrow?",
   "o": [
    "were you doing",
@@ -11230,7 +11230,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "You haven’t seen my sister for a long time. You ___ us tonight?",
   "o": [
    "Are you going to visit",
@@ -11245,7 +11245,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "At this time next week they ___ in the train on their way to Paris.",
   "o": [
    "will sit",
@@ -11260,7 +11260,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "By 2025 this area ___ turned into an industrial centre.",
   "o": [
    "will be",
@@ -11275,7 +11275,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai tiếp diễn",
   "q": "They ___ English from nine to ten in this room. Don’t let anyone disturb them then.",
   "o": [
    "will have",
@@ -11290,7 +11290,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "The car ___ ready for him when he ___ tomorrow.",
   "o": [
    "will be/comes",
@@ -11305,7 +11305,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Các thì tương lai (hỗn hợp)",
   "q": "I’m going to retire soon. By the first of next July I ___ here for 25 years.",
   "o": [
    "will have been working",
@@ -11320,7 +11320,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai hoàn thành",
   "q": "Don’t worry. We ___ the report by 11.",
   "o": [
    "finish",
@@ -11335,7 +11335,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "Listen! There’s someone at the door. I ___ the door for you.",
   "o": [
    "am going to open",
@@ -11350,7 +11350,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai gần",
   "q": "“Look at those dark clouds! “ – “Yes, it ___ in some minutes.”",
   "o": [
    "will rain",
@@ -11365,7 +11365,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · Các thì tương lai · Bộ 4",
+  "t": "Nâng cao · Thì tương lai đơn",
   "q": "It’s very hot. ___ the window, please?",
   "o": [
    "Are you opening",
@@ -36049,7 +36049,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh nhất",
   "q": "I think spring is ___ season of the year.",
   "o": [
    "beautiful",
@@ -36064,7 +36064,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The larger the apartment is, the ___ its price is.",
   "o": [
    "expensive",
@@ -36079,7 +36079,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The faster we walk, ___ we will get there.",
   "o": [
    "the soonest",
@@ -36093,7 +36093,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh nhất",
   "q": "“Why did you buy these oranges?” “They were ___ I could find.”",
   "o": [
    "cheapest",
@@ -36107,7 +36107,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "She plays the piano ___ as her sister does.",
   "o": [
    "as beautifully",
@@ -36121,7 +36121,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The streets are getting more and ___ these days.",
   "o": [
    "crowded",
@@ -36136,7 +36136,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "New York City’s Central Park is nearly twice as large ___ second smallest country.",
   "o": [
    "as",
@@ -36151,7 +36151,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "You must explain your problems ___.",
   "o": [
    "as clear as you can",
@@ -36166,7 +36166,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Phil is ___ person we have ever known.",
   "o": [
    "the happier",
@@ -36180,7 +36180,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Which woman are you going to vote for? – I’m not sure. Everyone says that Joan is ___.",
   "o": [
    "smarter",
@@ -36195,7 +36195,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh nhất",
   "q": "I thought this test would be difficult, but it is ___ test I’ve ever taken.",
   "o": [
    "the easiest",
@@ -36210,7 +36210,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "It’s too noisy here. Can we go somewhere ___?",
   "o": [
    "noisier",
@@ -36225,7 +36225,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "___ the time passes, ___ I feel! The deadline of my thesis is coming, but I have just finished half of it.",
   "o": [
    "The faster / the nervous",
@@ -36240,7 +36240,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh nhất",
   "q": "China is the country with ___ population.",
   "o": [
    "the larger",
@@ -36255,7 +36255,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "She sat there quietly, but during all that time she was getting ___. Finally she exploded.",
   "o": [
    "more and more angrily",
@@ -36270,7 +36270,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "For ___, it is certain that in the future some things will be very different.",
   "o": [
    "the better or the worse",
@@ -36285,7 +36285,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Her grandfather’s illness was ___ we thought at first.",
   "o": [
    "more seriously as",
@@ -36299,7 +36299,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "My brother was feeling tired last night, so he went to bed ___ usual.",
   "o": [
    "more early than",
@@ -36314,7 +36314,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "___ you study for these exams, ___ you will do.",
   "o": [
    "The harder / the better",
@@ -36328,7 +36328,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 1",
+  "t": "Nâng cao · So sánh hơn",
   "q": "That is his house which is ___ mine.",
   "o": [
    "twice as big as",
@@ -36343,7 +36343,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "My town is ___ this city.",
   "o": [
    "more peaceful",
@@ -36357,7 +36357,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "I was ill yesterday but I am ___ today.",
   "o": [
    "better",
@@ -36372,7 +36372,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Monkeys are ___ learners than elephants.",
   "o": [
    "faster",
@@ -36387,7 +36387,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh nhất",
   "q": "The use of detail is ___ method of developing a controlling idea and almost all students employ this method.",
   "o": [
    "more common",
@@ -36401,7 +36401,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "My neighbor is driving me mad! It seems that ___ it is at night, ___ he plays his music!",
   "o": [
    "the less/ the more loud",
@@ -36416,7 +36416,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "It gets ___ when the winter is coming.",
   "o": [
    "cold and cold",
@@ -36431,7 +36431,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The cuisine of France is ___.",
   "o": [
    "more famous than that of England",
@@ -36446,7 +36446,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "My sister is two years ___ than me.",
   "o": [
    "young",
@@ -36461,7 +36461,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh nhất",
   "q": "What is the ___ movie you have ever seen?",
   "o": [
    "worst",
@@ -36476,7 +36476,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh nhất",
   "q": "The Missouri River is the ___ river in the United States.",
   "o": [
    "most long",
@@ -36490,7 +36490,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "That whale is ___ than this dingo.",
   "o": [
    "big",
@@ -36504,7 +36504,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Our crazy Uncle Pete is the ___ fisherman in all of Oregon.",
   "o": [
    "talented",
@@ -36519,7 +36519,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The people applauded ___ than before when Bobo the Clown came out.",
   "o": [
    "most loudly",
@@ -36534,7 +36534,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "I’m positive that I am ___ and beautiful than my opponent.",
   "o": [
    "more intelligent",
@@ -36548,7 +36548,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Of all two sisters, Kizzy is the ___.",
   "o": [
    "hard-working",
@@ -36563,7 +36563,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "___ in Stevenson’s landscapes, the more vitality and character the painting seems to possess.",
   "o": [
    "The brushwork is loose",
@@ -36578,7 +36578,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Horace found his Magical Bean Maker ___ than he originally thought.",
   "o": [
    "useful",
@@ -36593,7 +36593,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The relative size of an insect’s wing is much greater than ___.",
   "o": [
    "that of a bird’s wing",
@@ -36608,7 +36608,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The richer you are, ___.",
   "o": [
    "you may become more worried",
@@ -36623,7 +36623,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 2",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Ann works ___ than most of her friends.",
   "o": [
    "much harder",
@@ -36638,7 +36638,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Many endangered species are moving ___ to extinction, and we are losing our precious places.",
   "o": [
    "close and close",
@@ -36653,7 +36653,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more carefully humans mind their daily activities, ___ on the environment.",
   "o": [
    "the less harmful impact have they",
@@ -36668,7 +36668,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Growth is of very immediate environmental concern because ___ the more pollutants we throw out into the atmosphere.",
   "o": [
    "the more the world economy grows",
@@ -36683,7 +36683,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Rare animal extinction is one of the ___ things that could have happened.",
   "o": [
    "good",
@@ -36697,7 +36697,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "We need to do this ___ than we are at the moment.",
   "o": [
    "quickly",
@@ -36712,7 +36712,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Mary speaks English better than her sister ___.",
   "o": [
    "is",
@@ -36726,7 +36726,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Looking after a kitten is ___ more difficult than I thought it would be.",
   "o": [
    "far",
@@ -36741,7 +36741,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Living in a big city isn’t ___ interesting as I thought it would be.",
   "o": [
    "less",
@@ -36755,7 +36755,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh nhất",
   "q": "It has been a really bad journey, but I think the ___ is behind us.",
   "o": [
    "good",
@@ -36770,7 +36770,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "I’m quite disappointed in you as I know you can do ___.",
   "o": [
    "bad",
@@ -36784,7 +36784,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "He arrived ___ than anyone else, so he had to wait more than an hour.",
   "o": [
    "earlier",
@@ -36799,7 +36799,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "It is getting hotter and ___ every summer. I guess that is the result of global warming.",
   "o": [
    "less",
@@ -36813,7 +36813,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The meal was a bit ___ expensive than we expected, but it was very nice.",
   "o": [
    "least",
@@ -36827,7 +36827,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Total weight of all the ants in the world is much greater than ___.",
   "o": [
    "all human beings",
@@ -36842,7 +36842,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Normally, in order for a political party to form a government, it has to have ___ number of seats in Parliament.",
   "o": [
    "the largest",
@@ -36857,7 +36857,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "On the way to the mountains, it was impossible to see ___ a few meters ahead because of the heavy fog.",
   "o": [
    "rather than",
@@ -36872,7 +36872,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "According to a study, women blink almost twice ___ men.",
   "o": [
    "more than",
@@ -36887,7 +36887,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Ozone depletion has been ___ at the poles, especially over Antarctica, where a seasonal ozone layer \"hole\" appears.",
   "o": [
    "as severe as",
@@ -36901,7 +36901,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "I was relieved to see that the new computer software was ___ complicated to use than I had thought it would be.",
   "o": [
    "much less",
@@ -36915,7 +36915,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 3",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The 1665 plague in London took almost ___ lives ___ the Great Fire of London the year after.",
   "o": [
    "the same as",
@@ -36930,7 +36930,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Cotton shirts feel ___ than polyester ones.",
   "o": [
    "much softer",
@@ -36945,7 +36945,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Of the three courses I did, this one is ___ interesting.",
   "o": [
    "the hardest and more",
@@ -36960,7 +36960,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Of the two films we watched yesterday. Titanic is ___.",
   "o": [
    "the more interesting",
@@ -36975,7 +36975,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "This car is ___ of the two models in the showroom.",
   "o": [
    "more modern",
@@ -36990,7 +36990,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The tickets for the play weren't nearly as expensive ___ we thought.",
   "o": [
    "so",
@@ -37005,7 +37005,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Why don't we go on the coach? It is ___ cheaper than the train.",
   "o": [
    "a hit quite",
@@ -37020,7 +37020,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "A quick look would reveal that France has twice ___ computers.",
   "o": [
    "as many televisions as",
@@ -37034,7 +37034,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh nhất",
   "q": "The ___ source of power in 1970 was from natural gas with almost 25%.",
   "o": [
    "most second important",
@@ -37049,7 +37049,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Staying in a hotel costs ___ renting a room in a dormitory for a week.",
   "o": [
    "as much as twice",
@@ -37063,7 +37063,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "___ a person gets, ___ the chance they will develop a disease that harms the brain.",
   "o": [
    "So old - greater than",
@@ -37077,7 +37077,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "People are becoming ___ aware of healthy eating, exercise, and relaxation, and want to incorporate them into their daily lives.",
   "o": [
    "hardly ever",
@@ -37091,7 +37091,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more she practices, ___ she becomes.",
   "o": [
    "the greater confidence",
@@ -37106,7 +37106,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more you talk about the situation, ___.",
   "o": [
    "it seems worse",
@@ -37121,7 +37121,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The older you are, ___.",
   "o": [
    "the more you may become worried",
@@ -37136,7 +37136,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Sound comes in waves, and the higher the frequency, ___.",
   "o": [
    "higher is the pitch",
@@ -37151,7 +37151,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more you have tried to edit the article, ___.",
   "o": [
    "it becomes better",
@@ -37166,7 +37166,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The better the weather is, ___.",
   "o": [
    "the beaches get the more crowded",
@@ -37181,7 +37181,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The country is rapidly losing its workers as ___.",
   "o": [
    "people are emigrating more",
@@ -37196,7 +37196,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more waste paper we recycle, ___.",
   "o": [
    "the least trees we preserve",
@@ -37211,7 +37211,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 4",
+  "t": "Nâng cao · So sánh hơn",
   "q": "He is ___ than me, so it’s certain that he will achieve more success than me.",
   "o": [
    "more young and intelligent",
@@ -37226,7 +37226,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more different cultures work together, ___ essential to avoid problems.",
   "o": [
    "the more cultural competency training is",
@@ -37241,7 +37241,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "These days, in India, there are ___ married couples who live on their own than before.",
   "o": [
    "more",
@@ -37256,7 +37256,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "In some countries in the Middle East, people stand ___ to each other than those in North America in a conversation.",
   "o": [
    "most closely",
@@ -37271,7 +37271,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Wedding ceremonies are ___ now than they used to be in the past.",
   "o": [
    "less complicated",
@@ -37286,7 +37286,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "It’s much ___ to celebrate a small and cozy wedding to save money.",
   "o": [
    "best",
@@ -37301,7 +37301,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "In some Asian families, parents tend to have far ___ control over their children than those in some American families.",
   "o": [
    "the most",
@@ -37316,7 +37316,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh nhất",
   "q": "This is ___ wedding party I’ve ever attended.",
   "o": [
    "the more memorable",
@@ -37330,7 +37330,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Chocolates and flowers are by far ___ presents for mothers on Mother’s Day in the UK.",
   "o": [
    "more popular",
@@ -37345,7 +37345,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Chuseok is one of ___ celebrations in the Korean calendar when Koreans give thanks to nature.",
   "o": [
    "the most important",
@@ -37359,7 +37359,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The more polite you appear to be, ___ your partner will be.",
   "o": [
    "the happiest",
@@ -37374,7 +37374,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Of the two bridesmaids, Lisa turned out to be ___.",
   "o": [
    "the most charming",
@@ -37389,7 +37389,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "The Korean are ___ than the American in addressing their bosses.",
   "o": [
    "more formal",
@@ -37403,7 +37403,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "There are ___ occasions for giving gifts in modern societies than before.",
   "o": [
    "less",
@@ -37418,7 +37418,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh nhất",
   "q": "June has become ___ month for weddings in many countries when the symbolic flowers, roses, usually bloom.",
   "o": [
    "more popular",
@@ -37432,7 +37432,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh nhất",
   "q": "Before doing something important, Vietnamese people always try to choose ___ time for it.",
   "o": [
    "better",
@@ -37446,7 +37446,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "My grandmother feels much ___ whenever I give her a homemade cake on Mother’s Day.",
   "o": [
    "happier",
@@ -37461,7 +37461,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "If you listen ___ to this piece of music, you can hear a flute in the background.",
   "o": [
    "careful",
@@ -37476,7 +37476,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Please cut my hair ___ the style in this magazine.",
   "o": [
    "the same length as",
@@ -37491,7 +37491,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 5",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Winning a place at university ___ for most students",
   "o": [
    "has become as difficult",
@@ -40367,7 +40367,7 @@
   "a": 1,
   "e": "Dịch nghĩa: Bạn sẽ thấy nó không phải là một công việc rất khó khăn - tất cả những gì thực sự quan trọng là giữ cho khách hàng quan tâm. Xét các đáp án: A. what matters really → Không dùng dạng diễn đạt này. B. that really matters → Sau các từ all, only và very, ta dùng \"that\" trong mệnh đề quan hệ. C. what really matters → Không dùng dạng diễn đạt này. D. which will really matter → Không dùng dạng diễn đạt này.",
   "id": "g_adv_c3829d57dcc4",
-   "duplicateOf": "g_adv_050d81d7f51d",
+  "duplicateOf": "g_adv_050d81d7f51d",
   "source": "own",
   "status": "ready"
  },
@@ -40867,7 +40867,7 @@
   "status": "ready"
  },
  {
-  "t": "Nâng cao · So sánh · Bộ 6",
+  "t": "Nâng cao · So sánh hơn",
   "q": "Tom: “Is your government salary good?” Mary: “Yes, but I don't make as much ___ worked in private industry.”",
   "o": [
    "as I would if I",
@@ -52128,7 +52128,7 @@
   "a": 0,
   "e": "Căn cứ vào quy tắc trật tự tính từ: OSASCOMP (Opinion - Size - Age - Shape - Color - Origin - Material - Purpose) Xét trong câu: \\-old (a): cũ - thuộc nhóm “Age” \\-square (a): hình vuông - thuộc nhóm “Shape” \\-wooden (a): bằng gỗ - thuộc nhóm “Material”",
   "id": "g_adv_8b81270a1a9b",
-   "duplicateOf": "g_adv_f9dee4755187",
+  "duplicateOf": "g_adv_f9dee4755187",
   "source": "own",
   "status": "ready"
  },

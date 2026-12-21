@@ -527,3 +527,24 @@ thêm dòng mới ở trên cùng.
   116 câu "Nâng cao" thiếu giải thích từ đợt dot28 trước — chưa xử lý, cần chốt hướng riêng.
 
 - 2026-12-21: PM yêu cầu cập nhật layout mới và xử lý Đợt 30. Codex kiểm tra bộ bàn giao UI Đợt 31 đã có đầy đủ trong working tree, tích hợp với dữ liệu Đợt 30. Phát hiện thêm 2 câu trùng nội dung/đáp án, giữ nguyên ID để xem lịch sử và loại khỏi pool mới; 3820 câu hoạt động/3822 bản ghi, 219 chủ đề. Sửa nhãn thành ngữ/đại từ, chuyển ID từ vựng trùng trong lưu trữ, tách đúng nghĩa `course`/`of course`, `addition`/`in addition` từ chú thích trước đó (1169 mục từ). Build + check:data PASS (6001 ID). Chrome bản build 430×932 và 1440×900 khớp bộ bàn giao, kiểm tra ngữ pháp 4 lựa chọn, tìm Thành ngữ, khôi phục bài/quiz cũ, quiz 50 câu PASS. Chuẩn bị cập nhật GitHub Pages theo yêu cầu PM; chờ QC trên iPhone thật.
+
+- 2026-12-21: Mở Đợt 32 (Claude Code trực tiếp, chủ dự án nhắn thẳng "giúp tôi"/"bạn vào check").
+  (1) Ngữ pháp: chủ dự án phản hồi màn danh sách vẫn còn chia nhỏ theo "Bộ N" và các nhóm Nâng cao
+  tổng hợp (Các thì hiện tại/quá khứ/tương lai, So sánh) trộn lẫn nhiều điểm ngữ pháp cơ bản khác
+  nhau trong cùng 1 Bộ. Viết script đối chiếu đáp án đúng của 302 câu thuộc 4 nhóm này, gắn lại
+  đúng điểm ngữ pháp cụ thể đã có sẵn ở Cơ bản (vd "is doing"→tiếp diễn, "will have done"→tương
+  lai hoàn thành); câu trộn 2 thì/không rõ ràng (47 câu) gom vào 3 nhóm "(hỗn hợp)" riêng, không tự
+  chế đáp án để ép vào nhóm sai. `TopicList.tsx` đổi UI: 1 điểm ngữ pháp = 1 thẻ, có nút nhỏ Cơ
+  bản/Nâng cao bên trong (ẩn số câu), gộp "Bộ N" còn lại của 1 điểm ngữ pháp Nâng cao thành 1 pool
+  sắp đúng thứ tự Bộ 1→N (không còn lệch "Bộ 10" trước "Bộ 2"). 219 thẻ cũ → còn 47 thẻ. Đã tự kiểm
+  qua Chrome headless: "Thì hiện tại đơn → Nâng cao" ra đúng 19 câu (trước là 58 câu trộn 3 thì);
+  "Cấu trúc tổng hợp" (458 câu, chỉ Nâng cao) đúng thứ tự Bộ 1→26.
+  (2) Nghe: dùng `boundary="WordBoundary"` của edge-tts để lấy mốc thời gian **thật** theo từng từ
+  (đã test xác nhận chính xác, không phải ước lượng), sinh lại toàn bộ 391 bài audio Part 1-4 để có
+  file mốc kèm theo (`public/data/audio_words/<id>.json`); `QuestionBody.tsx` tô sáng transcript
+  theo từng từ đang phát thay vì cả câu. Kiểm qua Chrome headless: số `.word` khớp đúng số từ hiển
+  thị cho cả bài 1 người nói và bài 4 người nói (Part 2, đúng cả việc bỏ qua "Person A." chỉ dùng để
+  đọc TTS). Headless tự chặn autoplay nên không tự nghe-xem-chạy chữ được trong môi trường test,
+  cần chủ dự án tự nghe thử trên máy thật. Chưa làm phần 2 dòng Anh/Việt xen kẽ như ảnh mẫu (cần
+  dịch toàn bộ transcript — khối lượng lớn, chờ chủ dự án chốt trước khi làm). `tsc`+`check:data`+
+  `build` PASS (6001 id không đổi). Đã push `main`, GitHub Actions deploy PASS.

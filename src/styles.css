@@ -542,6 +542,20 @@ body:has(.confirm[open]) { overflow: hidden; }
   flex: none;
 }
 
+.topic-group { display: flex; align-items: center; gap: 1rem; min-height: 4.5rem; }
+.topic-levels { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; }
+.lvl-chip {
+  width: auto;
+  min-height: 2.25rem;
+  padding: .3rem .85rem;
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--softink);
+  font-size: .82rem;
+  font-weight: 700;
+}
+.lvl-chip.done { background: var(--ok); color: #fff; }
+
 .examcard select, .examcard input[type="text"], .examcard input[type="number"], .examcard textarea {
   padding: 0.5rem 0.65rem;
   font-size: max(16px, 1rem);
@@ -844,6 +858,12 @@ details.ts p {
   color: var(--softink);
   border-color: var(--brand);
   font-weight: 700;
+}
+.word.active {
+  background: var(--brand);
+  color: #fff;
+  border-radius: .3rem;
+  padding: 0 .15rem;
 }
 @media (prefers-reduced-motion: reduce) {
   .transcript-lines { scroll-behavior: auto; }

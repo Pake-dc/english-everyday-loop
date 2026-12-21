@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
+import { alignWordsToLines, audioCtrl, estimateSecs, fetchWords, getLines, mmss, type WordMark } from '../audio';
 import { norm, PART_META, loadSpeakingHints, loadWritingHints } from '../data';
 import { fields } from '../scoring';
 import { Icon } from './Navigation';
@@ -150,15 +150,37 @@ const AudioPlayer: React.FC<{
       .map((sentence, index) => ({ speaker: index === 0 ? speaker : '', text: sentence.trim() }))
       .filter((line) => line.text)
   ), [it.t, it.d]);
-  // Audio chưa có mốc thời gian theo câu. Ước lượng theo lượng lời thoại và thời lượng file thực.
+  const [marks, setMarks] = useState<WordMark[] | null>(null);
+  const itemId = (it.d as { id: string }).id;
+  useEffect(() => {
+    setMarks(null);
+    if (!hasRealAudio) return;
+    let active = true;
+    fetchWords(itemId).then((m) => { if (active) setMarks(m); });
+    return () => { active = false; };
+  }, [itemId, hasRealAudio]);
+  const lineSpans = useMemo(
+    () => (marks ? alignWordsToLines(it.t, lines, marks) : null),
+    [marks, lines, it.t]
+  );
+  // Mốc thật theo từng từ (gen_audio.py) khi có; nếu chưa có thì ước lượng theo lượng lời thoại.
   const weights = useMemo(() => lines.map((line) => Math.max(1, line.text.split(/\s+/).length) +
     (it.t === 'l2' && line.speaker ? 2 : 0)), [lines, it.t]);
   const totalWeight = weights.reduce((a, b) => a + b, 0);
   let elapsedWeight = 0;
-  const activeLine = playing && dur > 0 ? weights.findIndex((weight) => {
+  const estLine = playing && dur > 0 ? weights.findIndex((weight) => {
     elapsedWeight += weight;
     return pos / dur * totalWeight < elapsedWeight;
   }) : -1;
+  let activeLine = estLine;
+  let activeWordInLine = -1;
+  if (playing && lineSpans) {
+    activeLine = -1;
+    lineSpans.forEach((span, li) => {
+      const wi = span.reduce((acc, w, i) => (w.o <= pos ? i : acc), -1);
+      if (wi >= 0) { activeLine = li; activeWordInLine = wi; }
+    });
+  }
 
   useEffect(() => () => {
     if (audioCtrl.activeKey === playerKey) audioCtrl.stop();
@@ -231,12 +253,22 @@ const AudioPlayer: React.FC<{
           </button>
           {showTranscript ? (
             <div className="card transcript-lines" ref={transcriptRef}>
-              <p className="m">Tô sáng theo tiến độ âm thanh (ước tính theo câu).</p>
-              {lines.length ? lines.map((line, index) => (
-                <p key={index} className={`transcript-line ${index === activeLine ? 'active' : ''}`}>
-                  {line.speaker ? <b>{line.speaker}: </b> : null}{line.text}
-                </p>
-              )) : <p className="m">Chưa có transcript cho câu này.</p>}
+              <p className="m">{lineSpans ? 'Tô sáng theo từng từ khi đang phát.' : 'Tô sáng theo tiến độ âm thanh (ước tính theo câu).'}</p>
+              {lines.length ? lines.map((line, index) => {
+                const span = lineSpans?.[index];
+                return (
+                  <p key={index} className={`transcript-line ${index === activeLine ? 'active' : ''}`}>
+                    {line.speaker ? <b>{line.speaker}: </b> : null}
+                    {span && span.length === line.text.split(/\s+/).filter(Boolean).length
+                      ? line.text.split(/\s+/).filter(Boolean).map((tok, wi) => (
+                        <span key={wi} className={index === activeLine && wi === activeWordInLine ? 'word active' : 'word'}>
+                          {tok}{' '}
+                        </span>
+                      ))
+                      : line.text}
+                  </p>
+                );
+              }) : <p className="m">Chưa có transcript cho câu này.</p>}
             </div>
           ) : null}
         </>

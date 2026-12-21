@@ -302,19 +302,75 @@ export interface TopicGroup {
   items: AnyItemData[];
   /** Part thật của các item trong nhóm (dùng khi 1 màn hình gộp nhiều Part, vd s5 gộp vào s2). */
   t: PartCode;
+  /** Chỉ dùng cho Ngữ pháp: khóa gộp các mức (Cơ bản/Nâng cao) của cùng 1 chủ đề vào 1 thẻ. */
+  cat?: string;
+  /** Chỉ dùng cho Ngữ pháp: mức độ, để hiển thị đúng nhãn nút. */
+  lvl?: 'basic' | 'advanced';
+}
+
+// Mỗi câu Nâng cao đã được phân loại đúng vào đúng chủ đề (vd từng câu "Các thì hiện
+// tại" đã được gắn lại thành "Thì hiện tại đơn"/"...tiếp diễn"/"...hoàn thành" dựa theo
+// đáp án đúng — xem tools/check_data.py không đổi gì, việc này làm 1 lần trong dữ liệu).
+// Chỉ còn khác tên gọi (không khác nội dung) mới cần ánh xạ thủ công ở đây.
+const GRAMMAR_ADV_TO_BASIC: Record<string, string[]> = {
+  'Liên từ': ['Từ nối/Liên từ'],
+};
+
+function poolAdvanced(items: AnyItemData[]): AnyItemData[] {
+  const byBo = new Map<number, AnyItemData[]>();
+  for (const q of items) {
+    const m = /· Bộ (\d+)$/.exec((q as { t: string }).t);
+    const bo = m ? Number(m[1]) : 0;
+    if (!byBo.has(bo)) byBo.set(bo, []);
+    byBo.get(bo)!.push(q);
+  }
+  return [...byBo.keys()].sort((a, b) => a - b).flatMap((bo) => byBo.get(bo)!);
 }
 
 async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
   const { own, real } = await loadPartData(t);
   const all = [...own, ...real];
   if (t === 'g') {
-    const seen = new Map<string, AnyItemData[]>();
+    const basicOrder: string[] = [];
+    const basicItems = new Map<string, AnyItemData[]>();
+    const advByCat = new Map<string, AnyItemData[]>();
     for (const q of all) {
       const topic = (q as { t: string }).t;
-      if (!seen.has(topic)) seen.set(topic, []);
-      seen.get(topic)!.push(q);
+      if (topic.startsWith('Nâng cao · ')) {
+        const cat = topic.slice('Nâng cao · '.length).replace(/ · Bộ \d+$/, '');
+        if (!advByCat.has(cat)) advByCat.set(cat, []);
+        advByCat.get(cat)!.push(q);
+      } else {
+        if (!basicItems.has(topic)) { basicItems.set(topic, []); basicOrder.push(topic); }
+        basicItems.get(topic)!.push(q);
+      }
     }
-    return [...seen.entries()].map(([n, items]) => ({ n, items, t }));
+    // Đảo ánh xạ Nâng cao tổng hợp -> tên Cơ bản, để tra theo chủ đề Cơ bản.
+    const advForBasic = new Map<string, string>();
+    for (const [advCat, basics] of Object.entries(GRAMMAR_ADV_TO_BASIC)) {
+      for (const b of basics) advForBasic.set(b, advCat);
+    }
+    const consumedAdv = new Set<string>();
+    const groups: TopicGroup[] = [];
+    for (const name of basicOrder) {
+      groups.push({ n: name, items: basicItems.get(name)!, t, cat: name, lvl: 'basic' });
+      const advCat = advByCat.has(name) ? name : advForBasic.get(name);
+      if (advCat && advByCat.has(advCat)) {
+        groups.push({
+          n: `${name} · Nâng cao`,
+          items: poolAdvanced(advByCat.get(advCat)!),
+          t,
+          cat: name,
+          lvl: 'advanced',
+        });
+        consumedAdv.add(advCat);
+      }
+    }
+    for (const [advCat, items] of advByCat) {
+      if (consumedAdv.has(advCat)) continue;
+      groups.push({ n: `Nâng cao · ${advCat}`, items: poolAdvanced(items), t, cat: advCat, lvl: 'advanced' });
+    }
+    return groups;
   }
   if (t === 'l1') {
     const withAudio = all.filter((d) => Boolean((d as ListeningP1Item).audio));

@@ -32,8 +32,83 @@ interface Props {
   onSelect: (topic: TopicGroup) => void;
 }
 
-export function TopicList({ part, topics, done, loading, error, onRetry, query, setQuery, level, setLevel, onMix, onSelect }: Props) {
+interface GrammarGroup {
+  cat: string;
+  basic?: TopicGroup;
+  advanced?: TopicGroup;
+}
+
+function groupGrammar(topics: TopicGroup[]): GrammarGroup[] {
+  const groups: GrammarGroup[] = [];
+  const idxOf = new Map<string, number>();
+  for (const x of topics) {
+    const cat = x.cat || x.n;
+    let idx = idxOf.get(cat);
+    if (idx === undefined) {
+      idx = groups.length;
+      idxOf.set(cat, idx);
+      groups.push({ cat });
+    }
+    if (x.lvl === 'advanced') groups[idx].advanced = x;
+    else groups[idx].basic = x;
+  }
+  return groups;
+}
+
+export function TopicList({ part, topics, done, loading, error, onRetry, query, setQuery, setLevel, onMix, onSelect }: Props) {
   const batch = part === 'g' || part === 'l1';
+  if (part === 'g') {
+    const groups = groupGrammar(topics);
+    return (
+      <>
+        <div className="topic-tools">
+          <label className="search">
+            <Icon name="search" />
+            <input type="search" aria-label="Tìm chủ đề" placeholder="Tìm chủ đề…" value={query}
+              onChange={(e) => setQuery(e.target.value)} />
+          </label>
+          <button className="btn alt" type="button" disabled={loading || !!error} onClick={onMix}>
+            <Icon name="shuffle" /> Luyện trộn
+          </button>
+        </div>
+        {loading ? <p role="status">Đang tải chủ đề…</p> : error ? (
+          <div role="alert" className="card">{error}<button type="button" className="btn alt" onClick={onRetry}>Thử lại</button></div>
+        ) : !groups.length ? (
+          <div className="empty">
+            <Icon name="search" size={32}/><h2>Không tìm thấy chủ đề</h2>
+            <button className="btn alt" type="button" onClick={() => { setQuery(''); setLevel('all'); }}>Xóa bộ lọc</button>
+          </div>
+        ) : (
+          <>
+            <p className="m topic-count" role="status">{groups.length} chủ đề</p>
+            {groups.map((g, i) => {
+              const pills = [g.basic, g.advanced].filter((x): x is TopicGroup => Boolean(x));
+              return (
+                <div className="card topic-group" key={g.cat}>
+                  <span className="part-no">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="grow">
+                    <b>{g.cat}</b>
+                    <span className="topic-levels">
+                      {pills.map((x) => {
+                        const doneKey = `${x.t}:${x.n}`;
+                        const isDone = Boolean(done[doneKey]);
+                        return (
+                          <button type="button" key={x.lvl} className={`lvl-chip ${isDone ? 'done' : ''}`}
+                            onClick={() => onSelect(x)}>
+                            {x.lvl === 'advanced' ? 'Nâng cao' : 'Cơ bản'}{isDone ? ' ✓' : ''}
+                          </button>
+                        );
+                      })}
+                    </span>
+                  </span>
+                </div>
+              );
+            })}
+          </>
+        )}
+      </>
+    );
+  }
   return (
     <>
       <div className="topic-tools">
@@ -46,14 +121,6 @@ export function TopicList({ part, topics, done, loading, error, onRetry, query, 
           <Icon name="shuffle" /> Luyện trộn
         </button>
       </div>
-      {part === 'g' && (
-        <div className="seg" role="group" aria-label="Độ khó">
-          {[['all', 'Tất cả'], ['basic', 'Cơ bản'], ['advanced', 'Nâng cao']].map(([id, label]) => (
-            <button type="button" key={id} className={level === id ? 'sel' : ''}
-              aria-pressed={level === id} onClick={() => setLevel(id)}>{label}</button>
-          ))}
-        </div>
-      )}
       {loading ? <p role="status">Đang tải chủ đề…</p> : error ? (
         <div role="alert" className="card">{error}<button type="button" className="btn alt" onClick={onRetry}>Thử lại</button></div>
       ) : !topics.length ? (
@@ -70,15 +137,12 @@ export function TopicList({ part, topics, done, loading, error, onRetry, query, 
             const completed = variants
               ? x.items.filter((_, j) => done[`${key}:${j}`]).length
               : done[key] || 0;
-            const advanced = part === 'g' && x.n.startsWith('Nâng cao · ');
-            const header = part === 'g' && level === 'all' && (!i || advanced !== topics[i - 1].n.startsWith('Nâng cao · '));
             return (
               <Fragment key={key}>
-                {header && <h2>{advanced ? 'Nâng cao' : 'Cơ bản'}</h2>}
                 <button type="button" className="card topic" onClick={() => onSelect(x)}>
                   <span className="part-no">{String(i + 1).padStart(2, '0')}</span>
                   <span className="grow">
-                    <b>{advanced ? x.n.slice('Nâng cao · '.length) : x.n.replace(/^🔊 /, '')}</b>
+                    <b>{x.n.replace(/^🔊 /, '')}</b>
                     {variants ? <span className="m">{completed ? `${completed}/` : ''}{x.items.length} phiên bản</span>
                       : batch ? <span className="m">{x.items.length} câu</span> : null}
                   </span>

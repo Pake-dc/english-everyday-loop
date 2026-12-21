@@ -290,8 +290,8 @@ export const App: React.FC = () => {
 
   const queryKey = searchKey(query.trim());
   const visibleTopics = topics.filter((x) => {
-    if (part === 'g' && level !== 'all' && x.n.startsWith('Nâng cao · ') !== (level === 'advanced')) return false;
-    return !queryKey || searchKey(x.n).includes(queryKey);
+    if (part === 'g' && level !== 'all' && x.lvl !== level) return false;
+    return !queryKey || searchKey(x.cat || x.n).includes(queryKey);
   });
   const returnToTopics = () => {
     setRun(null);

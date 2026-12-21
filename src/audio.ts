@@ -43,6 +43,41 @@ export function mmss(v: number): string {
   return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 }
 
+export interface WordMark { w: string; o: number; d: number; }
+
+const wordsCache = new Map<string, Promise<WordMark[] | null>>();
+
+/** Mốc thời gian thật của từng từ (giây), sinh sẵn cùng audio qua tools/gen_audio.py
+ * (WordBoundary của edge-tts) — null nếu bài này chưa có audio chuẩn/chưa sinh mốc. */
+export function fetchWords(id: string): Promise<WordMark[] | null> {
+  let p = wordsCache.get(id);
+  if (!p) {
+    p = fetch(`./data/audio_words/${id}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    wordsCache.set(id, p);
+  }
+  return p;
+}
+
+/** Chia mốc từ (toàn bài, theo thứ tự) về đúng từng dòng transcript đã tách câu.
+ * l2 có thêm "Person A."/"Person B." khi đọc TTS nhưng không hiện trong dòng -> bỏ qua
+ * 2 từ đầu mỗi lượt nói mới (line.speaker khác rỗng = câu đầu của 1 lượt nói). */
+export function alignWordsToLines(
+  t: PartCode,
+  lines: Array<{ speaker: string; text: string }>,
+  marks: WordMark[]
+): WordMark[][] {
+  let widx = 0;
+  return lines.map((line) => {
+    if (t === 'l2' && line.speaker) widx += 2;
+    const n = line.text.split(/\s+/).filter(Boolean).length;
+    const span = marks.slice(widx, widx + n);
+    widx += n;
+    return span;
+  });
+}
+
 export class AudioController {
   private timer: number | null = null;
   private audioEl: HTMLAudioElement | null = null;
