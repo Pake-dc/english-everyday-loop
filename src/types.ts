@@ -40,6 +40,8 @@ export interface GrammarItem extends BaseMeta {
   o: [string, string, string, string] | [string, string, string];
   a: 0 | 1 | 2 | 3;
   e?: string;
+  /** Bản trùng đã phát hành: giữ ID để xem lại, bỏ khỏi lượt luyện mới. */
+  duplicateOf?: string;
 }
 
 export interface ReadingP1Sub {
@@ -226,7 +228,7 @@ export interface WritingSpeakingTask extends BaseMeta {
 export interface VocabLearnEntry {
   id: string;
   w: string;
-  pos: 'n' | 'v' | 'adj' | 'adv' | 'conj' | 'prep' | 'phr.v' | 'expr';
+  pos: 'n' | 'v' | 'adj' | 'adv' | 'conj' | 'prep' | 'pron' | 'phr.v' | 'expr' | 'idiom';
   vi: string;
   topic: string;
   ex?: string;

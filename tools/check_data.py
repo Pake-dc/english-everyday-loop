@@ -1,6 +1,7 @@
 """Kiểm tra toàn bộ dữ liệu JSON trong public/data/. Chạy: python3 tools/check_data.py"""
 import json
 import pathlib
+import re
 import sys
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "public" / "data"
@@ -22,6 +23,7 @@ def check_meta(item: dict, ctx: str):
 
 def main():
     g = load("grammar.json")
+    grammar_by_id = {q["id"]: q for q in g}
     for idx, q in enumerate(g):
         check_meta(q, f"grammar[{idx}]")
         assert q.get("t") and q.get("q"), f"{q['id']}: thiếu t hoặc q"
@@ -29,6 +31,12 @@ def main():
         assert all(isinstance(v, str) and v.strip() for v in q["o"]), f"{q['id']}: lựa chọn trống"
         assert len(set(v.strip().casefold() for v in q["o"])) == len(q["o"]), f"{q['id']}: lựa chọn trùng"
         assert type(q.get("a")) is int and 0 <= q["a"] < len(q["o"]), f"{q['id']}: đáp án a={q.get('a')} không hợp lệ"
+        if q.get("duplicateOf"):
+            original = grammar_by_id.get(q["duplicateOf"])
+            assert original and original is not q and not original.get("duplicateOf"), f"{q['id']}: duplicateOf không hợp lệ"
+            normalize = lambda text: re.sub(r"[\W_]+", "", text.casefold())
+            assert normalize(q["q"]) == normalize(original["q"]), f"{q['id']}: câu gốc khác nội dung"
+            assert normalize(q["o"][q["a"]]) == normalize(original["o"][original["a"]]), f"{q['id']}: câu gốc khác đáp án"
 
     r1 = load("reading_p1.json")
     for idx, item in enumerate(r1):
@@ -173,6 +181,7 @@ def main():
             ctx = f"vocab_learn.{grp}[{idx}]"
             assert isinstance(it.get("id"), str) and it["id"], f"{ctx}: thiếu id"
             assert it.get("w") and it.get("pos") and it.get("vi"), f"{ctx}: thiếu w/pos/vi"
+            assert it["pos"] in ("n", "v", "adj", "adv", "conj", "prep", "pron", "phr.v", "expr", "idiom"), f"{ctx}: từ loại không hợp lệ"
             key = (it["w"].strip().lower(), it["pos"])
             assert key not in seen_keys, f"{ctx}: trùng (w, pos) = {key}"
             seen_keys.add(key)

@@ -34,7 +34,8 @@ export function grade(it: RunItem): [number, number] | null {
     return [it.a[0] === d.a ? 1 : 0, 1];
   }
   if (t === 'r2') {
-    const seq = it.placed && it.placed.length ? it.placed : it.ord;
+    // Chỉ lịch sử trước khi có kéo thả mới lưu đáp án trong ord. Mảng rỗng là chưa làm.
+    const seq = it.placed ?? it.ord;
     const correct = seq ? seq.filter((v, i) => v === i).length : 0;
     return [correct, 5];
   }
@@ -49,6 +50,38 @@ export function grade(it: RunItem): [number, number] | null {
   }
   const d = it.d as ReadingP3Item | ListeningP2Item | ListeningP3Item;
   return [d.q.filter((q, i) => it.a[i] === q.a).length, d.q.length];
+}
+
+/** Một mục có thể gồm nhiều chỗ trống. Nói theo chủ đề chỉ có bài mẫu để tự luyện. */
+export function answerProgress(items: RunItem[]) {
+  let answered = 0;
+  let count = 0;
+  for (const item of items) {
+    const data = item.d;
+    if (item.t === 's5') continue;
+    if (item.t === 'r2') {
+      answered += (item.placed ?? item.ord ?? []).filter((v) => v != null).length;
+      count += 5;
+      continue;
+    }
+    if ('i' in data) count += data.i.length;
+    else if ('q' in data && Array.isArray(data.q)) count += data.q.length;
+    else if ('a' in data && Array.isArray(data.a)) count += data.a.length;
+    else if ('tasks' in data) count += data.tasks.length;
+    else count++;
+    answered += Object.values(item.a).filter((v) => typeof v === 'number' || v?.trim()).length;
+  }
+  return { answered, count };
+}
+
+export function autoScore(h: HistoryEntry): [number, number] {
+  let correct = 0;
+  let count = 0;
+  for (const k of ['g', 'r', 'l'] as const) {
+    correct += h.sum?.[k]?.[0] ?? 0;
+    count += h.sum?.[k]?.[1] ?? 0;
+  }
+  return [correct, count];
 }
 
 export function total(h: HistoryEntry): { v: number | undefined; max: number; wait: boolean } {

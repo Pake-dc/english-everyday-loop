@@ -1,4 +1,4 @@
-const CACHE = 'aptis-shell-v4';
+const CACHE = 'aptis-shell-v5';
 const HTML_TIMEOUT_MS = 1500;
 
 const save = async (request, response) => {
@@ -22,7 +22,7 @@ self.addEventListener('install', (event) => {
       .map((match) => match[1]);
     // The cached HTML must always have its matching hashed JS/CSS available offline.
     await cache.addAll(assets);
-    await Promise.all(['./manifest.webmanifest', './icon-180.png']
+    await Promise.all(['./manifest.webmanifest', './icon-180.png', './book.svg']
       .map((url) => cache.add(url).catch(() => {})));
   })());
 });
@@ -30,7 +30,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith('aptis-shell-') && key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
@@ -44,7 +44,7 @@ self.addEventListener('fetch', (event) => {
   // Stream audio and byte-range responses directly; they are too large for Cache Storage.
   if (request.headers.has('range') || /\.(?:m4a|mp3|wav|ogg)$/i.test(url.pathname)) return;
 
-  const isAsset = /\/assets\/[^/]+-[\w-]{8}\.(?:js|css)$/.test(url.pathname);
+  const isAsset = /\/assets\/[^/]+-[\w-]{8}\.(?:js|css|woff2|webp)$/.test(url.pathname);
   const isJson = /\/data\/[^/]+\.json$/.test(url.pathname);
   const isHtml = request.mode === 'navigate' || /\/(?:index\.html)?$/.test(url.pathname);
 

@@ -37,20 +37,35 @@ const FONT_LABELS = ['Nhỏ', 'Vừa', 'Lớn', 'Rất lớn'];
 
 export const FontSizeControl: React.FC = () => {
   const [idx, setIdx] = React.useState(() => {
-    const saved = Number(localStorage.getItem(FONT_KEY));
+    let saved: number;
+    try { saved = Number(localStorage.getItem(FONT_KEY)); } catch { return 1; }
     const found = FONT_STEPS.indexOf(saved);
     return found >= 0 ? found : 1;
   });
   const detailsRef = React.useRef<HTMLDetailsElement>(null);
 
   React.useEffect(() => {
+    const close = (event: Event) => {
+      if (!detailsRef.current?.contains(event.target as Node)) detailsRef.current?.removeAttribute('open');
+    };
+    document.addEventListener('pointerdown', close);
+    document.addEventListener('focusin', close);
+    return () => {
+      document.removeEventListener('pointerdown', close);
+      document.removeEventListener('focusin', close);
+    };
+  }, []);
+
+  React.useEffect(() => {
     const px = FONT_STEPS[idx];
     document.documentElement.style.fontSize = `${px}px`;
-    localStorage.setItem(FONT_KEY, String(px));
+    try { localStorage.setItem(FONT_KEY, String(px)); } catch { /* Không có quyền lưu. */ }
   }, [idx]);
 
   return (
-    <details className="fontctl" ref={detailsRef}>
+    <details className="fontctl" ref={detailsRef} onKeyDown={(e) => {
+      if (e.key === 'Escape') detailsRef.current?.removeAttribute('open');
+    }}>
       <summary aria-label="Cỡ chữ" title="Chỉnh cỡ chữ">
         <span>Aa</span>
         <svg className="chev" viewBox="0 0 24 24" width="11" height="11" aria-hidden="true">
@@ -135,21 +150,26 @@ export const ConfirmDialog: React.FC<{
   onConfirm: () => void;
   onCancel: () => void;
 }> = ({ message, danger, onConfirm, onCancel }) => {
-  if (!message) return null;
+  const dialog = React.useRef<HTMLDialogElement>(null);
+  const id = React.useId();
+  React.useEffect(() => {
+    if (message) dialog.current?.showModal();
+    else dialog.current?.close();
+  }, [message]);
   return (
-    <div className="dlg-backdrop" role="dialog" aria-modal="true">
+    <dialog className="confirm" ref={dialog} aria-labelledby={id} onCancel={onCancel}>
       <div className="card">
-        <p>
+        <p id={id}>
           <b>{message}</b>
         </p>
         <br />
         <button type="button" className={`btn ${danger ? 'danger' : ''}`} onClick={onConfirm}>
-          Đồng ý
+          {message?.startsWith('Xoá') ? 'Xóa lịch sử' : message?.startsWith('Thoát') ? 'Thoát bài' : 'Đồng ý'}
         </button>
         <button type="button" className="btn ghost" onClick={onCancel}>
-          Ở lại
+          {danger && message?.startsWith('Thoát') ? 'Ở lại' : 'Hủy'}
         </button>
       </div>
-    </div>
+    </dialog>
   );
 };

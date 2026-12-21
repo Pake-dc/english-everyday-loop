@@ -12,6 +12,7 @@
     "check:counts": "node tools/gen_part_counts.mjs --check"
   },
   "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

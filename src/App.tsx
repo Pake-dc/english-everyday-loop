@@ -1,9 +1,11 @@
-import React, { Fragment, useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { audioCtrl } from './audio';
-import { ConfirmDialog, FontSizeControl, SkillIcon, ThemeToggle } from './components/Icons';
+import { ConfirmDialog, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
-import { SkillArt } from './components/SkillArt';
+import { DailyBanner, SkillGrid } from './components/Dashboard';
+import { AppHeader, Icon, PageHeader, type Tab } from './components/Navigation';
+import { TopicList, defaultSize, mixSizes, searchKey } from './components/TopicList';
 import { VocabLearn } from './components/VocabLearn';
 import {
   findItemById,
@@ -15,7 +17,9 @@ import {
   MOCK_CONFIGS,
   PART_FILE,
   PART_META,
+  partsOf,
   pickFromPool,
+  realItemCount,
   shuf,
   shuffleOpt,
   SKILL_LIST,
@@ -23,7 +27,7 @@ import {
   type MockConfig,
   type TopicGroup,
 } from './data';
-import { grade, LV, onlyG, rank, total } from './scoring';
+import { answerProgress, autoScore, grade, LV, onlyG, rank, total } from './scoring';
 import {
   clearActiveSession,
   loadState,
@@ -44,17 +48,6 @@ import type {
   UserState,
 } from './types';
 
-type Tab = 'home' | 'mock' | 'res';
-
-const SKILL_EN: Record<SkillCode, string> = {
-  r: 'Reading',
-  l: 'Listening',
-  w: 'Writing',
-  s: 'Speaking',
-  g: 'Grammar',
-  v: 'Vocabulary',
-};
-
 // Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật, bù thời gian chụp màn
 // hình/gửi AI chấm; đồng hồ hiển thị (Runner.tsx) tự trừ lại đúng 2 phút đó.
 const sectionEndTime = (sec: { k: SkillCode; min: number }, now: number): number => {
@@ -63,20 +56,15 @@ const sectionEndTime = (sec: { k: SkillCode; min: number }, now: number): number
   return now + (sec.min + buf) * 60000;
 };
 
-const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
-  <div className="top row">
-    <button type="button" aria-label="Quay lại" onClick={onBack}>
-      ←
-    </button>
-    <b className="grow">{title}</b>
-  </div>
-);
-
 export const App: React.FC = () => {
   const [state, setState] = useState<UserState>(loadState);
   const [tab, setTab] = useState<Tab>('home');
   const [sk, setSk] = useState<SkillCode | null>(null);
   const [part, setPart] = useState<PartCode | null>(null);
+  const [query, setQuery] = useState('');
+  const [level, setLevel] = useState('all');
+  const [retry, setRetry] = useState(0);
+  const topicScroll = useRef(0);
   const [topics, setTopics] = useState<TopicGroup[]>([]);
   const [partCounts, setPartCounts] = useState<Partial<Record<PartCode, number>>>({});
   const [cfg, setCfg] = useState<{ t: PartCode; n: number; ownLen: number; realLen: number } | null>(
@@ -92,16 +80,19 @@ export const App: React.FC = () => {
   const [pendingTab, setPendingTab] = useState<Tab | null>(null);
   const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
   const [loading, setLoading] = useState(false);
+  // Bỏ qua kết quả tải chậm nếu người dùng đã sang màn khác.
+  const requestId = useRef(0);
   const [errMsg, setErrMsg] = useState<string | null>(null);
 
   useEffect(() => {
+    const id = ++requestId.current;
     restoreActiveSession().then((restored) => {
-      if (restored) {
+      if (requestId.current === id && restored) {
         setRun(restored);
         if (restored.mock) setTab('mock');
-        if (restored.nav) {
-          setSk(PART_META[restored.nav.t].k);
-          const t = restored.nav.t;
+        if (!restored.mock) {
+          const t = restored.nav?.t ?? restored.secs[0].items[0].t;
+          setSk(PART_META[t].k);
           setPart(t === 's5' ? 's2' : t.startsWith('wc') ? `w${t[2]}` as PartCode : t);
         }
       }
@@ -117,16 +108,18 @@ export const App: React.FC = () => {
   };
 
   useEffect(() => {
-    if (!sk) return;
     let active = true;
     loadPartCounts()
       .then((counts) => { if (active) setPartCounts(counts); })
       .catch(() => { if (active) setPartCounts({}); });
     return () => { active = false; };
-  }, [sk]);
+  }, []);
 
   useEffect(() => {
     if (!part) {
+      setQuery('');
+      setLevel('all');
+      topicScroll.current = 0;
       setTopics([]);
       setLoading(false);
       return;
@@ -140,7 +133,7 @@ export const App: React.FC = () => {
       .catch((e) => { if (active) setErrMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu'); })
       .finally(() => { if (active) setLoading(false); });
     return () => { active = false; };
-  }, [part]);
+  }, [part, retry]);
 
   const startSession = (
     name: string,
@@ -171,9 +164,7 @@ export const App: React.FC = () => {
       }),
     }));
     if (Object.keys(lastPos).length) {
-      const nextState = { ...state, lastPos };
-      setState(nextState);
-      saveState(nextState);
+      updateState((prev) => ({ ...prev, lastPos }));
     }
     const nextRun: RunState = {
       name,
@@ -297,13 +288,25 @@ export const App: React.FC = () => {
     }
   };
 
+  const queryKey = searchKey(query.trim());
+  const visibleTopics = topics.filter((x) => {
+    if (part === 'g' && level !== 'all' && x.n.startsWith('Nâng cao · ') !== (level === 'advanced')) return false;
+    return !queryKey || searchKey(x.n).includes(queryKey);
+  });
+  const returnToTopics = () => {
+    setRun(null);
+    setVerChoice(null);
+    setCfg(null);
+    requestAnimationFrame(() => window.scrollTo(0, topicScroll.current));
+  };
+
   // Tìm chủ đề kế tiếp trong cùng danh sách (nav.topicN) để điều hướng "Bài tập tiếp theo"
   // mà không cần qua màn Kết quả — dùng cho bài luyện tập (không phải Thi thử).
   const getNextTopic = (nav?: RunState['nav']): TopicGroup | undefined => {
-    if (!nav || part !== nav.t) return undefined;
-    const idx = topics.findIndex((x) => x.n === nav.topicN);
+    if (!nav) return undefined;
+    const idx = visibleTopics.findIndex((x) => x.t === nav.t && x.n === nav.topicN);
     if (idx < 0) return undefined;
-    return topics[idx + 1];
+    return visibleTopics[idx + 1];
   };
 
   // Bài luyện tập Kỹ năng: không hiện màn Kết quả (CEFR/điểm) nữa — đánh dấu hoàn thành rồi đi
@@ -313,7 +316,8 @@ export const App: React.FC = () => {
   const finishPractice = (current: RunState) => {
     audioCtrl.stop();
     clearActiveSession();
-    if (current.key) {
+    const { answered, count } = answerProgress(current.secs.flatMap((section) => section.items));
+    if (current.key && answered === count) {
       const key = current.key;
       updateState((prev) => ({ ...prev, done: { ...prev.done, [key]: 1 as const } }));
     }
@@ -322,7 +326,7 @@ export const App: React.FC = () => {
     if (next) {
       startTopicSession(next);
     } else {
-      window.scrollTo(0, 0);
+      returnToTopics();
     }
   };
 
@@ -330,8 +334,10 @@ export const App: React.FC = () => {
     setLoading(true);
     try {
       const { own, real } = await loadPartData(t);
-      setCfg({ t, n: PART_META[t].def, ownLen: own.length, realLen: real.length });
+      setCfg({ t, n: defaultSize(t, own.length + real.length), ownLen: own.length, realLen: real.length });
       window.scrollTo(0, 0);
+    } catch {
+      setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
     } finally {
       setLoading(false);
     }
@@ -349,12 +355,15 @@ export const App: React.FC = () => {
         { k, min: Math.ceil(PART_META[cfg.t].min * cfg.n), items },
       ]);
       setCfg(null);
+    } catch {
+      setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
     } finally {
       setLoading(false);
     }
   };
 
   const startMock = async (m: MockConfig) => {
+    const id = ++requestId.current;
     setLoading(true);
     setErrMsg(null);
     try {
@@ -378,18 +387,20 @@ export const App: React.FC = () => {
         }
         secs.push({ k, min, items });
       }
+      if (id !== requestId.current) return;
       startSession(m.id === 'full' ? 'Thi thử' : `${m.n} · ${m.label}`, secs, {
         mock: true,
         mockId: m.id,
       });
     } catch (e) {
-      setErrMsg(e instanceof Error ? e.message : 'Lỗi tải đề thi');
+      if (id === requestId.current) setErrMsg(e instanceof Error ? e.message : 'Lỗi tải đề thi');
     } finally {
-      setLoading(false);
+      if (id === requestId.current) setLoading(false);
     }
   };
 
   const openHistory = async (h: HistoryEntry) => {
+    const id = ++requestId.current;
     setLoading(true);
     setErrMsg(null);
     try {
@@ -400,6 +411,7 @@ export const App: React.FC = () => {
           resolved.push({ t: item.t, d, a: item.a || {}, ord: item.ord, placed: item.placed });
         }
       }
+      if (id !== requestId.current) return;
       setRun({
         name: h.n,
         secs: [{ k: 'g', min: 0, items: resolved }],
@@ -415,8 +427,10 @@ export const App: React.FC = () => {
         sum: h.sum || {},
       });
       window.scrollTo(0, 0);
+    } catch {
+      if (id === requestId.current) setErrMsg('Không tải được chi tiết lần thi. Vui lòng thử lại.');
     } finally {
-      setLoading(false);
+      if (id === requestId.current) setLoading(false);
     }
   };
 
@@ -436,9 +450,13 @@ export const App: React.FC = () => {
   };
 
   const goTab = (next: Tab) => {
+    ++requestId.current;
+    setLoading(false);
     audioCtrl.stop();
     clearActiveSession();
     setRun(null);
+    setErrMsg(null);
+    setShowScoreInfo(false);
     setVocabLearnOpen(false);
     setCfg(null);
     setSk(null);
@@ -450,18 +468,10 @@ export const App: React.FC = () => {
   };
 
   const MOCK_DESC: Record<MockConfig['id'], string> = {
-    quick: 'Luyện cả 5 phần trong 30 phút.',
-    short: 'Cấu trúc bài thi đầy đủ, gồm Ngữ pháp, Đọc, Nghe và Viết.',
-    full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR.',
+    quick: 'Thử sức với cả 5 phần. Xem số câu đúng và bậc tham khảo.',
+    short: 'Bỏ phần Nói. Xem điểm Đọc, Nghe và Viết trên thang 150.',
+    full: 'Thi đủ 5 phần. Ước tính bậc CEFR khi có đủ điểm 4 kỹ năng.',
   };
-
-  // s5 gộp vào s2 (Nói), wc1-4 gộp vào w1-4 (Viết), w5 chưa có ảnh nguồn nên ẩn —
-  // không tính các mã này là 1 Part riêng khi đếm số Part của từng kỹ năng.
-  const MERGED_PARTS: PartCode[] = ['s5', 'w5', 'wc1', 'wc2', 'wc3', 'wc4'];
-  const partsOf = (k: SkillCode): PartCode[] =>
-    (Object.keys(PART_META) as PartCode[]).filter(
-      (t) => PART_META[t].k === k && !MERGED_PARTS.includes(t)
-    );
 
   // "g" (Ngữ pháp) và "l1" (Nghe Part 1) gộp cả đề thi thật + tự soạn thành 1 nhóm/chủ đề duy
   // nhất (không có "phiên bản" riêng) — mọi mã khác, nhóm có >1 mục mới coi là nhiều phiên bản.
@@ -515,7 +525,7 @@ export const App: React.FC = () => {
       const doneKey = `${x.t}:${x.n}`;
       return (
         <>
-          <PageHeader title={x.n} onBack={() => setVerChoice(null)} />
+          <PageHeader title={x.n} onBack={returnToTopics} />
           <p className="m">{x.items.length} phiên bản — chọn 1 để luyện</p>
           {x.items.map((_, i) => {
             const vKey = `${doneKey}:${i}`;
@@ -541,124 +551,81 @@ export const App: React.FC = () => {
     if (cfg) {
       const meta = PART_META[cfg.t];
       const unit = cfg.t === 'g' || cfg.t === 'l1' ? 'câu' : 'bài';
-      const opts = cfg.t === 'g' || cfg.t === 'l1' ? [5, 10, 20, 30] : [1, 2, 3];
-      const maxLen = cfg.ownLen || cfg.realLen;
+      const opts = mixSizes(cfg.t, cfg.ownLen + cfg.realLen);
+      const bothSources = cfg.ownLen > 0 && cfg.realLen > 0;
+      const real = realItemCount(cfg.ownLen, cfg.realLen, cfg.n, state.ratio);
       return (
         <>
-          <PageHeader title="Luyện trộn" onBack={() => setCfg(null)} />
+          <PageHeader title="Luyện trộn" onBack={returnToTopics} />
           <p className="m">{meta.n}</p>
           <h2>Số {unit}</h2>
           <div className="seg">
             {opts
-              .filter((v) => v <= maxLen)
               .map((v) => (
                 <button
                   key={v}
                   type="button"
                   className={cfg.n === v ? 'sel' : ''}
+                  aria-pressed={cfg.n === v}
                   onClick={() => setCfg({ ...cfg, n: v })}
                 >
                   {v}
                 </button>
               ))}
           </div>
-          <h2>Tỉ lệ nguồn đề</h2>
+          <h2>{bothSources ? 'Tỉ lệ mong muốn' : 'Nguồn đề'}</h2>
           <div className="card">
-            <div className="row">
-              <b className="grow">Thực tế {state.ratio}%</b>
-              <b>Tự soạn {100 - state.ratio}%</b>
-            </div>
-            <input
-              type="range"
-              min={0}
-              max={100}
-              step={10}
-              value={state.ratio}
-              aria-label="Tỉ lệ đề thực tế"
-              onChange={(e) => updateState((p) => ({ ...p, ratio: Number(e.target.value) }))}
-            />
-            {!cfg.realLen ? (
-              <div className="m">Phần này hiện chỉ có đề tự soạn.</div>
-            ) : !cfg.ownLen ? (
-              <div className="m">Phần này hiện chỉ có đề thực tế.</div>
-            ) : null}
+            {bothSources ? (
+              <>
+                <div className="row">
+                  <b className="grow">Thực tế {state.ratio}%</b>
+                  <b>Tự soạn {100 - state.ratio}%</b>
+                </div>
+                <input type="range" min={0} max={100} step={10} value={state.ratio}
+                  aria-label="Tỉ lệ đề thực tế"
+                  onChange={(e) => {
+                    const ratio = Number(e.target.value);
+                    updateState((p) => ({ ...p, ratio }));
+                  }}
+                />
+                <p className="m" role="status">
+                  Bộ đề gồm {real} {unit} thực tế và {cfg.n - real} {unit} tự soạn.
+                  {Math.round(cfg.n * state.ratio / 100) > cfg.realLen && ` Hiện chỉ có ${cfg.realLen} ${unit} thực tế.`}
+                  {cfg.n - Math.round(cfg.n * state.ratio / 100) > cfg.ownLen && ` Hiện chỉ có ${cfg.ownLen} ${unit} tự soạn.`}
+                </p>
+              </>
+            ) : (
+              <p className="m">{cfg.realLen ? 'Phần này chỉ có đề thực tế.' : 'Phần này chỉ có đề tự soạn.'}</p>
+            )}
           </div>
           <br />
-          <button type="button" className="btn" onClick={startRandomMix}>
-            Bắt đầu · {Math.ceil(meta.min * cfg.n)} phút
+          {errMsg && <p role="alert">{errMsg}</p>}
+          <button type="button" className="btn" disabled={loading || !cfg.n} onClick={startRandomMix}>
+            Bắt đầu · {cfg.n} {unit}
           </button>
         </>
       );
     }
 
     if (part) {
-      const skill = SKILL_LIST.find((s) => s.k === PART_META[part].k)!;
       return (
         <>
-          <PageHeader
-            title={PART_META[part].n.replace('Part', 'Phần')}
-            onBack={() => {
-              // Kỹ năng chỉ có đúng 1 Part (vd Ngữ pháp): đã bỏ qua màn hình trung
-              // gian lúc vào, nên lúc quay lại cũng về thẳng Trang chủ Kỹ năng.
-              if (partsOf(PART_META[part].k).length === 1) {
-                setPart(null);
-                setSk(null);
-              } else {
-                setPart(null);
-              }
+          <PageHeader title={PART_META[part].n.replace('Part', 'Phần')} onBack={() => {
+            setPart(null);
+            if (partsOf(PART_META[part].k).length === 1) setSk(null);
+            window.scrollTo(0, 0);
+          }} />
+          <TopicList part={part} topics={visibleTopics} done={state.done}
+            loading={loading} error={errMsg} onRetry={() => setRetry((v) => v + 1)}
+            query={query} setQuery={setQuery} level={level} setLevel={setLevel}
+            onMix={() => {
+              topicScroll.current = window.scrollY;
+              openConfig(part);
             }}
-          />
-          {part !== 'w5' ? (
-            <button
-              type="button"
-              className="btn alt"
-              style={{ marginBottom: 10 }}
-              onClick={() => openConfig(part)}
-            >
-              Luyện trộn ngẫu nhiên
-            </button>
-          ) : null}
-          {loading ? <div className="card m">Đang tải dữ liệu…</div> : null}
-          {errMsg ? <div className="card m">{errMsg}</div> : null}
-          {topics.map((x, i) => {
-            const doneKey = `${x.t}:${x.n}`;
-            const isBatch = part === 'g' || part === 'l1';
-            // Nhiều phiên bản (vd "· v1"/"· v2", "Version 1/2"...): bấm thẻ chủ đề
-            // trước, rồi mới sang màn chọn đúng 1 phiên bản để luyện — không gộp hết
-            // chạy nối tiếp không báo trước, và không hiện sẵn nút phiên bản ở đây.
-            const hasVersions = !isBatch && x.items.length > 1;
-            // Ngữ pháp có 139 chủ đề (29 cơ bản + 110 "Nâng cao · <điểm ngữ pháp> · Bộ N"):
-            // tách 2 khu bằng tiêu đề nhỏ thay vì 1 danh sách thẳng rất dài, đỡ phải cuộn tìm.
-            const isAdv = part === 'g' && x.n.startsWith('Nâng cao · ');
-            const prevIsAdv = i > 0 && part === 'g' && topics[i - 1].n.startsWith('Nâng cao · ');
-            const showHeader = part === 'g' && (i === 0 || isAdv !== prevIsAdv);
-            const label = isAdv ? x.n.slice('Nâng cao · '.length) : x.n;
-            return (
-              <Fragment key={x.n}>
-                {showHeader ? <h2 style={{ marginTop: i === 0 ? 0 : undefined }}>{isAdv ? 'Nâng cao' : 'Cơ bản'}</h2> : null}
-                <button
-                  type="button"
-                  className="card"
-                  onClick={() => startTopicSession(x)}
-                >
-                  <SkillIcon k={skill.k} color={skill.c} />
-                  <span className="grow">
-                    <b>{label}</b>
-                    {hasVersions ? (
-                      <div className="m">{x.items.length} phiên bản</div>
-                    ) : x.items.length > 1 ? (
-                      <div className="m">{x.items.length} câu</div>
-                    ) : null}
-                  </span>
-                  {(hasVersions
-                    ? x.items.some((_, vi) => state.done[`${doneKey}:${vi}`])
-                    : state.done[doneKey]) ? (
-                    <span className="chk">✓</span>
-                  ) : null}
-                </button>
-              </Fragment>
-            );
-          })}
+            onSelect={(x) => {
+              topicScroll.current = window.scrollY;
+              startTopicSession(x);
+            }} />
         </>
       );
     }
@@ -668,8 +635,12 @@ export const App: React.FC = () => {
       const ps = partsOf(sk);
       return (
         <>
-          <PageHeader title={`Luyện tập kỹ năng ${skill.n}`} onBack={() => setSk(null)} />
-          {ps.map((t) => (
+          <PageHeader title={`Luyện kỹ năng ${skill.n}`} onBack={() => { setSk(null); window.scrollTo(0, 0); }} />
+          <div className="part-intro">
+            <SkillIcon k={skill.k} color={skill.c} />
+            <div><b>{skill.d}</b><p className="m">Chọn một trong {ps.length} phần để bắt đầu.</p></div>
+          </div>
+          {ps.map((t, i) => (
             <button
               key={t}
               type="button"
@@ -679,13 +650,14 @@ export const App: React.FC = () => {
                 window.scrollTo(0, 0);
               }}
             >
-              <SkillIcon k={skill.k} color={skill.c} />
+              <span className="part-no">{String(i + 1).padStart(2, '0')}</span>
               <span className="grow">
-                <b>{PART_META[t].n.replace('Part', 'Phần').replace(' · ', ': ')}</b>
+                <b>{PART_META[t].n.split(' · ')[1]}</b>
                 <div className="m">
-                  {partCounts[t] != null ? `${partCounts[t]} chủ đề` : 'Đang tải…'}
+                  {partCounts[t] != null ? `${partCounts[t]} chủ đề` : `Phần ${i + 1}`}
                 </div>
               </span>
+              <Icon name="chevron" />
             </button>
           ))}
         </>
@@ -697,52 +669,18 @@ export const App: React.FC = () => {
     const lastRanked = state.hist.find((h) => (!h.mockId || h.mockId === 'full') && rank(h));
     return (
       <>
-        <div className="hero-banner">
-          <div>
-            <p className="eyebrow2">Sổ tay từ vựng</p>
-            <h1>
-              Từ vựng <em>mỗi ngày</em>
-            </h1>
-            <p>Luyện 30 hoặc 50 câu từ vựng, chọn chiều Anh → Việt hoặc Việt → Anh.</p>
-            <button
-              type="button"
-              className="cta"
-              onClick={() => {
-                setVocabLearnOpen(true);
-                window.scrollTo(0, 0);
-              }}
-            >
-              Học ngay →
-            </button>
-          </div>
-        </div>
-        <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
-          <h2 style={{ margin: 0 }}>Luyện theo kỹ năng</h2>
-          {lastRanked ? <span className="tag">Bậc gần nhất · {rank(lastRanked)}</span> : null}
-        </div>
-        <div className="skillGrid">
-          {SKILL_LIST.map((s) => (
-            <button
-              key={s.k}
-              type="button"
-              className={`skillTile ${s.k}`}
-              onClick={() => {
-                // Kỹ năng chỉ có đúng 1 Part (vd Ngữ pháp): vào thẳng danh sách chủ
-                // đề luôn, bỏ qua màn hình trung gian chỉ có 1 nút để bấm tiếp.
-                const parts = partsOf(s.k);
-                setSk(s.k);
-                if (parts.length === 1) setPart(parts[0]);
-                window.scrollTo(0, 0);
-              }}
-            >
-              <span>
-                <strong>{s.n}</strong>
-                <small lang="en">{SKILL_EN[s.k]}</small>
-              </span>
-              <SkillArt k={s.k} />
-            </button>
-          ))}
-        </div>
+        <DailyBanner onStart={() => {
+          ++requestId.current;
+          setVocabLearnOpen(true);
+          window.scrollTo(0, 0);
+        }} />
+        <SkillGrid rank={lastRanked && rank(lastRanked)} counts={partCounts} onChoose={(k) => {
+          ++requestId.current;
+          const parts = partsOf(k);
+          setSk(k);
+          if (parts.length === 1) setPart(parts[0]);
+          window.scrollTo(0, 0);
+        }} />
       </>
     );
   };
@@ -757,12 +695,12 @@ export const App: React.FC = () => {
       const totalMin = m.sec.reduce((s, [, min]) => s + min, 0);
       return (
         <>
-          <PageHeader title={m.n} onBack={() => setMockDetail(null)} />
-          <h1 style={{ fontSize: '1.4rem', marginBottom: 6 }}>{m.n}</h1>
+          <PageHeader title={m.id === 'full' ? 'Thi thử đầy đủ' : 'Thi thử ' + m.n.toLowerCase()}
+            onBack={() => goTab('mock')} />
           <p className="sub">{MOCK_DESC[m.id]}</p>
           <div className="row" style={{ gap: '0.625rem', marginBottom: '0.875rem' }}>
             <div className="statbox grow">
-              <div className="m">Số câu hỏi</div>
+              <div className="m">Số mục làm bài</div>
               <b>{totalQ}</b>
             </div>
             <div className="statbox grow">
@@ -772,14 +710,16 @@ export const App: React.FC = () => {
           </div>
           {errMsg ? <div className="card m">{errMsg}</div> : null}
           <button type="button" className="btn" disabled={loading} onClick={() => startMock(m)}>
-            Bắt đầu thi
+            {loading ? 'Đang tải đề…' : 'Bắt đầu thi'} <Icon name="arrow" />
           </button>
+          <p className="m">Mỗi phần có đồng hồ riêng. Bạn có thể xem lại câu đã qua trong cùng phần nhưng không thể sửa. {m.id === 'short' ? 'Phần Viết cần nhập điểm bên ngoài.' : 'Phần Viết và Nói cần nhập điểm bên ngoài.'}</p>
           <h2>Các phần thi</h2>
           {m.sec.map(([k, min, partMap]) => (
             <div key={k} className="card sec-row">
+              <SkillIcon k={k} color={SKILL_LIST.find((item) => item.k === k)!.c} />
               <b className="grow">{SKILL_NAMES[k]}</b>
               <span className="m">
-                {Object.keys(partMap).length} phần · {min} phút
+                {Object.values(partMap).reduce((a, b) => a + b, 0)} mục · {min} phút
               </span>
             </div>
           ))}
@@ -788,23 +728,22 @@ export const App: React.FC = () => {
     }
     return (
       <>
-        <div className="hero-banner mini">
-          <div>
-            <p className="eyebrow2">Mô phỏng đề thi</p>
-            <h1>
-              Chọn thời lượng <em>phù hợp</em>
-            </h1>
-            <p>3 chế độ, từ 30 phút làm nhanh tới thi thử đầy đủ.</p>
-          </div>
-        </div>
+        <h1>Thi thử Aptis</h1>
+        <p className="sub">Chọn bài thi theo thời gian và kỹ năng bạn muốn kiểm tra.</p>
         {MOCK_CONFIGS.map((m) => (
-          <button key={m.id} type="button" className="examRow" onClick={() => setMockDetail(m)}>
-            <span className="round">⏱</span>
+          <button key={m.id} type="button" className={`card examRow ${m.id}`} onClick={() => {
+            setMockDetail(m);
+            window.scrollTo(0, 0);
+          }}>
+            <span className="exam-icon"><Icon name={m.id} size={28} /></span>
             <span className="grow">
-              <strong>{m.n}</strong>
-              <small>{MOCK_DESC[m.id]}</small>
+              <span className="exam-heading">
+                <strong>{m.id === 'full' ? 'Đầy đủ' : m.n}</strong>
+                <span className="tag"><Icon name="time" size={16}/>{m.label}</span>
+              </span>
+              <span className="m">{MOCK_DESC[m.id]}</span>
             </span>
-            <span className="tag">{m.label}</span>
+            <Icon name="chevron" />
           </button>
         ))}
       </>
@@ -831,19 +770,7 @@ export const App: React.FC = () => {
     const last = state.hist[0];
     const lastRank = last ? rank(last) : null;
     const isQuickLast = last ? Boolean(last.mockId) && last.mockId !== 'full' && last.mockId !== 'short' : false;
-    const rawAutoLast = last
-      ? (['g', 'r', 'l'] as SkillCode[]).reduce(
-          (acc, k) => {
-            const m = last.sum[k];
-            if (m) {
-              acc[0] += m[0];
-              acc[1] += m[1];
-            }
-            return acc;
-          },
-          [0, 0] as [number, number]
-        )
-      : ([0, 0] as [number, number]);
+    const rawAutoLast = last ? autoScore(last) : [0, 0];
     return (
       <>
         <h1 style={{ marginBottom: 14 }}>CEFR Level</h1>
@@ -852,7 +779,7 @@ export const App: React.FC = () => {
             <div className="hero row">
               <span className="rank">{roughLevel(rawAutoLast[0], rawAutoLast[1])}</span>
               <span className="grow">
-                <b>Bậc ước tính (thô)</b>
+                <b>Bậc tham khảo</b>
                 <div>{last.n}</div>
               </span>
               <span style={{ textAlign: 'right' }}>
@@ -868,8 +795,7 @@ export const App: React.FC = () => {
               ))}
             </div>
             <div className="why" style={{ marginBottom: 10 }}>
-              Bài thi thời lượng ngắn có ít câu hơn nên bậc này chỉ là ước tính rất thô theo
-              % câu đúng, không chính xác như "Thi thử" đầy đủ (162 phút).
+              Bậc này chỉ dựa trên tỉ lệ đúng của Ngữ pháp, Đọc và Nghe. Chọn bài đầy đủ để ước tính CEFR cho cả bốn kỹ năng.
             </div>
           </>
         ) : last?.mockId === 'short' ? (
@@ -897,44 +823,48 @@ export const App: React.FC = () => {
               ))}
             </div>
           </>
-        ) : null}
+        ) : !last ? (
+          <div className="empty">
+            <span className="exam-icon"><Icon name="full" size={34} /></span>
+            <h2>Chưa có kết quả thi thử</h2>
+            <p className="m">Làm bài thi thử để xem điểm và theo dõi tiến bộ. Bài luyện theo kỹ năng được lưu riêng.</p>
+            <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn bài thi <Icon name="arrow" /></button>
+          </div>
+        ) : (
+          <button className="card" type="button" onClick={() => openHistory(last)}>
+            <Icon name="info" /><span className="grow">Bổ sung điểm còn thiếu để xem bậc CEFR</span><Icon name="chevron"/>
+          </button>
+        )}
         <button
           type="button"
           className="btn alt"
-          style={{ marginBottom: 10 }}
+          aria-expanded={showScoreInfo}
           onClick={() => setShowScoreInfo((v) => !v)}
         >
-          {showScoreInfo ? 'Ẩn' : 'ℹ️ Cách tính điểm Aptis'}
+          <Icon name="info" /> {showScoreInfo ? 'Ẩn cách tính điểm' : 'Ứng dụng tính điểm thế nào?'}
         </button>
         {showScoreInfo ? (
           <div className="why" style={{ marginBottom: 12 }}>
-            Aptis ESOL General chấm 4 kỹ năng Nghe/Đọc/Viết/Nói, mỗi kỹ năng 0–50 điểm, cộng lại
-            tối đa 200 điểm rồi quy đổi ra bậc CEFR chung (A0–C) theo mốc điểm thấp nhất của từng
-            kỹ năng trong 4 kỹ năng đó. Ngữ pháp và Từ vựng là phần luyện thêm, không tính vào bậc
-            CEFR. Viết và Nói do AI/giám khảo chấm chủ quan nên app chỉ ước tính dựa trên điểm bạn
-            nhập lại sau khi nhờ AI chấm.
+            <div>
+              <b>Bài đầy đủ</b>
+              <p>Ứng dụng quy đổi tỉ lệ đúng của Đọc và Nghe sang thang 50. Điểm Viết và Nói lấy từ điểm bạn nhập. Tổng bốn kỹ năng tối đa 200 điểm, không cộng Ngữ pháp.</p>
+              <p>Mỗi kỹ năng được quy ra một bậc từ A0 đến C. Ứng dụng đánh số các bậc từ 0 đến 5, lấy trung bình rồi làm tròn đến bậc gần nhất. Đây là ước tính để ôn tập.</p>
+              <b>Bài rút gọn và bài nhanh</b>
+              <p>Bài rút gọn chỉ tính ba kỹ năng trên thang 150. Bài nhanh ước tính bậc từ tỉ lệ đúng của Ngữ pháp, Đọc và Nghe.</p>
+            </div>
           </div>
         ) : null}
-        <button type="button" className="btn" onClick={() => goTab('mock')}>
-          Kiểm tra ngay
-        </button>
-        <br />
+        {last && <>
+          <button type="button" className="btn" onClick={() => goTab('mock')}>Thi thử lần nữa</button>
+          <h2>Lịch sử thi thử</h2>
+        </>}
+        {errMsg && <p role="alert">{errMsg}</p>}
         {state.hist.length ? (
           state.hist.map((h, idx) => {
             const isQuick = Boolean(h.mockId) && h.mockId !== 'full' && h.mockId !== 'short';
             const t = total(h);
             const r = rank(h);
-            const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
-              (acc, k) => {
-                const m = h.sum[k];
-                if (m) {
-                  acc[0] += m[0];
-                  acc[1] += m[1];
-                }
-                return acc;
-              },
-              [0, 0] as [number, number]
-            );
+            const rawAuto = autoScore(h);
             return (
               <button
                 key={idx}
@@ -964,17 +894,14 @@ export const App: React.FC = () => {
               </button>
             );
           })
-        ) : (
-          <div className="card m">Chưa có lần kiểm tra nào.</div>
-        )}
+        ) : null}
         {state.hist.length ? (
           <button
             type="button"
-            className="btn alt"
-            style={{ marginTop: 10 }}
+            className="btn ghost clear-history"
             onClick={() => setConfirmClearHist(true)}
           >
-            Xoá toàn bộ lịch sử CEFR Level
+            Xóa lịch sử thi thử
           </button>
         ) : null}
       </>
@@ -982,21 +909,22 @@ export const App: React.FC = () => {
   };
 
   const hasFooter = !run || (!run.mock && !run.done && tab === 'home');
-  const readingPractice = tab === 'home' && (sk === 'r' || run?.secs[run.s]?.k === 'r') && !run?.mock;
-  const tabIndex = (['home', 'mock', 'res'] as const).indexOf(tab);
+  const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen;
+  const navigate = (id: Tab) => {
+    if (run && !run.done) setPendingTab(id);
+    else goTab(id);
+  };
 
   return (
     <>
-      <main id="app" className={`${hasFooter ? 'with-footer' : ''} ${readingPractice ? 'reading-practice' : ''}`}>
-        <div className="headerUtils">
-          <FontSizeControl />
-          <ThemeToggle />
-        </div>
+      <AppHeader tab={tab} onNavigate={hasFooter ? navigate : undefined} />
+      <main id="app" className={`${hasFooter ? 'with-footer' : ''} ${dashboard ? 'dashboard' : ''}`}>
         {vocabLearnOpen ? (
-          <VocabLearn onClose={() => setVocabLearnOpen(false)} />
+          <VocabLearn onClose={() => goTab('home')} />
         ) : run ? (
           run.done ? (
             <ResultView
+              key={state.hist.indexOf(run.h!)}
               run={run}
               hist={state.hist}
               onOpenHistory={openHistory}
@@ -1005,15 +933,20 @@ export const App: React.FC = () => {
             />
           ) : (
             <Runner
+              key={run.s}
               run={run}
               onUpdate={(next) => {
                 saveActiveSession(next);
                 setRun(next);
               }}
+              hasNextTopic={Boolean(getNextTopic(run.nav))}
               onNextSection={handleNextSection}
               onQuit={() => {
                 clearActiveSession();
-                setRun(null);
+                if (run.mock) {
+                  setRun(null);
+                  window.scrollTo(0, 0);
+                } else returnToTopics();
               }}
             />
           )
@@ -1025,34 +958,6 @@ export const App: React.FC = () => {
           renderResults()
         )}
       </main>
-
-      {hasFooter ? (
-        <nav className="bottom-nav">
-          <div style={{ '--ix': tabIndex } as React.CSSProperties}>
-            <i className="ind" />
-            {(
-              [
-                ['home', '◉', 'Kỹ năng'],
-                ['mock', '◷', 'Thi thử'],
-                ['res', '★', 'CEFR Level'],
-              ] as const
-            ).map(([id, ico, label]) => (
-              <button
-                key={id}
-                type="button"
-                aria-current={tab === id}
-                onClick={() => {
-                  if (run && !run.done) setPendingTab(id);
-                  else goTab(id);
-                }}
-              >
-                <b>{ico}</b>
-                {label}
-              </button>
-            ))}
-          </div>
-        </nav>
-      ) : null}
 
       <ConfirmDialog
         message={pendingTab ? 'Thoát bài? Bài đang làm sẽ không được lưu.' : null}

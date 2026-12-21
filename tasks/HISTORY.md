@@ -7,6 +7,8 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-21** — Đợt 31, PM giao riêng cho Codex làm mới giao diện và tối ưu luồng học. Đã sửa lưu nháp, tiếp tục từ vựng, tính điểm Đọc phần 2 khi bỏ trống và chuyển phần tự động. Kiểm tra nội bộ trên Chrome và WebKit, build và kiểm tra 6.000 ID đạt. Chờ BA/QC duyệt, chưa phát hành. [Ghi chú bàn giao](dot31-lam-moi-ui-luong-hoc.md).
+
 - **2026-12-11** — Task 10: chủ dự án gửi 9 ảnh chụp, yêu cầu 7 thay đổi giao diện. (1) Đọc Part 2:
   thay nút ↑↓ bằng kiểu "chạm để xếp" (ô trống + khu câu nguồn xáo trộn), thêm field `placed` cho
   RunItem, `grade()` ưu tiên đọc `placed` fallback `ord` (không ảnh hưởng lịch sử cũ). (2) Viết Part
@@ -523,3 +525,5 @@ thêm dòng mới ở trên cùng.
   Codex đang dở dang để tránh commit nhầm code chưa xong/chưa test của người khác. Push `main`,
   GitHub Actions deploy PASS. Báo lại chủ dự án: phần đầu chuyên đề 1 (điền từ không lựa chọn) và
   116 câu "Nâng cao" thiếu giải thích từ đợt dot28 trước — chưa xử lý, cần chốt hướng riêng.
+
+- 2026-12-21: PM yêu cầu cập nhật layout mới và xử lý Đợt 30. Codex kiểm tra bộ bàn giao UI Đợt 31 đã có đầy đủ trong working tree, tích hợp với dữ liệu Đợt 30. Phát hiện thêm 2 câu trùng nội dung/đáp án, giữ nguyên ID để xem lịch sử và loại khỏi pool mới; 3820 câu hoạt động/3822 bản ghi, 219 chủ đề. Sửa nhãn thành ngữ/đại từ, chuyển ID từ vựng trùng trong lưu trữ, tách đúng nghĩa `course`/`of course`, `addition`/`in addition` từ chú thích trước đó (1169 mục từ). Build + check:data PASS (6001 ID). Chrome bản build 430×932 và 1440×900 khớp bộ bàn giao, kiểm tra ngữ pháp 4 lựa chọn, tìm Thành ngữ, khôi phục bài/quiz cũ, quiz 50 câu PASS. Chuẩn bị cập nhật GitHub Pages theo yêu cầu PM; chờ QC trên iPhone thật.

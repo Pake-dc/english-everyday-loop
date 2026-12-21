@@ -2,6 +2,7 @@ import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 're
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
 import { norm, PART_META, loadSpeakingHints, loadWritingHints } from '../data';
 import { fields } from '../scoring';
+import { Icon } from './Navigation';
 import type {
   GrammarItem,
   ListeningP1Item,
@@ -209,7 +210,7 @@ const AudioPlayer: React.FC<{
       ) : null}
       <div className="card pl">
         <button type="button" className="play" disabled={!hasAudio || (out && !playing)} onClick={handlePlay}>
-          {playing ? '■ Stop' : '▶ Play'}
+          <Icon name={playing ? 'stop' : 'play'} size={16} /> {playing ? 'Dừng' : 'Nghe'}
         </button>
         <div className="track">
           <span className="now">{mmss(pos / rate)}</span>
@@ -560,7 +561,7 @@ const R2Board: React.FC<{
     <>
       {[0, 1, 2, 3, 4].map((i) => {
         const v = placed[i];
-        if (v === undefined) {
+        if (v == null) {
           return (
             <div
               className={`card ord empty ${!effRev && overSlot === i ? 'over' : ''}`}
@@ -568,7 +569,7 @@ const R2Board: React.FC<{
               data-r2-slot={i}
             >
               <span className="n">{i + 1}</span>
-              <span className="grow m">Chạm hoặc kéo câu bên dưới để xếp vào đây</span>
+              <span className="grow m">{effRev ? 'Chưa xếp câu' : 'Chạm hoặc kéo câu bên dưới vào đây'}</span>
             </div>
           );
         }
@@ -760,7 +761,7 @@ export const QuestionBody: React.FC<{
     const d = it.d as ReadingP2Item;
     const poolOrd = it.ord || [0, 1, 2, 3, 4];
     // Tương thích dữ liệu lịch sử cũ (chưa có placed): coi ord lúc đó là đã xếp đủ 5 vị trí.
-    const placed = it.placed && it.placed.length ? it.placed : rev ? poolOrd : it.placed || [];
+    const placed = it.placed ?? (rev ? poolOrd : []);
     const pool = poolOrd.filter((v) => !placed.includes(v));
     return (
       <>
@@ -1068,10 +1069,11 @@ export const QuestionBody: React.FC<{
     return <SpeakingTopicPractice key={d.id} data={d} />;
   }
 
-  if (t === 'wc1') return <WritingClubP1Practice key={it.d.id} data={it.d as WritingClubP1Item} />;
-  if (t === 'wc2') return <WritingClubP2Practice key={it.d.id} data={it.d as WritingClubP2Item} />;
-  if (t === 'wc3') return <WritingClubP3Practice key={it.d.id} data={it.d as WritingClubP3Item} />;
-  if (t === 'wc4') return <WritingClubP4Practice key={it.d.id} data={it.d as WritingClubP4Item} />;
+  const draft = { answers: it.a, onAnswer, locked: effRev };
+  if (t === 'wc1') return <WritingClubP1Practice key={it.d.id} {...draft} data={it.d as WritingClubP1Item} />;
+  if (t === 'wc2') return <WritingClubP2Practice key={it.d.id} {...draft} data={it.d as WritingClubP2Item} />;
+  if (t === 'wc3') return <WritingClubP3Practice key={it.d.id} {...draft} data={it.d as WritingClubP3Item} />;
+  if (t === 'wc4') return <WritingClubP4Practice key={it.d.id} {...draft} data={it.d as WritingClubP4Item} />;
 
   const ws = it.d as WritingSpeakingTask;
   const partLabel = PART_META[t].n;

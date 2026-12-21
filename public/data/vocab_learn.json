@@ -1459,7 +1459,7 @@
     {
       "w": "course",
       "pos": "n",
-      "vi": "khoá học; dĩ nhiên",
+      "vi": "khoá học",
       "topic": "general",
       "ex": "",
       "id": "vw_0183"
@@ -3123,7 +3123,7 @@
     {
       "w": "addition",
       "pos": "n",
-      "vi": "sự bổ sung; ngoài ra",
+      "vi": "sự bổ sung",
       "topic": "general",
       "ex": "",
       "id": "vw_0391"
@@ -7862,7 +7862,7 @@
       "id": "vp_0122",
       "w": "in addition",
       "pos": "expr",
-      "vi": "thêm vào đó",
+      "vi": "thêm vào đó; ngoài ra",
       "topic": "general",
       "ex": ""
     },
@@ -9345,6 +9345,14 @@
       "topic": "idiom",
       "ex": "",
       "id": "vp_0307"
+    },
+    {
+      "id": "vp_0308",
+      "w": "of course",
+      "pos": "expr",
+      "vi": "dĩ nhiên",
+      "topic": "general",
+      "ex": ""
     }
   ]
 }

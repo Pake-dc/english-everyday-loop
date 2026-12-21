@@ -1,4 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { PageHeader, Icon } from './Navigation';
+import { ConfirmDialog } from './Icons';
+import { searchKey } from './TopicList';
 import { loadVocabLearn, loadVocabSynonymLinks, norm, shuf } from '../data';
 import type { VocabLearnData, VocabLearnEntry } from '../types';
 
@@ -15,21 +18,43 @@ interface Question {
   correctIdx: number;
 }
 
+interface SavedQuiz {
+  dir: Dir;
+  questions: { id: string; options: string[] }[];
+  qi: number;
+  picked: number | null;
+  wrongIds: string[];
+}
+
 interface Store {
+  quiz?: SavedQuiz;
   learned: string[];
   batch: string[] | null;
 }
 
-const POS_LABEL: Record<string, string> = {
+const POS_LABEL: Record<VocabLearnEntry['pos'], string> = {
   n: 'danh từ',
   v: 'động từ',
   adj: 'tính từ',
   adv: 'trạng từ',
   conj: 'liên từ',
   prep: 'giới từ',
+  pron: 'đại từ',
   'phr.v': 'cụm động từ',
   expr: 'cụm từ',
+  idiom: 'thành ngữ',
 };
+
+// Đợt 30 gộp hai mục "take part in" cùng nghĩa; giữ tiến độ ở ID còn lại.
+function canonicalId(id: string): string {
+  return id === 'vp_0112' ? 'vp_0083' : id;
+}
+
+function migrateIds(ids: unknown): string[] {
+  return Array.isArray(ids)
+    ? [...new Set(ids.filter((id): id is string => typeof id === 'string').map(canonicalId))]
+    : [];
+}
 
 function loadStore(): Store {
   const def: Store = { learned: [], batch: null };
@@ -40,11 +65,12 @@ function loadStore(): Store {
     // Tương thích dữ liệu cũ (bản tách 2 nhóm words/phrases) — gộp lại thành 1 danh sách.
     if (parsed?.learned && !Array.isArray(parsed.learned)) {
       const learned = [...(parsed.learned.words || []), ...(parsed.learned.phrases || [])];
-      return { learned, batch: null };
+      return { learned: migrateIds(learned), batch: null };
     }
     return {
-      learned: Array.isArray(parsed?.learned) ? parsed.learned : [],
-      batch: Array.isArray(parsed?.batch) ? parsed.batch : null,
+      learned: migrateIds(parsed?.learned),
+      quiz: parsed?.quiz,
+      batch: Array.isArray(parsed?.batch) ? migrateIds(parsed.batch) : null,
     };
   } catch {
     return def;
@@ -104,14 +130,23 @@ function buildQuestions(
   });
 }
 
-const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
-  <div className="top row">
-    <button type="button" aria-label="Quay lại" onClick={onBack}>
-      ←
-    </button>
-    <b className="grow">{title}</b>
-  </div>
-);
+// Khôi phục theo ID và kiểm tra lại với bộ từ đang có, kể cả khi dữ liệu vừa cập nhật.
+function restoreQuiz(pool: VocabLearnEntry[], quiz?: SavedQuiz) {
+  if (!quiz || !Array.isArray(quiz.questions) || ![30, 50].includes(quiz.questions.length) ||
+      !['enVi', 'viEn'].includes(quiz.dir) || !Number.isInteger(quiz.qi) || quiz.qi < 0 ||
+      quiz.qi >= quiz.questions.length || !Array.isArray(quiz.wrongIds) ||
+      (quiz.picked !== null && (!Number.isInteger(quiz.picked) || quiz.picked < 0 || quiz.picked > 5))) return null;
+  const byId = new Map(pool.map((entry) => [entry.id, entry]));
+  const questions: Question[] = [];
+  for (const q of quiz.questions) {
+    if (!q || !Array.isArray(q.options) || q.options.length !== 6 || !q.options.includes(q.id)) return null;
+    const options = q.options.map((id) => byId.get(canonicalId(id))).filter((v): v is VocabLearnEntry => !!v);
+    if (new Set(options).size !== 6) return null;
+    const correctIdx = q.options.indexOf(q.id);
+    questions.push({ dir: quiz.dir, entry: options[correctIdx], options, correctIdx });
+  }
+  return { ...quiz, questions, wrongIds: migrateIds(quiz.wrongIds) };
+}
 
 export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [data, setData] = useState<VocabLearnData | null>(null);
@@ -125,7 +160,9 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [questions, setQuestions] = useState<Question[]>([]);
   const [qi, setQi] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const [score, setScore] = useState(0);
+  const [replaceSize, setReplaceSize] = useState<number | null>(null);
+  const [fromQuiz, setFromQuiz] = useState(false);
+  const [limit, setLimit] = useState(40);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
 
   const [search, setSearch] = useState('');
@@ -147,6 +184,38 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
   const pool = useMemo<VocabLearnEntry[]>(() => (data ? [...data.words, ...data.phrases] : []), [data]);
   const learnedSet = new Set(store.learned);
+  const saved = useMemo(() => screen === 'start' ? restoreQuiz(pool, store.quiz) : null, [screen, pool, store.quiz]);
+
+  useEffect(() => { window.scrollTo(0, 0); }, [screen, qi]);
+  useEffect(() => {
+    if (screen !== 'quiz' || !questions.length) return;
+    const quiz = {
+      qi, picked, dir, wrongIds,
+      questions: questions.map((q) => ({ id: q.entry.id, options: q.options.map((o) => o.id) })),
+    };
+    setStore((prev) => ({ ...prev, quiz }));
+  }, [screen, qi, picked, dir, wrongIds, questions]);
+
+  useEffect(() => { saveStore(store); }, [store]);
+
+  const resume = () => {
+    if (!saved) return;
+    setDir(saved.dir);
+    setQuestions(saved.questions);
+    setBatchSize(saved.questions.length);
+    setQi(saved.qi);
+    setPicked(saved.picked);
+    setWrongIds(saved.wrongIds);
+    setScreen('quiz');
+  };
+
+  const browse = () => {
+    setFromQuiz(screen === 'quiz');
+    setSearch('');
+    setLimit(40);
+    setExpanded(null);
+    setScreen('browse');
+  };
 
   const toggleLearned = (id: string) => {
     setStore((prev) => {
@@ -154,7 +223,6 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
       if (cur.has(id)) cur.delete(id);
       else cur.add(id);
       const next = { ...prev, learned: [...cur] };
-      saveStore(next);
       return next;
     });
   };
@@ -164,7 +232,6 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     setQuestions(buildQuestions(items, pool, dir, synonyms));
     setQi(0);
     setPicked(null);
-    setScore(0);
     setWrongIds([]);
     setScreen('quiz');
   };
@@ -174,7 +241,6 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     const batchIds = pickBatch(pool, learnedSet, size);
     const next = { ...store, batch: batchIds };
     setStore(next);
-    saveStore(next);
     startQuizFor(batchIds);
   };
 
@@ -182,7 +248,6 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     const batchIds = pickBatch(pool, learnedSet, batchSize);
     const next = { ...store, batch: batchIds };
     setStore(next);
-    saveStore(next);
     startQuizFor(batchIds);
   };
 
@@ -194,9 +259,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     if (picked !== null) return;
     setPicked(idx);
     const q = questions[qi];
-    if (idx === q.correctIdx) {
-      setScore((s) => s + 1);
-    } else {
+    if (idx !== q.correctIdx) {
       setWrongIds((w) => [...w, q.entry.id]);
     }
   };
@@ -206,14 +269,15 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
       setQi((i) => i + 1);
       setPicked(null);
     } else {
+      setStore((prev) => ({ ...prev, quiz: undefined }));
       setScreen('summary');
     }
   };
 
   const browseList = useMemo(() => {
-    const s = search.trim().toLowerCase();
+    const s = searchKey(search.trim());
     if (!s) return pool;
-    return pool.filter((it) => it.w.toLowerCase().includes(s) || it.vi.toLowerCase().includes(s));
+    return pool.filter((it) => searchKey(it.w).includes(s) || searchKey(it.vi).includes(s));
   }, [pool, search]);
 
   if (err) {
@@ -235,15 +299,25 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   }
 
   if (screen === 'start') {
-    const learnedCount = store.learned.length;
+    const learnedCount = pool.filter((x) => learnedSet.has(x.id)).length;
     return (
       <>
         <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
-        <p className="eyebrow">Sổ tay từ vựng</p>
-        <h1>Chọn số lượng để luyện</h1>
-        <p className="sub">
-          {pool.length} mục (từ đơn + cụm động từ/cụm từ) · Đã thuộc {learnedCount}/{pool.length}. Mỗi lượt có một chiều dịch cố định và 6 đáp án mỗi câu.
-        </p>
+        <section className="card wordbook">
+          <div className="row">
+            <div className="grow">
+              <b>Sổ tay từ vựng</b>
+              <p className="m">Đã thuộc {learnedCount}/{pool.length} từ và cụm từ</p>
+            </div>
+            <button className="tag" type="button" onClick={browse}>Xem danh sách</button>
+          </div>
+          <div className="bar"><i style={{ width: (100 * learnedCount / pool.length) + '%' }} /></div>
+        </section>
+        {saved && <button type="button" className="btn" onClick={resume}>
+          Học tiếp câu {saved.qi + 1}/{saved.questions.length} · {saved.dir === 'enVi' ? 'Anh → Việt' : 'Việt → Anh'}
+          <Icon name="arrow" />
+        </button>}
+        <h2>Chọn chiều dịch</h2>
         <div className="seg" aria-label="Chiều dịch">
           {(['enVi', 'viEn'] as const).map((value) => (
             <button key={value} type="button" className={dir === value ? 'sel' : ''}
@@ -252,24 +326,24 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
             </button>
           ))}
         </div>
+        <h2>Chọn số câu</h2>
         <div className="grid2 daily-choices">
           {SIZES.map((size) => (
-            <button key={size} type="button" className="card sk" onClick={() => openSize(size)}>
+            <button key={size} type="button" className="card sk" onClick={() => saved ? setReplaceSize(size) : openSize(size)}>
               <span className="grow">
                 <b>{size} câu</b>
                 <div className="m">Trắc nghiệm</div>
               </span>
+              <Icon name="arrow" />
             </button>
           ))}
         </div>
-        <button
-          type="button"
-          className="tag"
-          style={{ marginTop: '0.75rem' }}
-          onClick={() => setScreen('browse')}
-        >
-          Xem toàn bộ danh sách
-        </button>
+        <p className="m">Mỗi từ xuất hiện một lần. Chọn một trong sáu đáp án để kiểm tra ngay.</p>
+        <ConfirmDialog message={replaceSize ? 'Bắt đầu lượt mới sẽ thay thế lượt từ vựng đang làm. Tiếp tục?' : null}
+          danger onCancel={() => setReplaceSize(null)} onConfirm={() => {
+            if (replaceSize) openSize(replaceSize);
+            setReplaceSize(null);
+          }} />
       </>
     );
   }
@@ -293,13 +367,15 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
           <p className="m" style={{ margin: 0 }}>
             Câu {qi + 1}/{questions.length} · {q.dir === 'enVi' ? 'Anh → Việt' : 'Việt → Anh'}
           </p>
-          <button type="button" className="tag" onClick={() => setScreen('browse')}>
+          <button type="button" className="tag" onClick={browse}>
             Xem danh sách
           </button>
         </div>
-        <div className="card">
+        <div className="bar"><i style={{ width: (100 * (qi + 1) / questions.length) + '%' }} /></div>
+        <div className="word-prompt">
           <b className="q">{prompt}</b>
         </div>
+        <div className="word-options">
         {q.options.map((opt, i) => {
           const cls =
             picked === null
@@ -324,20 +400,20 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
             </button>
           );
         })}
+        </div>
         {picked !== null ? (
-          <>
+          <div className="word-actions">
             <button
               type="button"
               className="btn alt"
-              style={{ marginTop: '0.625rem' }}
               onClick={() => toggleLearned(q.entry.id)}
             >
-              {isLearned ? '★ Đã thuộc (bấm để bỏ)' : '☆ Đánh dấu đã thuộc'}
+              {isLearned ? '★ Đã thuộc' : '☆ Đánh dấu đã thuộc'}
             </button>
             <button type="button" className="btn" onClick={next}>
               {qi + 1 < questions.length ? 'Câu tiếp theo' : 'Xem kết quả'}
             </button>
-          </>
+          </div>
         ) : null}
       </>
     );
@@ -351,10 +427,11 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     return (
       <>
         <PageHeader title="Từ vựng mỗi ngày" onBack={() => setScreen('start')} />
-        <h1>
-          Kết quả: {score}/{total}
-        </h1>
-        <p className="sub">Lô {batchSize} từ này vẫn giữ nguyên cho tới khi bạn bấm "Lấy nhóm từ mới".</p>
+        <div className="hero"><b>Bạn đã trả lời đúng</b><h2>{total - wrongIds.length}/{total} câu</h2></div>
+        <div className="word-actions">
+          <button type="button" className="btn alt" onClick={retryBatch}>Làm lại nhóm này</button>
+          <button type="button" className="btn" onClick={newBatch}>Lấy nhóm từ mới</button>
+        </div>
         {wrongUnique.length ? (
           <>
             <h2>Từ cần ôn lại</h2>
@@ -366,7 +443,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                     ({POS_LABEL[it.pos] || it.pos}) {it.vi}
                   </div>
                 </span>
-                <button type="button" className="tag" onClick={() => toggleLearned(it.id)}>
+                <button type="button" className="tag" aria-label={`Đã thuộc ${it.w}`} aria-pressed={learnedSet.has(it.id)} onClick={() => toggleLearned(it.id)}>
                   {learnedSet.has(it.id) ? '★' : '☆'}
                 </button>
               </div>
@@ -375,12 +452,6 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
         ) : (
           <p className="card m">Không sai câu nào 🎉</p>
         )}
-        <button type="button" className="btn alt" onClick={retryBatch}>
-          Làm lại lô này
-        </button>
-        <button type="button" className="btn" onClick={newBatch}>
-          Lấy nhóm từ mới
-        </button>
       </>
     );
   }
@@ -391,35 +462,35 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
     <>
       <PageHeader
         title="Từ vựng mỗi ngày · Danh sách"
-        onBack={() => setScreen(questions.length ? 'quiz' : 'start')}
+        onBack={() => setScreen(fromQuiz ? 'quiz' : 'start')}
       />
       {allLearned ? <p className="card m">Bạn đã thuộc hết, có thể ôn lại ngẫu nhiên 🎉</p> : null}
       <input
-        type="text"
+        type="search"
+        aria-label="Tìm theo từ hoặc nghĩa"
         placeholder="Tìm theo từ hoặc nghĩa…"
         value={search}
-        onChange={(e) => setSearch(e.target.value)}
+        onChange={(e) => { setSearch(e.target.value); setLimit(40); }}
         style={{ marginBottom: '0.625rem' }}
       />
-      {browseList.map((it) => {
+      <p role="status" className="m topic-count">{browseList.length ? `${browseList.length} từ và cụm từ` : 'Không tìm thấy từ phù hợp.'}</p>
+      {browseList.slice(0, limit).map((it) => {
         const syn = synonyms[it.w.toLowerCase()];
         const isOpen = expanded === it.id;
         return (
-          <div key={it.id} className="card" onClick={() => setExpanded(isOpen ? null : it.id)}>
+          <div key={it.id} className="card vocab-entry">
             <div className="row">
-              <span className="grow">
+              <button type="button" className="grow" aria-expanded={isOpen}
+                onClick={() => setExpanded(isOpen ? null : it.id)}>
                 <b>{it.w}</b>
-                <div className="m">
-                  ({POS_LABEL[it.pos] || it.pos}) {it.vi}
-                </div>
-              </span>
+                <span className="m">({POS_LABEL[it.pos] || it.pos}) {it.vi}</span>
+              </button>
               <button
                 type="button"
                 className="tag"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  toggleLearned(it.id);
-                }}
+                aria-label={`Đã thuộc ${it.w}`}
+                aria-pressed={learnedSet.has(it.id)}
+                onClick={() => toggleLearned(it.id)}
               >
                 {learnedSet.has(it.id) ? '★' : '☆'}
               </button>
@@ -435,6 +506,9 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
           </div>
         );
       })}
+      {limit < browseList.length && (
+        <button type="button" className="btn alt" onClick={() => setLimit(limit + 40)}>Xem thêm</button>
+      )}
     </>
   );
 };

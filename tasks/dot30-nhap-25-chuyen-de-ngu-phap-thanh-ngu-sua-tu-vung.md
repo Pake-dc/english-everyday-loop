@@ -93,3 +93,11 @@ Codex tự commit khi xong.
   ra để chủ dự án biết, có thể xử lý ở 1 task riêng.
 - Vocab mới 184 thành ngữ đưa luôn vào chung pool "Từ vựng mỗi ngày" (ảnh hưởng tỷ lệ 30/50 câu) —
   chưa tách riêng theo yêu cầu đặc biệt nào, nếu muốn 1 mục luyện riêng "Thành ngữ" thì cần task khác.
+
+## Tích hợp với layout Đợt 31 (Codex)
+
+Chủ dự án yêu cầu cập nhật layout mới và xử lý lại Đợt 30. Đối chiếu commit nhập dữ liệu: toàn bộ 2612 câu cũ giữ nguyên từng object, 1210 ID mới có đủ bốn phương án. Rà lại theo câu hỏi chuẩn hóa phát hiện 2 bản đã phát hành trùng nội dung/đáp án với câu cũ (`g_adv_c3829d57dcc4`, `g_adv_8b81270a1a9b`). Gắn `duplicateOf` để không chọn trong lượt luyện/thi mới, vẫn tra cứu theo ID gốc khi khôi phục phiên hoặc xem lịch sử. Tổng 3822 bản ghi, 3820 câu hoạt động, 219 chủ đề.
+
+Hiển thị `idiom` thành “thành ngữ”, `pron` thành “đại từ” trên Sổ tay. Chuyển tiến độ mục `vp_0112` đã gộp sang `vp_0083` khi đọc localStorage, kể cả lượt trắc nghiệm đã lưu. Rà các nghĩa đã sửa phát hiện `course` và `addition` chứa nghĩa của cụm từ tương ứng; tách lại `course`/`of course` và `addition`/`in addition` dựa trên chú thích đã có trước nhập liệu, không thêm nghĩa suy đoán. Bổ sung ID `vp_0308` cho `of course`. Pool mới có 862 từ và 307 cụm từ (1169 mục), gồm nguyên 184 thành ngữ mới.
+
+Kiểm tra `npm run check:data` (6001 ID) và `npm run build` đều PASS. Chrome bản build 430×932 và 1440×900 khớp layout bàn giao, hiển thị đúng 219 chủ đề; tìm Thành ngữ không dấu, chấm câu 4 lựa chọn, phục hồi phiên chứa câu trùng cũ, chuyển tiến độ từ trùng, khôi phục quiz 30 câu chứa ID cũ, tra cứu thành ngữ và hoàn thành quiz 50 câu đủ 6 đáp án, không lặp từ đều PASS. Chuyển bản tích hợp sang QC thiết bị thật.

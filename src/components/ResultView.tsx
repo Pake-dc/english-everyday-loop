@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
-import { grade, LV, lvl, onlyG, rank, total } from '../scoring';
+import { autoScore, grade, LV, lvl, onlyG, rank, total } from '../scoring';
 import type { HistoryEntry, RunState, SkillCode, WritingSpeakingTask } from '../types';
+import { PageHeader } from './Navigation';
 import { QuestionBody, SpeakingHints } from './QuestionBody';
 
 export const ResultView: React.FC<{
@@ -21,17 +22,7 @@ export const ResultView: React.FC<{
   const isQuickMock = Boolean(h.mockId) && h.mockId !== 'full' && h.mockId !== 'short';
   // Thay vì quy ra thang 0-50/kỹ năng rồi cộng thành /200 (sai lệch nhiều khi mỗi
   // kỹ năng chỉ có 1-2 câu), bài luyện nhanh hiển thị thẳng số câu làm đúng thật.
-  const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
-    (acc, k) => {
-      const m = run.sum[k];
-      if (m) {
-        acc[0] += m[0];
-        acc[1] += m[1];
-      }
-      return acc;
-    },
-    [0, 0] as [number, number]
-  );
+  const rawAuto = autoScore(h);
   const r = rank(h);
   const t = total(h);
   const prev = hist.filter((item) => item !== h && item.n === run.name);
@@ -41,13 +32,11 @@ export const ResultView: React.FC<{
     return g[0] < g[1];
   });
   // Thi thử: gợi ý câu trả lời Nói không hiện lúc làm bài nữa — gom lại hết ở đây.
-  const speakingTasks = run.mock
-    ? allItems.filter((it) => PART_META[it.t].k === 's' && PART_FILE[it.t] === undefined)
-    : [];
+  const speakingTasks = allItems.filter((it) => PART_META[it.t].k === 's' && PART_FILE[it.t] === undefined);
 
   return (
     <>
-      <h1 style={{ fontSize: 21 }}>{run.name}</h1>
+      <PageHeader title={run.name} onBack={onGoResults} />
       <p className="m">{h.at || h.d}</p>
 
       <div className="hero row">
@@ -57,7 +46,7 @@ export const ResultView: React.FC<{
             {onlyG(h)
               ? 'Ngữ pháp không xếp bậc'
               : isQuickMock
-                ? 'Số câu làm đúng (Ngữ pháp + Đọc + Nghe)'
+                ? 'Số câu trả lời đúng'
                 : h.mockId === 'short'
                   ? 'Điểm 3 kỹ năng'
                   : r
@@ -83,9 +72,7 @@ export const ResultView: React.FC<{
 
       {isQuickMock && !onlyG(h) ? (
         <div className="why" style={{ marginBottom: 10 }}>
-          Bài luyện nhanh chỉ có vài câu mỗi kỹ năng nên chưa đủ căn cứ để quy ra điểm/50 hay bậc
-          CEFR như "Thi thử" đầy đủ (162 phút) — ở đây chỉ đếm số câu Ngữ pháp/Đọc/Nghe làm đúng.
-          Điểm Viết/Nói vẫn do AI chấm riêng từng bài như bình thường.
+          Bài nhanh tính số câu đúng ở ba phần chấm tự động. Điểm Viết và Nói được ghi riêng.
         </div>
       ) : null}
 
@@ -108,9 +95,9 @@ export const ResultView: React.FC<{
             <div className="card row" style={{ flexWrap: 'wrap' }} key={k}>
               <div className="grow">
                 <b>{SKILL_NAMES[k]}</b>
-                <div className="m">
+                {(!isQuickMock || !m) && <div className="m">
                   {m ? `Đúng ${m[0]}/${m[1]}` : v == null ? 'Chờ nhập điểm AI' : 'AI chấm'}
-                </div>
+                </div>}
               </div>
               <div>
                 {isQuickMock && m ? (
@@ -136,7 +123,7 @@ export const ResultView: React.FC<{
                     inputMode="numeric"
                     min={0}
                     max={50}
-                    style={{ width: 80 }}
+                    style={{ width: 92 }}
                     placeholder="0–50"
                     value={draftScore[k] ?? ''}
                     onChange={(e) => setDraftScore((p) => ({ ...p, [k]: e.target.value }))}
@@ -229,7 +216,8 @@ export const ResultView: React.FC<{
         <>
           <h2>Những lần trước</h2>
           {prev.map((item, idx) => {
-            const pt = total(item);
+            const [correct, count] = autoScore(item);
+            const pt = isQuickMock ? { v: correct, max: count } : total(item);
             return (
               <button
                 type="button"

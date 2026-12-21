@@ -108,11 +108,13 @@ export async function restoreActiveSession(): Promise<RunState | null> {
           d,
           a: it.a || {},
           ord: it.ord,
-          placed: it.placed,
+          // JSON chuyển ô chưa xếp (undefined) thành null.
+          placed: it.placed?.map((v) => v ?? undefined),
           checked: it.checked,
           plays: it.plays,
         });
       }
+      if (!items.length) return null;
       secs.push({ k: sec.k, min: sec.min, items });
     }
     if (!secs.length || !secs[saved.s]) return null;

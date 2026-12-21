@@ -1,6 +1,7 @@
 import type {
   AnyItemData,
   ExamBundle,
+  GrammarItem,
   ListeningP1Item,
   MockId,
   PartCode,
@@ -117,6 +118,9 @@ async function fetchJson<T>(file: string): Promise<T> {
       fetch(`./data/${file}`).then((res) => {
         if (!res.ok) throw new Error(`Không tải được ${file} (${res.status})`);
         return res.json();
+      }).catch((error) => {
+        jsonCache.delete(file);
+        throw error;
       })
     );
   }
@@ -191,7 +195,8 @@ export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; r
   }
   const file = PART_FILE[t];
   if (file) {
-    const items = await fetchJson<AnyItemData[]>(file);
+    const raw = await fetchJson<AnyItemData[]>(file);
+    const items = t === 'g' ? raw.filter((x) => !(x as GrammarItem).duplicateOf) : raw;
     return {
       own: items.filter((x) => x.source === 'own'),
       real: items.filter((x) => x.source === 'real'),
@@ -217,6 +222,8 @@ export async function loadAllForMock(sec: MockConfig['sec']): Promise<void> {
 }
 
 export async function findItemById(t: PartCode, id: string): Promise<AnyItemData | undefined> {
+  // Lịch sử và phiên làm dở phải đọc được cả các câu trùng đã phát hành.
+  if (t === 'g') return (await fetchJson<GrammarItem[]>('grammar.json')).find((x) => x.id === id);
   const { own, real } = await loadPartData(t);
   return [...own, ...real].find((x) => x.id === id);
 }
@@ -353,6 +360,14 @@ const MERGE_EXTRA: Partial<Record<PartCode, PartCode>> = {
   w4: 'wc4',
 };
 
+// Chỉ đếm các phần có màn riêng. Dữ liệu Club và Nói theo chủ đề nằm trong phần chính.
+export function partsOf(skill: SkillCode): PartCode[] {
+  const merged = Object.values(MERGE_EXTRA);
+  return (Object.keys(PART_META) as PartCode[]).filter(
+    (t) => PART_META[t].k === skill && t !== 'w5' && !merged.includes(t)
+  );
+}
+
 export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
   const extra = MERGE_EXTRA[t];
   if (extra) {
@@ -362,9 +377,11 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
   return getTopicsRaw(t);
 }
 
+export function realItemCount(own: number, real: number, n: number, ratio: number) {
+  return Math.min(real, Math.max(n - own, Math.round((n * ratio) / 100)));
+}
+
 export function pickFromPool(own: AnyItemData[], real: AnyItemData[], n: number, ratio: number): AnyItemData[] {
-  let nr = Math.round((n * ratio) / 100);
-  if (!real.length) nr = 0;
-  if (!own.length) nr = n;
+  const nr = realItemCount(own.length, real.length, n, ratio);
   return shuf([...shuf(real).slice(0, nr), ...shuf(own).slice(0, n - nr)]);
 }

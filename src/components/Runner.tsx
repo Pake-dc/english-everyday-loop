@@ -1,16 +1,19 @@
 import React, { useEffect, useState } from 'react';
 import { audioCtrl, mmss } from '../audio';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
+import { answerProgress } from '../scoring';
 import type { RunState } from '../types';
 import { ConfirmDialog } from './Icons';
+import { Icon } from './Navigation';
 import { QuestionBody } from './QuestionBody';
 
 export const Runner: React.FC<{
   run: RunState;
   onUpdate: (next: RunState) => void;
+  hasNextTopic: boolean;
   onNextSection: () => void;
   onQuit: () => void;
-}> = ({ run, onUpdate, onNextSection, onQuit }) => {
+}> = ({ run, onUpdate, onNextSection, onQuit, hasNextTopic }) => {
   const sec = run.secs[run.s];
   const it = sec.items[run.i];
   const last = run.i === sec.items.length - 1;
@@ -38,38 +41,27 @@ export const Runner: React.FC<{
   // "Câu trước" cũ, không còn chuyển hẳn vị trí làm bài (run.i) nữa.
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
 
+  // Dùng đáp án mới nhất khi đồng hồ hết giờ, kể cả khi học viên vừa đổi câu.
+  const expire = React.useEffectEvent(onNextSection);
   useEffect(() => {
-    setLeftSec(calcLeft());
-    setTotalLeftSec(calcTotalLeft());
-    const id = window.setInterval(() => {
+    if (!run.end) return;
+    let expired = false;
+    const tick = () => {
       setLeftSec(calcLeft());
       setTotalLeftSec(calcTotalLeft());
-      if (run.end && calcRealLeft() <= 0) {
-        window.clearInterval(id);
+      if (!expired && calcRealLeft() <= 0) {
+        expired = true;
         audioCtrl.stop();
-        onNextSection();
-      }
-    }, 500);
-    const onVis = () => {
-      if (document.visibilityState === 'visible') {
-        setLeftSec(calcLeft());
-        setTotalLeftSec(calcTotalLeft());
-        if (run.end && calcRealLeft() <= 0) {
-          audioCtrl.stop();
-          onNextSection();
-        }
+        expire();
       }
     };
-    document.addEventListener('visibilitychange', onVis);
+    const id = window.setInterval(tick, 500);
+    document.addEventListener('visibilitychange', tick);
     return () => {
       window.clearInterval(id);
-      document.removeEventListener('visibilitychange', onVis);
+      document.removeEventListener('visibilitychange', tick);
     };
   }, [run.s, run.end, run.t0, run.tAll]);
-
-  useEffect(() => {
-    setReviewIdx(null);
-  }, [run.s]);
 
   const updateItem = (patch: Partial<typeof it>) => {
     const nextSecs = run.secs.map((s, si) =>
@@ -144,9 +136,11 @@ export const Runner: React.FC<{
     onNextSection();
   };
 
-  const partKind = PART_META[it.t].k;
+  const { answered, count } = answerProgress(sec.items);
+  const current = sec.items[reviewIdx ?? run.i];
+  const partKind = PART_META[current.t].k;
   const topicTitle = !run.mock && run.nav && (partKind === 'r' || partKind === 'l')
-    ? `${run.nav.topicN} — Phiên bản ${(run.nav.verIdx ?? 0) + 1}`
+    ? `${run.nav.topicN.replace(/^🔊 /, '')}${it.t === 'l1' ? '' : ' · Phiên bản ' + ((run.nav.verIdx ?? 0) + 1)}`
     : undefined;
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
   const isExamTask = PART_FILE[it.t] === undefined && (partKind === 'w' || partKind === 's');
@@ -160,13 +154,12 @@ export const Runner: React.FC<{
           <button
             type="button"
             aria-label="Thoát"
-            style={{ fontSize: 22 }}
             onClick={() => {
               setConfirmAction('quit');
               setConfirmMsg('Thoát bài? Bài đang làm sẽ không được lưu.');
             }}
           >
-            ✕
+            <Icon name="close" />
           </button>
           <div className="grow">
             <b>
@@ -177,7 +170,9 @@ export const Runner: React.FC<{
               {run.mock ? `Phần ${run.s + 1}/${run.secs.length} · ` : ''}
               {reviewIdx === null ? (
                 <>
-                  Mục {run.i + 1}/{sec.items.length}
+                  {sec.items.length === 1 && !run.mock
+                    ? count ? `Đã trả lời ${answered}/${count}` : 'Luyện theo chủ đề'
+                    : `Mục ${run.i + 1}/${sec.items.length}`}
                 </>
               ) : (
                 <>Xem lại câu {reviewIdx + 1}/{run.i}</>
@@ -197,18 +192,22 @@ export const Runner: React.FC<{
             </span>
           ) : null}
         </div>
-        <div className="bar">
-          <i style={{ width: `${((run.i + 1) / sec.items.length) * 100}%` }} />
-        </div>
+        {count > 0 && (
+          <div className="bar" role="progressbar" aria-label="Số câu đã trả lời"
+            aria-valuenow={answered} aria-valuemin={0} aria-valuemax={count}>
+            <i style={{ width: `${(answered / count) * 100}%` }} />
+          </div>
+        )}
       </div>
 
       <p className="m" style={{ marginBottom: 8 }}>
-        {PART_META[it.t].n}
+        {it.t === 'g' && run.nav ? run.nav.topicN : PART_META[current.t].n.replace('Part', 'Phần')}
       </p>
 
       {reviewIdx === null ? (
         <>
           <QuestionBody
+            key={it.d.id}
             it={it}
             topicTitle={topicTitle}
             rev={Boolean(it.checked)}
@@ -222,7 +221,7 @@ export const Runner: React.FC<{
             onPlayCount={() => updateItem({ plays: (it.plays || 0) + 1 })}
           />
 
-          <div className="dock" style={{ flexDirection: 'column' }}>
+          <div className="dock">
             {canCheck ? (
               <button
                 type="button"
@@ -244,12 +243,12 @@ export const Runner: React.FC<{
                   ? `Sang phần ${SKILL_NAMES[run.secs[run.s + 1].k]}`
                   : run.mock
                     ? 'Nộp bài'
-                    : 'Bài tập tiếp theo'}
+                    : hasNextTopic ? 'Bài tập tiếp theo' : answered === count ? 'Hoàn tất' : 'Kết thúc lượt'}
             </button>
             {run.i > 0 ? (
               <button
                 type="button"
-                className="btn alt"
+                className="btn ghost review"
                 onClick={() => {
                   audioCtrl.stop();
                   setReviewIdx(run.i - 1);
@@ -277,7 +276,7 @@ export const Runner: React.FC<{
             onAnswer={() => {}}
           />
 
-          <div className="dock" style={{ flexDirection: 'column' }}>
+          <div className="dock">
             <div className="row">
               <button
                 type="button"

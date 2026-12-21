@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { words } from '../scoring';
 import type {
+  RunItem,
   WritingClubP1Item,
   WritingClubP2Item,
   WritingClubP3Item,
@@ -30,26 +31,33 @@ const Reveal: React.FC<{ label: string; text: string }> = ({ label, text }) => {
   );
 };
 
-const AnswerBox: React.FC<{ placeholder?: string; minWords?: number }> = ({
-  placeholder,
-  minWords,
+interface Draft {
+  answers: RunItem['a'];
+  onAnswer: (key: string, text: string) => void;
+  locked: boolean;
+}
+
+const AnswerBox = ({ answers, onAnswer, locked, index, minWords }: Draft & {
+  index: number;
+  minWords?: number;
 }) => {
-  const [val, setVal] = useState('');
+  const val = String(answers[index] ?? '');
+  const props = {
+    value: val,
+    disabled: locked,
+    'aria-label': `Câu trả lời ${index + 1}`,
+    onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => onAnswer(String(index), e.target.value),
+  };
+  if (!minWords) return <input type="text" placeholder="1–5 từ" {...props} />;
   return (
     <>
-      <textarea
-        value={val}
-        onChange={(e) => setVal(e.target.value)}
-        placeholder={placeholder || 'Viết câu trả lời của bạn…'}
-      />
-      <div className="m">
-        {words(val)} từ{minWords ? ` · gợi ý ${minWords}+ từ` : ''}
-      </div>
+      <textarea placeholder="Viết câu trả lời của bạn…" {...props} />
+      <div className="m">{words(val)} từ · gợi ý {minWords}+ từ</div>
     </>
   );
 };
 
-export const WritingClubP1Practice: React.FC<{ data: WritingClubP1Item }> = ({ data }) => (
+export const WritingClubP1Practice: React.FC<Draft & { data: WritingClubP1Item }> = ({ data, ...draft }) => (
   <div className="card">
     <span className="tag">{data.club}</span>
     <p style={{ marginTop: 10 }}>{data.context}</p>
@@ -58,22 +66,22 @@ export const WritingClubP1Practice: React.FC<{ data: WritingClubP1Item }> = ({ d
         <p style={{ fontWeight: 600 }}>
           {i + 1}. {t.q}
         </p>
-        <input type="text" placeholder="1–5 từ" />
-        <Reveal label="💡 Gợi ý trả lời" text={t.hint} />
+        <AnswerBox {...draft} index={i} />
+        <Reveal label="Gợi ý trả lời" text={t.hint} />
       </div>
     ))}
   </div>
 );
 
-export const WritingClubP2Practice: React.FC<{ data: WritingClubP2Item }> = ({ data }) => (
+export const WritingClubP2Practice: React.FC<Draft & { data: WritingClubP2Item }> = ({ data, ...draft }) => (
   <div className="card">
     <span className="tag">
       {data.club} {data.version}
     </span>
     <p style={{ marginTop: 10, fontWeight: 600 }}>{data.question}</p>
-    <AnswerBox minWords={20} />
-    <Reveal label="❓ Chưa biết mở đầu? — gợi ý câu đầu" text={data.opening_hint} />
-    <Reveal label="👁 Gợi ý trả lời đầy đủ" text={data.model_answer} />
+    <AnswerBox {...draft} index={0} minWords={20} />
+    <Reveal label="Gợi ý mở đầu" text={data.opening_hint} />
+    <Reveal label="Xem bài mẫu" text={data.model_answer} />
     {data.key_ideas ? (
       <div className="why" style={{ marginTop: 8, whiteSpace: 'pre-line' }}>
         <div>
@@ -86,7 +94,7 @@ export const WritingClubP2Practice: React.FC<{ data: WritingClubP2Item }> = ({ d
   </div>
 );
 
-export const WritingClubP3Practice: React.FC<{ data: WritingClubP3Item }> = ({ data }) => (
+export const WritingClubP3Practice: React.FC<Draft & { data: WritingClubP3Item }> = ({ data, ...draft }) => (
   <div className="card">
     <span className="tag">{data.club}</span>
     <p style={{ marginTop: 10 }}>{data.instruction}</p>
@@ -96,16 +104,16 @@ export const WritingClubP3Practice: React.FC<{ data: WritingClubP3Item }> = ({ d
         <p style={{ fontWeight: 600 }}>
           {i + 1}. {t.raw_q}
         </p>
-        <AnswerBox minWords={30} />
-        <Reveal label="❓ Chưa biết mở đầu? — gợi ý câu đầu" text={t.opening_hint} />
-        <Reveal label="👁 Gợi ý trả lời đầy đủ" text={t.model_answer} />
+        <AnswerBox {...draft} index={i} minWords={30} />
+        <Reveal label="Gợi ý mở đầu" text={t.opening_hint} />
+        <Reveal label="Xem bài mẫu" text={t.model_answer} />
         {t.note ? <div className="m" style={{ marginTop: 4 }}>{t.note}</div> : null}
       </div>
     ))}
   </div>
 );
 
-export const WritingClubP4Practice: React.FC<{ data: WritingClubP4Item }> = ({ data }) => (
+export const WritingClubP4Practice: React.FC<Draft & { data: WritingClubP4Item }> = ({ data, ...draft }) => (
   <div className="card">
     <span className="tag">
       {data.club} {data.variant}
@@ -114,8 +122,8 @@ export const WritingClubP4Practice: React.FC<{ data: WritingClubP4Item }> = ({ d
     {data.tasks.map((t, i) => (
       <div key={i} style={{ marginTop: 14 }}>
         <p style={{ fontWeight: 600 }}>{t.instr}</p>
-        <AnswerBox minWords={i === 0 ? 50 : 120} />
-        <Reveal label="👁 Gợi ý trả lời đầy đủ" text={t.model_answer} />
+        <AnswerBox {...draft} index={i} minWords={i === 0 ? 50 : 120} />
+        <Reveal label="Xem bài mẫu" text={t.model_answer} />
       </div>
     ))}
   </div>
