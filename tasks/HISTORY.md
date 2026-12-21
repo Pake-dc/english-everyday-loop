@@ -598,3 +598,7 @@ thêm dòng mới ở trên cùng.
   (đáp án `a` giữ nguyên 100%), 0 câu còn sót định dạng cũ. Đọc mẫu ngẫu nhiên 6 câu (câu hỏi đuôi,
   cụm giới từ, thì động từ) xác nhận nội dung giải thích đúng ngữ pháp và khớp chữ cái đáp án. Tổng
   3822/3822 câu Ngữ pháp giờ đã có giải thích chuẩn Đáp án/Giải thích/Dịch.
+- 2026-12-21: Đợt 36. Chủ dự án yêu cầu lên task mới cho Codex: quét bổ sung Từ vựng mới từ các
+  đợt nội dung vừa thêm (1210 câu Ngữ pháp Đợt 30, 766 giải thích Đợt 35, 13 bài Đọc Đợt 34) vào
+  `vocab_learn.json` (862 từ đơn + 307 cụm từ hiện có). Viết task `dot36` nêu rõ phạm vi quét ưu
+  tiên, format thêm mục mới, quy tắc không bịa nghĩa/không sửa mục cũ.
