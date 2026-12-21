@@ -620,3 +620,15 @@ thêm dòng mới ở trên cùng.
   danh sách" xác nhận hiện đúng "3179 từ và cụm từ", tìm kiếm từ mới "sedentary" ra đúng 1 kết quả.
   Không phát hiện vấn đề hiệu năng/hiển thị với kho dữ liệu lớn hơn nhiều. Đã commit, đã push lên
   `main`, GitHub Actions deploy PASS.
+- 2026-12-21: Đợt 37. Chủ dự án báo lỗi nặng kèm ảnh chụp: câu "Dick ___ moustache..." app tô đúng
+  đáp án B ("used to have") nhưng khung giải thích lại ghi "Đáp án C". Claude Code xác nhận nguyên
+  nhân bằng code: `shuffleOpt()` (`src/data.ts`, gọi từ `startSession` trong `App.tsx`) xáo ngẫu
+  nhiên thứ tự hiển thị 4 lựa chọn Ngữ pháp mỗi lần vào luyện tập (tính năng cố ý, chống học thuộc
+  vị trí chữ cái) — nhưng field `e` lại viết cứng 1 chữ cái cố định theo thứ tự gốc, nên gần như
+  luôn sai so với màn hình thực tế (chỉ đúng khi may mắn xáo trúng vị trí cũ). Quét bằng regex xác
+  nhận đây là lỗi toàn bộ: cả 3822/3822 câu Ngữ pháp hiện tại đều ghi chữ cái cố định trong `e`,
+  không riêng phần Đợt 33/35. Viết task `dot37` yêu cầu Codex viết lại toàn bộ `e` theo chuẩn mới:
+  không bao giờ dùng chữ cái A/B/C/D, gọi tên lựa chọn bằng nguyên văn chữ; đồng thời phục hồi mức
+  độ chi tiết đầy đủ (phân tích từng lựa chọn đúng/sai, không tóm tắt 1 câu ngắn) như tài liệu gốc
+  chủ dự án đã soạn, kèm 2 script tự kiểm tra bắt buộc (không còn chữ cái, giải thích phải chứa
+  nguyên văn đáp án đúng) trước khi báo xong.
