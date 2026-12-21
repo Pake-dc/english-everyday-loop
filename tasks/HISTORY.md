@@ -632,3 +632,14 @@ thêm dòng mới ở trên cùng.
   độ chi tiết đầy đủ (phân tích từng lựa chọn đúng/sai, không tóm tắt 1 câu ngắn) như tài liệu gốc
   chủ dự án đã soạn, kèm 2 script tự kiểm tra bắt buộc (không còn chữ cái, giải thích phải chứa
   nguyên văn đáp án đúng) trước khi báo xong.
+- 2026-12-21: Đợt 38. Chủ dự án phản ánh "toàn bộ website đang chưa cân đối kích thước các button,
+  hiển thị bị lỗi" (không kèm ảnh cụ thể lần này) + yêu cầu riêng: đổi tên nhóm chủ đề Nghe Part 1
+  từ "Có audio · Bộ N" thành "Bộ đề N" (bỏ chữ "Có audio"). Claude Code tự sửa thẳng phần đổi tên
+  (nhỏ, rõ ràng, chỉ đổi 1 string trong `getTopicsRaw`/`data.ts`), build + kiểm qua Chrome headless
+  (CDP) xác nhận cả 22 "Bộ đề" hiển thị đúng. Đã tự kiểm nhanh ~15 màn hình (trang chủ, danh sách
+  chủ đề các kỹ năng, màn làm bài/xem lại Ngữ pháp, Thi thử, CEFR, chọn phiên bản Đọc/Nghe, màn làm
+  bài Nghe có audio) ở 430px và 1440px, không thấy button nào vỡ layout rõ ràng — chỉ thấy thanh nút
+  nổi `.dock` che một phần câu hỏi khi cuộn dở nhưng có vẻ là thiết kế cố ý. Viết task `dot38` giao
+  Codex rà soát có hệ thống hơn: đọc lại toàn bộ CSS button (`styles.css`, các class `.btn/.opt/
+  .dock/.examRow/.tag/.skillTile`), kiểm nhiều độ rộng (360-1920px) và cả 2 theme, báo lại cụ thể
+  lỗi tìm thấy kèm ảnh, hoặc báo nếu không tìm thấy gì để xin chủ dự án chụp ảnh cụ thể hơn.

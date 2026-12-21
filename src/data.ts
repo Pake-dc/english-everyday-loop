@@ -378,7 +378,7 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
     const groups: TopicGroup[] = [];
     for (let i = 0; i < withAudio.length; i += 13) {
       groups.push({
-        n: `🔊 Có audio · Bộ ${groups.length + 1}`,
+        n: `Bộ đề ${groups.length + 1}`,
         items: withAudio.slice(i, i + 13),
         t,
       });
@@ -386,7 +386,7 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
     const audioGroups = groups.length;
     for (let i = 0; i < noAudio.length; i += 13) {
       groups.push({
-        n: `Bộ câu hỏi ${groups.length - audioGroups + 1} (chưa có audio)`,
+        n: `Bộ đề ${groups.length - audioGroups + 1} (chưa có audio)`,
         items: noAudio.slice(i, i + 13),
         t,
       });

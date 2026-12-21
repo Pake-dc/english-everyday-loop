@@ -1,0 +1,81 @@
+# Đợt 38 — Rà soát & chỉnh lại toàn bộ kích thước/bố cục button trên site
+
+Trạng thái: **Chờ Codex xử lý**
+
+## Yêu cầu gốc (chủ dự án, 2026-12-21)
+"Hiện tại toàn bộ website đang chưa cân đối kích thước các button, hiển thị bị lỗi." — yêu cầu xem
+lại toàn bộ các button trên site và sửa cho cân đối. Chủ dự án không đính kèm ảnh chụp cụ thể lần
+này (khác với lỗi Đợt 37 có ảnh) — nên nhiệm vụ này cần Codex **tự rà soát có hệ thống**, không chỉ
+sửa 1 chỗ.
+
+## Việc Claude Code đã làm trước khi giao task (để Codex không mất công làm lại)
+- Đã tự sửa 1 lỗi nhỏ cụ thể chủ dự án nêu riêng (không thuộc phạm vi "button" mà là text hiển thị):
+  `src/data.ts` hàm `getTopicsRaw` (~dòng 374-391, nhánh `t === 'l1'`) đổi tên nhóm chủ đề Nghe Part 1
+  từ `"🔊 Có audio · Bộ N"` / `"Bộ câu hỏi N (chưa có audio)"` thành `"Bộ đề N"` / `"Bộ đề N (chưa có
+  audio)"` — đã build + kiểm qua Chrome headless, hiển thị đúng. Đã commit, **chưa push**.
+- Đã tự dựng server preview + Chrome headless (CDP) kiểm nhanh ~15 màn hình ở khung điện thoại
+  430×932 và khung desktop 1440×900 (Trang chủ, danh sách Ngữ pháp, màn làm bài + xem lại Ngữ pháp,
+  danh sách Viết/Nói, Thi thử, CEFR Level, danh sách Đọc + màn chọn phiên bản, danh sách Nghe + màn
+  chọn phiên bản + màn làm bài có audio/transcript) — **không thấy button nào vỡ layout rõ ràng**
+  trong mẫu đã xem. Riêng màn làm bài Nghe có thanh nút nổi (`.dock`, `position: sticky; bottom:
+  74px`) che một phần câu hỏi phía dưới khi đang cuộn giữa chừng — nhưng đây có vẻ là **thiết kế cố
+  ý** (thanh hành động luôn nổi phía trên footer trong lúc làm bài, giống các màn luyện tập khác),
+  không chắc có phải là điều chủ dự án đang phàn nàn hay không.
+- Vì mẫu kiểm tra của Claude Code còn hạn chế (chỉ ~15/hàng trăm màn hình thực tế, chỉ 2 độ rộng màn
+  hình, không phải mọi trạng thái dữ liệu), **không thể kết luận đã hết lỗi** — cần Codex rà soát kỹ
+  và có hệ thống hơn nhiều.
+
+## Phạm vi cần rà soát
+
+### 1. Đọc lại toàn bộ CSS liên quan tới button (file `src/styles.css`, 989 dòng)
+Các class chính cần xem lại độ nhất quán (padding, min-height, font-size, border-radius, khoảng
+cách) giữa các biến thể:
+- `.btn`, `.btn.alt`, `.btn.danger`, `.btn.ghost` (dòng ~143-162)
+- `.opt` (lựa chọn trắc nghiệm A/B/C/D..., dòng ~245-330) — đặc biệt khi có 6 lựa chọn (Từ vựng mỗi
+  ngày) chữ dài hơn bình thường.
+- `.dock` (thanh nút nổi cuối màn làm bài, dòng ~881-897) — kiểm tra `.dock .btn { padding: .6rem;
+  font-size: .9rem }` có đủ chỗ cho text dài ở màn hình hẹp không.
+- `.examRow` (thẻ chọn chế độ Thi thử, dòng ~948) — kiểm tra icon + text + nhãn phút có bị lệch khi
+  tên chế độ dài hơn dự kiến không.
+- `.tag`, `button.tag` — các nhãn nhỏ (ví dụ nhãn "Luyện tập"/"Thi thử" màu xanh ở đầu màn làm bài).
+- `.skillTile` (6 thẻ kỹ năng ở trang chủ) và nút mũi tên tròn bên trong — kiểm tra ở nhiều độ rộng.
+- Nút chọn phiên bản ("Phiên bản 1/2/3...") ở Đọc/Nghe khi có nhiều phiên bản (vd "Protect the
+  environment" có 5 phiên bản) — danh sách dọc, kiểm tra khoảng cách đều.
+- Nút "Cơ bản"/"Nâng cao" lồng trong thẻ chủ đề Ngữ pháp (pill nhỏ bên trong card, xem `TopicList.tsx`).
+- Component Đọc Part 2 (kéo thả câu) — các ô thả/nút gỡ, đã từng có lịch sử sửa lỗi kéo thả (Đợt 19),
+  kiểm tra lại xem kích thước ô/nút còn ổn không sau các lần đổi theme.
+
+### 2. Kiểm tra ở NHIỀU độ rộng màn hình, không chỉ 430px
+Claude Code mới test 430×932 (khung chuẩn CLAUDE.md) và 1440×900 (desktop). Cần kiểm thêm:
+- **375×812** (iPhone SE/13 mini — màn hẹp hơn, hay lộ lỗi tràn chữ/button bị bóp).
+- **360×800** (Android phổ biến, hẹp nhất thường gặp).
+- **768×1024** (tablet/iPad, bố cục có thể chuyển sang dạng khác).
+- Desktop rộng hơn (1920×1080) nếu còn thời gian.
+
+### 3. Kiểm tra cả 2 theme (sáng/tối) — nút có thể bị lệch màu/viền ở theme tối do dùng
+`color-mix`/biến CSS, từng có lịch sử lỗi tương tự (Đợt 21 ghi nhận lỗi "bóng ma" theme tối).
+
+### 4. Cách kiểm tra đề nghị (đã dùng ở các task QC trước, có thể tái sử dụng)
+```
+npm run build && npm run preview -- --port <port>
+# Dùng Chrome headless + CDP (Page.captureScreenshot) ở các độ rộng trên,
+# đi qua từng loại màn hình: trang chủ, danh sách chủ đề, màn làm bài (MCQ/kéo thả/điền từ),
+# màn xem lại đáp án, Thi thử, CEFR Level, Từ vựng mỗi ngày (quiz 6 đáp án + danh sách).
+```
+Nếu phát hiện lỗi cụ thể, chụp ảnh kèm trong báo cáo (đường dẫn file ảnh) để Claude Code đối chiếu
+nhanh khi QC lại, thay vì chỉ mô tả bằng lời.
+
+## Nguyên tắc khi sửa
+- Sửa CSS/layout, không đổi logic nghiệp vụ (hành vi chọn đáp án, điều hướng, lưu tiến trình...).
+- Giữ đúng hệ thống token màu/spacing đã có (biến `--brand`, `--soft`, `--line`...), không viết cứng
+  màu/khoảng cách mới trừ khi thật sự cần (tham khảo quy tắc đã áp dụng ở Đợt 21 "hợp nhất màu
+  thương hiệu").
+- Không cần chạy `check:data` (không đổi dữ liệu), nhưng bắt buộc `npx tsc -b && npm run build` PASS.
+
+## Kết quả cần báo lại
+- Danh sách cụ thể các lỗi tìm thấy (màn hình nào, button nào, lỗi gì, độ rộng nào lộ lỗi) kèm ảnh
+  chụp trước/sau khi sửa.
+- Nếu rà soát kỹ mà không tìm thấy lỗi rõ ràng nào khác ngoài phần Claude Code đã nêu, báo lại rõ để
+  xin chủ dự án chụp ảnh cụ thể hơn (màn hình nào, lúc nào) — tránh đoán mò sửa lung tung.
+- Kết quả `tsc` + `build`.
+- Không tự `git push`.
