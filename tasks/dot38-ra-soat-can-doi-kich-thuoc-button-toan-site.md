@@ -1,6 +1,31 @@
 # Đợt 38 — Rà soát & chỉnh lại toàn bộ kích thước/bố cục button trên site
 
-Trạng thái: **Chờ Codex xử lý**
+Trạng thái: **Đổi tên "Bộ đề N": Xong. Rà soát button: Claude Code đã tự rà soát vòng 2 (xem mục dưới) — chưa tìm thêm lỗi rõ ràng, vẫn cần chủ dự án chụp ảnh cụ thể nếu còn thấy vấn đề.**
+
+## Vòng 2 — Claude Code tự rà soát sâu hơn (2026-12-21, Codex đang bận task 37)
+Chủ dự án yêu cầu Claude Code tự giúp xử lý task này trong lúc chờ Codex. Đã dựng `npm run preview`
++ Chrome headless (CDP) và đi qua nhiều tổ hợp hơn vòng 1:
+- Độ rộng: 360×800, 375×812, 768×1024 (vòng 1 mới có 430/1440).
+- Cả 2 theme sáng/tối.
+- Cỡ chữ lớn nhất "A+++ · Rất lớn" (root 20px, vòng 1 chưa test) — đây là nơi dễ lộ lỗi nhất vì mọi
+  kích thước dùng `rem` sẽ phóng to 25%.
+- Màn hình đã đi qua: Trang chủ (lưới + danh sách kỹ năng), Ngữ pháp (danh sách chủ đề + pill Cơ
+  bản/Nâng cao + màn làm bài + dock 2-3 nút), Thi thử (3 `examRow`), Từ vựng mỗi ngày (màn chọn +
+  quiz 6 đáp án ở cả 360px và 768px), Đọc Phần 4 (danh sách + màn chọn phiên bản + câu hỏi), Đọc
+  Phần 2 (màn kéo/chạm xếp câu, cả dock 2 nút bị xuống 2 dòng ở cỡ chữ lớn nhất), Viết (đề + khung
+  AI chấm điểm + nút "Gợi ý câu trả lời").
+
+**Kết quả:** không phát hiện button nào vỡ layout (đè chữ, tràn ra ngoài khung, chồng lên nhau).
+Trường hợp đáng chú ý nhất: ở cỡ chữ "Rất lớn" + màn 360px, 2 nút trong `.dock` (vd "Kiểm tra đáp
+án" / "Bài tập tiếp theo") xuống 2 dòng thay vì 1 — nhưng cả 2 nút trong cùng hàng đều xuống dòng
+như nhau nên chiều cao vẫn khớp nhau, không bị lệch/vỡ, chỉ là chữ dồn lại (coi là suy biến hợp lý
+của responsive, không phải lỗi). Ngoài ra xác nhận lại phát hiện vòng 1 (`.dock` sticky che một
+phần câu hỏi khi cuộn dở) — vẫn giữ nguyên nhận định là thiết kế cố ý, không sửa.
+
+Vẫn **không tìm thêm được lỗi cụ thể nào khác** sau khi mở rộng phạm vi kiểm tra đáng kể so với
+vòng 1. Đề nghị: nếu chủ dự án vẫn thấy "chưa cân đối", xin chụp ảnh màn hình nào/lúc nào/thiết bị
+nào cụ thể — tránh đoán mò sửa CSS đã được tinh chỉnh qua nhiều đợt trước (rủi ro gây lỗi mới ở chỗ
+đang đúng). `tsc` + `build` PASS (không đổi code, chỉ kiểm tra).
 
 ## Yêu cầu gốc (chủ dự án, 2026-12-21)
 "Hiện tại toàn bộ website đang chưa cân đối kích thước các button, hiển thị bị lỗi." — yêu cầu xem
