@@ -1,5 +1,5 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { alignWordsToLines, audioCtrl, estimateSecs, fetchWords, getLines, mmss, type WordMark } from '../audio';
+import { alignWordsToLines, audioCtrl, estimateSecs, fetchWords, getLines, getLinesVi, mmss, type WordMark } from '../audio';
 import { norm, PART_META, loadSpeakingHints, loadWritingHints } from '../data';
 import { fields } from '../scoring';
 import { Icon } from './Navigation';
@@ -143,22 +143,34 @@ const AudioPlayer: React.FC<{
   const [slow, setSlow] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
+  const [showVi, setShowVi] = useState(false);
   const transcriptRef = useRef<HTMLDivElement>(null);
   const rate = slow ? 0.75 : 1;
-  const lines = useMemo(() => getLines(it.t, it.d).flatMap(([, speaker, text]) =>
-    text.split(/(?<=[.!?])\s+/)
-      .map((sentence, index) => ({ speaker: index === 0 ? speaker : '', text: sentence.trim() }))
-      .filter((line) => line.text)
-  ), [it.t, it.d]);
+  const linesVi = useMemo(() => getLinesVi(it.t, it.d), [it.t, it.d]);
+  const lines = useMemo(() => getLines(it.t, it.d).flatMap(([, speaker, text], entryIdx) => {
+    const sentences = text.split(/(?<=[.!?])\s+/);
+    const viSentences = (linesVi[entryIdx] || '').split(/(?<=[.!?])\s+/);
+    // Chỉ ghép câu Việt song song khi số câu khớp đúng từng dòng Anh — tránh ghép sai dòng.
+    const viMatches = viSentences.length === sentences.length;
+    return sentences
+      .map((sentence, index) => ({
+        speaker: index === 0 ? speaker : '',
+        text: sentence.trim(),
+        textVi: viMatches ? (viSentences[index] || '').trim() : '',
+      }))
+      .filter((line) => line.text);
+  }), [it.t, it.d, linesVi]);
   const [marks, setMarks] = useState<WordMark[] | null>(null);
   const itemId = (it.d as { id: string }).id;
   useEffect(() => {
     setMarks(null);
     if (!hasRealAudio) return;
     let active = true;
-    fetchWords(itemId).then((m) => { if (active) setMarks(m); });
+    // Bài "Chậm" dùng audio+mốc từ riêng (tools/gen_audio.py, hậu tố _slow); nếu bài đó
+    // chưa có bản chậm riêng, fetchWords trả null và transcript tự rơi về ước lượng theo câu.
+    fetchWords(slow ? `${itemId}_slow` : itemId).then((m) => { if (active) setMarks(m); });
     return () => { active = false; };
-  }, [itemId, hasRealAudio]);
+  }, [itemId, hasRealAudio, slow]);
   const lineSpans = useMemo(
     () => (marks ? alignWordsToLines(it.t, lines, marks) : null),
     [marks, lines, it.t]
@@ -173,13 +185,11 @@ const AudioPlayer: React.FC<{
     return pos / dur * totalWeight < elapsedWeight;
   }) : -1;
   let activeLine = estLine;
-  let activeWordInLine = -1;
+  const activeMark = playing && marks ? marks.reduce<WordMark | null>(
+    (acc, m) => (m.o <= pos ? m : acc), null
+  ) : null;
   if (playing && lineSpans) {
-    activeLine = -1;
-    lineSpans.forEach((span, li) => {
-      const wi = span.reduce((acc, w, i) => (w.o <= pos ? i : acc), -1);
-      if (wi >= 0) { activeLine = li; activeWordInLine = wi; }
-    });
+    activeLine = activeMark ? lineSpans.findIndex((aligned) => aligned.marks.includes(activeMark)) : -1;
   }
 
   useEffect(() => () => {
@@ -218,7 +228,8 @@ const AudioPlayer: React.FC<{
       (sec, totalDur) => { setPos(sec); setDur(totalDur || est || 1); },
       reset,
       (msg) => { reset(); setErr(msg); },
-      rate
+      rate,
+      slow
     );
   };
 
@@ -227,7 +238,7 @@ const AudioPlayer: React.FC<{
       {allowTranscript && hasAudio ? (
         <div className="seg audio-speed" aria-label="Tốc độ đọc">
           <button type="button" className={!slow ? 'sel' : ''} aria-pressed={!slow} onClick={() => chooseSpeed(false)}>Bình thường</button>
-          <button type="button" className={slow ? 'sel' : ''} aria-pressed={slow} onClick={() => chooseSpeed(true)}>Chậm · 0.75×</button>
+          <button type="button" className={slow ? 'sel' : ''} aria-pressed={slow} onClick={() => chooseSpeed(true)}>Chậm · rõ hơn</button>
         </div>
       ) : null}
       <div className="card pl">
@@ -247,26 +258,37 @@ const AudioPlayer: React.FC<{
       </div>
       {allowTranscript ? (
         <>
-          <button type="button" className="btn alt transcript-toggle" aria-expanded={showTranscript}
-            onClick={() => setShowTranscript((value) => !value)}>
-            {showTranscript ? 'Ẩn Transcript' : 'Transcript'}
-          </button>
+          <div className="transcript-toggle-row">
+            <button type="button" className="btn alt transcript-toggle" aria-expanded={showTranscript}
+              onClick={() => setShowTranscript((value) => !value)}>
+              {showTranscript ? 'Ẩn Transcript' : 'Transcript'}
+            </button>
+            {showTranscript && lines.some((l) => l.textVi) ? (
+              <button type="button" className={`btn alt transcript-toggle ${showVi ? 'sel' : ''}`}
+                aria-pressed={showVi} onClick={() => setShowVi((value) => !value)}>
+                Dịch
+              </button>
+            ) : null}
+          </div>
           {showTranscript ? (
             <div className="card transcript-lines" ref={transcriptRef}>
               <p className="m">{lineSpans ? 'Tô sáng theo từng từ khi đang phát.' : 'Tô sáng theo tiến độ âm thanh (ước tính theo câu).'}</p>
               {lines.length ? lines.map((line, index) => {
-                const span = lineSpans?.[index];
+                const aligned = lineSpans?.[index];
                 return (
-                  <p key={index} className={`transcript-line ${index === activeLine ? 'active' : ''}`}>
-                    {line.speaker ? <b>{line.speaker}: </b> : null}
-                    {span && span.length === line.text.split(/\s+/).filter(Boolean).length
-                      ? line.text.split(/\s+/).filter(Boolean).map((tok, wi) => (
-                        <span key={wi} className={index === activeLine && wi === activeWordInLine ? 'word active' : 'word'}>
-                          {tok}{' '}
-                        </span>
-                      ))
-                      : line.text}
-                  </p>
+                  <div key={index} className={`transcript-line ${index === activeLine ? 'active' : ''}`}>
+                    <p>
+                      {line.speaker ? <b>{line.speaker}: </b> : null}
+                      {aligned
+                        ? aligned.tokens.map((tok, wi) => (
+                          <span key={wi} className={aligned.marks[wi] && aligned.marks[wi] === activeMark ? 'word active' : 'word'}>
+                            {tok}{' '}
+                          </span>
+                        ))
+                        : line.text}
+                    </p>
+                    {showVi && line.textVi ? <p className="transcript-line-vi">{line.textVi}</p> : null}
+                  </div>
                 );
               }) : <p className="m">Chưa có transcript cho câu này.</p>}
             </div>

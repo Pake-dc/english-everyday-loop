@@ -7,6 +7,25 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-21** — Đợt 33 (giai đoạn 1, Nghe). Sửa triệt để lỗi tô sáng transcript theo từng từ:
+  root-cause 2 lỗi tokenize riêng của edge-tts (dấu gạch ngang đứng 1 mình không sinh WordBoundary;
+  1 mốc có thể gộp nhiều từ hiển thị như tên riêng "Main Street"). Viết lại `alignWordsToLines`
+  (`src/audio.ts`) + render transcript (`QuestionBody.tsx`); kiểm bằng script Node chạy đúng logic
+  TS trên toàn bộ dữ liệu thật: 390/391 bài khớp hoàn hảo (1 bài `l1_0262` là lỗi nội dung gốc có
+  nhãn người nói lẫn vào script Part 1 độc thoại — phát hiện thêm 17 bài khác có cùng kiểu nhãn,
+  chưa gây lỗi mốc, cần hỏi lại chủ dự án). Sinh thêm bộ audio "Chậm" THẬT (`RATE_SLOW="-35%"` trong
+  `tools/gen_audio.py`, không còn tua `playbackRate`) cho toàn bộ 391 bài + mốc từ riêng — chạy nền
+  ~15 phút, xác nhận xong đủ 391/391 bằng đếm file, kiểm lại alignment cho cả bộ Chậm cũng
+  390/391 khớp. Thêm field `script_vi`/`sp_vi`/`d_vi` (rỗng, chờ agent nền dịch) + nút "Dịch" trong
+  Transcript (chỉ hiện khi bài có đủ bản dịch khớp số câu). Test CDP thật: bài "What is not
+  original?" tô sáng đủ 54/54 từ (trước đây rơi về chữ thường do đúng lỗi dấu gạch ngang), chuyển
+  "Chậm · rõ hơn" không lỗi, vẫn tô sáng đúng. check:data (6001 id, không đổi) + build PASS. Đang
+  chạy nền song song: agent tách 2 nhóm Nâng cao catch-all (`Cấu trúc tổng hợp`/`Thì động từ tổng
+  hợp`, ~560 câu) vào 47 thẻ có sẵn, và agent dịch tay 391 bài Nghe sang tiếng Việt — cả 2 chưa có
+  kết quả. Việc chuẩn hoá giải thích 3822 câu Ngữ pháp và tách 4 nút Viết (đọc `Writing.docx` phát
+  hiện là 1 đặc tả data-model lớn hơn nhiều so với đổi 4 nút, cần hỏi lại phạm vi) chưa bắt đầu.
+  Chi tiết: [dot33-giai-thich-chuan-nghe-dich-viet-4-nut.md](dot33-giai-thich-chuan-nghe-dich-viet-4-nut.md).
+
 - **2026-12-21** — Đợt 31, PM giao riêng cho Codex làm mới giao diện và tối ưu luồng học. Đã sửa lưu nháp, tiếp tục từ vựng, tính điểm Đọc phần 2 khi bỏ trống và chuyển phần tự động. Kiểm tra nội bộ trên Chrome và WebKit, build và kiểm tra 6.000 ID đạt. Chờ BA/QC duyệt, chưa phát hành. [Ghi chú bàn giao](dot31-lam-moi-ui-luong-hoc.md).
 
 - **2026-12-11** — Task 10: chủ dự án gửi 9 ảnh chụp, yêu cầu 7 thay đổi giao diện. (1) Đọc Part 2:

@@ -93,6 +93,7 @@ export interface ListeningP1Item extends BaseMeta {
   o: [string, string, string];
   a: 0 | 1 | 2;
   script?: string;
+  script_vi?: string;
   audio?: string;
   e?: string;
 }
@@ -105,6 +106,7 @@ export interface ListeningP2Sub {
 export interface ListeningP2Item extends BaseMeta {
   t: string;
   sp: string[];
+  sp_vi?: string[];
   q: ListeningP2Sub[];
   audio?: string;
 }
@@ -117,6 +119,7 @@ export interface ListeningP3Sub {
 export interface ListeningP3Item extends BaseMeta {
   t: string;
   d: Array<['M' | 'W', string]>;
+  d_vi?: string[];
   q: ListeningP3Sub[];
   audio?: string;
 }
@@ -131,6 +134,7 @@ export interface ListeningP4Sub {
 export interface ListeningP4Item extends BaseMeta {
   t: string;
   script: string;
+  script_vi?: string;
   audio?: string;
   q: ListeningP4Sub[];
 }

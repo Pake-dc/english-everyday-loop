@@ -41,6 +41,7 @@ VOICES_4 = [
     "en-GB-ThomasNeural",
 ]
 RATE = "-12%"  # chậm hơn tốc độ bình thường ~12%, dễ nghe khi luyện tập
+RATE_SLOW = "-35%"  # bộ audio "Chậm" riêng — đọc chậm & rõ từ hơn hẳn, không phải tua lại
 CONCURRENCY = 12
 ITEM_CONCURRENCY = 4
 
@@ -48,14 +49,14 @@ semaphore = asyncio.Semaphore(CONCURRENCY)
 item_semaphore = asyncio.Semaphore(ITEM_CONCURRENCY)
 
 
-async def tts_to_mp3(text: str, voice: str, out_path: pathlib.Path) -> list[dict]:
+async def tts_to_mp3(text: str, voice: str, out_path: pathlib.Path, rate: str = RATE) -> list[dict]:
     """Lưu audio + trả về mốc thời gian từng từ (giây, tính từ đầu clip này)."""
     async with semaphore:
         meta_path = out_path.with_name(out_path.name + ".meta.jsonl")
         last_err: Exception | None = None
         for attempt in range(4):
             try:
-                comm = edge_tts.Communicate(text, voice, rate=RATE, boundary="WordBoundary")
+                comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
                 await comm.save(str(out_path), metadata_fname=str(meta_path))
                 last_err = None
                 break
@@ -88,14 +89,16 @@ def wav_duration(path: pathlib.Path) -> float:
     return float(out.stdout.strip())
 
 
-async def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path) -> list[dict]:
+async def build_item_audio(
+    lines: list[tuple[str, str]], out_path: pathlib.Path, rate: str = RATE
+) -> list[dict]:
     """lines: list of (voice, text). Ghép các dòng, nghỉ 600ms giữa người nói.
     Trả về mốc thời gian từng từ theo đúng trục thời gian của file ghép cuối cùng."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
         mp3s = [tmp / f"line_{i}.mp3" for i in range(len(lines))]
         per_line_words = await asyncio.gather(
-            *[tts_to_mp3(text, voice, mp3s[i]) for i, (voice, text) in enumerate(lines)]
+            *[tts_to_mp3(text, voice, mp3s[i], rate) for i, (voice, text) in enumerate(lines)]
         )
         concat_list = tmp / "list.txt"
         parts = []
@@ -136,13 +139,17 @@ SKIP_EXISTING = os.environ.get("APTIS_SKIP_EXISTING") == "1"
 
 
 async def build_and_log(
-    tag: str, lines: list[tuple[str, str]], out: pathlib.Path, words_out: pathlib.Path | None = None
+    tag: str,
+    lines: list[tuple[str, str]],
+    out: pathlib.Path,
+    words_out: pathlib.Path | None = None,
+    rate: str = RATE,
 ) -> None:
     if SKIP_EXISTING and out.exists() and (words_out is None or words_out.exists()):
         print(tag, "-> (đã có, bỏ qua)")
         return
     async with item_semaphore:
-        words = await build_item_audio(lines, out)
+        words = await build_item_audio(lines, out, rate)
     if words_out is not None:
         words_out.write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
     print(tag, "->", out.name)
@@ -159,6 +166,11 @@ async def process_p1():
         out = AUDIO_DIR / f"{item['id']}.m4a"
         words_out = WORDS_DIR / f"{item['id']}.json"
         tasks.append(build_and_log("l1: " + item["id"], [(voice, item["script"])], out, words_out))
+        out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
+        words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
+        tasks.append(build_and_log(
+            "l1 chậm: " + item["id"], [(voice, item["script"])], out_slow, words_out_slow, RATE_SLOW
+        ))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -173,6 +185,9 @@ async def process_p2():
         out = AUDIO_DIR / f"{item['id']}.m4a"
         words_out = WORDS_DIR / f"{item['id']}.json"
         tasks.append(build_and_log("l2: " + item["id"], lines, out, words_out))
+        out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
+        words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
+        tasks.append(build_and_log("l2 chậm: " + item["id"], lines, out_slow, words_out_slow, RATE_SLOW))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -187,6 +202,9 @@ async def process_p3():
         out = AUDIO_DIR / f"{item['id']}.m4a"
         words_out = WORDS_DIR / f"{item['id']}.json"
         tasks.append(build_and_log("l3: " + item["id"], lines, out, words_out))
+        out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
+        words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
+        tasks.append(build_and_log("l3 chậm: " + item["id"], lines, out_slow, words_out_slow, RATE_SLOW))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -201,6 +219,11 @@ async def process_p4():
         out = AUDIO_DIR / f"{item['id']}.m4a"
         words_out = WORDS_DIR / f"{item['id']}.json"
         tasks.append(build_and_log("l4: " + item["id"], [(voice, item["script"])], out, words_out))
+        out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
+        words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
+        tasks.append(build_and_log(
+            "l4 chậm: " + item["id"], [(voice, item["script"])], out_slow, words_out_slow, RATE_SLOW
+        ))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")

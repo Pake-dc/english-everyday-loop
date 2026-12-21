@@ -32,6 +32,15 @@ export function getLines(t: PartCode, d: AnyItemData): AudioLine[] {
   return [];
 }
 
+/** Bản dịch tiếng Việt song song, cùng số dòng với getLines (rỗng nếu bài chưa có bản dịch). */
+export function getLinesVi(t: PartCode, d: AnyItemData): string[] {
+  if (t === 'l2') return (d as ListeningP2Item).sp_vi || [];
+  if (t === 'l3') return (d as ListeningP3Item).d_vi || [];
+  if (t === 'l1') return (d as ListeningP1Item).script_vi ? [(d as ListeningP1Item).script_vi as string] : [];
+  if (t === 'l4') return (d as ListeningP4Item).script_vi ? [(d as ListeningP4Item).script_vi as string] : [];
+  return [];
+}
+
 export function estimateSecs(t: PartCode, d: AnyItemData): number {
   const ls = getLines(t, d);
   if (!ls.length) return 0;
@@ -60,21 +69,41 @@ export function fetchWords(id: string): Promise<WordMark[] | null> {
   return p;
 }
 
-/** Chia mốc từ (toàn bài, theo thứ tự) về đúng từng dòng transcript đã tách câu.
- * l2 có thêm "Person A."/"Person B." khi đọc TTS nhưng không hiện trong dòng -> bỏ qua
- * 2 từ đầu mỗi lượt nói mới (line.speaker khác rỗng = câu đầu của 1 lượt nói). */
+export interface AlignedLine { tokens: string[]; marks: (WordMark | null)[]; }
+
+function tokenizeForAlign(text: string): string[] {
+  // Gạch ngang dính liền từ ("anywhere—whether") được edge-tts đọc tách 2 từ riêng,
+  // nên tách nó ra thành 1 token riêng để không bị lệch số từ.
+  return text.replace(/([—–])/g, ' $1 ').split(/\s+/).filter(Boolean);
+}
+const isWordToken = (s: string) => /[A-Za-z0-9]/.test(s);
+
+/** Gióng mốc từ (toàn bài, theo thứ tự) về đúng từng dòng transcript đã tách câu.
+ * - l2 có thêm "Person A."/"Person B." khi đọc TTS nhưng không hiện trong dòng -> bỏ qua
+ *   2 mốc đầu mỗi lượt nói mới (line.speaker khác rỗng = câu đầu của 1 lượt nói).
+ * - edge-tts đôi khi gộp vài từ liền kề (vd tên riêng "Main Street") thành 1 mốc duy nhất
+ *   -> 1 mốc đó được gán cho đủ số từ hiển thị tương ứng.
+ * - Token chỉ có dấu câu (không chữ/số) không tiêu tốn mốc nào. */
 export function alignWordsToLines(
   t: PartCode,
   lines: Array<{ speaker: string; text: string }>,
   marks: WordMark[]
-): WordMark[][] {
-  let widx = 0;
+): AlignedLine[] {
+  let midx = 0;
   return lines.map((line) => {
-    if (t === 'l2' && line.speaker) widx += 2;
-    const n = line.text.split(/\s+/).filter(Boolean).length;
-    const span = marks.slice(widx, widx + n);
-    widx += n;
-    return span;
+    if (t === 'l2' && line.speaker) midx += 2;
+    const tokens = tokenizeForAlign(line.text);
+    const out: (WordMark | null)[] = [];
+    let ti = 0;
+    while (ti < tokens.length) {
+      if (!isWordToken(tokens[ti])) { out.push(null); ti++; continue; }
+      if (midx >= marks.length) { out.push(null); ti++; continue; }
+      const mark = marks[midx];
+      const consumed = Math.max(1, mark.w.trim().split(/\s+/).length);
+      for (let k = 0; k < consumed && ti < tokens.length; k++, ti++) out.push(mark);
+      midx++;
+    }
+    return { tokens, marks: out };
   });
 }
 
@@ -110,7 +139,8 @@ export class AudioController {
     onTick: (sec: number, dur: number) => void,
     onEnd: () => void,
     onError: (msg: string) => void,
-    rate = 1
+    rate = 1,
+    slow = false
   ): void {
     if (this.activeKey === key) {
       this.stop(onEnd);
@@ -121,13 +151,24 @@ export class AudioController {
 
     const audioPath = (d as { audio?: string }).audio;
     if (audioPath) {
-      const el = new Audio(`./data/${audioPath}`);
+      // Chậm = 1 bộ audio riêng đọc chậm & rõ hơn thật (tools/gen_audio.py, hậu tố _slow),
+      // không phải tua chậm bằng playbackRate. Nếu bài chưa có bản _slow thì mới tua lại.
+      const slowPath = audioPath.replace(/\.m4a$/, '_slow.m4a');
+      const usingSlowFile = slow && slowPath !== audioPath;
+      const el = new Audio(`./data/${usingSlowFile ? slowPath : audioPath}`);
       this.audioEl = el;
-      el.playbackRate = rate;
+      el.playbackRate = usingSlowFile ? 1 : rate;
       el.preservesPitch = true;
       el.ontimeupdate = () => onTick(el.currentTime, el.duration || 1);
       el.onended = () => this.stop(onEnd);
       el.onerror = () => {
+        if (usingSlowFile && this.audioEl === el) {
+          // Chưa sinh bản audio chậm riêng cho bài này -> quay về tua chậm như cũ.
+          this.audioEl = null;
+          this.activeKey = null;
+          this.play(key, t, d, onTick, onEnd, onError, rate, false);
+          return;
+        }
         this.stop();
         onError('Không phát được file âm thanh');
       };
