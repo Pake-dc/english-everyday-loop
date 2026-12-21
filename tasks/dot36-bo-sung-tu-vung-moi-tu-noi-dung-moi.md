@@ -1,6 +1,6 @@
 # Đợt 36 — Bàn giao Codex: quét bổ sung Từ vựng mới từ nội dung mới thêm
 
-Trạng thái: **Đã hoàn tất — chưa commit/push**
+Trạng thái: **Xong, đã deploy**
 
 ## Yêu cầu gốc (chủ dự án, 2026-12-21)
 Trong đợt nội dung mới thêm gần đây (Ngữ pháp 1210 câu Đợt 30, giải thích chuẩn 766 câu Đợt 35, đề
@@ -70,3 +70,38 @@ vào `public/data/vocab_learn.json` để người học luyện thêm.
 - `python3 tools/check_data.py` **PASS** — 6508 ID duy nhất, Ngữ pháp vẫn 3822 câu.
 - `npm run build` **PASS**.
 - Chưa commit/push. Không sửa mã giao diện, câu hỏi hoặc dữ liệu các kỹ năng khác.
+
+
+## Quét mở rộng toàn bộ kỹ năng theo yêu cầu bổ sung của chủ dự án
+
+Chủ dự án yêu cầu quét kỹ lại, gồm cả Đọc/Nói/Nghe/Viết vì còn nhiều từ xuất hiện trong bài nhưng chưa có trong Từ vựng mỗi ngày.
+
+### Phạm vi và cách thực hiện
+
+- Quét **22 file nội dung**, gồm **26162 trường/đoạn tiếng Anh**. Không chỉ giới hạn vào bài mới hoặc `g_adv_*` nữa.
+- Ngữ pháp: toàn bộ `grammar.json`, cả câu hỏi và lựa chọn.
+- Đọc: toàn bộ `reading_p1.json`–`reading_p4.json`, gồm các đoạn văn, câu hỏi, lựa chọn và tiêu đề.
+- Nghe: toàn bộ `listening_p1.json`–`listening_p4.json`, câu hỏi/lựa chọn, `script`, `sp`, hội thoại `d`; thêm phần câu hỏi/đáp án tiếng Anh sẵn có trong `listening_extra.json`.
+- Nói: `speaking_p2_topics.json` (câu hỏi, starter, sample), `speaking_hints.json`, phần Nói trong `exams_writing_speaking.json`.
+- Viết: `writing_club_p1.json`–`writing_club_p4.json` (đề, model_answer, opening_hint, hint), `writing_hints.json`, phần Viết trong `exams_writing_speaking.json`.
+- Từ vựng: toàn bộ 4 bộ `vocab_v1.json`–`vocab_v4.json`, gồm từ đồng nghĩa, định nghĩa, câu điền từ và kết hợp từ; dùng nghĩa đã cung cấp trong lời giải để đối chiếu dịch.
+- Tách thêm **138 đoạn tiếng Anh trong trường có trộn tiếng Việt**, thay vì loại toàn bộ trường.
+- Không đưa metadata, tên người, đường dẫn audio/ảnh, dạng chia động từ hoặc số nhiều trùng nghĩa vào làm mục mới. Lọc chính tả Anh/Mỹ như organisation/organization, artefact/artifact, sceptical/skeptical, harbour/harbor.
+- Rà các cụm dễ nhận nhầm do các từ đứng cạnh nhau. Ví dụ không lấy “taken in a supermarket” làm ví dụ cho nghĩa “tiếp thu” của take in. Các ứng viên không xác định được nghĩa phù hợp được bỏ qua và ghi trong báo cáo.
+
+### Kết quả
+
+- Thêm **1180 từ đơn** (`vw_1204`–`vw_2383`) và **346 cụm từ/thành ngữ** (`vp_0452`–`vp_0797`).
+- Tổng kho sau cả hai lượt của Đợt 36 là **2383 từ đơn + 796 cụm từ**.
+- **1262 mục mới có ví dụ/định nghĩa tiếng Anh nguồn**, **264 mục để trống `ex`** vì nguồn chỉ cung cấp từ/định nghĩa/kết hợp từ, hoặc câu nguồn không phù hợp để minh họa. Không sáng tác câu ví dụ mới.
+- Giữ một số cách dùng khác từ loại và khác nghĩa có căn cứ như book (sách / đặt chỗ), water (nước / tưới), wave (làn sóng / vẫy tay), point (điểm / chỉ), plant (cây / trồng). Đây là các mục bổ sung có nghĩa khác, không phải thêm lại dạng chia từ.
+- Đối chiếu xác nhận toàn bộ **1203 từ + 450 cụm có trước lượt quét mở rộng giữ nguyên**, đúng thứ tự và ID. Không sửa câu hỏi/đáp án, mã giao diện hoặc khóa lưu tiến độ.
+- Ví dụ theo nhóm: Nghe có groceries, reassure, predictable; Nói có hoodie, striped, pointing (mục point), pedestrian; Đọc có sedentary, cognitive, biodiversity; Viết có inconvenience, proposal, reschedule; Từ vựng có astute, gregarious, carbon footprint.
+- Báo cáo chi tiết file/ID/trường nguồn, ví dụ, nghĩa, số lượng theo từng file và ứng viên bỏ qua ở **`tasks/dot36/full-scan/provenance.json`**. Báo cáo lượt đầu vẫn giữ tại `tasks/dot36/provenance.json`.
+
+### Kiểm tra
+
+- `npm run check:data` **PASS** — 8034 ID duy nhất, số câu các kỹ năng giữ nguyên.
+- `npm run build` **PASS** — dữ liệu mới đã có trong `dist/data/vocab_learn.json`.
+- Kiểm tra riêng xác nhận chỉ nối thêm cuối hai mảng, không thay mục cũ, không trùng ID, không có ví dụ chứa chỗ trống chưa điền.
+- Chưa commit hoặc push.

@@ -609,3 +609,14 @@ thêm dòng mới ở trên cùng.
   với trước, đọc mẫu ngẫu nhiên nội dung mới xác nhận có câu ví dụ thật lấy từ nguồn, nghĩa tiếng
   Việt chính xác (vd "ecotourism", "slippery slope", "spill the beans"...). check:data (6508 id) +
   build PASS. Đã commit, chưa push.
+- 2026-12-21: Đợt 36 (lượt 2, mở rộng toàn kỹ năng). Theo yêu cầu chủ dự án, Codex quét lại toàn bộ
+  22 file nội dung (Ngữ pháp, Đọc, Nghe, Nói, Viết, cả 4 bộ Từ vựng v1-v4), không giới hạn phần mới
+  nữa, thêm 1180 từ đơn + 346 cụm từ (1203→2383 từ, 450→796 cụm, tổng 3179 mục). Claude Code tự
+  kiểm độc lập: so object xác nhận 1203 từ + 450 cụm cũ giữ nguyên 100% (đúng thứ tự/ID), 0 trùng
+  lặp phát sinh ngoài 5 cặp khác-nghĩa-khác-từ-loại có chủ đích (book/water/wave/point/plant — đã
+  đối chiếu nghĩa đúng như báo cáo), 0 câu ví dụ còn sót chỗ trống chưa điền. check:data (8034 id,
+  g/r1-4/l1-4 không đổi) + build PASS. QC trực tiếp trên app thật qua Chrome headless (CDP, khung
+  430×932): mở màn "Từ vựng mỗi ngày", làm quiz 30 câu (6 đáp án/câu, không lỗi console), mở "Xem
+  danh sách" xác nhận hiện đúng "3179 từ và cụm từ", tìm kiếm từ mới "sedentary" ra đúng 1 kết quả.
+  Không phát hiện vấn đề hiệu năng/hiển thị với kho dữ liệu lớn hơn nhiều. Đã commit, đã push lên
+  `main`, GitHub Actions deploy PASS.
