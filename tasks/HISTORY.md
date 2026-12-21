@@ -567,3 +567,19 @@ thêm dòng mới ở trên cùng.
   cần chủ dự án tự nghe thử trên máy thật. Chưa làm phần 2 dòng Anh/Việt xen kẽ như ảnh mẫu (cần
   dịch toàn bộ transcript — khối lượng lớn, chờ chủ dự án chốt trước khi làm). `tsc`+`check:data`+
   `build` PASS (6001 id không đổi). Đã push `main`, GitHub Actions deploy PASS.
+- 2026-12-21: Đợt 33 giai đoạn 6c. Chủ dự án yêu cầu dừng 3 agent nền (TaskStop) đang viết tiếp
+  giải thích chuẩn Ngữ pháp để gói phần còn lại giao Codex. Trước khi dừng, kiểm tra scratchpad và
+  gộp toàn bộ tiến độ đã tính xong nhưng chưa kịp lưu của cả 3 agent (448+427+575=1450 lượt ghi,
+  thực áp dụng 1490 câu, 0 trùng/0 thiếu) vào `grammar.json`, commit `7fc07f9`. Tổng số câu đã có
+  giải thích chuẩn: 3056/3822 (766 câu còn dùng định dạng cũ). Viết task `dot35` mô tả chính xác
+  điều kiện lọc 766 câu còn thiếu (field `e` không bắt đầu "Đáp án") + định dạng chuẩn + ràng buộc
+  kỹ thuật (field `e` không được chứa `\n`, CSS `.m` không có `white-space: pre-wrap`) để Codex làm
+  tiếp. check:data+build PASS sau khi gộp.
+- 2026-12-21: Đợt 34. Agent nền xử lý tài liệu "Đề cập nhật READING - APTIS SV new.docx" theo yêu
+  cầu chủ dự án, thêm 4 bài Part 4 gốc (`reading_p3.json`, r3_0053-0056) + 9 bài Part 5 gốc
+  (`reading_p4.json`, r4_0050-0058), bỏ qua phần đã trùng với bộ "sv2026" Codex đang làm song song.
+  Claude Code tự kiểm độc lập bằng so sánh từng object (không chỉ tin báo cáo agent): xác nhận dữ
+  liệu cũ giữ nguyên 100%, chỉ khác cách thụt lề JSON. Phát hiện Codex đang thêm nút nghe dùng
+  browser speechSynthesis vào `QuestionBody.tsx` — khác chuẩn audio edge-tts của dự án, đã báo lại
+  chủ dự án. Commit `2edabb9` chỉ chứa đúng phần việc của mình (reading_p3/p4.json + part_counts),
+  không đụng reading_p1/p2.json hay QuestionBody.tsx đang dở của Codex.
