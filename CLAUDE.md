@@ -12,6 +12,7 @@
   `../Source de thi/` — chỉ quét/cập nhật vào app khi được yêu cầu rõ ràng.
 - Sửa dữ liệu xong phải chạy `python3 tools/check_data.py` và `npm run build`.
 - Không tự bịa đáp án/lời thoại/đề; thiếu thì để trống, báo lại chủ dự án.
+- Giải thích Ngữ pháp (`e`): nêu nguyên văn đáp án `o[a]` và phân tích nguyên văn từng lựa chọn, kèm bản dịch đầy đủ. Viết một đoạn liền mạch. App xáo vị trí đáp án, vì vậy không ghi chữ cái A/B/C/D theo thứ tự gốc trong lời giải.
 - Audio luyện nghe/nói: **chuẩn duy nhất là `tools/gen_audio.py` dùng edge-tts**
   (Microsoft Edge Neural TTS, qua `.venv/bin/python tools/gen_audio.py`), giọng
   chính `en-GB-SoniaNeural` (nữ) xen kẽ `en-GB-RyanNeural` (nam) theo từng bài (so le

@@ -1,0 +1,80 @@
+{
+  "viewport": {
+    "width": 430,
+    "height": 932
+  },
+  "cases": [
+    {
+      "id": "g_adv_896d3e8f09fd",
+      "order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "correct_letter": "A",
+      "correct_text": "used to have",
+      "explanation_exact": true,
+      "horizontal_overflow": false,
+      "wrong_answer_highlight": false
+    },
+    {
+      "id": "g_adv_896d3e8f09fd",
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "correct_letter": "B",
+      "correct_text": "used to have",
+      "explanation_exact": true,
+      "horizontal_overflow": false,
+      "wrong_answer_highlight": true,
+      "restore_checked_session": true
+    },
+    {
+      "id": "g_adv_896d3e8f09fd",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "correct_letter": "C",
+      "correct_text": "used to have",
+      "explanation_exact": true,
+      "horizontal_overflow": false,
+      "wrong_answer_highlight": false
+    },
+    {
+      "id": "g_adv_896d3e8f09fd",
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "correct_letter": "D",
+      "correct_text": "used to have",
+      "explanation_exact": true,
+      "horizontal_overflow": false,
+      "wrong_answer_highlight": false
+    },
+    {
+      "id": "g_0001",
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "correct_letter": "C",
+      "correct_text": "goes",
+      "explanation_exact": true,
+      "horizontal_overflow": false,
+      "wrong_answer_highlight": false
+    }
+  ],
+  "runtime_exceptions": [],
+  "pass": true
+}

@@ -31,6 +31,14 @@ def main():
         assert all(isinstance(v, str) and v.strip() for v in q["o"]), f"{q['id']}: lựa chọn trống"
         assert len(set(v.strip().casefold() for v in q["o"])) == len(q["o"]), f"{q['id']}: lựa chọn trùng"
         assert type(q.get("a")) is int and 0 <= q["a"] < len(q["o"]), f"{q['id']}: đáp án a={q.get('a')} không hợp lệ"
+        # Grammar options are shuffled at session start. Explanation text must
+        # refer to the original option contents, independent of displayed letters.
+        e = q.get("e", "")
+        assert isinstance(e, str) and e.strip(), f"{q['id']}: thiếu giải thích"
+        assert not re.search(r"Đáp án\s+[A-D]\b", e, re.I), f"{q['id']}: giải thích dùng chữ cái đáp án cố định"
+        assert q["o"][q["a"]] in e, f"{q['id']}: giải thích thiếu nguyên văn đáp án đúng"
+        assert all(option in e for option in q["o"]), f"{q['id']}: giải thích thiếu lựa chọn"
+        assert "Giải thích:" in e and "Dịch:" in e and "\n" not in e and "\r" not in e, f"{q['id']}: giải thích hoặc bản dịch thiếu/sai định dạng"
         if q.get("duplicateOf"):
             original = grammar_by_id.get(q["duplicateOf"])
             assert original and original is not q and not original.get("duplicateOf"), f"{q['id']}: duplicateOf không hợp lệ"

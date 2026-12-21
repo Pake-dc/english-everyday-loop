@@ -1,0 +1,1814 @@
+{
+  "g_adv_896d3e8f09fd": {
+    "options": {
+      "got used to have": "sai cấu trúc. Get used to diễn tả dần quen với điều gì; to ở đây là giới từ nên phải dùng having hoặc danh từ, không dùng have",
+      "is used to have": "sai cấu trúc. Be used to diễn tả quen với điều gì và cần danh từ/V-ing sau to; is used to having cũng không diễn tả đúng trạng thái quá khứ đã chấm dứt trong câu này",
+      "used to have": "đúng. Used to + động từ nguyên mẫu diễn tả trạng thái đã có trong quá khứ nhưng hiện nay không còn, khớp với doesn’t any more và hành động shaved it off",
+      "used to having": "sai dạng động từ. Used to diễn tả thói quen/trạng thái quá khứ phải đi với have ở dạng nguyên mẫu; having chỉ phù hợp sau be/get used to"
+    },
+    "vi": "Dick từng để ria mép nhưng giờ không còn nữa. Anh ấy đã cạo nó đi vì vợ anh không thích.",
+    "rule": "“Used to + động từ nguyên mẫu” diễn tả thói quen hoặc trạng thái trong quá khứ nay đã chấm dứt, phù hợp với “doesn’t any more”. Lưu ý: Câu nguồn còn thiếu mạo từ a trước moustache; điều này không làm thay đổi sự phân biệt used to và be/get used to.",
+    "omit_source": true
+  },
+  "g_adv_364d003fd42c": {
+    "vi": "“Hôm qua bạn đã làm gì?” “Sau khi tôi làm xong một việc ở nhà, vài người bạn đã đến ăn trưa.”",
+    "options": {
+      "me finishing": "cụm danh động từ có chủ thể me, làm rõ người hoàn thành việc là người nói; my finishing trang trọng hơn",
+      "I've finished": "hiện tại hoàn thành không khớp câu kể hôm qua; after I had finished hoặc after I finished phù hợp hơn",
+      "finishing": "cụm rút gọn thường được hiểu có cùng chủ ngữ some friends của mệnh đề chính, khiến người làm việc trở thành các bạn; cần làm rõ chủ thể",
+      "to have finished": "after không trực tiếp đi với to-infinitive hoàn thành theo cấu trúc thời gian này"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_0193": {
+    "options": {
+      "must": "cũng có thể diễn tả nghĩa vụ bắt buộc; have to thường nhấn mạnh quy định bên ngoài, nên không thể coi must là sai tuyệt đối"
+    },
+    "flag": true,
+    "rule": "\"have to\" diễn tả sự bắt buộc do quy định bên ngoài (nội quy trường học yêu cầu mặc đồng phục). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0196": {
+    "options": {
+      "couldn't": "cũng có thể dùng để nói xe không thể khởi động; wouldn’t nhấn mạnh việc máy móc không chịu hoạt động"
+    },
+    "flag": true,
+    "rule": "\"wouldn't\" diễn tả sự từ chối/không chịu hoạt động trong quá khứ (xe không chịu nổ máy), thường dùng cho máy móc. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0199": {
+    "options": {
+      "Should": "có thể dùng khi hỏi có nên làm việc đó không; Shall I là lời chủ động đề nghị giúp đỡ mà đề đang kiểm tra"
+    },
+    "flag": true,
+    "rule": "\"Shall I...?\" dùng để đưa ra lời đề nghị giúp đỡ một cách lịch sự. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0258": {
+    "options": {
+      "more quiet": "cũng là dạng so sánh hơn có thể dùng; quieter phổ biến hơn trong bài này"
+    },
+    "flag": true,
+    "rule": "\"quiet\" là tính từ ngắn hai âm tiết nhưng kết thúc đơn giản nên so sánh hơn thêm \"-er\": \"quieter\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0264": {
+    "options": {
+      "fastest": "cũng đúng vì the có thể lược bỏ trước trạng từ so sánh nhất; khóa nguồn ưu tiên the fastest"
+    },
+    "flag": true,
+    "rule": "So sánh nhất của trạng từ ngắn \"fast\" phải có \"the\" đứng trước: \"the fastest\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0271": {
+    "options": {
+      "hardest": "cũng có thể đúng với trạng từ so sánh nhất không có the"
+    },
+    "flag": true,
+    "rule": "So sánh nhất của trạng từ ngắn \"hard\" phải có \"the\" đứng trước: \"the hardest\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0275": {
+    "options": {
+      "earliest": "cũng có thể đúng với trạng từ so sánh nhất không có the"
+    },
+    "flag": true,
+    "rule": "So sánh nhất của tính từ ngắn \"early\" phải có \"the\" đứng trước: \"the earliest\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0331": {
+    "options": {
+      "had been": "có thể đúng nếu người nói ước/giả định về một thời điểm quá khứ; khóa nguồn hiểu là giả định hiện tại"
+    },
+    "flag": true,
+    "rule": "Đây là câu điều kiện hỗn hợp: mệnh đề \"If\" diễn tả giả định trái với quá khứ nên dùng quá khứ hoàn thành \"were\" (động từ to be ở câu điều kiện luôn là \"were\"), mệnh đề chính \"would have bought\" cho kết quả ở quá khứ. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0332": {
+    "options": {
+      "If": "cũng tạo câu điều kiện loại 1 hoàn chỉnh: If you need any help, please ask. Should là dạng đảo bỏ if mang sắc thái trang trọng"
+    },
+    "flag": true,
+    "rule": "\"Should\" đảo lên đầu câu thay cho \"If\" là cách đảo ngữ trang trọng của câu điều kiện loại 1 (\"Should you need\" = \"If you should need\"). Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0337": {
+    "options": {
+      "was": "có thể gặp trong văn nói ở điều kiện giả định; were là dạng giả định được ưu tiên trong bài"
+    },
+    "flag": true,
+    "rule": "Đây là câu điều kiện loại 2, động từ \"to be\" trong mệnh đề \"If\" luôn chia là \"were\" cho mọi chủ ngữ. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0338": {
+    "options": {
+      "if": "cũng đúng khi nêu điều kiện không được gây ồn; as long as nhấn mạnh điều kiện phải được duy trì"
+    },
+    "flag": true,
+    "rule": "\"as long as\" mang nghĩa \"miễn là, với điều kiện là\", phù hợp với ngữ cảnh cho phép ở lại với điều kiện không gây ồn. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0345": {
+    "options": {
+      "were sold": "có thể dùng nếu nói việc bán trong quá khứ; khóa nguồn đang xét nghĩa/thời gian của đáp án được chọn"
+    },
+    "flag": true,
+    "rule": "\"All the tickets\" chịu tác động của hành động \"bán\" và kết quả còn liên quan đến hiện tại nên dùng câu bị động thì hiện tại hoàn thành: \"have been sold\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0347": {
+    "options": {
+      "will launch": "có thể dùng theo cách diễn đạt sản phẩm sẽ ra mắt (launch nội động từ); will be launched nhấn mạnh sản phẩm được đưa ra thị trường"
+    },
+    "flag": true,
+    "rule": "\"next month\" là dấu hiệu thì tương lai đơn, \"The new product\" chịu tác động của hành động \"ra mắt\" nên dùng câu bị động: \"will be launched\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0353": {
+    "options": {
+      "repaired her car": "đúng ngữ pháp nhưng nghĩa là cô ấy tự sửa xe; had her car repaired mang nghĩa cô ấy nhờ/thuê người khác sửa"
+    },
+    "flag": true,
+    "rule": "Cấu trúc nhờ/sai khiến người khác làm việc gì \"have + O + V3/ed\" (have her car repaired); \"last week\" là dấu hiệu thì quá khứ đơn nên chia \"had\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0354": {
+    "options": {
+      "send this package": "có thể dùng khi chủ ngữ tự gửi kiện hàng, khác với nghĩa nhờ gửi trong cấu trúc của khóa nguồn"
+    },
+    "flag": true,
+    "rule": "Cấu trúc nhờ người khác làm việc gì \"get + O + V3/ed\" (get this package sent). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0404": {
+    "options": {
+      "who": "cũng đúng khi làm tân ngữ, đặc biệt trong văn nói; whom là dạng trang trọng mà khóa nguồn chọn"
+    },
+    "flag": true,
+    "rule": "Đại từ quan hệ làm tân ngữ chỉ người (\"the girl\") dùng \"whom\" (trang trọng), tương đương \"who\"/\"that\" trong văn nói thông thường. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0419": {
+    "options": {
+      "who": "cũng có thể dùng cho tiền ngữ chỉ người; that thường được ưu tiên sau the only nhưng không phải khả năng duy nhất"
+    },
+    "flag": true,
+    "rule": "Sau cụm \"the only\" (duy nhất), đại từ quan hệ thường được ưu tiên dùng là \"that\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0422": {
+    "options": {
+      "was": "có thể dùng trong văn nói; were là dạng giả định trang trọng mà bài chọn"
+    },
+    "flag": true,
+    "rule": "Sau \"wish\", động từ \"to be\" ở dạng giả định cách dùng \"were\" cho mọi chủ ngữ để diễn tả ước muốn trái thực tế hiện tại (was cũng được chấp nhận trong văn nói). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0429": {
+    "options": {
+      "arrived": "có thể diễn tả mong ước về một thói quen khác; would arrive nhấn mạnh mong muốn tình huống thay đổi"
+    },
+    "flag": true,
+    "rule": "Cấu trúc \"wish + would\" nhấn mạnh mong muốn một tình huống (xe buýt hay đến trễ) sẽ thay đổi. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0434": {
+    "options": {
+      "was": "có thể dùng trong văn nói sau if only; were được ưu tiên trong văn phong giả định trang trọng"
+    },
+    "flag": true,
+    "rule": "\"If only\" theo sau bởi \"were\" (giả định) diễn tả mong ước không có thật về tương lai gần (was cũng được chấp nhận trong văn nói). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0449": {
+    "options": {
+      "to not touch": "có thể dùng trong tiếng Anh hiện đại; not to touch là vị trí not thông dụng trong bài này",
+      "don't touch": "là dạng mệnh lệnh trực tiếp; sau warned me cần cụm nguyên mẫu phủ định hoặc mệnh đề phù hợp"
+    },
+    "flag": true,
+    "rule": "Câu mệnh lệnh phủ định trực tiếp \"Don't touch that!\" khi tường thuật bằng \"warn\" theo cấu trúc \"warn sb + not to V\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0454": {
+    "options": {
+      "we go": "cũng đúng với suggest + (that) + mệnh đề; that có thể lược bỏ",
+      "to go": "suggest không đi trực tiếp với to-infinitive theo cấu trúc gợi ý này"
+    },
+    "flag": true,
+    "rule": "Động từ \"suggest\" khi tường thuật một lời đề nghị thường theo sau bởi V-ing (\"suggest + V-ing\"). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0455": {
+    "options": {
+      "she would help": "cũng có thể đúng với agree + (that) + mệnh đề; to help là cách dùng nguyên mẫu được chọn trong khóa nguồn",
+      "helping": "không dùng trực tiếp sau agreed theo cấu trúc đồng ý làm việc này; cần to help hoặc một mệnh đề"
+    },
+    "flag": true,
+    "rule": "Động từ \"agree\" khi tường thuật một lời hứa/sự chấp thuận theo sau bởi \"to + V\" (\"agree to V\"). Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0460": {
+    "options": {
+      "was": "có thể dùng theo quy tắc lùi thì; is nhấn mạnh sự thật vẫn đúng ở hiện tại"
+    },
+    "flag": true,
+    "rule": "Khi tường thuật một chân lý, sự thật hiển nhiên luôn đúng (Trái Đất hình tròn), động từ có thể giữ nguyên thì hiện tại đơn thay vì lùi thì. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0482": {
+    "options": {
+      "finished": "cũng có thể đúng vì before đã chỉ rõ thứ tự; had finished nhấn mạnh việc hoàn thành trước mốc quá khứ"
+    },
+    "flag": true,
+    "rule": "\"before\" đi với hành động quá khứ \"went out\" cho thấy việc làm bài tập xảy ra trước, dùng quá khứ hoàn thành để nhấn mạnh trình tự trước-sau. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0483": {
+    "options": {
+      "ate": "cũng có thể đúng vì after đã chỉ rõ thứ tự; had eaten nhấn mạnh hành động xảy ra trước"
+    },
+    "flag": true,
+    "rule": "\"after\" cho thấy hành động ăn tối xảy ra trước hành động đi dạo (quá khứ đơn \"went\"), dùng quá khứ hoàn thành để nhấn mạnh việc ăn xong trước. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0559": {
+    "options": {
+      "will buy": "cũng có thể đúng về ngữ pháp; will have bought nhấn mạnh kết quả đã hoàn tất trước mốc phim bắt đầu"
+    },
+    "flag": true,
+    "rule": "\"before the movie starts\" là mốc tương lai; hành động mua bỏng ngô hoàn tất trước đó, dùng thì tương lai hoàn thành \"will have bought\". Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0597": {
+    "options": {
+      "therefore": "cũng có thể phù hợp nếu vế sau được hiểu là hệ quả; to put it another way nhấn mạnh cách diễn đạt lại"
+    },
+    "flag": true,
+    "rule": "\"to put it another way\" (nói cách khác) dùng để diễn đạt lại ý trước đó theo một cách khác. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0400": {
+    "options": {
+      "generousness": "cũng là danh từ chỉ sự hào phóng; generosity thông dụng hơn, không nên coi generousness là từ sai",
+      "generously": "là trạng từ, không làm trung tâm cụm danh từ sở hữu Her ... ở đây"
+    },
+    "flag": true,
+    "rule": "Sau tính từ sở hữu \"Her\" cần một danh từ làm chủ ngữ của câu; \"generosity\" là danh từ trừu tượng nghĩa sự hào phóng. Lưu ý: Khóa chấm vẫn theo nguồn. Có phương án khác có thể đúng trong ngữ cảnh phù hợp; xem phân tích riêng từng lựa chọn.",
+    "omit_source": true
+  },
+  "g_0106": {
+    "options": {
+      "near": "là đáp án trong khóa nguồn, nhưng câu hoàn chỉnh tự nhiên phải là They live near here hoặc They live nearby; from đang thừa",
+      "nearly": "nghĩa là gần như, không biểu thị khoảng cách theo cấu trúc này",
+      "next": "không đứng trực tiếp trước from here để diễn tả sống gần đây; next to cần một đối tượng theo sau"
+    },
+    "rule": "Nguồn chọn near với nghĩa gần. Tuy nhiên câu gốc thừa from; không nên học thuộc cụm near from here.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_0523": {
+    "options": {
+      "will not drive": "phủ định tương lai đơn; vẫn không giải thích tự nhiên vì sao người nói yêu cầu đừng gọi",
+      "won't be driving": "là khóa nguồn nhưng sai lệch ý định của ngữ cảnh; không diễn tả người nói đang bận lái xe",
+      "am not driving": "phủ định hiện tại tiếp diễn/kế hoạch; cũng không thể hiện lý do đang bận lái xe"
+    },
+    "rule": "Khóa nguồn chọn won’t be driving, là tương lai tiếp diễn phủ định. Tuy nhiên lựa chọn này mâu thuẫn với lý do “Don’t call me”: tự nhiên hơn là I will be driving home, nhưng phương án đó không có trong đề. Đây là lỗi cần biên tập đề, không phải quy tắc bắt buộc phải dùng phủ định.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_0529": {
+    "flag": true,
+    "rule": "Hành động sống sẽ đang kéo dài cho đến một mốc trong tương lai (\"by the time he graduates\"), dùng thì tương lai tiếp diễn \"will be living\". Lưu ý: Với thời lượng kéo dài đến mốc tốt nghiệp, will have lived hoặc will have been living tự nhiên hơn; các dạng này không có trong lựa chọn.",
+    "omit_source": true
+  },
+  "g_0530": {
+    "flag": true,
+    "rule": "Hai hành động dọn nhà và nấu ăn đều sẽ diễn ra song song trong tương lai, nên dùng thì tương lai tiếp diễn cho cả hai vế \"will be cleaning / will be cooking\". Lưu ý: Mệnh đề thời gian với while chỉ tương lai thường dùng hiện tại tiếp diễn: While I am cleaning the house, my husband will be cooking dinner. Khóa nguồn cần được rà lại.",
+    "omit_source": true
+  },
+  "g_adv_58cec35cfb5a": {
+    "options": {
+      "biochemically": "là trạng từ, nghĩa là về mặt sinh hóa; không làm trung tâm cụm danh từ sau its",
+      "bioactive": "là tính từ chỉ hoạt tính sinh học; có tồn tại nhưng không làm danh từ ở vị trí này",
+      "biogenetic": "là tính từ liên quan đến nguồn gốc/sự phát sinh sinh học, không phải danh từ cần điền"
+    },
+    "rule": "Sau its cần một danh từ làm tân ngữ của contribute to. Biodiversity nghĩa là sự đa dạng sinh học, đúng với tập hợp thực vật và động vật biển.",
+    "omit_source": true
+  },
+  "g_adv_431b0394197c": {
+    "options": {
+      "analyst": "là danh từ chỉ nhà phân tích; không thể đứng làm động từ sau to chỉ mục đích",
+      "analysis": "là danh từ chỉ sự phân tích; cần động từ analyze ở đây",
+      "analyzable": "là tính từ nghĩa là có thể phân tích được; đây là từ có tồn tại nhưng sai loại từ ở vị trí này"
+    },
+    "rule": "To ở đây mở đầu cụm nguyên mẫu chỉ mục đích; cần động từ analyze nghĩa là phân tích.",
+    "omit_source": true
+  },
+  "g_adv_0ae6d760438b": {
+    "options": {
+      "complete": "là tính từ/động từ, không làm trạng từ bổ nghĩa destroyed ở đây",
+      "completer": "không phải trạng từ cần dùng; dù xét như dạng chỉ người/vật hoàn thành thì cũng sai chức năng ở vị trí này",
+      "completeness": "là danh từ chỉ tính đầy đủ/trọn vẹn, không bổ nghĩa trực tiếp cho destroyed"
+    },
+    "rule": "Cần trạng từ completely bổ nghĩa cho động từ destroyed, diễn tả phá hủy hoàn toàn.",
+    "omit_source": true
+  },
+  "g_adv_59a5203ff1ad": {
+    "options": {
+      "disgust": "là danh từ/động từ chỉ sự ghê tởm; không phải tính từ mô tả căn phòng cần dùng",
+      "disgustful": "không phải cách kết hợp thông dụng với waiting room trong câu này; nguồn ưu tiên disgusting, không nên kết luận từ này không tồn tại",
+      "disgustedly": "là trạng từ chỉ cách hành động với cảm giác ghê tởm, không bổ nghĩa danh từ waiting room như tính từ"
+    },
+    "rule": "Waiting room cần tính từ chỉ đặc tính gây cảm giác ghê tởm; disgusting là cách kết hợp tự nhiên trong ngữ cảnh này.",
+    "omit_source": true
+  },
+  "g_adv_f92f5780d8cc": {
+    "options": {
+      "Both B and C": "nguyên văn nhãn trong tài liệu, nghĩa là kết hợp “should” và “ought to”. Các chữ cái bên trong nhãn chỉ thứ tự gốc, không phải vị trí đang được xáo trên màn hình",
+      "should": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “should” và “ought to”",
+      "ought to": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “should” và “ought to”",
+      "must": "diễn tả sự bắt buộc mạnh, không mang sắc thái lời khuyên thông thường như should hoặc ought to"
+    },
+    "flag": true,
+    "rule": "Should và ought to đều đi với động từ nguyên mẫu để khuyên ai nên tập thể dục. Khóa nguồn chọn phương án gộp “Both B and C”, nghĩa là cả should và ought to. Chữ cái trong nhãn này là từ tài liệu gốc, không phải vị trí đã xáo trên màn hình.",
+    "omit_source": true
+  },
+  "g_adv_e19333984cbf": {
+    "options": {
+      "Both A and C": "nguyên văn nhãn trong tài liệu, nghĩa là kết hợp “has to” và “must”. Các chữ cái bên trong nhãn chỉ thứ tự gốc, không phải vị trí đang được xáo trên màn hình"
+    },
+    "flag": true,
+    "rule": "Vế sau \"because her mother has done it already\" cho thấy việc cho mèo ăn là không cần thiết nữa, nên dùng \"doesn't have to\" (không cần phải); \"has to\" và \"must\" đều mang nghĩa bắt buộc nên không phù hợp. Lưu ý: Phương án “Both A and C” tham chiếu thứ tự gốc và có nghĩa là cả “has to” và “must”. Khi làm bài đã xáo lựa chọn, hãy đọc nội dung các từ này thay vì suy ra từ chữ cái hiển thị.",
+    "omit_source": true
+  },
+  "g_adv_cc153c91ffe6": {
+    "options": {
+      "Both B and C": "nguyên văn nhãn trong tài liệu, nghĩa là kết hợp “ought to not” và “shouldn't”. Các chữ cái bên trong nhãn chỉ thứ tự gốc, không phải vị trí đang được xáo trên màn hình"
+    },
+    "flag": true,
+    "rule": "Câu mang nghĩa lời khuyên không nên làm gì nên dùng \"shouldn't\"; \"mustn't\" mang nghĩa cấm đoán không phù hợp, còn \"ought to not\" sai cấu trúc (dạng phủ định đúng phải là \"ought not to\"). Lưu ý: Phương án “Both B and C” tham chiếu thứ tự gốc và có nghĩa là cả “ought to not” và “shouldn't”. Khi làm bài đã xáo lựa chọn, hãy đọc nội dung các từ này thay vì suy ra từ chữ cái hiển thị.",
+    "omit_source": true
+  },
+  "g_adv_4828c77e808d": {
+    "options": {
+      "A and B": "nguyên văn nhãn trong tài liệu, nghĩa là kết hợp “every” và “each”. Các chữ cái bên trong nhãn chỉ thứ tự gốc, không phải vị trí đang được xáo trên màn hình",
+      "every": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “every” và “each”",
+      "each": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “every” và “each”",
+      "some": "some + room số ít có thể chỉ một phòng nào đó, khác nghĩa có điện thoại trong mọi phòng"
+    },
+    "flag": true,
+    "rule": "Each room và every room đều đúng, chỉ mỗi phòng hoặc mọi phòng trong nhà. Khóa nguồn gộp “A and B”, nghĩa là cả every và each. Chữ cái trong phương án gộp là nhãn gốc, không phải thứ tự hiển thị đã xáo.",
+    "omit_source": true
+  },
+  "g_adv_469d65277603": {
+    "options": {
+      "B and C": "nguyên văn nhãn trong tài liệu, nghĩa là kết hợp “poor” và “slim”. Các chữ cái bên trong nhãn chỉ thứ tự gốc, không phải vị trí đang được xáo trên màn hình",
+      "poor": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “poor” và “slim”",
+      "slim": "đúng về nghĩa/ngữ pháp nhưng chỉ là một phần của đáp án gộp; nguồn chọn cả “poor” và “slim”",
+      "big": "big chance có thể dùng để nói cơ hội lớn; câu nguồn đang diễn tả cơ hội thấp theo nghĩa poor/slim chance"
+    },
+    "flag": true,
+    "rule": "Poor chance và slim chance đều diễn tả cơ hội thấp. Khóa nguồn chọn “B and C”, nghĩa là cả poor và slim. Tuy nhiên câu không nêu bằng chứng về mức độ cơ hội, nên không thể kết luận big sai hoàn toàn về ngữ pháp. Chữ cái trong phương án gộp là nhãn gốc, không phải thứ tự hiển thị đã xáo.",
+    "omit_source": true
+  },
+  "g_0011": {
+    "options": {
+      "visiting": "là dạng V-ing, không thể một mình làm vị ngữ hiện tại đơn; often cho biết thói quen nên cần visit"
+    },
+    "omit_source": true
+  },
+  "g_0065": {
+    "options": {
+      "starting": "sau going to chỉ dự định cần động từ nguyên mẫu start, không dùng V-ing",
+      "to start": "câu đã có to trong going to nên thêm to nữa sẽ thành going to to start"
+    },
+    "omit_source": true
+  },
+  "g_0067": {
+    "options": {
+      "not going to buy": "thiếu is trước not going to; cấu trúc cần be going to đã chia theo chủ ngữ"
+    },
+    "omit_source": true
+  },
+  "g_0075": {
+    "options": {
+      "buy": "thiếu to sau going để tạo be going to + động từ nguyên mẫu",
+      "buying": "không tạo đúng cấu trúc dự định be going to buy"
+    },
+    "omit_source": true
+  },
+  "g_0102": {
+    "options": {
+      "good": "là tính từ; sau runs cần trạng từ chỉ cách chạy. Good có trạng từ tương ứng là well, còn fast tự dùng như trạng từ"
+    },
+    "omit_source": true
+  },
+  "g_0103": {
+    "options": {
+      "some time": "nghĩa là một khoảng thời gian, không diễn tả tần suất thỉnh thoảng",
+      "some times": "nghĩa là một số lần, không phải trạng từ tần suất sometimes cần ở vị trí này"
+    },
+    "omit_source": true
+  },
+  "g_0104": {
+    "options": {
+      "never is": "câu đã có is nên điền cụm này làm lặp động từ be",
+      "is never": "câu đã có is ngay trước chỗ trống nên sẽ thành is is never"
+    },
+    "omit_source": true
+  },
+  "g_0105": {
+    "options": {
+      "extreme": "là tính từ; cần trạng từ extremely để bổ nghĩa mức độ cho boring",
+      "extremity": "là danh từ, không bổ nghĩa mức độ cho tính từ boring"
+    },
+    "omit_source": true
+  },
+  "g_0107": {
+    "options": {
+      "soonest": "là dạng so sánh nhất, không có ngữ cảnh so sánh ở đây",
+      "soonly": "không phải dạng trạng từ thông dụng của soon; soon tự làm trạng từ thời gian"
+    },
+    "omit_source": true
+  },
+  "g_0108": {
+    "options": {
+      "hardly": "nghĩa là hầu như không; khác với hard nghĩa là chăm chỉ",
+      "harder": "là dạng so sánh hơn; very không trực tiếp bổ nghĩa harder theo cấu trúc very hard trong câu"
+    },
+    "omit_source": true
+  },
+  "g_0110": {
+    "options": {
+      "I yesterday": "làm lặp chủ ngữ I trước mệnh đề I went, không phải một trạng ngữ thời gian độc lập",
+      "Went yesterday": "đặt một động từ quá khứ không có chủ ngữ vào vị trí trạng ngữ; câu đã có vị ngữ went"
+    },
+    "omit_source": true
+  },
+  "g_0111": {
+    "options": {
+      "up stair": "không phải cách viết trạng từ upstairs nghĩa là ở tầng trên",
+      "on stairs": "diễn đạt trên bậc cầu thang, khác nghĩa upstairs; nếu chỉ cầu thang xác định thường cần on the stairs"
+    },
+    "omit_source": true
+  },
+  "g_0112": {
+    "options": {
+      "enough": "enough bổ nghĩa tính từ phải đứng sau: cold enough; không dùng enough cold",
+      "very": "chỉ mức độ rất, không tạo cặp too ... to diễn tả quá lạnh để đi ra ngoài"
+    },
+    "omit_source": true
+  },
+  "g_0113": {
+    "options": {
+      "too": "cần đứng trước tính từ trong too tall, không dùng tall too ở vị trí này",
+      "very": "cần đứng trước tính từ trong very tall, không dùng tall very"
+    },
+    "omit_source": true
+  },
+  "g_0114": {
+    "options": {
+      "Fortunate": "là tính từ; ở đầu câu này cần trạng từ bình luận cho toàn mệnh đề",
+      "Fortune": "là danh từ chỉ vận may/tài sản, không đóng vai trò trạng từ bình luận"
+    },
+    "omit_source": true
+  },
+  "g_0115": {
+    "options": {
+      "lately": "nghĩa là gần đây, không mang nghĩa đến muộn",
+      "latest": "là dạng so sánh nhất/mới nhất, không diễn tả việc đến muộn trong câu này"
+    },
+    "omit_source": true
+  },
+  "g_0116": {
+    "options": {
+      "late": "nghĩa là muộn, không phải khoảng thời gian gần đây",
+      "last": "không tự đứng cuối câu này để mang nghĩa gần đây; cần lately"
+    },
+    "omit_source": true
+  },
+  "g_0117": {
+    "options": {
+      "has already": "câu đã có has trước chỗ trống, nên cách điền này lặp trợ động từ",
+      "already has": "câu đã có has; thêm has sau already làm lặp trợ động từ"
+    },
+    "omit_source": true
+  },
+  "g_0118": {
+    "options": {
+      "very": "chỉ mức độ rất, không tạo cấu trúc too ... to",
+      "much": "không trực tiếp thay cho too trước tính từ tired trong cấu trúc too tired to go out"
+    },
+    "omit_source": true
+  },
+  "g_0119": {
+    "options": {
+      "straightly": "straight tự là trạng từ chỉ hướng đi; không cần thêm -ly",
+      "in straight": "không phải cụm trạng ngữ chỉ hướng đi thẳng; dùng go straight"
+    },
+    "omit_source": true
+  },
+  "g_0141": {
+    "options": {
+      "visiting": "chưa có trợ động từ be, không tạo được vị ngữ quá khứ; yesterday yêu cầu visited theo câu này"
+    },
+    "omit_source": true
+  },
+  "g_0159": {
+    "options": {
+      "reading": "là V-ing, không tự làm vị ngữ; read ở đây là dạng quá khứ phát âm /red/"
+    },
+    "omit_source": true
+  },
+  "g_0209": {
+    "options": {
+      "a lot": "nếu đứng trước experience thì cần a lot of; thiếu of"
+    },
+    "omit_source": true
+  },
+  "g_0212": {
+    "options": {
+      "Many of": "many of cần nhóm xác định như many of the people hoặc many of them, không dùng trực tiếp many of people",
+      "Most of the": "có thể đúng nếu đang nói về một nhóm người xác định; Most people diễn tả con người nói chung"
+    },
+    "omit_source": true
+  },
+  "g_0214": {
+    "options": {
+      "All of": "all of cần thêm từ hạn định như all of the children khi theo sau là danh từ; không dùng trực tiếp all of children"
+    },
+    "omit_source": true
+  },
+  "g_0219": {
+    "options": {
+      "an": "advice là danh từ không đếm được nên không dùng an advice; muốn đếm có thể dùng a piece of advice"
+    },
+    "omit_source": true
+  },
+  "g_0448": {
+    "options": {
+      "closing": "order someone làm việc gì cần to-infinitive; không dùng ordered me closing"
+    },
+    "omit_source": true
+  },
+  "g_0459": {
+    "options": {
+      "seeing": "advise someone làm gì cần to-infinitive; không dùng advised me seeing"
+    },
+    "omit_source": true
+  },
+  "g_0584": {
+    "options": {
+      "Although...However": "although mở mệnh đề nhượng bộ nên không đứng riêng trước dấu phẩy; cặp này cũng không diễn tả trình tự chuẩn bị rồi nấu",
+      "Because...So": "because mở mệnh đề nguyên nhân, không đứng riêng trước dấu phẩy; câu đang nêu trình tự các bước, không phải cặp nguyên nhân–kết quả"
+    },
+    "omit_source": true
+  },
+  "g_adv_af77843f9526": {
+    "options": {
+      "any": "would mean any house whatsoever; trong câu khẳng định thông thường về nhu cầu một ngôi nhà chưa xác định, a là cách diễn đạt trung tính. Any vẫn có thể dùng nếu người nói nhấn mạnh ngôi nhà nào cũng được"
+    },
+    "omit_source": true
+  },
+  "g_adv_7812182a037c": {
+    "options": {
+      "some": "chỉ một số bác sĩ, làm đổi ý nói về bác sĩ nói chung; có thể đúng trong một ngữ cảnh khác"
+    },
+    "omit_source": true
+  },
+  "g_adv_469560f45cab": {
+    "options": {
+      "Some": "trước danh từ số ít có thể chỉ một đối tượng nào đó, nhưng không phù hợp với câu định nghĩa chung A university is ..."
+    },
+    "omit_source": true
+  },
+  "g_adv_e745ba0a236c": {
+    "options": {
+      "some": "nói về một phát minh/lượng không xác định; ở đây người nói nêu sự phát minh ra nhóm thiết bị cụ thể"
+    },
+    "omit_source": true
+  },
+  "g_adv_1b33035028e3": {
+    "options": {
+      "the/Ø/an/the": "chỉ có bốn thành phần cho năm chỗ trống, an không đi với areas số nhiều",
+      "Ø/Ø/the/the/the": "thiếu the trước tên cơ quan National Weather Service; the areas cũng làm danh từ số nhiều mang nghĩa xác định không phù hợp với câu định nghĩa chung",
+      "the/Ø/a/the/the": "dùng đúng the cho cơ quan và hai bán cầu, Ø cho cyclones; nhưng a không thể đứng trước areas số nhiều. Chuỗi đúng về ngữ pháp sẽ là the/Ø/Ø/the/the, không có trong lựa chọn",
+      "the/Ø/the/Ø/Ø": "dùng the trước areas không tự nhiên trong định nghĩa chung và thiếu the trước Northern Hemisphere và Southern Hemisphere"
+    },
+    "omit_source": true,
+    "flag": true
+  },
+  "g_adv_7b5900c8aa03": {
+    "options": {
+      "some": "không tạo cụm an increasing number of; some không dùng thay an trong cấu trúc số lượng ngày càng tăng này"
+    },
+    "omit_source": true
+  },
+  "g_adv_da941416bac8": {
+    "options": {
+      "during": "thường cần danh từ/cụm danh từ chỉ khoảng thời gian, không nối trực tiếp với blowing theo cách rút gọn mệnh đề while blowing",
+      "by": "diễn tả phương thức, không nêu quan hệ đồng thời rõ như while; đề chọn ý rung môi trong lúc thổi"
+    },
+    "omit_source": true
+  },
+  "g_adv_b53c6641fe1f": {
+    "options": {
+      "other": "là từ hạn định/đại từ chỉ cái khác, không làm trạng từ nối hai ý thay thế như instead",
+      "rather": "có thể mở ý đính chính, nhưng instead là cách trực tiếp diễn đạt cơ chế thay thế van bằng cần trượt; không nên coi rather là sai trong mọi cách diễn đạt"
+    },
+    "omit_source": true
+  },
+  "g_adv_c30155e3a634": {
+    "options": {
+      "that": "không phải liên từ chỉ nguyên nhân; mệnh đề trước đã hoàn chỉnh nên không tạo quan hệ giải thích cần thiết",
+      "which": "cần chức năng trong mệnh đề quan hệ, nhưng mệnh đề you can access and learn anything you want đã có đủ thành phần"
+    },
+    "omit_source": true
+  },
+  "g_adv_3615619c5a89": {
+    "options": {
+      "In spite being tired": "thiếu of; cấu trúc đúng là in spite of + danh từ/V-ing",
+      "Despite of tiredness": "thừa of; despite đi trực tiếp với danh từ/V-ing",
+      "Although to be tired": "không dùng although + to-infinitive như ở đây; cần although he was tired hoặc dạng rút gọn phù hợp"
+    },
+    "omit_source": true
+  },
+  "g_adv_c532a3827aad": {
+    "options": {
+      "even though she is": "không cho phép đưa tính từ Inexperienced ra trước theo cấu trúc đảo nhượng bộ này",
+      "as she might": "thiếu be sau might để nối với tính từ Inexperienced",
+      "she may be though": "đặt though sai vị trí; cấu trúc cần adjective + as/though + subject + verb"
+    },
+    "omit_source": true
+  },
+  "g_adv_cdaa54c345e2": {
+    "options": {
+      "so as": "muốn nói mục đích cần so as to + động từ nguyên mẫu; không dùng trước a problem",
+      "due to": "chỉ nguyên nhân, sẽ mang nghĩa đúng tiến độ vì gặp khó khăn khi đào móng; không phù hợp với tương phản still on schedule",
+      "only if": "chỉ khi một điều kiện được đáp ứng, cần mệnh đề có chủ ngữ và vị ngữ; a problem in digging the foundation là cụm danh từ"
+    },
+    "omit_source": true,
+    "rule": "Despite + cụm danh từ chỉ sự nhượng bộ. Công trình vẫn đúng tiến độ cho dù có khó khăn khi đào móng."
+  },
+  "g_0014": {
+    "options": {
+      "will leave": "cũng đúng về ngữ pháp khi thông báo sự việc tương lai; leaves được ưu tiên trong bài về giờ tàu theo lịch trình cố định"
+    },
+    "flag": true,
+    "rule": "Lịch trình, thời gian biểu cố định (giờ tàu chạy) dù có \"tomorrow\" vẫn dùng thì hiện tại đơn để diễn tả; chủ ngữ số ít nên động từ thêm \"-s\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0029": {
+    "options": {
+      "lives": "cũng có thể nói về nơi sống hiện tại; is living nhấn mạnh việc sống ở London là tạm thời trong năm nay"
+    },
+    "flag": true,
+    "rule": "\"this year\" chỉ một tình huống tạm thời đang diễn ra nên dùng thì hiện tại tiếp diễn, chủ ngữ số ít \"My brother\" đi với \"is\" + V-ing. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0037": {
+    "options": {
+      "lies": "có thể dùng để diễn tả thói quen hoặc trạng thái nói chung; is lying nhấn mạnh em bé đang nằm ở thời điểm nói"
+    },
+    "flag": true,
+    "rule": "Diễn tả hành động đang diễn ra ở hiện tại nên dùng thì hiện tại tiếp diễn; \"lie\" đổi \"ie\" thành \"y\" trước khi thêm \"-ing\" thành \"is lying\", không phải \"is lieing\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0038": {
+    "options": {
+      "runs": "đúng nếu nói về khả năng/thói quen chạy nhanh; is running dùng khi người nói quan sát anh ấy đang chạy"
+    },
+    "flag": true,
+    "rule": "Diễn tả hành động đang diễn ra nên dùng thì hiện tại tiếp diễn; \"run\" là động từ một âm tiết tận cùng một phụ âm sau một nguyên âm nên gấp đôi phụ âm trước khi thêm \"-ing\" thành \"is running\", không phải \"is runing\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0043": {
+    "options": {
+      "isn't coming": "có thể đúng khi đã có kế hoạch không đến; won’t come diễn đạt thông báo về tương lai theo chủ điểm đề"
+    },
+    "flag": true,
+    "rule": "\"next week\" là dấu hiệu thì tương lai đơn, câu phủ định dùng \"won't\" + V nguyên mẫu. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0060": {
+    "options": {
+      "aren't finishing": "có thể chỉ kế hoạch hiện tại về việc không hoàn thành; won’t finish là dự báo kết quả trước hạn chót mà bài chọn"
+    },
+    "flag": true,
+    "rule": "\"by Friday\" chỉ hạn chót trong tương lai nên dùng thì tương lai đơn, câu phủ định với \"won't\" + V nguyên mẫu. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0080": {
+    "options": {
+      "will have": "cũng có thể diễn tả lời cảnh báo về tương lai; are going to have nhấn mạnh bằng chứng ngay trước mắt là việc lái xe quá nhanh"
+    },
+    "flag": true,
+    "rule": "\"You're driving too fast\" là bằng chứng hiện tại cho một dự đoán xấu nên dùng thì tương lai gần, chủ ngữ \"You\" đi với \"are going to\" + V. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0097": {
+    "options": {
+      "a": "có thể đúng nếu thăm bạn tại một bệnh viện chưa xác định; the phù hợp khi bệnh viện đã xác định trong ngữ cảnh"
+    },
+    "flag": true,
+    "rule": "\"go to the hospital\" khi nói đến việc đến một địa điểm cụ thể (thăm bạn) thì dùng mạo từ xác định \"the\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0126": {
+    "options": {
+      "Don't let's watch": "là cách phủ định lời đề nghị có thể gặp trong tiếng Anh Anh; Let’s not watch phổ biến hơn trong bài này",
+      "Let's don't watch": "có thể gặp trong văn nói không trang trọng, nhưng dạng chuẩn thường dùng trong bài là let’s not + động từ nguyên mẫu"
+    },
+    "flag": true,
+    "rule": "Thể phủ định của câu rủ rê là \"Let's not\" + động từ nguyên mẫu, không phải \"Don't let's\" hay \"Let's don't\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0204": {
+    "options": {
+      "a little": "nghĩa là còn một ít; vẫn có thể dùng nếu người nói muốn mua thêm, nhưng little nhấn mạnh lượng còn lại quá ít"
+    },
+    "flag": true,
+    "rule": "\"little\" (không có \"a\") đi với danh từ không đếm được \"water\" mang nghĩa phủ định \"ít, không đủ\" phù hợp với lời khuyên nên mua thêm. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0207": {
+    "options": {
+      "few": "cũng có thể đúng nếu muốn nhấn mạnh mua được rất ít táo; a few chỉ một vài quả theo nghĩa trung tính"
+    },
+    "flag": true,
+    "rule": "\"a few\" đi với danh từ đếm được số nhiều \"apples\" mang nghĩa khẳng định \"một vài\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0208": {
+    "options": {
+      "some": "có thể dùng khi người hỏi mong đợi câu trả lời có; any phù hợp với câu hỏi trung tính về việc có câu hỏi nào không"
+    },
+    "flag": true,
+    "rule": "\"any\" dùng trong câu hỏi với danh từ đếm được số nhiều \"questions\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0235": {
+    "options": {
+      "below": "cũng có thể diễn tả ở vị trí thấp hơn cây cầu; under nhấn mạnh vị trí ngay bên dưới cầu"
+    },
+    "flag": true,
+    "rule": "Giới từ \"under\" diễn tả vị trí bên dưới một vật (bên dưới cây cầu), phù hợp với bối cảnh chụp ảnh ngay dưới gầm cầu. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0249": {
+    "options": {
+      "more happy": "cũng có thể gặp trong một số cách đối chiếu sắc thái cảm xúc; happier là dạng so sánh hơn thông dụng của happy"
+    },
+    "flag": true,
+    "rule": "\"happy\" là tính từ ngắn tận cùng phụ âm + y nên so sánh hơn đổi \"y\" thành \"i\" rồi thêm \"-er\": \"happier\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0257": {
+    "options": {
+      "farther": "đúng khi nói khoảng cách vật lý",
+      "further": "cũng đúng khi nói khoảng cách, ngoài ra còn có nghĩa xa hơn/thêm nữa",
+      "farther/further": "khóa nguồn gộp hai dạng so sánh đều chấp nhận được"
+    },
+    "flag": true,
+    "rule": "\"far\" có hai dạng so sánh hơn đều đúng là \"farther\" (khoảng cách vật lý) và \"further\" (khoảng cách vật lý hoặc nghĩa bóng), cả hai đều được chấp nhận ở đây. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0273": {
+    "options": {
+      "beautifully": "cũng đúng nếu chỉ mô tả cô ấy hát hay, không có ý xếp hạng",
+      "more beautifully": "có thể đúng nếu đã biết đối tượng so sánh trong ngữ cảnh; đề chọn so sánh nhất nhưng thiếu nhóm so sánh rõ ràng"
+    },
+    "flag": true,
+    "rule": "\"beautifully\" là trạng từ dài có \"-ly\" nên so sánh nhất dùng \"the most + adv\": \"the most beautifully\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0278": {
+    "options": {
+      "calmest": "cần lưu ý dạng tính từ/trạng từ calm và cách dùng; the most calmly diễn tả cách xử lý bình tĩnh nhất, nhưng câu thiếu nhóm so sánh rõ ràng"
+    },
+    "flag": true,
+    "rule": "\"calmly\" là trạng từ có \"-ly\" nên so sánh nhất dùng \"the most + adv\": \"the most calmly\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0290": {
+    "options": {
+      "will decorate": "cũng đúng khi thông báo việc trang trí trong tương lai; is going to decorate nhấn mạnh kế hoạch có bằng chứng là sơn đã mua"
+    },
+    "flag": true,
+    "rule": "\"She has bought some paint\" cho thấy đây là một kế hoạch đã quyết định từ trước (dựa trên bằng chứng/hành động đã chuẩn bị) nên dùng thì tương lai gần \"is going to\" + V. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0295": {
+    "options": {
+      "To read": "cũng có thể làm chủ ngữ của câu; Reading thường tự nhiên hơn khi nói sở thích hoặc hoạt động nói chung"
+    },
+    "flag": true,
+    "rule": "Danh động từ (V-ing) có thể làm chủ ngữ của câu, ở đây \"Reading books\" làm chủ ngữ. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0321": {
+    "options": {
+      "will boil": "có thể đúng khi dự đoán kết quả của một lần đun nước cụ thể; boils diễn tả quy luật chung trong câu điều kiện loại 0"
+    },
+    "flag": true,
+    "rule": "Đây là câu điều kiện loại 0 diễn tả một sự thật khoa học hiển nhiên, cả hai mệnh đề đều chia thì hiện tại đơn. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0326": {
+    "options": {
+      "was": "có thể gặp trong văn nói, nhưng If I were you là cấu trúc giả định thông dụng và trang trọng hơn khi đưa lời khuyên"
+    },
+    "flag": true,
+    "rule": "Đây là câu điều kiện loại 2 (giả định không có thật, lời khuyên \"If I were you\"), động từ \"to be\" trong mệnh đề \"If\" ở câu điều kiện loại 2 luôn chia là \"were\" cho mọi chủ ngữ. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0336": {
+    "options": {
+      "if": "có thể dùng khi việc mang ô phụ thuộc vào việc trời mưa; in case diễn tả chuẩn bị sẵn ô để đề phòng khả năng mưa"
+    },
+    "flag": true,
+    "rule": "\"in case\" mang nghĩa \"phòng khi, để đề phòng\", phù hợp với việc mang ô phòng khi trời mưa. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0424": {
+    "options": {
+      "won't rain": "không phải dạng thường dùng sau wish để diễn tả mong muốn trái thực tế; câu tự nhiên hơn có thể là I hope it won’t rain hoặc I wish it wouldn’t rain, tùy ý nghĩa"
+    },
+    "flag": true,
+    "rule": "Cấu trúc \"wish + quá khứ đơn\" dùng để diễn tả mong ước về một điều trái với dự đoán, kể cả khi nói về tương lai (\"tomorrow\"). Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0425": {
+    "options": {
+      "didn't eat": "quá khứ đơn sau wish thường diễn tả điều trái với hiện tại; last night chỉ việc đã xảy ra nên cần hadn’t eaten"
+    },
+    "flag": true,
+    "rule": "Cấu trúc \"wish + quá khứ hoàn thành\" diễn tả sự hối tiếc về một hành động đã xảy ra trong quá khứ, phù hợp với \"last night\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0428": {
+    "options": {
+      "stopped": "có thể dùng khi diễn tả mong muốn chung về một thói quen khác; would stop nhấn mạnh lời phàn nàn và mong người kia thay đổi hành vi"
+    },
+    "flag": true,
+    "rule": "Cấu trúc \"wish + would\" diễn tả mong muốn người khác thay đổi hành vi đang gây khó chịu ở hiện tại. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0436": {
+    "options": {
+      "called": "có thể diễn tả mong muốn về thói quen; would call phù hợp hơn khi mong người kia gọi lại"
+    },
+    "flag": true,
+    "rule": "\"If only + would\" diễn tả mong muốn người khác thực hiện một hành động. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_0440": {
+    "options": {
+      "listened": "quá khứ đơn không thể hiện đúng cách nhìn lại sự việc đã qua trong câu wish/if only này; cần quá khứ hoàn thành had listened"
+    },
+    "flag": true,
+    "rule": "\"If only + quá khứ hoàn thành\" diễn tả sự hối tiếc về điều đã xảy ra trong quá khứ (\"when I was young\"). Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_4fcfc9b02fef": {
+    "options": {
+      "understood": "cũng đúng ngữ pháp và hợp nghĩa; managed to understand diễn tả rõ việc đã hiểu được dù vốn tiếng Đức rất kém",
+      "didn’t understand": "không phù hợp với sự tương phản do Although tạo ra: vốn tiếng Đức kém nhưng vẫn hiểu được"
+    },
+    "flag": true,
+    "rule": "\"Although\" biểu thị sự tương phản với vốn tiếng Đức kém; diễn tả một hành động đã xảy ra và hoàn tất trong quá khứ, dùng thì quá khứ đơn \"managed to understand\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_0e5fb3a4a0c7": {
+    "options": {
+      "announce": "có thể dùng hiện tại đơn cho lịch trình chính thức; will announce thông báo sự kiện tương lai",
+      "will be announcing": "cũng có thể đúng khi nói hành động sẽ diễn ra lúc 9 giờ; will announce là cách thông báo trung tính"
+    },
+    "flag": true,
+    "rule": "\"tomorrow morning at nine o'clock\" là mốc trong tương lai, diễn tả một sự kiện đã lên lịch, dùng thì tương lai đơn \"will announce\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_ccebff96a1c3": {
+    "options": {
+      "knows/is coming": "cũng đúng nếu đang nói về một kế hoạch đã sắp xếp; will come phù hợp với ý chưa biết người đó có đến hay không"
+    },
+    "flag": true,
+    "rule": "\"knows\" (hiện tại đơn) diễn tả sự thật hiện tại; mệnh đề \"when\" ở đây là mệnh đề danh từ (tân ngữ của \"knows\"), không phải mệnh đề trạng ngữ thời gian, nên vẫn dùng tương lai đơn \"will come\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_01f8dfc09ea2": {
+    "options": {
+      "am coming": "có thể đúng nếu việc trở về đã được sắp xếp; will come phù hợp với lời hứa/thông báo trong bài này"
+    },
+    "flag": true,
+    "rule": "Mệnh đề chính dùng thì tương lai đơn \"will come\"; mệnh đề thời gian với \"as soon as\" dùng hiện tại đơn. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_9994a5d8d3cd": {
+    "options": {
+      "Are you going to visit": "câu hỏi về dự định; có thể phù hợp nếu bỏ You thừa trước chỗ trống",
+      "Will you visit": "lời mời hoặc câu hỏi về tương lai theo khóa nguồn; cần bỏ You thừa để câu hoàn chỉnh",
+      "Are you visiting": "hỏi kế hoạch đã sắp xếp; cũng cần bỏ You thừa",
+      "Can you visit": "hỏi khả năng/sự thuận tiện để đến thăm, cũng có thể là lời mời; cần bỏ You thừa"
+    },
+    "flag": true,
+    "rule": "Will you visit ...? có thể là lời mời hoặc câu hỏi về tương lai. Nguồn đã viết You trước chỗ trống, nên khi điền bất kỳ lựa chọn nào đều bị lặp chủ ngữ. Câu cần biên tập thành Will you visit us tonight? Các cách hỏi về dự định hoặc khả năng cũng có thể phù hợp với ý mời.",
+    "omit_source": true,
+    "vi": "Lâu rồi bạn không gặp em gái tôi. Tối nay bạn qua thăm chúng tôi nhé?"
+  },
+  "g_adv_e9c9a158896e": {
+    "options": {
+      "will be/comes": "là cách diễn đạt thông dụng và đúng ngữ pháp: xe sẽ sẵn sàng khi anh ấy đến; will have been nhấn mạnh trạng thái đã có trước mốc đó"
+    },
+    "flag": true,
+    "rule": "\"tomorrow\" là mốc tương lai; mệnh đề \"when\" dùng hiện tại đơn \"comes\"; vế chính dùng tương lai hoàn thành \"will have been\" để chỉ trạng thái đã hoàn tất trước mốc đó. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_eec6a149b375": {
+    "options": {
+      "will finish": "cũng đúng để hứa sẽ hoàn thành trước 11 giờ; will have finished nhấn mạnh kết quả đã hoàn tất khi đến mốc 11 giờ"
+    },
+    "flag": true,
+    "rule": "\"by 11\" là mốc trong tương lai, việc hoàn thành báo cáo sẽ xảy ra trước hoặc tại mốc đó, dùng thì tương lai hoàn thành \"will have finished\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_159e208264c5": {
+    "options": {
+      "will rain": "cũng có thể đúng khi dự đoán trời mưa; is going to rain được ưu tiên vì có dấu hiệu hiện tại là mây đen"
+    },
+    "flag": true,
+    "rule": "Dựa vào dấu hiệu hiện tại (mây đen) để dự đoán điều sắp xảy ra, dùng cấu trúc \"be going to\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_54aa429ab8d6": {
+    "options": {
+      "Won’t you open": "cũng có thể dùng để đưa ra lời đề nghị, thúc giục hoặc yêu cầu lịch sự, tùy ngữ điệu; Will you open là lời yêu cầu trung tính"
+    },
+    "flag": true,
+    "rule": "Lời yêu cầu lịch sự cho tương lai, dùng thì tương lai đơn dạng câu hỏi \"Will you open\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_96a577900f7a": {
+    "options": {
+      "is digging": "cũng có thể dùng để giải thích việc đang diễn ra khiến đường lộn xộn; have been digging nhấn mạnh quá trình từ trước đến nay và kết quả hiện tại",
+      "had been digging": "cần mốc quá khứ để nhìn lại quá trình đào đường, còn câu đang hỏi tình trạng hiện tại",
+      "dug": "chỉ sự việc đã xảy ra trong quá khứ; chưa thể hiện việc đào vẫn tiếp tục và dự kiến hoàn thành cuối tuần"
+    },
+    "flag": true,
+    "rule": "Have been digging nhấn mạnh việc đào đường kéo dài đến hiện tại và còn tiếp diễn; kết quả là đường bừa bộn và dự kiến xong cuối tuần. The council có thể chia số nhiều theo thành viên trong tiếng Anh Anh. Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_e0949b2c2fb1": {
+    "options": {
+      "a drastic measure to be adopted": "sau it is advisable có thể dùng for + người/vật + to-infinitive; phương án này thiếu for hoặc that",
+      "that a drastic measure is adopted": "dùng thức chỉ định thay cho giả định. Cách này có thể gặp trong tiếng Anh Anh, còn bài đang kiểm tra giả định dùng be adopted",
+      "that a drastic measure to be adopted": "mệnh đề that cần vị ngữ hữu hạn hoặc dạng giả định be adopted; to be adopted không làm vị ngữ độc lập ở đây"
+    },
+    "flag": true,
+    "rule": "Cấu trúc câu giả định với \"advisable\": \"it is advisable that + S + (should) + Vo\", áp dụng hiện tại giả định cho mọi ngôi; biện pháp là vật được áp dụng (bị động) nên dùng \"be adopted\". Lưu ý: Khóa đáp án giữ theo nguồn; cần phân biệt các cách diễn đạt có thể đúng trong ngữ cảnh khác hoặc cách hiểu khác của chính câu này.",
+    "omit_source": true
+  },
+  "g_adv_306050305021": {
+    "options": {
+      "the right of educating": "dùng of + V-ing và nhấn vào hành động giáo dục người khác, không phải quyền được tiếp cận giáo dục",
+      "the right of education": "cách kết hợp of không diễn đạt tự nhiên quyền được hưởng giáo dục như the right to education",
+      "the right to educate": "nghĩa là quyền giáo dục/dạy người khác, khác nghĩa quyền được đi học ở đây",
+      "the right to education": "đúng, to là giới từ đi với danh từ education; quyền được giáo dục"
+    },
+    "rule": "Be denied the right to education là bị tước quyền được hưởng giáo dục. Câu đang nói về những người không được đi học, không phải quyền dạy người khác.",
+    "omit_source": true
+  },
+  "g_adv_80ce9f31bc49": {
+    "options": {
+      "don't have to drive": "nghĩa là không cần phải lái nhanh; không thể hiện lời cảnh báo mạnh rằng lái nhanh nguy hiểm",
+      "shouldn't have driven": "lời trách về việc đã lái nhanh trong quá khứ, trong khi câu đang cảnh báo hiện tại/tương lai",
+      "mustn't have driven": "hướng về một sự việc đã qua hay yêu cầu phủ định đã hoàn tất, không phải lời cảnh báo trực tiếp về tốc độ đang lái"
+    },
+    "rule": "Had better not + động từ nguyên mẫu dùng để khuyên mạnh hoặc cảnh báo về hậu quả có thể xảy ra. Vế or you might have an accident cho biết nguy cơ tương lai.",
+    "omit_source": true
+  },
+  "g_adv_ea256b931b4f": {
+    "options": {
+      "off": "die off nghĩa là các cá thể chết dần hoặc chết hàng loạt; có thể nói về loài nhưng không trực tiếp nhấn mạnh sự tuyệt chủng như die out",
+      "up": "die up không phải cách kết hợp thông dụng với nghĩa một loài tuyệt chủng",
+      "down": "die down nghĩa là giảm dần, lắng xuống (tiếng ồn, gió, cường độ), không chỉ một loài bị tuyệt chủng"
+    },
+    "rule": "Die out nghĩa là tuyệt chủng hoặc biến mất hoàn toàn. Câu nói đến nguy cơ các loài biến mất do môi trường sống bị sa mạc hóa.",
+    "omit_source": true
+  },
+  "g_adv_31583792db60": {
+    "options": {
+      "in order that": "cần theo sau bởi mệnh đề có chủ ngữ và động từ, không dùng trực tiếp digest food",
+      "in order of": "nghĩa là theo thứ tự của tiêu chí nào đó, ví dụ in order of importance; không chỉ mục đích",
+      "in order for": "có thể dùng trong in order for + danh từ/đại từ + to-infinitive; ở đây thiếu chủ thể và to"
+    },
+    "rule": "In order to + động từ nguyên mẫu diễn tả mục đích. Sau chỗ trống là digest food, không có chủ ngữ mới.",
+    "omit_source": true
+  },
+  "g_adv_6e1123c2212e": {
+    "options": {
+      "off": "go off là rời đi, phát nổ hoặc đổ chuông; không trực tiếp nói mất phương hướng",
+      "away": "go away nghĩa là rời khỏi một nơi; không tự mang nghĩa đi lạc",
+      "lost": "cụm thông dụng là get lost, không phải go lost trong ngữ cảnh này"
+    },
+    "rule": "Go astray nghĩa là đi lạc hoặc chệch hướng. Chi tiết mất bản đồ và lang thang nhiều ngày cho thấy các nhà thám hiểm bị lạc.",
+    "omit_source": true
+  },
+  "g_adv_e05530e94f73": {
+    "options": {
+      "along with": "along with mang nghĩa cùng với, không tạo cụm catch along with you chỉ việc đuổi kịp",
+      "forward to": "forward to không kết hợp với catch theo nghĩa đuổi kịp; look forward to lại mang nghĩa mong chờ",
+      "on to": "catch on to nghĩa là hiểu ra/nhận ra điều gì, không phải bắt kịp một người đang đi trước"
+    },
+    "rule": "Catch up with someone nghĩa là đuổi kịp ai. Người nói bảo bạn đi trước rồi mình sẽ theo sau để bắt kịp.",
+    "omit_source": true
+  },
+  "g_adv_96515c0f779c": {
+    "options": {
+      "come up": "come up nghĩa là xuất hiện, được đề cập hoặc tiến tới, không trực tiếp mang nghĩa đáp ứng kỳ vọng",
+      "live up": "thiếu to trước tân ngữ all the enthusiastic publicity trong cụm live up to sth",
+      "turn up to": "có thể nói xuất hiện tại một nơi/sự kiện; không diễn tả việc đáp ứng những lời quảng cáo"
+    },
+    "rule": "Live up to sth nghĩa là đáp ứng kỳ vọng hoặc xứng đáng với danh tiếng/lời quảng cáo.",
+    "omit_source": true
+  },
+  "g_adv_675d26dbd3cc": {
+    "options": {
+      "brought to": "brought là dạng quá khứ của bring; nếu nói được đưa đến nơi nào thì cần was brought to + địa điểm, còn câu đã có in",
+      "turned off": "turn off nghĩa là tắt thiết bị, rẽ khỏi đường hoặc làm mất hứng; không chỉ lớn lên",
+      "went to": "nghĩa là đi đến, cần địa điểm trực tiếp sau to; không dùng went to in Germany và không diễn tả quá trình lớn lên"
+    },
+    "rule": "Grow up nghĩa là lớn lên, trưởng thành. Vế sau nói chuyển đến Mỹ lúc 18 tuổi nên vế đầu nói nơi sinh sống thời nhỏ. Nguồn viết in German, cần biên tập thành in Germany.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_4a571b391cd2": {
+    "options": {
+      "breaking out": "break out là bùng phát hoặc thoát ra, không trực tiếp đi với computer networks như một đối tượng bị xâm nhập",
+      "breaking into": "đúng khi mang nghĩa xâm nhập trái phép hệ thống máy tính; đây là phương án rất hợp ngữ cảnh",
+      "breaking down": "là khóa nguồn với nghĩa phá vỡ/làm hỏng hệ thống; không đồng nghĩa với xâm nhập trái phép",
+      "breaking for": "break for có thể diễn tả chạy/di chuyển về phía một nơi, không dùng để chỉ xâm nhập hoặc phá mạng máy tính"
+    },
+    "rule": "Break down sth có thể mang nghĩa phá vỡ hoặc làm hệ thống không hoạt động. Nguồn chọn breaking down. Tuy nhiên với việc đột nhập mạng máy tính, breaking into tự nhiên và chính xác hơn, nên câu có vấn đề về lựa chọn đáp án.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_de55ae15845f": {
+    "options": {
+      "business": "danh từ chỉ kinh doanh/công việc; business day nghĩa là ngày làm việc theo lịch, không trực tiếp mô tả mức độ bận rộn",
+      "busily": "trạng từ một cách bận rộn; không bổ nghĩa danh từ day theo cách cần ở đây",
+      "busying": "dạng V-ing của busy, thường gặp trong busying oneself with something; không phải tính từ thông dụng trong busy working day"
+    },
+    "rule": "Trước working day cần từ mô tả ngày làm việc. A busy working day nghĩa là một ngày làm việc bận rộn.",
+    "omit_source": true
+  },
+  "g_adv_36d54e831293": {
+    "options": {
+      "suddenness": "danh từ chỉ sự đột ngột; không bổ nghĩa trực tiếp cho woken up",
+      "sudden": "tính từ đột ngột, cần danh từ được mô tả chứ không bổ nghĩa động từ theo cách này",
+      "suddentive": "không phải dạng trạng từ chuẩn của sudden; dạng cần dùng là suddenly"
+    },
+    "rule": "Sau was woken up cần trạng từ chỉ cách thức hoặc thời điểm bất ngờ của hành động, suddenly.",
+    "omit_source": true
+  },
+  "g_adv_e5373df8b0bc": {
+    "options": {
+      "accurateness": "cũng là danh từ chỉ tính chính xác nhưng ít thông dụng hơn accuracy, không nên coi là từ không tồn tại",
+      "accurately": "là trạng từ, không làm trung tâm cụm danh từ the ... of",
+      "accurate": "là tính từ, không đứng một mình làm danh từ chỉ độ chính xác trong cấu trúc này"
+    },
+    "rule": "Vouch for the accuracy of the information nghĩa là bảo đảm độ chính xác của thông tin. Vị trí giữa the và of cần danh từ, accuracy là cách kết hợp thông dụng.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_9bee267e0ae6": {
+    "options": {
+      "electron": "danh từ chỉ hạt electron, không phải tính từ mô tả thiết bị điện tử",
+      "electronically": "trạng từ về mặt điện tử, không bổ nghĩa trực tiếp cho storage device",
+      "electronical": "không phải cách dùng tính từ thông dụng trong cụm này; electronic storage device là kết hợp chuẩn"
+    },
+    "rule": "Electronic là tính từ nghĩa là thuộc điện tử, tạo cụm an electronic storage device (thiết bị lưu trữ điện tử).",
+    "omit_source": true
+  },
+  "g_adv_15fed833a712": {
+    "options": {
+      "appropriately": "trạng từ một cách thích hợp; không làm tính từ bổ nghĩa vaccinations",
+      "appropriative": "tính từ liên quan đến sự chiếm hữu/chiếm dụng; không mang nghĩa thích hợp cần dùng",
+      "appropriation": "danh từ sự chiếm dụng hoặc phân bổ, không mô tả các mũi tiêm phù hợp"
+    },
+    "rule": "Appropriate vaccinations là các mũi tiêm phòng phù hợp. Vị trí trước vaccinations cần tính từ có nghĩa thích hợp.",
+    "omit_source": true
+  },
+  "g_adv_744686898f2e": {
+    "options": {
+      "suitability": "danh từ chỉ sự phù hợp, không làm tính từ trong the most suitable for me",
+      "suitably": "trạng từ một cách thích hợp, không làm bổ ngữ tính từ sau is trong câu này",
+      "suitableness": "danh từ ít dùng chỉ tính phù hợp; vẫn sai chức năng vì chỗ trống cần tính từ"
+    },
+    "rule": "The most suitable nghĩa là phù hợp nhất, dạng so sánh nhất của tính từ dài suitable. Vị trí sau is the most cần tính từ. Nguồn nên viết been on a boat thay cho been a boat.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_625d8aba7176": {
+    "options": {
+      "temperance": "danh từ chỉ sự tiết chế, không nói về nhiệt độ nước",
+      "temperately": "trạng từ một cách điều độ/ôn hòa, không làm tên đại lượng",
+      "temperateness": "danh từ chỉ tính điều độ hoặc ôn hòa, không phải đại lượng nhiệt độ được đo"
+    },
+    "rule": "Water temperature là nhiệt độ nước, một đại lượng có thể thu được từ dữ liệu ảnh vệ tinh. Danh từ này song song với depth và population.",
+    "omit_source": true
+  },
+  "g_adv_9811487aa4c3": {
+    "options": {
+      "variable": "tính từ có thể thay đổi hoặc danh từ biến số, không mang nghĩa sự đa dạng thực đơn ở đây",
+      "variedly": "trạng từ diễn tả sự đa dạng, không làm thành phần danh từ song song với taste",
+      "variability": "chỉ độ biến thiên hoặc sự thay đổi; variety trực tiếp nói sự đa dạng giữa các món ăn"
+    },
+    "rule": "Variety là sự đa dạng, ở đây là sự đa dạng của món ăn, đứng song song với taste và nutritional value.",
+    "omit_source": true
+  },
+  "g_adv_23adad717d7c": {
+    "options": {
+      "fortunately": "nghĩa là may mắn thay, trái sắc thái với việc không thể bảo đảm an toàn",
+      "unfortunateness": "danh từ chỉ sự không may, không làm trạng từ bình luận trong vị trí này",
+      "fortunate": "tính từ nghĩa là may mắn, không bổ nghĩa cả mệnh đề và cũng không hợp sắc thái"
+    },
+    "rule": "Unfortunately là trạng từ bình luận mang nghĩa đáng tiếc là, bổ nghĩa cả mệnh đề we cannot guarantee their safety.",
+    "omit_source": true
+  },
+  "g_adv_d5d48d2a32e4": {
+    "options": {
+      "fertile": "tính từ màu mỡ, không chỉ vật được rải",
+      "fertility": "danh từ chỉ độ màu mỡ/khả năng sinh sản, là thuộc tính chứ không phải vật được phân phối",
+      "fertilizable": "tính từ chỉ thứ có thể được bón phân/thụ tinh, không phải danh từ phân bón"
+    },
+    "rule": "Fertilizers là phân bón, vật được rải để cải thiện độ màu mỡ của đất. Distribute ở đây cần tân ngữ chỉ vật chất.",
+    "omit_source": true
+  },
+  "g_adv_0e6c6df2f30a": {
+    "options": {
+      "internationality": "danh từ ít thông dụng chỉ tính quốc tế, không phải tính từ cần dùng",
+      "internationalism": "danh từ chỉ chủ nghĩa quốc tế/tinh thần quốc tế, không mô tả giải đấu theo cách này",
+      "internationally": "trạng từ trên phạm vi quốc tế, cần tính từ international bổ nghĩa danh từ tournament"
+    },
+    "rule": "International football tournament là giải đấu bóng đá quốc tế. Trước football tournament cần tính từ international.",
+    "omit_source": true
+  },
+  "g_adv_b8f82897d749": {
+    "options": {
+      "box-department": "không phải kết hợp thông dụng để nói doanh thu phòng vé",
+      "box-ticking": "việc đánh dấu đủ ô/đáp ứng thủ tục, không mang nghĩa phòng vé",
+      "box-top": "phần nắp trên của hộp, không liên quan đến thành công thương mại của phim"
+    },
+    "rule": "A box-office hit là một thành công ở phòng vé, bộ phim bán được nhiều vé.",
+    "omit_source": true
+  },
+  "g_adv_1c20aa4756a9": {
+    "options": {
+      "recognizing": "dạng V-ing chỉ việc nhận ra ai đó; câu nói Philip không được người khác nhận ra",
+      "recognizable": "nghĩa là có thể nhận ra, trái với No one knew who he was",
+      "unrecognizing": "không diễn tả thuộc tính không thể được nhận ra; cần tính từ unrecognizable với hậu tố -able và tiền tố phủ định un-"
+    },
+    "rule": "Unrecognizable nghĩa là không thể nhận ra. Trang phục lạ và mặt nạ khiến không ai nhận ra Philip.",
+    "omit_source": true
+  },
+  "g_adv_89c07784d1ec": {
+    "options": {
+      "must experience": "hướng về nghĩa vụ hoặc suy luận ở hiện tại, không nhìn lại sự việc đã gây ra trạng thái hiện tại",
+      "ought to have experienced": "dạng có tồn tại, diễn tả điều đáng lẽ nên/trông đợi đã trải qua, không phải suy luận chắc chắn từ bằng chứng",
+      "should have experienced": "diễn tả điều đáng lẽ nên xảy ra hoặc được kỳ vọng; không hợp ý giải thích vẻ hoảng sợ bằng suy luận must have experienced"
+    },
+    "rule": "Must have + quá khứ phân từ dùng khi suy luận mạnh về một sự việc đã xảy ra, dựa vào vẻ sợ hãi và buồn bã hiện tại của Tim.",
+    "omit_source": true
+  },
+  "g_adv_8f9deff0e57d": {
+    "options": {
+      "got off": "get off nghĩa là xuống phương tiện, rời nơi nào hoặc thoát khỏi hình phạt; không diễn tả mức độ quan tâm giảm",
+      "broke down": "break down nói máy móc hỏng, hệ thống sụp đổ hoặc phân tích thành phần, không thường dùng với interest theo nghĩa giảm dần",
+      "rose up": "rise up có nghĩa trỗi dậy, đứng dậy hoặc nổi dậy; trái hướng với sự giảm sút trong câu"
+    },
+    "rule": "Fall off nghĩa là giảm sút. Sự quan tâm đến dự án giảm khi mọi người nhận ra dự án không có lợi nhuận.",
+    "omit_source": true
+  },
+  "g_adv_9fd02135a6af": {
+    "options": {
+      "oughtn't": "oughtn’t to have bought có thể diễn tả điều đáng lẽ không nên làm; phương án còn thiếu to và không mang đúng ý không cần thiết",
+      "mustn't": "mustn’t chỉ sự cấm đoán, không làm rõ ý đã thực hiện một hành động không cần thiết",
+      "mightn't": "might not have bought chỉ khả năng đã không mua, khác với việc đã mua nhưng không cần"
+    },
+    "rule": "Needn’t have bought nói rằng thực tế đã mua quà nhưng sau đó phát hiện không cần thiết. Cụm it turned out that báo hiệu thông tin nhận ra về sau.",
+    "omit_source": true
+  },
+  "g_adv_1786f8115134": {
+    "options": {
+      "looking": "look up có thể nghĩa là trở nên tốt hơn hoặc tra cứu; không chỉ xe hỏng",
+      "bringing": "bring up nghĩa là nuôi nấng hoặc đề cập vấn đề, thường cần tân ngữ; không diễn tả xe trục trặc",
+      "turning": "turn up nghĩa là xuất hiện hoặc vặn tăng âm lượng/nhiệt độ, không phải cách nói xe bị trục trặc"
+    },
+    "rule": "Act up nghĩa là hoạt động trục trặc (máy móc) hoặc cư xử không tốt. Đưa xe đến thợ sửa cho biết động cơ/xe đang có vấn đề.",
+    "omit_source": true
+  },
+  "g_adv_aaac1daa3908": {
+    "options": {
+      "other student": "danh từ số ít student không khớp với are all boys; ngoài ra cần từ hạn định phù hợp trước danh từ số ít",
+      "others": "chỉ những người khác nói chung hoặc một nhóm không xác định hết; the others thể hiện toàn bộ phần còn lại của lớp",
+      "the other": "chỉ một người/vật còn lại, không khớp động từ are và boys số nhiều"
+    },
+    "rule": "The others là những người còn lại trong một nhóm đã xác định (lớp học). Chỉ ba người là nữ, tất cả phần còn lại là nam.",
+    "omit_source": true
+  },
+  "g_adv_cd8c065c1dbd": {
+    "options": {
+      "needed have taken": "need ở dạng động từ thường quá khứ needed cần to-infinitive; dạng needed have taken thiếu to",
+      "must have taken": "suy luận rằng việc đã làm, mâu thuẫn lời xác nhận they didn’t do so",
+      "had to take": "diễn tả nghĩa vụ trong quá khứ, nhưng không tự nhấn mạnh sự thiếu sót đáng lẽ phải làm như should have taken"
+    },
+    "rule": "Should have taken nói về việc đáng lẽ chính quyền nên hành động trước đây nhưng đã không làm. However, they didn’t do so xác nhận việc chưa được thực hiện.",
+    "omit_source": true
+  },
+  "g_adv_7957e22f09e7": {
+    "options": {
+      "landed on": "land on nghĩa là hạ cánh trên hoặc rơi vào một nơi, không phải truyền lại một truyền thống",
+      "passed by": "pass by nghĩa là đi qua hoặc thời gian trôi, khác pass down (truyền lại)",
+      "taken over": "take over nghĩa là tiếp quản hoặc giành quyền kiểm soát, không chỉ việc lưu truyền qua các thế hệ"
+    },
+    "rule": "Hand down sth nghĩa là truyền lại cho thế hệ sau. Bị động has been handed down diễn tả hát Xoan được lưu truyền.",
+    "omit_source": true
+  },
+  "g_adv_e4904c711680": {
+    "options": {
+      "sent": "send someone off nghĩa là đuổi đi/cho rời sân; không mang nghĩa miễn hình phạt nặng",
+      "gave": "give me off không phải cách kết hợp mang nghĩa tha cho ai bằng lời cảnh cáo",
+      "set": "set off nghĩa là khởi hành hoặc kích hoạt thứ gì; set me off không mang nghĩa được cảnh cáo thay vì bị phạt"
+    },
+    "rule": "Let someone off with a warning nghĩa là tha hoặc không phạt nặng mà chỉ cảnh cáo, phù hợp tình huống cảnh sát.",
+    "omit_source": true
+  },
+  "g_adv_e2d21ce01f0a": {
+    "options": {
+      "should have finished": "nói việc đáng lẽ nên làm, trái ý không cần làm sớm",
+      "could have finished": "diễn tả khả năng đã có thể hoàn thành; không nói rằng việc đã làm là không cần thiết",
+      "mustn't have finished": "mang dạng phủ định với must, không diễn tả ý đã hoàn thành một cách thừa thãi; câu cần needn’t have + quá khứ phân từ"
+    },
+    "rule": "Needn’t have finished diễn tả việc đã hoàn thành nhưng không cần phải hoàn thành sớm như vậy, vì giám đốc tuần sau mới cần.",
+    "omit_source": true
+  },
+  "g_adv_d99ed9752295": {
+    "options": {
+      "other": "trong cách dùng này cần theo sau bởi danh từ hoặc có từ hạn định; không dùng riêng other để chỉ lá thư còn lại",
+      "others": "đại từ số nhiều chỉ những người/vật khác; ở đây chỉ còn một thư",
+      "the others": "chỉ nhiều đối tượng còn lại trong tập đã xác định, không hợp với một lá thư"
+    },
+    "rule": "The other chỉ người/vật còn lại trong một cặp đã xác định. Có đúng hai thư giới thiệu, một thư xin giám đốc và thư còn lại xin giáo viên.",
+    "omit_source": true
+  },
+  "g_adv_bb6d12afcf85": {
+    "options": {
+      "needn't have waited": "diễn tả thực tế đã chờ nhưng việc chờ không cần thiết; câu nguồn không cho biết họ đã chờ lâu",
+      "mustn't have waited": "không mang nghĩa không cần thiết phải chờ; câu cần cách diễn đạt sự thiếu cần thiết trong quá khứ",
+      "shouldn't have waited": "lời nhận xét lẽ ra không nên chờ, khác ý đơn thuần không cần chờ lâu"
+    },
+    "rule": "Didn’t need to wait nghĩa là không cần chờ lâu, không khẳng định người nói đã chờ hay chưa. Máy bay đi đúng giờ là căn cứ cho việc không cần chờ lâu.",
+    "omit_source": true
+  },
+  "g_adv_939e3844c502": {
+    "options": {
+      "the others": "chỉ phần còn lại của tập người đã xác định; câu chưa nêu tập người cụ thể",
+      "other": "thường là từ hạn định trước danh từ hoặc trong cụm như the other; ở đây cần đại từ số nhiều others",
+      "the other": "chỉ một người/vật còn lại, không hợp ý hoạt động tình nguyện với nhiều người khác"
+    },
+    "rule": "Others là đại từ số nhiều chỉ những người khác nói chung. Sau about cần tân ngữ song song với yourself.",
+    "omit_source": true
+  },
+  "g_adv_5ae10aa63b70": {
+    "options": {
+      "measurable": "nghĩa là có thể đo được, trái ý cảm xúc không thể diễn tả hết",
+      "unmeasured": "là tính từ/quá khứ phân từ chỉ điều chưa được đo; khác với không thể đo, là nghĩa của immeasurable",
+      "measuring": "dạng V-ing chỉ hành động đo đạc, không mô tả độ sâu cảm xúc như một thuộc tính không thể đo được"
+    },
+    "rule": "Immeasurable nghĩa là không thể đo đếm, phù hợp ý ngôn từ không luôn diễn tả được độ sâu cảm xúc.",
+    "omit_source": true
+  },
+  "g_adv_330df8ef40ce": {
+    "vi": "Hãy cân nhắc lời khuyên của bác sĩ. Ông ấy hết sức nghiêm túc về vấn đề dịch bệnh."
+  },
+  "g_adv_0f7825e30ee3": {
+    "vi": "Peter sẽ tạm thời làm thay tôi trong khi tôi chăm sóc các con."
+  },
+  "g_adv_93324c092450": {
+    "options": {
+      "for": "for the year có thể nói về cả năm với nghĩa thời lượng hoặc công việc dành cho năm đó; during nhấn mạnh thời gian công việc được thực hiện trong năm học",
+      "by": "by thường chỉ hạn chót hoặc phương thức; by the year không mang nghĩa trong suốt năm học",
+      "in": "in the year có thể đúng khi định vị sự việc trong một năm xác định, nhưng during tự nhiên hơn khi nhấn mạnh công việc thực hiện trong suốt năm"
+    },
+    "rule": "During the year chỉ khoảng thời gian diễn ra công việc trong năm học, phù hợp ý công việc trong năm được tính vào kết quả cuối cùng. For có thể đi với the year trong các ngữ cảnh khác, không có quy tắc cấm for + the.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_f7f9e3cea001": {
+    "options": {
+      "to say": "respond to thường đi với người/sự việc được đáp lại; to say chỉ mục đích, không tạo cấu trúc chỉ cách thức ở đây",
+      "that she said": "respond that đã mở mệnh đề nội dung; that she said that tạo thêm tầng tường thuật không cần thiết",
+      "with having said": "respond with có thể đi với danh từ chỉ phản ứng, nhưng with having said không tự nhiên khi diễn tả cách thức nói; by saying that phù hợp"
+    },
+    "rule": "Respond by + V-ing chỉ cách thức đáp lại, ở đây là đáp lại bằng cách nói một điều.",
+    "omit_source": true
+  },
+  "g_adv_2a65bdcc086e": {
+    "options": {
+      "if I am doing": "đúng trật tự câu hỏi gián tiếp nhưng giữ hiện tại tiếp diễn; chỉ hợp nếu người kể vẫn đang hỏi về hiện tại",
+      "was I doing": "đảo trợ động từ và chủ ngữ như câu hỏi trực tiếp, thiếu if/whether",
+      "am I doing": "giữ trật tự câu hỏi trực tiếp và hiện tại, không tạo mệnh đề sau wondered"
+    },
+    "rule": "Wonder + if/whether + chủ ngữ + vị ngữ là cấu trúc câu hỏi gián tiếp có/không. Với wondered, was doing lùi thì đồng thời với lúc tự hỏi.",
+    "omit_source": true
+  },
+  "g_adv_08e74fbe8eeb": {
+    "options": {
+      "was the timetable": "đảo was lên trước chủ ngữ như câu hỏi trực tiếp; trong mệnh đề gián tiếp cần the timetable + động từ",
+      "the timetable is": "tạo hiện tại đơn bị động is changed, thường nói việc thay đổi theo lịch/thói quen, không nhấn mạnh sự việc đã xảy ra trước lúc hỏi",
+      "the timetable has been": "hiện tại hoàn thành bị động; có thể giữ thì này nếu thông tin vẫn gắn với hiện tại nhưng had been changed phù hợp quy tắc lùi thì của đề"
+    },
+    "rule": "Hỏi gián tiếp với when dùng trật tự chủ ngữ + động từ, không đảo trợ động từ. Timetable là vật được thay đổi; had been changed diễn tả sự thay đổi xảy ra trước thời điểm hỏi.",
+    "omit_source": true
+  },
+  "g_adv_3bde428716c9": {
+    "options": {
+      "rather": "rather đứng một mình không nối hai đối tượng so sánh theo cấu trúc này; nếu dùng rather than thì phải có đủ hai từ",
+      "than": "than thường theo sau dạng so sánh hơn; preference for boys cần over để nối đối tượng ít được ưu tiên hơn",
+      "instead": "instead đứng độc lập mang nghĩa thay vào đó; trước danh từ girls cần instead of, và cấu trúc preference for X over Y trực tiếp diễn tả sự ưu tiên"
+    },
+    "rule": "Have a preference for X over Y nghĩa là ưu tiên đối tượng X hơn Y. Câu chọn over trong preference for boys over girls.",
+    "omit_source": true
+  },
+  "g_adv_747ed16b2565": {
+    "options": {
+      "ability": "danh từ chỉ khả năng, không mang nghĩa khuyết tật và không phù hợp với cụm danh từ này",
+      "unable": "tính từ không thể, thường dùng trong be unable to do sth để nói không làm được việc cụ thể; không phải từ chỉ trẻ em khuyết tật",
+      "disablement": "danh từ chỉ sự mất khả năng/khuyết tật, không làm tính từ mô tả children ở đây"
+    },
+    "rule": "Disabled children nghĩa là trẻ em khuyết tật. Vị trí giữa the và children cần tính từ mô tả nhóm trẻ em được nhắc đến.",
+    "omit_source": true
+  },
+  "g_adv_547a923af05d": {
+    "options": {
+      "a little": "dùng với danh từ không đếm được, trong khi clothes là danh từ số nhiều",
+      "few": "cũng đi với danh từ số nhiều nhưng nhấn mạnh có rất ít, gần như không có, thường mang sắc thái thiếu thốn; just a few clothes phù hợp hơn với ý chủ động mang ít đồ",
+      "little": "dùng cho danh từ không đếm được và mang sắc thái rất ít; không đi trực tiếp với clothes"
+    },
+    "rule": "A few + danh từ đếm được số nhiều: một vài, vẫn có đủ theo ý người nói. Little/a little đi với danh từ không đếm được, còn few/a few đi với danh từ đếm được số nhiều. Câu nói chỉ mang vài bộ quần áo và vài cuốn sách, nên chọn a few clothes.",
+    "omit_source": true
+  },
+  "g_adv_191cb06e7a08": {
+    "options": {
+      "rescuing": "danh động từ chủ động, hàm ý chúng ta cứu người khác; trái với ý được cứu bởi bố mẹ",
+      "to rescue": "nguyên mẫu có to, sai dạng bổ ngữ sau giới từ on và mang nghĩa chủ động",
+      "to be rescued": "nguyên mẫu bị động, đúng vai trò người nhận hành động nhưng sai dạng bổ ngữ vì on cần danh từ hoặc V-ing"
+    },
+    "rule": "Count on + danh từ hoặc V-ing nghĩa là dựa vào, trông cậy. Chủ ngữ we là người được bố mẹ cứu giúp khi gặp khó khăn tài chính, nên cần danh động từ bị động being rescued.",
+    "omit_source": true
+  },
+  "g_adv_58cdeaf87286": {
+    "options": {
+      "worked/retires": "worked nói về việc làm trong quá khứ đã kết thúc, chưa nối với ý vẫn làm ở công ty hiện nay; retires ở vị trí hai đúng",
+      "works/is retiring": "works chỉ thói quen hiện tại, không thích hợp bằng hiện tại hoàn thành với khoảng thời gian for more than thirty years; is retiring diễn tả quá trình/kế hoạch nghỉ hưu, không phải mốc kết thúc thông thường sau until",
+      "is working/will retire": "is working chỉ việc đang làm ở hiện tại, không diễn tả đầy đủ thời gian kéo dài hơn ba mươi năm; will retire không phải dạng thường dùng trong mệnh đề thời gian until"
+    },
+    "rule": "For more than thirty years diễn tả thời gian làm việc từ quá khứ đến hiện tại, và intends cho thấy ông Pike vẫn còn làm ở công ty. Vì vậy dùng has worked. Trong mệnh đề thời gian until chỉ tương lai, dùng hiện tại đơn retires với chủ ngữ he.",
+    "omit_source": true
+  },
+  "g_adv_854b43108a25": {
+    "options": {
+      "resulted": "dạng quá khứ đơn sẽ tạo hai vị ngữ resulted và destroyed không có liên từ; result from trong câu này là chủ động, không dùng quá khứ phân từ bị động",
+      "to result": "nguyên mẫu có to thường nêu mục đích hoặc việc dự kiến; câu nói nguyên nhân của lũ đã xảy ra, nên dùng phân từ hiện tại",
+      "results": "động từ chia ngôi số ít sẽ tạo thêm vị ngữ hữu hạn trước destroyed mà không có đại từ quan hệ"
+    },
+    "rule": "Câu đã có vị ngữ chính destroyed. Phần sau chủ ngữ flood cần mệnh đề quan hệ rút gọn chủ động: flooding/flood which resulted from the heavy rain → flood resulting from the heavy rain. Result from mang nghĩa phát sinh từ nguyên nhân nào đó.",
+    "omit_source": true
+  },
+  "g_adv_f40eb9f75d9a": {
+    "options": {
+      "unless dealing with carefully": "dealing with là chủ động và thiếu tân ngữ của with; situation là đối tượng được xử lý chứ không thực hiện hành động",
+      "if dealt not carefully with": "đặt not sai vị trí trong mệnh đề rút gọn; cần if not carefully dealt with",
+      "if not carefully dealing with": "dạng V-ing chủ động không phù hợp vì situation cần được xử lý; phải dùng dealt with ở dạng quá khứ phân từ"
+    },
+    "rule": "Câu điều kiện đầy đủ là if the situation is not carefully dealt with, the situation will get worse. Do hai vế có cùng chủ thể, có thể lược chủ ngữ và be trong mệnh đề điều kiện bị động: if not carefully dealt with.",
+    "omit_source": true
+  },
+  "g_adv_30d8b9c16330": {
+    "options": {
+      "they themselves were students": "là mệnh đề độc lập, không có từ quan hệ để làm phần bổ sung giữa hai dấu phẩy",
+      "most of them were students": "them là đại từ nhân xưng chứ không thay cho đại từ quan hệ whom; muốn dùng cần tách thành mệnh đề độc lập hoặc nối bằng liên từ",
+      "they were mostly students": "là mệnh đề độc lập với đại từ they, không tạo mệnh đề quan hệ phụ thuộc vào the audience"
+    },
+    "rule": "Giữa hai dấu phẩy là mệnh đề quan hệ không xác định bổ sung thông tin về the audience. Với most of + đại từ quan hệ chỉ người, dùng whom. Most of them có thể làm chủ ngữ của một mệnh đề độc lập, nhưng phải nối bằng liên từ hoặc dấu chấm/chấm phẩy.",
+    "omit_source": true
+  },
+  "g_adv_8748fb2c2416": {
+    "options": {
+      "Either": "chỉ một trong hai hoặc bất kỳ bên nào trong hai; không diễn tả cả hai đều không giao bóng tốt",
+      "Any": "thường dùng khi lựa chọn tự do, câu hỏi hoặc phủ định, không thể hiện cả hai đều không trong câu này",
+      "None": "cũng có thể chỉ không ai trong nhóm xác định, kể cả trong nhiều cách dùng với hai người; neither chính xác và tự nhiên hơn khi xác định chỉ có hai người"
+    },
+    "rule": "Trận chung kết đánh đơn có hai người chơi. Neither of + danh từ số nhiều chỉ cả hai đều không làm gì; neither of the tennis players served well là không người nào trong hai người giao bóng tốt.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_09a9fed194f2": {
+    "options": {
+      "which": "đại từ quan hệ chỉ vật hoặc sự việc, không chỉ người phiên dịch ở đây",
+      "whose": "chỉ sở hữu và cần danh từ sau nó; vị trí này là tân ngữ của about, không phải từ chỉ sở hữu",
+      "where": "trạng từ quan hệ chỉ nơi chốn, không thay cho tân ngữ chỉ người của about"
+    },
+    "rule": "The translator là danh từ chỉ người. Mệnh đề quan hệ I have told you about ___ thiếu tân ngữ của about, vì vậy dùng whom trong văn phong trang trọng. Who cũng có thể dùng khi giới từ đứng cuối, nhưng không có trong lựa chọn.",
+    "omit_source": true
+  },
+  "g_adv_473cc41dc997": {
+    "options": {
+      "Improving": "improve nghĩa là cải thiện chất lượng/tình trạng; improving school fees không phải cách nói tăng mức học phí",
+      "Gaining": "gain nghĩa là đạt được hoặc tăng cân/tốc độ; gain fees có thể hiểu là thu được tiền, không diễn tả việc nâng học phí",
+      "Receiving": "receive nghĩa là nhận được; nhận học phí khác với tăng khoản học phí mà sinh viên phải trả"
+    },
+    "rule": "Raise school fees nghĩa là tăng học phí. Raising school fees là cụm V-ing làm chủ ngữ của may discourage. Tăng học phí có thể khiến nhiều sinh viên không theo đại học.",
+    "omit_source": true
+  },
+  "g_adv_0b94726a50a8": {
+    "options": {
+      "continue": "động từ tiếp tục, không làm trạng từ bổ nghĩa sit and study",
+      "continuing": "dạng V-ing, không phù hợp vị trí trạng từ chỉ cách học",
+      "continually": "trạng từ nghĩa là lặp đi lặp lại thường xuyên, có thể có quãng ngắt. Continuously nhấn mạnh việc không nghỉ, dù trong thực tế hai từ đôi khi dùng chồng lấn"
+    },
+    "rule": "Continuously là trạng từ chỉ việc diễn ra không ngừng, không có quãng nghỉ. Câu khuyên không nên ngồi học liên tục trong một thời gian dài.",
+    "omit_source": true
+  },
+  "g_adv_4369c4152aee": {
+    "options": {
+      "who": "đại từ quan hệ chỉ người, không thay cho a quick quiz",
+      "where": "chỉ nơi chốn và thường bổ nghĩa cho mệnh đề đã có chủ ngữ; ở đây cần chủ ngữ cho is",
+      "why": "chỉ lý do, thường đi sau reason; không làm chủ ngữ thay cho quiz"
+    },
+    "rule": "A quick quiz là danh từ chỉ vật. Mệnh đề is about the history of English thiếu chủ ngữ, nên cần đại từ quan hệ that thay cho quiz trong mệnh đề xác định.",
+    "omit_source": true
+  },
+  "g_adv_a12a85cdb881": {
+    "options": {
+      "don't": "hiện tại đơn không phải dạng giả định chuẩn thường dùng sau would rather + chủ ngữ khác",
+      "wouldn't": "là khóa nguồn, có thể hiểu là mong người kia không chịu/không thực hiện hành động trong tương lai; cần rà vì cấu trúc chuẩn thường dùng didn’t",
+      "didn't": "là dạng chuẩn sau would rather + chủ ngữ khác khi muốn người đó không làm gì ở hiện tại/tương lai",
+      "shouldn't": "diễn tả lời khuyên không nên, không phải dạng động từ thông thường trong mệnh đề sau would rather"
+    },
+    "rule": "Would rather + chủ ngữ khác + quá khứ đơn là cấu trúc chuẩn để diễn tả mong muốn ở hiện tại hoặc tương lai: I’d rather you didn’t make any comment. Nguồn chọn wouldn’t nhưng cách dùng này ít chuẩn trong bài ngữ pháp về would rather. For the time being nghĩa là trong lúc này, tạm thời.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_f4f9927970bb": {
+    "options": {
+      "top to bottom": "nghĩa là từ trên xuống dưới hoặc toàn bộ, không diễn tả bị đùn đẩy khi đi tìm công lý",
+      "stem to stern": "nghĩa là từ mũi đến đuôi tàu, hoặc từ đầu đến cuối; không nói việc phải đi nhiều nơi mà không có kết quả",
+      "hand to mouth": "live from hand to mouth nghĩa là sống chật vật, kiếm được bao nhiêu tiêu hết bấy nhiêu; không nói bị đẩy đi tìm công lý"
+    },
+    "rule": "From pillar to post nghĩa là bị đẩy từ nơi này sang nơi khác hoặc từ người này sang người khác mà vẫn không giải quyết được việc. Câu cho biết người đàn ông đi tìm công lý nhưng công sức vô ích.",
+    "omit_source": true
+  },
+  "g_adv_d5f34677756b": {
+    "options": {
+      "did": "quá khứ đơn thay cho recognized, không thể hiện rõ giả định trái quá khứ như had recognized",
+      "would": "would thường dùng trong kết quả của giả định; không phải trợ động từ cần thiết trong if-clause loại 3 này",
+      "does": "hiện tại đơn, không phù hợp với sự kiện đã qua hôm qua"
+    },
+    "rule": "Vế đầu xác nhận hôm qua anh ấy đã không nhận ra bạn. Mệnh đề if he had (recognized you) giả định điều trái với quá khứ, nên dùng quá khứ hoàn thành. Recognized you được lược bỏ vì đã nêu ở vế trước.",
+    "omit_source": true
+  },
+  "g_adv_afb49c46cab4": {
+    "options": {
+      "yet": "liên từ nghĩa là tuy nhiên, nối hai ý tương phản; ở đây kiệt sức là kết quả hợp lý của làm việc muộn",
+      "hence": "cùng nghĩa do đó, nhưng trong cấu trúc hai mệnh đề độc lập được nối bằng dấu phẩy, so là lựa chọn liên từ phù hợp hơn; hence có thể nối với mệnh đề nếu dấu câu thích hợp",
+      "because": "nêu nguyên nhân, sẽ biến sự kiệt sức thành nguyên nhân của việc làm muộn, ngược quan hệ ý nghĩa cần diễn đạt"
+    },
+    "rule": "So là liên từ kết nối hai mệnh đề nguyên nhân và kết quả: làm việc rất muộn dẫn đến kiệt sức. Hence cũng nghĩa là do đó nhưng thường là trạng từ nối, được dùng với dấu câu phù hợp hoặc trong cụm như hence the exhaustion.",
+    "omit_source": true
+  },
+  "g_adv_7b0bf9f035fb": {
+    "options": {
+      "was working": "quá khứ tiếp diễn mô tả việc đang diễn ra ở một thời điểm, không nhấn mạnh rõ thời lượng đã tích lũy trước quyết định nghỉ",
+      "has worked": "hiện tại hoàn thành nối với hiện tại, trong khi mốc decided là quá khứ",
+      "has been working": "hiện tại hoàn thành tiếp diễn nói quá trình kéo dài đến hiện tại, không lấy thời điểm decided trong quá khứ làm mốc"
+    },
+    "rule": "For more than two hours chỉ thời lượng làm việc trước khi cô ấy quyết định nghỉ (mốc quá khứ). Quá khứ hoàn thành tiếp diễn had been working nhấn mạnh quá trình kéo dài đến mốc đó.",
+    "omit_source": true
+  },
+  "g_adv_63ada613feed": {
+    "options": {
+      "shouldn't have been": "shouldn’t have been killed diễn tả điều lẽ ra không nên xảy ra, thường hàm ý việc đã xảy ra; không hợp ý may mắn thoát nạn",
+      "should have been": "điều được kỳ vọng hoặc đáng lẽ đã xảy ra; không trực tiếp nêu khả năng may mắn tránh được",
+      "must have been": "suy luận chắc chắn rằng Smith đã bị giết, trái với had a lucky escape"
+    },
+    "rule": "Had a lucky escape nghĩa là may mắn thoát nạn. Could have been killed diễn tả một khả năng nguy hiểm trong quá khứ đã không thành hiện thực; dùng bị động vì Smith là người có thể bị giết.",
+    "omit_source": true
+  },
+  "g_adv_4af122896c07": {
+    "options": {
+      "watered down": "làm loãng hoặc làm giảm mức độ của thứ gì, không diễn tả trời chưa mưa",
+      "gave out": "hết, cạn hoặc ngừng hoạt động, không phải cách kết hợp thông dụng khi nói cơn mưa trì hoãn",
+      "got away": "trốn thoát, rời đi hoặc đi nghỉ; không diễn tả việc mưa chưa đến"
+    },
+    "rule": "Hold off với thời tiết nghĩa là chưa bắt đầu hoặc tạm thời chưa xảy ra, nên trận đấu vẫn có thể diễn ra. Held off là dạng quá khứ của hold off.",
+    "omit_source": true
+  },
+  "g_adv_50b327c29845": {
+    "options": {
+      "kind of": "cần cấu trúc như what kind of books hoặc the kind of books; kind of một mình thiếu từ hạn định/giới thiệu mệnh đề",
+      "what": "what books my children will read cũng là mệnh đề nghi vấn gián tiếp đúng; whatever nhấn mạnh bất kỳ sách nào con sẽ đọc",
+      "which": "which books cũng đúng khi chọn những sách trong phạm vi xác định; whatever được ưu tiên nếu không giới hạn danh sách"
+    },
+    "rule": "Have some say in nghĩa là có tiếng nói/quyền tham gia quyết định về việc gì. Whatever + danh từ + chủ ngữ + động từ mang nghĩa bất kỳ đối tượng nào: whatever books my children will read. What books và which books cũng có thể tạo mệnh đề nghi vấn gián tiếp với sắc thái khác. Khóa nguồn chọn whatever.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_0b6138d3763f": {
+    "options": {
+      "Rita was sorry about Kate's sending the wrong information.": "đổi người gửi thông tin thành Kate, không diễn tả Rita xin lỗi về việc mình đã làm",
+      "Kate sent the wrong information, and she was sorry.": "nêu Kate gửi sai thông tin và hối tiếc; không diễn tả hành động xin lỗi của Rita theo khóa nguồn",
+      "Rita was sorry for not sending Kate the information.": "đổi việc gửi thông tin sai thành việc không gửi thông tin, khác nghĩa",
+      "Rita apologized to Kate for sending her the wrong information.": "giữ cấu trúc xin lỗi apologize to ... for V-ing và nghĩa gửi thông tin sai, nhưng chủ thể cần được đối chiếu với câu đề"
+    },
+    "rule": "Apologize to someone for V-ing là xin lỗi ai vì đã làm gì. Khóa nguồn xem Rita là người xin lỗi Kate vì gửi thông tin sai. Tuy nhiên câu đề ghi Kate said to Rita và dùng Be sorry..., khác với lời xin lỗi trực tiếp của Rita. Có sự đảo vai người nói trong nguồn, cần biên tập đề.",
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_4901340d355c": {
+    "vi": "Y tá nói: “Chúng tôi sẽ sớm giúp bạn khỏe lại và đi lại được.”"
+  },
+  "g_adv_f6db43bb0392": {
+    "vi": "Bố mẹ anh ấy phàn nàn về việc anh ấy nghỉ học. Anh ấy đã sai khi không nói cho họ biết. Diễn đạt lại: Anh ấy lẽ ra nên nói với bố mẹ về việc mình nghỉ học."
+  },
+  "g_adv_b494b16bfe5c": {
+    "vi": "Hóa ra tôi đã lo lắng về công việc của mình một cách không cần thiết. Công việc không khó như tôi nghĩ. Diễn đạt lại: Tôi đã không cần phải lo lắng như vậy."
+  },
+  "g_adv_95e419574f60": {
+    "vi": "Nếu bạn đã học chăm chỉ hơn, bạn đã có thể dễ dàng vượt qua kỳ thi. Diễn đạt lại: Lẽ ra bạn nên học chăm chỉ hơn."
+  },
+  "g_adv_dbfd81cdcde8": {
+    "vi": "Bạn đã thua trận đấu. Có thể bạn đã thiếu luyện tập nên không còn phong độ. Diễn đạt lại: Có lẽ bạn đã không luyện tập đầy đủ."
+  },
+  "g_adv_9bb97a343c3b": {
+    "options": {
+      "A great deal of": "đi với danh từ không đếm được, trong khi inhabitants là danh từ chỉ người số nhiều đếm được",
+      "The number of": "chủ ngữ chính là number số ít nên động từ phải là has made, không phải have made",
+      "A amount of": "sai mạo từ trước âm nguyên âm của amount; an amount of cũng thường dùng với danh từ không đếm được"
+    },
+    "rule": "A number of + danh từ đếm được số nhiều nghĩa là nhiều. Động từ have made chia số nhiều, phù hợp với a number of inhabitants (nhiều cư dân).",
+    "omit_source": true
+  },
+  "g_adv_d520ac030a9d": {
+    "options": {
+      "make/read": "You always make mistakes đúng với thói quen; nhưng need là động từ thường, cần to read",
+      "are always making/reading": "lặp always trong đề, đồng thời need reading khác cấu trúc need to read (người cần đọc)",
+      "make/to read": "tạo câu You always make mistakes, you need to read ... đúng ngữ pháp với câu đề hiện có",
+      "are always making/to read": "khóa nguồn muốn dùng be always V-ing để phàn nàn và need to V; nhưng always đã có trước chỗ trống, tạo câu lặp always"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_b717beec080b": {
+    "options": {
+      "met": "khóa nguồn dùng quá khứ đơn để kể cuộc gặp đã xảy ra chiều nay",
+      "had met": "cần mốc hoặc sự kiện quá khứ thứ hai để nhìn lại cuộc gặp trước đó, câu không nêu mốc ấy",
+      "was meeting": "có thể nói cuộc gặp đang diễn ra ở một thời điểm quá khứ, nhưng câu chỉ kể một lần gặp đã hoàn tất",
+      "have met": "cũng có thể phù hợp nếu this afternoon vẫn chưa kết thúc và người nói muốn liên hệ cuộc gặp với hiện tại"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_456ac3f28611": {
+    "options": {
+      "Were/spent": "spent đúng với last year; câu hỏi cần Were you here before? chứ không phải You Were here before theo trật tự hỏi thông thường",
+      "Have you been/spent": "khóa nguồn đúng về lựa chọn thì, nhưng lặp You đã có trong đề; cần sửa câu thành Have you been here before?",
+      "Were/had spent": "không tạo trật tự hỏi chuẩn và had spent không có mốc quá khứ sau sự việc để nhìn lại",
+      "Have you been/have spent": "câu hỏi lặp You, còn hiện tại hoàn thành have spent không đi với last year là thời gian đã kết thúc"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_76e02b625022": {
+    "options": {
+      "will you show": "đúng ý yêu cầu tương lai khi Alice đến, nhưng câu đề đã có you nên cần bỏ you trước chỗ trống",
+      "did you show": "trợ động từ quá khứ, không khớp việc Alice sẽ đến; còn lặp chủ ngữ",
+      "have you shown": "hỏi việc đã hoàn thành đến hiện tại, không phù hợp mốc when Alice gets here; còn lặp you",
+      "are you showing": "có thể hỏi về kế hoạch đã sắp xếp trong ngữ cảnh khác, nhưng câu đề lặp you và khóa nguồn kiểm tra lời yêu cầu với will"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_3df93582e31d": {
+    "options": {
+      "arrived/was probably raining": "cả hai vế hướng về quá khứ, không phù hợp tonight theo ý dự đoán tương lai",
+      "arrive/ will be probably raining": "khóa nguồn chọn đúng hiện tại đơn trong mệnh đề when và tương lai tiếp diễn cho mưa; vị trí tự nhiên của probably là will probably be raining",
+      "arrived/had been probably raining": "chuyển sự việc về quá khứ và quá khứ hoàn thành tiếp diễn, không khớp mốc tương lai",
+      "arrive/ will have probably rained": "arrive đúng sau when nhưng tương lai hoàn thành nhìn việc mưa như đã xảy ra trước mốc đến, khác ý trời đang mưa lúc đến"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_c367a67a6850": {
+    "options": {
+      "went": "go by mới là cụm chỉ thời gian trôi qua; went một mình không tự nhiên ở đây",
+      "have gone up": "go up nghĩa là tăng/lên, không chỉ thời gian trôi qua",
+      "has gone by": "khóa nguồn xem khoảng thời gian hơn hai mươi năm là một đơn vị và dùng go by; vế sau I never forgot cần xem lại cách phối thì",
+      "has gone out": "go out nghĩa là đi ra ngoài hoặc tắt, không dùng với thời gian trôi qua trong câu này"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_1b5db7e427e8": {
+    "options": {
+      "is the": "khóa nguồn dùng số ít theo danh từ gần nhất notebook; với hai đồ vật riêng biệt, are the chuẩn hơn",
+      "are the": "đúng theo chủ ngữ số nhiều notebook and report khi xem đó là hai đồ vật",
+      "was the": "đặt việc đưa đồ vật về quá khứ trong khi người nói đang chỉ chúng ở đây",
+      "were the": "hòa hợp số nhiều nhưng quá khứ không phù hợp với lời đưa đồ vật hiện tại Here are ..."
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_4245838ffba0": {
+    "options": {
+      "wouldn’t I": "khóa nguồn đã hiểu I’d là I would, nhưng misread ở đây là quá khứ phân từ sau had, nên hadn’t I tự nhiên hơn; không học thuộc wouldn’t I cho cấu trúc này",
+      "didn’t I": "có thể khớp vế quá khứ I thought nếu hỏi xác nhận vế ấy, nhưng vế ngay trước đuôi là I’d completely misread",
+      "didn’t he": "đổi chủ thể thành he, không khớp người nói I của vế cuối",
+      "did he": "đổi chủ thể và dùng đuôi khẳng định; không khớp vế cuối đang khẳng định về I"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_a0cd5a76a32c": {
+    "options": {
+      "didn’t he": "dùng did và he đều không khớp had better và chủ ngữ she",
+      "hadn’t he": "đúng loại trợ động từ và cực tính cho had better, nhưng sai đại từ he; đuôi đúng phải là hadn’t she",
+      "had he": "dùng had đúng loại nhưng sai cực tính và đại từ",
+      "did he": "không khớp had better, cực tính và chủ thể she"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_eaefd9fc56af": {
+    "options": {
+      "shall we": "thường dùng sau Let’s ... (cùng làm); Let me nói về hành động của người nói",
+      "will you": "phù hợp khi yêu cầu người kia cho phép mình mở cửa sổ",
+      "are you": "không khớp kiểu yêu cầu let + me + động từ",
+      "will I": "hỏi về hành động tương lai của mình, không phải cách xin người khác cho phép thông thường"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_eee4755b1793": {
+    "options": {
+      "does she": "hiện tại đơn nhưng vế chính khẳng định thường cần đuôi phủ định; đại từ she cũng không có căn cứ thông thường từ James",
+      "doesn’t she": "đúng dạng does phủ định với owns, nhưng nguồn chọn she không khớp cách hiểu thông thường về James; cần doesn’t he hoặc đại từ phù hợp ngữ cảnh",
+      "do she": "do không hòa hợp she ở hiện tại đơn, và không đúng cực tính",
+      "don’t she": "don’t không hòa hợp she; cần doesn’t với chủ ngữ ngôi ba số ít"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_713e98061a48": {
+    "options": {
+      "didn’t I": "không khớp cực tính của mệnh đề chính I didn’t think",
+      "did I": "là cách đặt đuôi theo mệnh đề chính phủ định I didn’t think",
+      "didn’t they": "they thay cho remarks và đuôi phủ định theo counted; không theo mệnh đề chính",
+      "did they": "khóa nguồn chọn đuôi theo ý phủ định với remarks nhưng cần rà cách phân tích; nếu theo mệnh đề chính thì did I phù hợp hơn"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_a2d7f0a1a08e": {
+    "options": {
+      "will you": "đề nghị người khác cho phép mình dùng phòng tắm; là khóa nguồn",
+      "may I": "cũng là cách xin phép trực tiếp, phù hợp với nghĩa người nói xin dùng phòng tắm",
+      "shall we": "gợi ý cùng làm, không phù hợp người nói xin phép dùng phòng tắm một mình",
+      "don’t we": "đuôi hiện tại đơn cho chủ ngữ we, không khớp lời đề nghị let me"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_746525fdd0a1": {
+    "options": {
+      "hasn’t she": "khóa nguồn dùng đuôi hiện tại hoàn thành, nhưng mệnh đề trước có suy luận về trạng thái ở thời điểm quá khứ; cần rà đuôi như wasn’t she",
+      "have she": "have không hòa hợp she và đuôi khẳng định không phù hợp cách xác nhận thông thường",
+      "has she": "đuôi khẳng định hiện tại hoàn thành, không khớp cách hỏi xác nhận vế khẳng định",
+      "mustn’t she": "có thể là đuôi của một số câu must, nhưng với must have been và mốc quá khứ, câu hỏi đuôi thường phản ánh trạng thái đã xảy ra hơn là nghĩa bắt buộc"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_afdbf8ff55fa": {
+    "options": {
+      "whose": "chỉ sở hữu và cần danh từ tiếp sau, không nối trực tiếp với I paid a visit",
+      "which": "chỉ địa điểm Dalat nhưng pay a visit cần to khi có tân ngữ địa điểm; dạng chuẩn to which",
+      "where": "chỉ nơi chốn và có thể liên kết ý ở Đà Lạt; cụm pay a visit vẫn cần xét nghĩa viếng thăm địa điểm, nên nguồn không đủ căn cứ khẳng định which riêng lẻ đúng",
+      "that": "không dùng trong mệnh đề quan hệ không xác định sau dấu phẩy"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_acb0f361aa47": {
+    "options": {
+      "It is": "là khóa nguồn, tạo chủ ngữ hình thức it; câu tự nhiên hơn nếu viết It is wonderful that ... hoặc How wonderful it is that ...",
+      "is it": "đảo trợ động từ và chủ ngữ như câu hỏi, không phù hợp mệnh đề trần thuật ở đây",
+      "It does": "trợ động từ does không thể thay cho be trong cấu trúc cảm thán/đánh giá này",
+      "the thing": "cụm danh từ không tạo vị ngữ chính hoàn chỉnh trước that"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_2651d8092ccf": {
+    "options": {
+      "with the influx of young and emerging new talents": "cụm giới từ with + danh từ giải thích yếu tố đi cùng sự cải thiện chất lượng; phù hợp với ý nguồn",
+      "the influx of young and new talents emerge": "thêm mệnh đề độc lập mà thiếu liên từ/dấu câu và emerge không hòa hợp danh từ influx số ít",
+      "emerging the influx of the young and talents": "emerge thường là nội động từ, không dùng với tân ngữ the influx theo cách này",
+      "to emerge the new young talents influx": "emerge cũng không dùng như động từ sai khiến có tân ngữ; cấu trúc to-infinitive này không giải thích tự nhiên sự cải thiện"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_7c3d8926893f": {
+    "options": {
+      "such a person who": "chỉ một kiểu người như vậy, who mở mệnh đề quan hệ làm chủ ngữ criticized; là khóa nguồn",
+      "such persons who": "cũng có thể diễn tả nhiều người thuộc kiểu đó, tuy persons trang trọng và kém tự nhiên hơn people",
+      "such persons that": "that có thể dùng trong mệnh đề quan hệ xác định chỉ người; câu kém tự nhiên hơn nhưng không sai tuyệt đối",
+      "persons who": "cũng có thể đúng về ngữ pháp, nghĩa người chỉ trích công việc người khác; thiếu sắc thái nhấn mạnh kiểu người như vậy của such"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_15347f791103": {
+    "options": {
+      "grow up": "đúng nghĩa lớn lên nhưng không hòa hợp tự nhiên với wanted quá khứ; when I grew up là một cách phối thì hợp hơn",
+      "talk about": "nghĩa là nói về và cần tân ngữ; không phù hợp ý nghề nghiệp khi lớn lên",
+      "agree with": "nghĩa là đồng ý với ai/điều gì và cần đối tượng; không chỉ giai đoạn trưởng thành",
+      "get up": "nghĩa là thức dậy, không diễn tả lớn lên/trưởng thành"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_8e7d7c643d62": {
+    "options": {
+      "take into account": "nghĩa là cân nhắc; cần tân ngữ trực tiếp như take their children’s education into account, không dùng for trong cấu trúc này",
+      "make all the conditions": "khóa nguồn muốn nói tạo điều kiện, nhưng kết hợp này kém tự nhiên; create suitable conditions for/make provision for phù hợp hơn",
+      "get a measure of": "nghĩa là có được cảm nhận/ước lượng về điều gì, cần tân ngữ sau of, không hợp ý tạo điều kiện",
+      "put into effect": "nghĩa là thực hiện/đưa một kế hoạch vào hiệu lực, cần đối tượng là kế hoạch/chính sách, không tự kết hợp với for để nói tạo điều kiện"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_01c9cfdcc511": {
+    "options": {
+      "studied": "quá khứ đơn kể việc học trong quá khứ, không nhấn mạnh thời lượng đã tích lũy đến hạn last June",
+      "was studying": "quá khứ tiếp diễn nói việc đang diễn ra ở một mốc; không trực tiếp diễn đạt đã học được năm năm trước hạn ấy",
+      "have studied": "hiện tại hoàn thành là khóa nguồn nhưng không phù hợp với hạn rõ ràng trong quá khứ last June",
+      "had studied": "quá khứ hoàn thành phù hợp với by the end of last June và khoảng thời gian five years"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_8976847c069e": {
+    "options": {
+      "to discuss": "dạng wh-word + to-infinitive sau decide là đúng về cấu trúc; tuy nhiên discuss cần tân ngữ trực tiếp, nên câu tự nhiên hơn là when to discuss his future career with his parents",
+      "is discussing": "thiếu chủ ngữ he trong mệnh đề nghi vấn gián tiếp sau when và không khớp ý quyết định khi nào sẽ bàn",
+      "will discuss": "cũng thiếu chủ ngữ he sau when; cần when he will discuss ... nếu dùng mệnh đề hữu hạn",
+      "discussing": "không tạo cấu trúc when + to-infinitive hay mệnh đề nghi vấn đầy đủ làm bổ ngữ cho decide"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_0fd2e5f7af5a": {
+    "options": {
+      "increase": "dạng nguyên mẫu, không hòa hợp chủ ngữ Rate số ít hay mốc quá khứ 2018",
+      "was increasing": "quá khứ tiếp diễn có thể miêu tả xu hướng đang tăng nhưng câu nêu mức tăng hoàn tất ở quý cụ thể",
+      "has increased": "hiện tại hoàn thành không tự nhiên với mốc quý ba năm 2018 đã kết thúc",
+      "had increased": "khóa nguồn dùng quá khứ hoàn thành nhưng không nêu mốc quá khứ sau việc tăng; increased (không có trong lựa chọn) tự nhiên hơn khi báo cáo số liệu quý ba"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_57207416a052": {
+    "options": {
+      "add up": "cộng các khoản lại thành tổng, là khóa nguồn",
+      "work out": "tính toán/tìm ra tổng chi phí, cũng đúng và rất tự nhiên trong ngữ cảnh này",
+      "get at": "nghĩa là tiếp cận, ám chỉ hoặc tìm ra điều gì theo cách khác, không trực tiếp nói tính tổng chi phí",
+      "account for": "giải thích nguyên nhân, hoặc chiếm một phần của tổng; không mang nghĩa tính tổng"
+    },
+    "flag": true,
+    "omit_source": true
+  },
+  "g_adv_807abc2da314": {
+    "options": {
+      "was named": "tạo thêm một vị ngữ bị động độc lập sau dấu phẩy mà thiếu liên từ; đây là khóa nguồn cần biên tập thêm and",
+      "having been named": "dạng phân từ hoàn thành bị động bổ sung thông tin tên gọi có trước sự phát triển dân sự, có thể phù hợp nếu ngữ cảnh thời gian hỗ trợ",
+      "when it has been named": "hiện tại hoàn thành không khớp mốc sự kiện năm 1944, và when mang quan hệ thời gian không tự nhiên",
+      "which had been named": "mệnh đề quan hệ có thể nói sân bay đã được đặt tên trước đó, nhưng cần xét tiền ngữ của which và trình tự sự việc"
+    },
+    "flag": true,
+    "omit_source": true
+  }
+}

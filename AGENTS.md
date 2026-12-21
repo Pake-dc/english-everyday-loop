@@ -12,5 +12,6 @@
   `../Source de thi/` — chỉ quét/cập nhật vào app khi được yêu cầu rõ ràng.
 - Sửa dữ liệu xong phải chạy `python3 tools/check_data.py` và `npm run build`.
 - Không tự bịa đáp án/lời thoại/đề; thiếu thì để trống, báo lại chủ dự án.
+- Giải thích Ngữ pháp (`e`): nêu nguyên văn đáp án `o[a]` và phân tích nguyên văn từng lựa chọn, kèm bản dịch đầy đủ. Viết một đoạn liền mạch. App xáo vị trí đáp án, vì vậy không ghi chữ cái A/B/C/D theo thứ tự gốc trong lời giải.
 - Audio luyện nghe: tạo bằng `tools/gen_audio.py` (giọng hệ thống, miễn phí);
   giọng người thật/TTS trả phí thì bỏ vào `../Voice luyen nghe/` chờ xử lý.

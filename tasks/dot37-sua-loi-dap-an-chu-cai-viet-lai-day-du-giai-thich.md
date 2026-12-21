@@ -1,6 +1,6 @@
 # Đợt 37 — Lỗi nặng: giải thích Ngữ pháp ghi sai chữ cái đáp án do app xáo vị trí; viết lại ĐẦY ĐỦ theo đúng mức chi tiết chủ dự án yêu cầu
 
-Trạng thái: **Chờ Codex xử lý — ưu tiên cao, ảnh hưởng toàn bộ 3822 câu Ngữ pháp**
+Trạng thái: **Codex đã triển khai đủ 3.822/3.822 câu, kiểm tra dữ liệu/build và kiểm thử trình duyệt PASS. Chờ QC nội dung độc lập trước khi deploy.**
 
 ## Lỗi chủ dự án phát hiện (có ảnh chụp màn hình)
 
@@ -100,3 +100,28 @@ for x in data:
 - Kết quả 2 script kiểm tra ở trên (phải đều 0 lỗi).
 - Kết quả `check:data` + `build`.
 - Không tự `git push`.
+
+## Kết quả triển khai của Codex
+
+- Cập nhật `public/data/grammar.json` cho cả **3.822/3.822 câu** (14.690 lựa chọn). Mỗi lời giải mở đầu bằng nguyên văn đáp án đúng, giải thích quy tắc, nêu lý do/nhận xét riêng cho từng lựa chọn và kết thúc bằng bản dịch tiếng Việt. Toàn bộ trường `e` là một đoạn văn. Độ dài trung vị từ 234,5 lên 1.101 ký tự.
+- Tìm lại bản trích xuất hai tài liệu chuyên đề 1–25 của Đợt 30 và đối chiếu theo câu hỏi + toàn bộ lựa chọn. Khớp 3.200 câu, lưu trích đoạn nguồn kèm tên tài liệu và vị trí dòng trong `dot37/source-matches.json`. Trong kết quả cuối, **1.821 câu dùng lại trực tiếp phần phân tích lựa chọn của nguồn**, **2.001 câu bổ sung phân tích dựa trên quy tắc ngữ pháp, nghĩa/collocation, lời giải cũ và các nhận xét nguồn còn có thể dùng**. Có 217 bản ghi được biên tập riêng để xử lý các lỗi, trường hợp mơ hồ hoặc nội dung từng bị cắt. Đã rà thêm ghi chú trong `Grammar.docx` và danh sách lỗi nguồn Đợt 35.
+- Lưu 20 lô (tối đa 200 câu/lô) trong `dot37/batches/`, bản dữ liệu ban đầu trong `dot37/baseline.json`, các trường hợp biên tập riêng trong `dot37/overrides.json`, tiến độ từng ID trong `dot37/progress.json`. `dot37/rewrite.py` tạo lại lời giải từ nguồn đã lưu; chỉ ghi vào dữ liệu app khi gọi với `--apply`.
+- So sánh object JSON từng câu với baseline, xác nhận toàn bộ trường ngoài `e` giữ nguyên. Diff dữ liệu chỉ có đúng 3.822 dòng giải thích thay đổi. ID, phương án, khóa chấm và tiến trình học được bảo toàn.
+- Thêm kiểm tra lời giải Ngữ pháp vào `tools/check_data.py` để phát hiện chữ cái đáp án cố định, thiếu nội dung đáp án/lựa chọn hoặc bản dịch. Cập nhật hướng dẫn `AGENTS.md` và `CLAUDE.md` theo chuẩn mới. Bump cache PWA lên `aptis-shell-v7` để bản phát hành tiếp theo lấy dữ liệu mới thay cho bản giải thích đã lưu.
+
+| Kiểm tra | Kết quả |
+|---|---:|
+| Câu còn ghi `Đáp án A/B/C/D` | 0 |
+| Câu thiếu nguyên văn đáp án đúng ở đầu lời giải | 0 |
+| Câu thiếu phân tích một trong các lựa chọn | 0 |
+| Câu thiếu bản dịch hoặc có dòng mới trong `e` | 0 |
+| Câu chưa viết lại `e` | 0 |
+| `npm run check:data` | PASS (8.034 ID duy nhất, g = 3.822) |
+| `npm run build` | PASS |
+| `dist/data/grammar.json` so với dữ liệu chính | Trùng khớp |
+
+Chrome trên viewport 430×932: thử lại câu Dick ở cả bốn vị trí hiển thị A/B/C/D, chọn đáp án đúng và sai, bấm kiểm tra, tải lại phiên đã chấm. Đáp án `used to have` luôn được tô đúng, lời giải hiển thị đầy đủ đúng nội dung JSON. Thử thêm câu ba lựa chọn `g_0001`. Cả 5 trường hợp PASS, không cuộn ngang, không có lỗi runtime. Kết quả chi tiết tại `dot37/browser-verification.json`.
+
+**QC nội dung nguồn:** Ghi nhận 112 câu có điểm cần rà lại do phương án có thể cùng đúng, lỗi câu/khóa gốc hoặc khác biệt cách dùng. Các nhận xét liên quan đã đưa vào lời giải. Trong đó có 5 câu chứa nhãn phương án gộp như `Both B and C`; lời giải đã chỉ rõ các từ được gọi tên bằng nhãn gốc. Việc sửa chính nội dung các phương án hoặc khóa chấm cần quyết định biên tập riêng vì yêu cầu Đợt 37 chỉ cho sửa `e`. Đây là kiểm tra toàn bộ về cấu trúc và đối chiếu ngữ nghĩa theo nhóm, kèm biên tập riêng các trường hợp đã phát hiện, chưa phải duyệt độc lập từng câu bởi giáo viên/QC.
+
+Bàn giao `dot37/qc.json` (tổng hợp kết quả và danh sách câu cần rà), chạy lại `python3 tasks/dot37/verify.py` sau khi build nếu cần đối chiếu. Codex chưa commit/push.
