@@ -6895,6 +6895,2734 @@
       "vi": "rau củ",
       "topic": "general",
       "ex": ""
+    },
+    {
+      "w": "experiential",
+      "pos": "adj",
+      "vi": "thuộc trải nghiệm thực tế",
+      "topic": "general",
+      "ex": "However, an alternative approach known as experiential travel has emerged.",
+      "id": "vw_0863"
+    },
+    {
+      "w": "ecotourism",
+      "pos": "n",
+      "vi": "du lịch sinh thái",
+      "topic": "general",
+      "ex": "Ecotourism can provide plenty of this.",
+      "id": "vw_0864"
+    },
+    {
+      "w": "pollen",
+      "pos": "n",
+      "vi": "phấn hoa",
+      "topic": "general",
+      "ex": "By observing these movements, other bees can easily find the flowers and collect pollen.",
+      "id": "vw_0865"
+    },
+    {
+      "w": "colony",
+      "pos": "n",
+      "vi": "đàn ong sống chung",
+      "topic": "general",
+      "ex": "All these activities work together to ensure the survival and development of the colony.",
+      "id": "vw_0866"
+    },
+    {
+      "w": "itinerary",
+      "pos": "n",
+      "vi": "lịch trình chuyến đi",
+      "topic": "general",
+      "ex": "Tour groups often follow fixed itineraries and visit popular tourist attractions.",
+      "id": "vw_0867"
+    },
+    {
+      "w": "pheromone",
+      "pos": "n",
+      "vi": "chất hóa học dùng để truyền tín hiệu giữa các cá thể",
+      "topic": "general",
+      "ex": "The queen bee releases specific pheromones to attract male bees (drones) during mating.",
+      "id": "vw_0868"
+    },
+    {
+      "w": "suitcase",
+      "pos": "n",
+      "vi": "va li",
+      "topic": "general",
+      "ex": "My suitcase was very heavy, so I needed help carrying it.",
+      "id": "vw_0869"
+    },
+    {
+      "w": "furniture",
+      "pos": "n",
+      "vi": "đồ nội thất",
+      "topic": "general",
+      "ex": "We've got much furniture, but we still need a table.",
+      "id": "vw_0870"
+    },
+    {
+      "w": "railway",
+      "pos": "n",
+      "vi": "đường sắt",
+      "topic": "general",
+      "ex": "Its owner chose this place because it was near a river and railway.",
+      "id": "vw_0871"
+    },
+    {
+      "w": "strength",
+      "pos": "n",
+      "vi": "sức mạnh thể chất",
+      "topic": "general",
+      "ex": "He started high school in the new country, and in his free time he did some strength training.",
+      "id": "vw_0872"
+    },
+    {
+      "w": "bodybuilding",
+      "pos": "n",
+      "vi": "môn thể hình",
+      "topic": "general",
+      "ex": "Jay was very good at this, and he entered bodybuilding competitions.",
+      "id": "vw_0873"
+    },
+    {
+      "w": "agency",
+      "pos": "n",
+      "vi": "công ty cung cấp dịch vụ",
+      "topic": "general",
+      "ex": "At one of those events, an acting agency saw home and gave him a starring role.",
+      "id": "vw_0874"
+    },
+    {
+      "w": "souvenir",
+      "pos": "n",
+      "vi": "đồ lưu niệm",
+      "topic": "general",
+      "ex": "They sell a lot of things, including Bronte’s books and souvenirs.",
+      "id": "vw_0875"
+    },
+    {
+      "w": "security",
+      "pos": "n",
+      "vi": "sự an toàn; an ninh",
+      "topic": "general",
+      "ex": "When you arrive at the main entrance, the security staff will ask your name and student number.",
+      "id": "vw_0876"
+    },
+    {
+      "w": "register",
+      "pos": "v",
+      "vi": "đăng ký",
+      "topic": "general",
+      "ex": "He will check your details, register you on the system, and give you a library card.",
+      "id": "vw_0877"
+    },
+    {
+      "w": "reserve",
+      "pos": "v",
+      "vi": "đặt trước",
+      "topic": "general",
+      "ex": "Besides using their resources, you can reserve one of their study rooms.",
+      "id": "vw_0878"
+    },
+    {
+      "w": "blender",
+      "pos": "n",
+      "vi": "máy xay",
+      "topic": "general",
+      "ex": "Put all the fruit into a blender, press the button and wait until the juice is thick.",
+      "id": "vw_0879"
+    },
+    {
+      "w": "passport",
+      "pos": "n",
+      "vi": "hộ chiếu",
+      "topic": "general",
+      "ex": "If you want to visit my country as a tourist, you must have a passport.",
+      "id": "vw_0880"
+    },
+    {
+      "w": "narrow",
+      "pos": "adj",
+      "vi": "chật hẹp",
+      "topic": "general",
+      "ex": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car.",
+      "id": "vw_0881"
+    },
+    {
+      "w": "parking",
+      "pos": "n",
+      "vi": "việc đỗ xe; chỗ đỗ xe",
+      "topic": "general",
+      "ex": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car.",
+      "id": "vw_0882"
+    },
+    {
+      "w": "intend",
+      "pos": "v",
+      "vi": "dự định",
+      "topic": "general",
+      "ex": "Who intends to change their means of transport?",
+      "id": "vw_0883"
+    },
+    {
+      "w": "persuade",
+      "pos": "v",
+      "vi": "thuyết phục",
+      "topic": "general",
+      "ex": "I even persuaded two colleagues to join me.",
+      "id": "vw_0884"
+    },
+    {
+      "w": "mobility",
+      "pos": "n",
+      "vi": "khả năng di chuyển",
+      "topic": "general",
+      "ex": "I've bought a lot of clothes from Fashion Factory because I struggle with mobility, so a quality online shop is very important to me.",
+      "id": "vw_0885"
+    },
+    {
+      "w": "patience",
+      "pos": "n",
+      "vi": "sự kiên nhẫn",
+      "topic": "general",
+      "ex": "I don't have the patience to wait for my items.",
+      "id": "vw_0886"
+    },
+    {
+      "w": "exception",
+      "pos": "n",
+      "vi": "ngoại lệ",
+      "topic": "general",
+      "ex": "Shopping at the Fashion Factory is no exception.",
+      "id": "vw_0887"
+    },
+    {
+      "w": "enthusiastic",
+      "pos": "adj",
+      "vi": "nhiệt tình",
+      "topic": "general",
+      "ex": "They are friendlier and more enthusiastic than some of the staff in other shops in town, and they understand the products.",
+      "id": "vw_0888"
+    },
+    {
+      "w": "clothing",
+      "pos": "n",
+      "vi": "quần áo",
+      "topic": "general",
+      "ex": "Fashion Factory doesn't have a lot of men's clothing.",
+      "id": "vw_0889"
+    },
+    {
+      "w": "purchase",
+      "pos": "n",
+      "vi": "món hàng được mua",
+      "topic": "general",
+      "ex": "Who takes advantage of returning purchases?",
+      "id": "vw_0890"
+    },
+    {
+      "w": "waiter",
+      "pos": "n",
+      "vi": "nhân viên phục vụ bàn",
+      "topic": "general",
+      "ex": "We arrived on time and the waiter was friendly.",
+      "id": "vw_0891"
+    },
+    {
+      "w": "flavour",
+      "pos": "n",
+      "vi": "hương vị",
+      "topic": "general",
+      "ex": "Every dish we ordered was full of flavour, and the chef came to ask if we were happy.",
+      "id": "vw_0892"
+    },
+    {
+      "w": "excellent",
+      "pos": "adj",
+      "vi": "xuất sắc; rất tốt",
+      "topic": "general",
+      "ex": "I chose this restaurant because a friend said the music was excellent, and he was right.",
+      "id": "vw_0893"
+    },
+    {
+      "w": "afford",
+      "pos": "v",
+      "vi": "có đủ tiền để chi trả",
+      "topic": "general",
+      "ex": "I will be back as soon as I can afford it.",
+      "id": "vw_0894"
+    },
+    {
+      "w": "portion",
+      "pos": "n",
+      "vi": "khẩu phần",
+      "topic": "general",
+      "ex": "A small plate of pasta cost almost twenty pounds, which seems far too high for the size of the portion.",
+      "id": "vw_0895"
+    },
+    {
+      "w": "dessert",
+      "pos": "n",
+      "vi": "món tráng miệng",
+      "topic": "general",
+      "ex": "By the time we finished dessert, I was ready to go home.",
+      "id": "vw_0896"
+    },
+    {
+      "w": "glare",
+      "pos": "n",
+      "vi": "ánh sáng chói gây khó chịu",
+      "topic": "general",
+      "ex": "I had to move my chair to avoid the glare, and my eyes hurt by the end of the night.",
+      "id": "vw_0897"
+    },
+    {
+      "w": "reservation",
+      "pos": "n",
+      "vi": "việc đặt chỗ trước",
+      "topic": "general",
+      "ex": "Who found it difficult to make a reservation at the restaurant?",
+      "id": "vw_0898"
+    },
+    {
+      "w": "tasty",
+      "pos": "adj",
+      "vi": "ngon",
+      "topic": "general",
+      "ex": "Who thinks the dishes were very tasty?",
+      "id": "vw_0899"
+    },
+    {
+      "w": "unreasonable",
+      "pos": "adj",
+      "vi": "không hợp lý",
+      "topic": "general",
+      "ex": "Who thinks the cost of the meals was unreasonable?",
+      "id": "vw_0900"
+    },
+    {
+      "w": "highlight",
+      "pos": "n",
+      "vi": "điểm nổi bật",
+      "topic": "general",
+      "ex": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there.",
+      "id": "vw_0901"
+    },
+    {
+      "w": "pause",
+      "pos": "v",
+      "vi": "tạm dừng",
+      "topic": "general",
+      "ex": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there.",
+      "id": "vw_0902"
+    },
+    {
+      "w": "briefly",
+      "pos": "adv",
+      "vi": "trong thời gian ngắn",
+      "topic": "general",
+      "ex": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there.",
+      "id": "vw_0903"
+    },
+    {
+      "w": "proof",
+      "pos": "n",
+      "vi": "bằng chứng",
+      "topic": "general",
+      "ex": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there.",
+      "id": "vw_0904"
+    },
+    {
+      "w": "contemplation",
+      "pos": "n",
+      "vi": "sự suy ngẫm sâu sắc",
+      "topic": "general",
+      "ex": "However, visitors rarely have enough time for real contemplation and engagement with these places.",
+      "id": "vw_0905"
+    },
+    {
+      "w": "engagement",
+      "pos": "n",
+      "vi": "sự tham gia và gắn kết",
+      "topic": "general",
+      "ex": "However, visitors rarely have enough time for real contemplation and engagement with these places.",
+      "id": "vw_0906"
+    },
+    {
+      "w": "emerge",
+      "pos": "v",
+      "vi": "xuất hiện",
+      "topic": "general",
+      "ex": "However, an alternative approach known as experiential travel has emerged.",
+      "id": "vw_0907"
+    },
+    {
+      "w": "necessarily",
+      "pos": "adv",
+      "vi": "nhất thiết",
+      "topic": "general",
+      "ex": "It allows tourists to explore places freely without necessarily following a fixed schedule.",
+      "id": "vw_0908"
+    },
+    {
+      "w": "authentic",
+      "pos": "adj",
+      "vi": "chân thực; mang bản sắc địa phương",
+      "topic": "general",
+      "ex": "They can enjoy authentic experiences, such as living with local people, cooking, cleaning or taking part in seasonal festivals.",
+      "id": "vw_0909"
+    },
+    {
+      "w": "observer",
+      "pos": "n",
+      "vi": "người quan sát",
+      "topic": "general",
+      "ex": "As a result, they rarely have enough time to truly experience the places they visit and often remain mere observers of local life.",
+      "id": "vw_0910"
+    },
+    {
+      "w": "seasonal",
+      "pos": "adj",
+      "vi": "theo mùa",
+      "topic": "general",
+      "ex": "They can enjoy authentic experiences, such as living with local people, cooking, cleaning or taking part in seasonal festivals.",
+      "id": "vw_0911"
+    },
+    {
+      "w": "self-awareness",
+      "pos": "n",
+      "vi": "sự tự nhận thức",
+      "topic": "general",
+      "ex": "In addition, experiential travel provides tourists with an opportunity to develop self-awareness and learn more about themselves.",
+      "id": "vw_0912"
+    },
+    {
+      "w": "broaden",
+      "pos": "v",
+      "vi": "mở rộng",
+      "topic": "general",
+      "ex": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons.",
+      "id": "vw_0913"
+    },
+    {
+      "w": "rewarding",
+      "pos": "adj",
+      "vi": "đem lại sự hài lòng và giá trị",
+      "topic": "general",
+      "ex": "Therefore, this type of travel is not only rewarding but also highly educational.",
+      "id": "vw_0914"
+    },
+    {
+      "w": "holidaymaker",
+      "pos": "n",
+      "vi": "người đi nghỉ",
+      "topic": "general",
+      "ex": "Traditional tours often involve holidaymakers queuing at popular tourist attractions, staying in standard hotels and following fixed itineraries.",
+      "id": "vw_0915"
+    },
+    {
+      "w": "queue",
+      "pos": "v",
+      "vi": "xếp hàng",
+      "topic": "general",
+      "ex": "Traditional tours often involve holidaymakers queuing at popular tourist attractions, staying in standard hotels and following fixed itineraries.",
+      "id": "vw_0916"
+    },
+    {
+      "w": "pre-arranged",
+      "pos": "adj",
+      "vi": "được sắp xếp trước",
+      "topic": "general",
+      "ex": "They have to move quickly from one pre-arranged destination to another, leaving little opportunity to explore new places.",
+      "id": "vw_0917"
+    },
+    {
+      "w": "expansion",
+      "pos": "n",
+      "vi": "sự mở rộng",
+      "topic": "general",
+      "ex": "The expansion of tourism is inevitable, and experiential travel is no exception.",
+      "id": "vw_0918"
+    },
+    {
+      "w": "inevitable",
+      "pos": "adj",
+      "vi": "không thể tránh khỏi",
+      "topic": "general",
+      "ex": "The expansion of tourism is inevitable, and experiential travel is no exception.",
+      "id": "vw_0919"
+    },
+    {
+      "w": "emphasis",
+      "pos": "n",
+      "vi": "sự nhấn mạnh; sự chú trọng",
+      "topic": "general",
+      "ex": "In contrast, experiential travel places greater emphasis on sustainability.",
+      "id": "vw_0920"
+    },
+    {
+      "w": "sustainability",
+      "pos": "n",
+      "vi": "tính bền vững",
+      "topic": "general",
+      "ex": "In contrast, experiential travel places greater emphasis on sustainability.",
+      "id": "vw_0921"
+    },
+    {
+      "w": "sightseeing",
+      "pos": "n",
+      "vi": "việc tham quan thắng cảnh",
+      "topic": "general",
+      "ex": "It encourages tourists to respect the local environment, cultural values and traditions rather than simply focusing on sightseeing.",
+      "id": "vw_0922"
+    },
+    {
+      "w": "preserve",
+      "pos": "v",
+      "vi": "giữ gìn; bảo tồn",
+      "topic": "general",
+      "ex": "By promoting responsible travel practices, this approach can help protect destinations and preserve their unique identities for future generations.",
+      "id": "vw_0923"
+    },
+    {
+      "w": "identity",
+      "pos": "n",
+      "vi": "bản sắc",
+      "topic": "general",
+      "ex": "These features do more than improve its visual appeal; they can also express local history and cultural identity.",
+      "id": "vw_0924"
+    },
+    {
+      "w": "hefty",
+      "pos": "adj",
+      "vi": "rất lớn, nhất là giá tiền",
+      "topic": "general",
+      "ex": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay.",
+      "id": "vw_0925"
+    },
+    {
+      "w": "outlay",
+      "pos": "n",
+      "vi": "khoản tiền bỏ ra",
+      "topic": "general",
+      "ex": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay.",
+      "id": "vw_0926"
+    },
+    {
+      "w": "hive",
+      "pos": "n",
+      "vi": "tổ ong",
+      "topic": "general",
+      "ex": "They can also detect vibrations and sounds produced by other bees inside the hive.",
+      "id": "vw_0927"
+    },
+    {
+      "w": "waggle",
+      "pos": "n",
+      "vi": "chuyển động lắc lư",
+      "topic": "general",
+      "ex": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily.",
+      "id": "vw_0928"
+    },
+    {
+      "w": "duration",
+      "pos": "n",
+      "vi": "khoảng thời gian kéo dài",
+      "topic": "general",
+      "ex": "The direction of its movements indicates where the flowers are located, while the duration of the waggle dance tells other bees how far away the food source is.",
+      "id": "vw_0929"
+    },
+    {
+      "w": "distinguish",
+      "pos": "v",
+      "vi": "phân biệt",
+      "topic": "general",
+      "ex": "Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources.",
+      "id": "vw_0930"
+    },
+    {
+      "w": "distant",
+      "pos": "adj",
+      "vi": "xa",
+      "topic": "general",
+      "ex": "Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources.",
+      "id": "vw_0931"
+    },
+    {
+      "w": "circular",
+      "pos": "adj",
+      "vi": "theo hình tròn",
+      "topic": "general",
+      "ex": "When flowers are located within 50 metres of the hive, worker bees usually perform a circular dance to inform others about the food.",
+      "id": "vw_0932"
+    },
+    {
+      "w": "substance",
+      "pos": "n",
+      "vi": "chất",
+      "topic": "general",
+      "ex": "Honey bees use special chemical substances called pheromones to communicate with each other and protect their colony.",
+      "id": "vw_0933"
+    },
+    {
+      "w": "queen",
+      "pos": "n",
+      "vi": "ong chúa",
+      "topic": "general",
+      "ex": "The queen bee releases specific pheromones to attract male bees (drones) during mating.",
+      "id": "vw_0934"
+    },
+    {
+      "w": "drone",
+      "pos": "n",
+      "vi": "ong đực",
+      "topic": "general",
+      "ex": "The queen bee releases specific pheromones to attract male bees (drones) during mating.",
+      "id": "vw_0935"
+    },
+    {
+      "w": "intruder",
+      "pos": "n",
+      "vi": "kẻ xâm nhập",
+      "topic": "general",
+      "ex": "These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings.",
+      "id": "vw_0936"
+    },
+    {
+      "w": "sting",
+      "pos": "n",
+      "vi": "ngòi chích của ong",
+      "topic": "general",
+      "ex": "These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings.",
+      "id": "vw_0937"
+    },
+    {
+      "w": "scent",
+      "pos": "n",
+      "vi": "mùi hương",
+      "topic": "general",
+      "ex": "For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources.",
+      "id": "vw_0938"
+    },
+    {
+      "w": "detect",
+      "pos": "v",
+      "vi": "phát hiện",
+      "topic": "general",
+      "ex": "They can also detect vibrations and sounds produced by other bees inside the hive.",
+      "id": "vw_0939"
+    },
+    {
+      "w": "vibration",
+      "pos": "n",
+      "vi": "sự rung động",
+      "topic": "general",
+      "ex": "They can also detect vibrations and sounds produced by other bees inside the hive.",
+      "id": "vw_0940"
+    },
+    {
+      "w": "robotic",
+      "pos": "adj",
+      "vi": "thuộc rô bốt",
+      "topic": "general",
+      "ex": "Scientists once conducted an interesting experiment by introducing a small robotic bee into a honey bee colony.",
+      "id": "vw_0941"
+    },
+    {
+      "w": "nectar",
+      "pos": "n",
+      "vi": "mật hoa",
+      "topic": "general",
+      "ex": "The robot performed movements similar to the waggle dance to guide real bees towards a field where flowers were believed to contain nectar.",
+      "id": "vw_0942"
+    },
+    {
+      "w": "locate",
+      "pos": "v",
+      "vi": "xác định vị trí",
+      "topic": "general",
+      "ex": "This experiment showed that following dance instructions alone was not always enough for bees to locate food successfully.",
+      "id": "vw_0943"
+    },
+    {
+      "w": "remarkable",
+      "pos": "adj",
+      "vi": "đáng chú ý; phi thường",
+      "topic": "general",
+      "ex": "The honey bee dance is a remarkable communication system that involves several different activities within the colony.",
+      "id": "vw_0944"
+    },
+    {
+      "w": "coordinate",
+      "pos": "v",
+      "vi": "phối hợp",
+      "topic": "general",
+      "ex": "Through their movements, bees can share information about food availability, guide other workers and coordinate their daily tasks.",
+      "id": "vw_0945"
+    },
+    {
+      "w": "survival",
+      "pos": "n",
+      "vi": "sự sống sót",
+      "topic": "general",
+      "ex": "All these activities work together to ensure the survival and development of the colony.",
+      "id": "vw_0946"
+    },
+    {
+      "w": "consume",
+      "pos": "v",
+      "vi": "tiêu thụ",
+      "topic": "general",
+      "ex": "More young adults are becoming interested in homemade dishes because they want to eat healthier, save money and have greater control over what they consume.",
+      "id": "vw_0947"
+    },
+    {
+      "w": "replace",
+      "pos": "v",
+      "vi": "thay thế",
+      "topic": "general",
+      "ex": "For example, you could replace an ingredient with another one, add a new flavour or combine foods that you have never put together before.",
+      "id": "vw_0948"
+    },
+    {
+      "w": "combine",
+      "pos": "v",
+      "vi": "kết hợp",
+      "topic": "general",
+      "ex": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily.",
+      "id": "vw_0949"
+    },
+    {
+      "w": "attempt",
+      "pos": "n",
+      "vi": "sự cố gắng; lần thử",
+      "topic": "general",
+      "ex": "Not every attempt will be successful, but mistakes can provide valuable lessons.",
+      "id": "vw_0950"
+    },
+    {
+      "w": "geographical",
+      "pos": "adj",
+      "vi": "thuộc địa lý",
+      "topic": "general",
+      "ex": "It can introduce people to different cultures, traditions and geographical regions.",
+      "id": "vw_0951"
+    },
+    {
+      "w": "newcomer",
+      "pos": "n",
+      "vi": "người mới tham gia",
+      "topic": "general",
+      "ex": "These activities can help newcomers make friends and feel less isolated.",
+      "id": "vw_0952"
+    },
+    {
+      "w": "isolated",
+      "pos": "adj",
+      "vi": "bị cô lập; tách biệt",
+      "topic": "general",
+      "ex": "These activities can help newcomers make friends and feel less isolated.",
+      "id": "vw_0953"
+    },
+    {
+      "w": "leftover",
+      "pos": "adj",
+      "vi": "còn thừa sau bữa ăn",
+      "topic": "general",
+      "ex": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively.",
+      "id": "vw_0954"
+    },
+    {
+      "w": "pleasure",
+      "pos": "n",
+      "vi": "niềm vui",
+      "topic": "general",
+      "ex": "Best of all, the pleasure of enjoying the final result makes every effort worthwhile.",
+      "id": "vw_0955"
+    },
+    {
+      "w": "architect",
+      "pos": "n",
+      "vi": "kiến trúc sư",
+      "topic": "general",
+      "ex": "For many years, architects and city planners believed that the main purpose of a city was to provide buildings, roads and facilities for economic activities.",
+      "id": "vw_0956"
+    },
+    {
+      "w": "residential",
+      "pos": "adj",
+      "vi": "thuộc khu dân cư",
+      "topic": "general",
+      "ex": "Green areas were often considered less important than shopping centres, offices and residential blocks.",
+      "id": "vw_0957"
+    },
+    {
+      "w": "construction",
+      "pos": "n",
+      "vi": "việc xây dựng",
+      "topic": "general",
+      "ex": "Living in a crowded city can sometimes be exhausting because of traffic noise, construction work and large numbers of people.",
+      "id": "vw_0958"
+    },
+    {
+      "w": "surroundings",
+      "pos": "n",
+      "vi": "môi trường xung quanh",
+      "topic": "general",
+      "ex": "In addition, using environmentally friendly materials when constructing buildings can help reduce damage to nature and create healthier surroundings for future generations.",
+      "id": "vw_0959"
+    },
+    {
+      "w": "lonely",
+      "pos": "adj",
+      "vi": "cô đơn",
+      "topic": "general",
+      "ex": "In large cities, some residents may feel lonely because they have limited contact with their neighbours.",
+      "id": "vw_0960"
+    },
+    {
+      "w": "bench",
+      "pos": "n",
+      "vi": "ghế dài",
+      "topic": "general",
+      "ex": "Creating open areas with benches, playgrounds and outdoor cafés can encourage people to meet naturally.",
+      "id": "vw_0961"
+    },
+    {
+      "w": "playground",
+      "pos": "n",
+      "vi": "sân chơi",
+      "topic": "general",
+      "ex": "Creating open areas with benches, playgrounds and outdoor cafés can encourage people to meet naturally.",
+      "id": "vw_0962"
+    },
+    {
+      "w": "sculpture",
+      "pos": "n",
+      "vi": "tác phẩm điêu khắc",
+      "topic": "general",
+      "ex": "Colourful paintings, sculptures, flower arrangements and creative lighting can completely change the appearance of an area.",
+      "id": "vw_0963"
+    },
+    {
+      "w": "visual",
+      "pos": "adj",
+      "vi": "thuộc thị giác",
+      "topic": "general",
+      "ex": "These features do more than improve its visual appeal; they can also express local history and cultural identity.",
+      "id": "vw_0964"
+    },
+    {
+      "w": "appeal",
+      "pos": "n",
+      "vi": "sức hấp dẫn",
+      "topic": "general",
+      "ex": "These features do more than improve its visual appeal; they can also express local history and cultural identity.",
+      "id": "vw_0965"
+    },
+    {
+      "w": "urban",
+      "pos": "adj",
+      "vi": "thuộc đô thị",
+      "topic": "general",
+      "ex": "Improving the quality of city life requires practical actions from local authorities and urban planners.",
+      "id": "vw_0966"
+    },
+    {
+      "w": "pedestrian-friendly",
+      "pos": "adj",
+      "vi": "thuận tiện và an toàn cho người đi bộ",
+      "topic": "general",
+      "ex": "One effective measure is to increase the number of trees, create pedestrian-friendly streets and provide better public transport.",
+      "id": "vw_0967"
+    },
+    {
+      "w": "layout",
+      "pos": "n",
+      "vi": "cách bố trí",
+      "topic": "general",
+      "ex": "A well-planned layout should include suitable walking paths, comfortable seating, attractive plants and facilities for different age groups.",
+      "id": "vw_0968"
+    },
+    {
+      "w": "disability",
+      "pos": "n",
+      "vi": "khuyết tật",
+      "topic": "general",
+      "ex": "It is also important to make sure that the location is accessible to everyone, including elderly people and those with disabilities.",
+      "id": "vw_0969"
+    },
+    {
+      "w": "mutual",
+      "pos": "adj",
+      "vi": "lẫn nhau; chung giữa các bên",
+      "topic": "general",
+      "ex": "Mutual respect and effective communication create an environment where different strengths can be combined to produce better results.",
+      "id": "vw_0970"
+    },
+    {
+      "w": "overcome",
+      "pos": "v",
+      "vi": "vượt qua",
+      "topic": "general",
+      "ex": "A strong sense of purpose also encourages people to overcome difficulties instead of giving up too easily.",
+      "id": "vw_0971"
+    },
+    {
+      "w": "contribution",
+      "pos": "n",
+      "vi": "sự đóng góp",
+      "topic": "general",
+      "ex": "Although cooperation is important, managers should never forget the value of each person's contribution.",
+      "id": "vw_0972"
+    },
+    {
+      "w": "assign",
+      "pos": "v",
+      "vi": "phân công",
+      "topic": "general",
+      "ex": "For example, allowing someone who is good at communication to lead a presentation may produce better results than assigning tasks without considering personal strengths.",
+      "id": "vw_0973"
+    },
+    {
+      "w": "misunderstanding",
+      "pos": "n",
+      "vi": "sự hiểu lầm",
+      "topic": "general",
+      "ex": "Misunderstandings, personal disagreements and unclear responsibilities can prevent people from completing their tasks effectively.",
+      "id": "vw_0974"
+    },
+    {
+      "w": "conflict",
+      "pos": "n",
+      "vi": "xung đột",
+      "topic": "general",
+      "ex": "It is also important to deal with disagreements early rather than allowing small issues to become serious conflicts.",
+      "id": "vw_0975"
+    },
+    {
+      "w": "adjust",
+      "pos": "v",
+      "vi": "điều chỉnh",
+      "topic": "general",
+      "ex": "Finally, the coach checks progress every few weeks and adjusts the plan when necessary.",
+      "id": "vw_0976"
+    },
+    {
+      "w": "resist",
+      "pos": "v",
+      "vi": "chống lại; không muốn chấp nhận",
+      "topic": "general",
+      "ex": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged.",
+      "id": "vw_0977"
+    },
+    {
+      "w": "principle",
+      "pos": "n",
+      "vi": "nguyên tắc",
+      "topic": "general",
+      "ex": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged.",
+      "id": "vw_0978"
+    },
+    {
+      "w": "objective",
+      "pos": "n",
+      "vi": "mục tiêu",
+      "topic": "general",
+      "ex": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged.",
+      "id": "vw_0979"
+    },
+    {
+      "w": "external",
+      "pos": "adj",
+      "vi": "bên ngoài",
+      "topic": "general",
+      "ex": "This balance helps businesses continue operating effectively despite external pressures.",
+      "id": "vw_0980"
+    },
+    {
+      "w": "predict",
+      "pos": "v",
+      "vi": "dự đoán",
+      "topic": "general",
+      "ex": "Planning for the future has become increasingly challenging because nobody can predict exactly what will happen next.",
+      "id": "vw_0981"
+    },
+    {
+      "w": "uncertainty",
+      "pos": "n",
+      "vi": "sự không chắc chắn",
+      "topic": "general",
+      "ex": "This uncertainty makes it difficult for managers to make long-term decisions.",
+      "id": "vw_0982"
+    },
+    {
+      "w": "long-term",
+      "pos": "adj",
+      "vi": "dài hạn",
+      "topic": "general",
+      "ex": "This uncertainty makes it difficult for managers to make long-term decisions.",
+      "id": "vw_0983"
+    },
+    {
+      "w": "arise",
+      "pos": "v",
+      "vi": "phát sinh",
+      "topic": "general",
+      "ex": "Rather than depending on one fixed plan, businesses need to prepare different possibilities and be ready to respond when unexpected situations arise.",
+      "id": "vw_0984"
+    },
+    {
+      "w": "judgement",
+      "pos": "n",
+      "vi": "sự đánh giá",
+      "topic": "general",
+      "ex": "They also have the vocabulary to explain a judgement clearly instead of simply saying that something was good or bad.",
+      "id": "vw_0985"
+    },
+    {
+      "w": "verdict",
+      "pos": "n",
+      "vi": "kết luận đánh giá",
+      "topic": "general",
+      "ex": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction.",
+      "id": "vw_0986"
+    },
+    {
+      "w": "trustworthy",
+      "pos": "adj",
+      "vi": "đáng tin cậy",
+      "topic": "general",
+      "ex": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction.",
+      "id": "vw_0987"
+    },
+    {
+      "w": "reaction",
+      "pos": "n",
+      "vi": "phản ứng",
+      "topic": "general",
+      "ex": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction.",
+      "id": "vw_0988"
+    },
+    {
+      "w": "praise",
+      "pos": "v",
+      "vi": "khen ngợi",
+      "topic": "general",
+      "ex": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks.",
+      "id": "vw_0989"
+    },
+    {
+      "w": "thoughtful",
+      "pos": "adj",
+      "vi": "sâu sắc; được cân nhắc kỹ",
+      "topic": "general",
+      "ex": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks.",
+      "id": "vw_0990"
+    },
+    {
+      "w": "drama",
+      "pos": "n",
+      "vi": "phim hoặc tác phẩm kịch",
+      "topic": "general",
+      "ex": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks.",
+      "id": "vw_0991"
+    },
+    {
+      "w": "originality",
+      "pos": "n",
+      "vi": "tính độc đáo",
+      "topic": "general",
+      "ex": "Reviewers tend to value originality and artistic ambition, whereas many viewers are simply looking for excitement or comfort.",
+      "id": "vw_0992"
+    },
+    {
+      "w": "ambition",
+      "pos": "n",
+      "vi": "tham vọng",
+      "topic": "general",
+      "ex": "Reviewers tend to value originality and artistic ambition, whereas many viewers are simply looking for excitement or comfort.",
+      "id": "vw_0993"
+    },
+    {
+      "w": "harsh",
+      "pos": "adj",
+      "vi": "gay gắt",
+      "topic": "general",
+      "ex": "A warm review in a respected newspaper may draw attention to a small independent movie that would otherwise be ignored, and a harsh one may put viewers off a big production.",
+      "id": "vw_0994"
+    },
+    {
+      "w": "studio",
+      "pos": "n",
+      "vi": "hãng sản xuất phim",
+      "topic": "general",
+      "ex": "Some researchers, however, believe the effect on ticket sales is smaller than studios fear.",
+      "id": "vw_0995"
+    },
+    {
+      "w": "steer",
+      "pos": "v",
+      "vi": "hướng ai theo một lựa chọn",
+      "topic": "general",
+      "ex": "Even so, hardly anyone doubts that opinions published in the media can steer an audience's choices.",
+      "id": "vw_0996"
+    },
+    {
+      "w": "blockbuster",
+      "pos": "n",
+      "vi": "phim bom tấn",
+      "topic": "general",
+      "ex": "Readers learn that today's blockbusters grew out of earlier experiments with editing, sound and colour.",
+      "id": "vw_0997"
+    },
+    {
+      "w": "editing",
+      "pos": "n",
+      "vi": "việc biên tập; dựng phim",
+      "topic": "general",
+      "ex": "Readers learn that today's blockbusters grew out of earlier experiments with editing, sound and colour.",
+      "id": "vw_0998"
+    },
+    {
+      "w": "reject",
+      "pos": "v",
+      "vi": "bác bỏ; loại bỏ",
+      "topic": "general",
+      "ex": "At this stage, do not judge or reject anything; the aim is to produce as many possibilities as you can.",
+      "id": "vw_0999"
+    },
+    {
+      "w": "transform",
+      "pos": "v",
+      "vi": "biến đổi",
+      "topic": "general",
+      "ex": "Digital tools have transformed the daily work of people who review movies.",
+      "id": "vw_1000"
+    },
+    {
+      "w": "downside",
+      "pos": "n",
+      "vi": "mặt bất lợi",
+      "topic": "general",
+      "ex": "On the downside, a short post or a single number leaves little room for detailed explanation, and the huge number of voices on the internet has made it harder for many writers to earn a decent living.",
+      "id": "vw_1001"
+    },
+    {
+      "w": "decent",
+      "pos": "adj",
+      "vi": "khá tốt; đạt mức chấp nhận được",
+      "topic": "general",
+      "ex": "On the downside, a short post or a single number leaves little room for detailed explanation, and the huge number of voices on the internet has made it harder for many writers to earn a decent living.",
+      "id": "vw_1002"
+    },
+    {
+      "w": "evolve",
+      "pos": "v",
+      "vi": "phát triển và thay đổi dần",
+      "topic": "general",
+      "ex": "The job is evolving rather than disappearing.",
+      "id": "vw_1003"
+    },
+    {
+      "w": "expert",
+      "pos": "n",
+      "vi": "chuyên gia",
+      "topic": "general",
+      "ex": "Despite all this expert advice, many people still turn first to the people closest to them.",
+      "id": "vw_1004"
+    },
+    {
+      "w": "casual",
+      "pos": "adj",
+      "vi": "không chuyên; mang tính tùy hứng",
+      "topic": "general",
+      "ex": "For a lot of people, a casual comment from a colleague at lunch carries more weight than a full-page review from a famous writer, and such personal advice is the most dependable guide of all.",
+      "id": "vw_1005"
+    },
+    {
+      "w": "dependable",
+      "pos": "adj",
+      "vi": "đáng tin cậy",
+      "topic": "general",
+      "ex": "For a lot of people, a casual comment from a colleague at lunch carries more weight than a full-page review from a famous writer, and such personal advice is the most dependable guide of all.",
+      "id": "vw_1006"
+    },
+    {
+      "w": "psychologist",
+      "pos": "n",
+      "vi": "nhà tâm lý học",
+      "topic": "general",
+      "ex": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm.",
+      "id": "vw_1007"
+    },
+    {
+      "w": "factor",
+      "pos": "n",
+      "vi": "yếu tố",
+      "topic": "general",
+      "ex": "According to researchers, the most important factor is the level of difficulty.",
+      "id": "vw_1008"
+    },
+    {
+      "w": "advanced",
+      "pos": "adj",
+      "vi": "ở trình độ cao",
+      "topic": "general",
+      "ex": "A beginner guitar player, for example, will not enjoy repeating the same simple song for an hour, but a very advanced piece will not be enjoyable either.",
+      "id": "vw_1009"
+    },
+    {
+      "w": "occur",
+      "pos": "v",
+      "vi": "xảy ra",
+      "topic": "general",
+      "ex": "When flow does occur, it can be very powerful.",
+      "id": "vw_1010"
+    },
+    {
+      "w": "session",
+      "pos": "n",
+      "vi": "buổi học hoặc luyện tập",
+      "topic": "general",
+      "ex": "It includes sessions of around an hour, with short breaks and at least one rest day each week.",
+      "id": "vw_1011"
+    },
+    {
+      "w": "interrupt",
+      "pos": "v",
+      "vi": "làm gián đoạn",
+      "topic": "general",
+      "ex": "Every time a person is interrupted, the process has to start again.",
+      "id": "vw_1012"
+    },
+    {
+      "w": "concentration",
+      "pos": "n",
+      "vi": "sự tập trung",
+      "topic": "general",
+      "ex": "One study suggests that after a phone call or a message, it can take more than twenty minutes to return to the same level of concentration.",
+      "id": "vw_1013"
+    },
+    {
+      "w": "notification",
+      "pos": "n",
+      "vi": "thông báo",
+      "topic": "general",
+      "ex": "Notifications, noisy colleagues and even a quick look at social media can all break the state.",
+      "id": "vw_1014"
+    },
+    {
+      "w": "headphones",
+      "pos": "n",
+      "vi": "tai nghe",
+      "topic": "general",
+      "ex": "Some wear headphones, which tells other people that they are busy.",
+      "id": "vw_1015"
+    },
+    {
+      "w": "automatic",
+      "pos": "adj",
+      "vi": "tự động",
+      "topic": "general",
+      "ex": "Athletes often say that their movements feel automatic, as if the body knows what to do without being told.",
+      "id": "vw_1016"
+    },
+    {
+      "w": "self-criticism",
+      "pos": "n",
+      "vi": "sự tự phê bình",
+      "topic": "general",
+      "ex": "Brain studies suggest that, during flow, the areas connected with self-criticism become quieter, while the rest of the brain stays very active.",
+      "id": "vw_1017"
+    },
+    {
+      "w": "musician",
+      "pos": "n",
+      "vi": "nhạc công",
+      "topic": "general",
+      "ex": "Musicians and dancers describe a similar feeling of being one with their instrument or their partner.",
+      "id": "vw_1018"
+    },
+    {
+      "w": "athlete",
+      "pos": "n",
+      "vi": "vận động viên",
+      "topic": "general",
+      "ex": "Athletes often say that their movements feel automatic, as if the body knows what to do without being told.",
+      "id": "vw_1019"
+    },
+    {
+      "w": "monitor",
+      "pos": "v",
+      "vi": "theo dõi tiến độ",
+      "topic": "general",
+      "ex": "Training is organised preparation: a teacher or coach designs exercises, sets targets and monitors your progress in controlled conditions, such as a classroom or a gym.",
+      "id": "vw_1020"
+    },
+    {
+      "w": "boost",
+      "pos": "v",
+      "vi": "làm tăng",
+      "topic": "general",
+      "ex": "Each small improvement boosts self-confidence, which makes people more willing to take on unfamiliar challenges.",
+      "id": "vw_1021"
+    },
+    {
+      "w": "self-confidence",
+      "pos": "n",
+      "vi": "sự tự tin",
+      "topic": "general",
+      "ex": "Each small improvement boosts self-confidence, which makes people more willing to take on unfamiliar challenges.",
+      "id": "vw_1022"
+    },
+    {
+      "w": "embarrassed",
+      "pos": "adj",
+      "vi": "cảm thấy xấu hổ",
+      "topic": "general",
+      "ex": "Because progress is rarely quick, learners gradually become more tolerant of slow results and learn to treat their errors calmly instead of feeling embarrassed.",
+      "id": "vw_1023"
+    },
+    {
+      "w": "absorbing",
+      "pos": "adj",
+      "vi": "cuốn hút",
+      "topic": "general",
+      "ex": "Many people also say that an absorbing hobby, such as painting or playing an instrument, helps them forget their worries and recover from a stressful day.",
+      "id": "vw_1024"
+    },
+    {
+      "w": "recover",
+      "pos": "v",
+      "vi": "hồi phục",
+      "topic": "general",
+      "ex": "Many people also say that an absorbing hobby, such as painting or playing an instrument, helps them forget their worries and recover from a stressful day.",
+      "id": "vw_1025"
+    },
+    {
+      "w": "anxiety",
+      "pos": "n",
+      "vi": "sự lo âu",
+      "topic": "general",
+      "ex": "In this way, time spent on an activity we enjoy can help guard against anxiety and low mood.",
+      "id": "vw_1026"
+    },
+    {
+      "w": "pursuit",
+      "pos": "n",
+      "vi": "hoạt động hoặc sở thích theo đuổi",
+      "topic": "general",
+      "ex": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm.",
+      "id": "vw_1027"
+    },
+    {
+      "w": "comforting",
+      "pos": "adj",
+      "vi": "mang lại cảm giác an tâm",
+      "topic": "general",
+      "ex": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm.",
+      "id": "vw_1028"
+    },
+    {
+      "w": "rhythm",
+      "pos": "n",
+      "vi": "nhịp điệu",
+      "topic": "general",
+      "ex": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm.",
+      "id": "vw_1029"
+    },
+    {
+      "w": "vital",
+      "pos": "adj",
+      "vi": "rất quan trọng",
+      "topic": "general",
+      "ex": "Repeating an action also plays a vital part in how the mind grows and learns.",
+      "id": "vw_1030"
+    },
+    {
+      "w": "recall",
+      "pos": "v",
+      "vi": "nhớ lại",
+      "topic": "general",
+      "ex": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort.",
+      "id": "vw_1031"
+    },
+    {
+      "w": "nerve",
+      "pos": "n",
+      "vi": "dây thần kinh",
+      "topic": "general",
+      "ex": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort.",
+      "id": "vw_1032"
+    },
+    {
+      "w": "cell",
+      "pos": "n",
+      "vi": "tế bào",
+      "topic": "general",
+      "ex": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort.",
+      "id": "vw_1033"
+    },
+    {
+      "w": "conscious",
+      "pos": "adj",
+      "vi": "có ý thức",
+      "topic": "general",
+      "ex": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort.",
+      "id": "vw_1034"
+    },
+    {
+      "w": "adapt",
+      "pos": "v",
+      "vi": "thích nghi",
+      "topic": "general",
+      "ex": "Young people are especially quick to adapt, since their minds are still forming.",
+      "id": "vw_1035"
+    },
+    {
+      "w": "neural",
+      "pos": "adj",
+      "vi": "thuộc hệ thần kinh",
+      "topic": "general",
+      "ex": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks.",
+      "id": "vw_1036"
+    },
+    {
+      "w": "pathway",
+      "pos": "n",
+      "vi": "đường dẫn, đặc biệt trong hệ thần kinh",
+      "topic": "general",
+      "ex": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks.",
+      "id": "vw_1037"
+    },
+    {
+      "w": "excellence",
+      "pos": "n",
+      "vi": "sự xuất sắc",
+      "topic": "general",
+      "ex": "Even so, scientists doubt that practice alone can explain excellence.",
+      "id": "vw_1038"
+    },
+    {
+      "w": "finding",
+      "pos": "n",
+      "vi": "kết quả nghiên cứu",
+      "topic": "general",
+      "ex": "In the United States, psychologists from Princeton, Michigan State and Rice universities combined the findings of earlier studies involving more than 11,000 people.",
+      "id": "vw_1039"
+    },
+    {
+      "w": "roughly",
+      "pos": "adv",
+      "vi": "xấp xỉ",
+      "topic": "general",
+      "ex": "Practice accounted for roughly a fifth of the differences in performance in music and sport, and about a quarter in games such as chess.",
+      "id": "vw_1040"
+    },
+    {
+      "w": "capacity",
+      "pos": "n",
+      "vi": "khả năng; sức chứa",
+      "topic": "general",
+      "ex": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics.",
+      "id": "vw_1041"
+    },
+    {
+      "w": "inherit",
+      "pos": "v",
+      "vi": "thừa hưởng từ thế hệ trước",
+      "topic": "general",
+      "ex": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics.",
+      "id": "vw_1042"
+    },
+    {
+      "w": "characteristic",
+      "pos": "n",
+      "vi": "đặc điểm",
+      "topic": "general",
+      "ex": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics.",
+      "id": "vw_1043"
+    },
+    {
+      "w": "marathon",
+      "pos": "n",
+      "vi": "cuộc chạy ma ra tông",
+      "topic": "general",
+      "ex": "Imagine two marathon runners of equal fitness.",
+      "id": "vw_1044"
+    },
+    {
+      "w": "straightforward",
+      "pos": "adj",
+      "vi": "đơn giản; dễ hiểu",
+      "topic": "general",
+      "ex": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre.",
+      "id": "vw_1045"
+    },
+    {
+      "w": "steady",
+      "pos": "adj",
+      "vi": "đều đặn; ổn định",
+      "topic": "general",
+      "ex": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre.",
+      "id": "vw_1046"
+    },
+    {
+      "w": "tactic",
+      "pos": "n",
+      "vi": "chiến thuật",
+      "topic": "general",
+      "ex": "Complicated tactics tend to fall apart under pressure, whereas a clear, uncomplicated approach is easy to remember and usually works.",
+      "id": "vw_1047"
+    },
+    {
+      "w": "uncomplicated",
+      "pos": "adj",
+      "vi": "đơn giản; không phức tạp",
+      "topic": "general",
+      "ex": "Complicated tactics tend to fall apart under pressure, whereas a clear, uncomplicated approach is easy to remember and usually works.",
+      "id": "vw_1048"
+    },
+    {
+      "w": "muscle",
+      "pos": "n",
+      "vi": "cơ bắp",
+      "topic": "general",
+      "ex": "Muscles matter, but intelligent decisions turn physical skill into success.",
+      "id": "vw_1049"
+    },
+    {
+      "w": "engine",
+      "pos": "n",
+      "vi": "động cơ",
+      "topic": "general",
+      "ex": "In other words, fitness provides the engine, but a plan provides the direction.",
+      "id": "vw_1050"
+    },
+    {
+      "w": "jot",
+      "pos": "v",
+      "vi": "ghi nhanh",
+      "topic": "general",
+      "ex": "Spend ten minutes jotting down every thought that comes to mind: weaknesses you want to fix, exercises you could try and ways to measure your progress.",
+      "id": "vw_1051"
+    },
+    {
+      "w": "achievable",
+      "pos": "adj",
+      "vi": "có thể đạt được",
+      "topic": "general",
+      "ex": "Afterwards, select two or three achievable targets and arrange them from the easiest to the most demanding, so that each session has a clear purpose.",
+      "id": "vw_1052"
+    },
+    {
+      "w": "tedious",
+      "pos": "adj",
+      "vi": "tẻ nhạt",
+      "topic": "general",
+      "ex": "Practising for long periods can become tedious, so it helps to find ways of staying motivated.",
+      "id": "vw_1053"
+    },
+    {
+      "w": "episode",
+      "pos": "n",
+      "vi": "tập phim",
+      "topic": "general",
+      "ex": "It need not be expensive: your favourite meal, an episode of a series or an hour in the park will do.",
+      "id": "vw_1054"
+    },
+    {
+      "w": "incentive",
+      "pos": "n",
+      "vi": "động lực khuyến khích",
+      "topic": "general",
+      "ex": "Such incentives remind you that your efforts are worthwhile and make you eager to carry on.",
+      "id": "vw_1055"
+    },
+    {
+      "w": "eager",
+      "pos": "adj",
+      "vi": "háo hức",
+      "topic": "general",
+      "ex": "Such incentives remind you that your efforts are worthwhile and make you eager to carry on.",
+      "id": "vw_1056"
+    },
+    {
+      "w": "presence",
+      "pos": "n",
+      "vi": "sự hiện diện",
+      "topic": "general",
+      "ex": "Instead of asking what a place can offer the visitor, it also asks how the visitor's presence affects the place.",
+      "id": "vw_1057"
+    },
+    {
+      "w": "guesthouse",
+      "pos": "n",
+      "vi": "nhà khách nhỏ",
+      "topic": "general",
+      "ex": "An ecotourist might stay in a small guesthouse built from local materials, travel on foot or by bicycle, and join a walk led by someone who knows the forest well.",
+      "id": "vw_1058"
+    },
+    {
+      "w": "monument",
+      "pos": "n",
+      "vi": "di tích; công trình tưởng niệm",
+      "topic": "general",
+      "ex": "Some return home saying that a quiet morning beside a river affected them more than any famous monument.",
+      "id": "vw_1059"
+    },
+    {
+      "w": "resort",
+      "pos": "n",
+      "vi": "khu nghỉ dưỡng",
+      "topic": "general",
+      "ex": "In many large resorts, the only local people that guests meet are those serving drinks or cleaning rooms.",
+      "id": "vw_1060"
+    },
+    {
+      "w": "host",
+      "pos": "n",
+      "vi": "người chủ đón khách",
+      "topic": "general",
+      "ex": "They allow guests and hosts to ask questions, share jokes and find out what they have in common, even when their lives are very different.",
+      "id": "vw_1061"
+    },
+    {
+      "w": "coastal",
+      "pos": "adj",
+      "vi": "thuộc vùng ven biển",
+      "topic": "general",
+      "ex": "Visitors may learn that certain trees need bats or birds to spread their seeds, or that coastal forests help to protect villages from storms.",
+      "id": "vw_1062"
+    },
+    {
+      "w": "species",
+      "pos": "n",
+      "vi": "loài",
+      "topic": "general",
+      "ex": "When a species disappears, others may soon suffer too, including humans who rely on the land for food and clean water.",
+      "id": "vw_1063"
+    },
+    {
+      "w": "weave",
+      "pos": "v",
+      "vi": "đan; dệt",
+      "topic": "general",
+      "ex": "One day might involve looking for frogs with a torch, and the next might be spent learning to weave a basket or paddle a small boat.",
+      "id": "vw_1064"
+    },
+    {
+      "w": "paddle",
+      "pos": "v",
+      "vi": "chèo thuyền bằng mái chèo",
+      "topic": "general",
+      "ex": "One day might involve looking for frogs with a torch, and the next might be spent learning to weave a basket or paddle a small boat.",
+      "id": "vw_1065"
+    },
+    {
+      "w": "nevertheless",
+      "pos": "adv",
+      "vi": "tuy nhiên; dù vậy",
+      "topic": "general",
+      "ex": "Nevertheless, its growing popularity suggests that more and more people accept that something has to be done differently.",
+      "id": "vw_1066"
+    },
+    {
+      "w": "label",
+      "pos": "n",
+      "vi": "nhãn gọi; tên gắn cho sản phẩm",
+      "topic": "general",
+      "ex": "Ecotourism alone will not solve everything, and some businesses use the label just to attract money.",
+      "id": "vw_1067"
+    },
+    {
+      "w": "wooden",
+      "pos": "adj",
+      "vi": "bằng gỗ",
+      "topic": "general",
+      "ex": "Look at that huge wooden sailing ship!",
+      "id": "vw_1068"
+    },
+    {
+      "w": "intelligent",
+      "pos": "adj",
+      "vi": "thông minh",
+      "topic": "general",
+      "ex": "Laura is the most intelligent girl I've ever known",
+      "id": "vw_1069"
+    },
+    {
+      "w": "leather",
+      "pos": "n",
+      "vi": "da thuộc",
+      "topic": "general",
+      "ex": "My friend bought a nice brown leather belt from a shop on Tran Phu street.",
+      "id": "vw_1070"
+    },
+    {
+      "w": "borrow",
+      "pos": "v",
+      "vi": "mượn",
+      "topic": "general",
+      "ex": "May I borrow your pen for a minute?",
+      "id": "vw_1071"
+    },
+    {
+      "w": "accident",
+      "pos": "n",
+      "vi": "tai nạn",
+      "topic": "general",
+      "ex": "Peter and Tom were hurt in an accident yesterday.",
+      "id": "vw_1072"
+    },
+    {
+      "w": "realize",
+      "pos": "v",
+      "vi": "nhận ra",
+      "topic": "general",
+      "ex": "When she realized her mistake, she apologized.",
+      "id": "vw_1073"
+    },
+    {
+      "w": "admit",
+      "pos": "v",
+      "vi": "thừa nhận",
+      "topic": "general",
+      "ex": "At last, he admitted opening that box.",
+      "id": "vw_1074"
+    },
+    {
+      "w": "apologize",
+      "pos": "v",
+      "vi": "xin lỗi",
+      "topic": "general",
+      "ex": "I demand that he apologize immediately.",
+      "id": "vw_1075"
+    },
+    {
+      "w": "complicated",
+      "pos": "adj",
+      "vi": "phức tạp",
+      "topic": "general",
+      "ex": "John found it hard to answer so complicated a question.",
+      "id": "vw_1076"
+    },
+    {
+      "w": "marriage",
+      "pos": "n",
+      "vi": "hôn nhân",
+      "topic": "general",
+      "ex": "\"Have you heard of her marriage?\"",
+      "id": "vw_1077"
+    },
+    {
+      "w": "submit",
+      "pos": "v",
+      "vi": "nộp",
+      "topic": "general",
+      "ex": "It isn't mandatory to submit my assignment today.",
+      "id": "vw_1078"
+    },
+    {
+      "w": "responsibility",
+      "pos": "n",
+      "vi": "trách nhiệm",
+      "topic": "general",
+      "ex": "You have to bear a lot of responsibility.",
+      "id": "vw_1079"
+    },
+    {
+      "w": "domestic",
+      "pos": "adj",
+      "vi": "trong nước; thuộc gia đình",
+      "topic": "general",
+      "ex": "In terms of GDP (Gross Domestic Product), Tokyo is much wealthier than Paris.",
+      "id": "vw_1080"
+    },
+    {
+      "w": "impossible",
+      "pos": "adj",
+      "vi": "không thể",
+      "topic": "general",
+      "ex": "It was impossible that he forgot to wear the helmet.",
+      "id": "vw_1081"
+    },
+    {
+      "w": "force",
+      "pos": "v",
+      "vi": "ép buộc",
+      "topic": "general",
+      "ex": "There is no way we can force them.",
+      "id": "vw_1082"
+    },
+    {
+      "w": "aware",
+      "pos": "adj",
+      "vi": "nhận thức được",
+      "topic": "general",
+      "ex": "At no time was I aware of anything out of usual.",
+      "id": "vw_1083"
+    },
+    {
+      "w": "assignment",
+      "pos": "n",
+      "vi": "bài tập được giao",
+      "topic": "general",
+      "ex": "It isn't mandatory to submit my assignment today.",
+      "id": "vw_1084"
+    },
+    {
+      "w": "authority",
+      "pos": "n",
+      "vi": "nhà chức trách",
+      "topic": "general",
+      "ex": "They can also report damaged facilities to local authorities.",
+      "id": "vw_1085"
+    },
+    {
+      "w": "prize",
+      "pos": "n",
+      "vi": "giải thưởng",
+      "topic": "general",
+      "ex": "Only after John received the first prize was he pleased with himself.",
+      "id": "vw_1086"
+    },
+    {
+      "w": "award",
+      "pos": "v",
+      "vi": "trao tặng",
+      "topic": "general",
+      "ex": "Jane would never forget being awarded first prize in such a prestigious competition.",
+      "id": "vw_1087"
+    },
+    {
+      "w": "invent",
+      "pos": "v",
+      "vi": "phát minh",
+      "topic": "general",
+      "ex": "Somebody invented radio in 1954, didn’t they?",
+      "id": "vw_1088"
+    },
+    {
+      "w": "cotton",
+      "pos": "n",
+      "vi": "bông; vải bông",
+      "topic": "general",
+      "ex": "Cotton shirts feel much softer than polyester ones.",
+      "id": "vw_1089"
+    },
+    {
+      "w": "temperature",
+      "pos": "n",
+      "vi": "nhiệt độ",
+      "topic": "general",
+      "ex": "The shade temperature there can reach 45°C in June.",
+      "id": "vw_1090"
+    },
+    {
+      "w": "crime",
+      "pos": "n",
+      "vi": "tội phạm; hành vi phạm tội",
+      "topic": "general",
+      "ex": "Since it was a minor crime, Derk was sent to an open prison.",
+      "id": "vw_1091"
+    },
+    {
+      "w": "antique",
+      "pos": "adj",
+      "vi": "cổ; có giá trị vì lâu đời",
+      "topic": "general",
+      "ex": "Many artists still collect antique musical instruments.",
+      "id": "vw_1092"
+    },
+    {
+      "w": "contract",
+      "pos": "n",
+      "vi": "hợp đồng",
+      "topic": "general",
+      "ex": "The case came to a head when he signed this contract.",
+      "id": "vw_1093"
+    },
+    {
+      "w": "precious",
+      "pos": "adj",
+      "vi": "quý giá",
+      "topic": "general",
+      "ex": "This information is very precious.",
+      "id": "vw_1094"
+    },
+    {
+      "w": "equal",
+      "pos": "adj",
+      "vi": "ngang nhau",
+      "topic": "general",
+      "ex": "Imagine two marathon runners of equal fitness.",
+      "id": "vw_1095"
+    },
+    {
+      "w": "sibling",
+      "pos": "n",
+      "vi": "anh chị em ruột",
+      "topic": "general",
+      "ex": "While most siblings at their age quarrel a lot, they got on well with each other.",
+      "id": "vw_1096"
+    },
+    {
+      "w": "argument",
+      "pos": "n",
+      "vi": "cuộc tranh luận; cuộc cãi vã",
+      "topic": "general",
+      "ex": "Hardly had he arrived when the argument began.",
+      "id": "vw_1097"
+    },
+    {
+      "w": "illness",
+      "pos": "n",
+      "vi": "bệnh",
+      "topic": "general",
+      "ex": "A number of sheep have died of a strange illness.",
+      "id": "vw_1098"
+    },
+    {
+      "w": "harmful",
+      "pos": "adj",
+      "vi": "có hại",
+      "topic": "general",
+      "ex": "They've set up a research project to investigate the harmful effects of air pollution.",
+      "id": "vw_1099"
+    },
+    {
+      "w": "failure",
+      "pos": "n",
+      "vi": "sự thất bại",
+      "topic": "general",
+      "ex": "Global warming will result in crop failures and famine.",
+      "id": "vw_1100"
+    },
+    {
+      "w": "application",
+      "pos": "n",
+      "vi": "đơn xin; sự ứng tuyển",
+      "topic": "general",
+      "ex": "Next, fill in an application form with your personal information.",
+      "id": "vw_1101"
+    },
+    {
+      "w": "arrest",
+      "pos": "v",
+      "vi": "bắt giữ",
+      "topic": "general",
+      "ex": "Police said they arrested Maria because her evidences did not add up.",
+      "id": "vw_1102"
+    },
+    {
+      "w": "mechanic",
+      "pos": "n",
+      "vi": "thợ sửa máy",
+      "topic": "general",
+      "ex": "He took the car to his nearest garage so that a mechanic could look at it.",
+      "id": "vw_1103"
+    },
+    {
+      "w": "repair",
+      "pos": "v",
+      "vi": "sửa chữa",
+      "topic": "general",
+      "ex": "David is repairing the TV set at the moment.",
+      "id": "vw_1104"
+    },
+    {
+      "w": "polite",
+      "pos": "adj",
+      "vi": "lịch sự",
+      "topic": "general",
+      "ex": "I don’t think he is a polite person, is he?",
+      "id": "vw_1105"
+    },
+    {
+      "w": "jewelry",
+      "pos": "n",
+      "vi": "đồ trang sức",
+      "topic": "general",
+      "ex": "He gave me a small square metal jewelry box to say sorry to me for what he had done.",
+      "id": "vw_1106"
+    },
+    {
+      "w": "circumstance",
+      "pos": "n",
+      "vi": "hoàn cảnh",
+      "topic": "general",
+      "ex": "In no circumstances should we be impolite to our parents.",
+      "id": "vw_1107"
+    },
+    {
+      "w": "invention",
+      "pos": "n",
+      "vi": "phát minh",
+      "topic": "general",
+      "ex": "Housewives find it easier to do domestic chores thanks to the invention of labour-saving devices.",
+      "id": "vw_1108"
+    },
+    {
+      "w": "survey",
+      "pos": "n",
+      "vi": "cuộc khảo sát",
+      "topic": "general",
+      "ex": "This survey is to find out the young people's attitudes toward love.",
+      "id": "vw_1109"
+    },
+    {
+      "w": "absence",
+      "pos": "n",
+      "vi": "sự vắng mặt",
+      "topic": "general",
+      "ex": "“Absence makes your heart grow fonder “",
+      "id": "vw_1110"
+    },
+    {
+      "w": "instrument",
+      "pos": "n",
+      "vi": "nhạc cụ",
+      "topic": "general",
+      "ex": "Many artists still collect antique musical instruments.",
+      "id": "vw_1111"
+    },
+    {
+      "w": "suspect",
+      "pos": "n",
+      "vi": "nghi phạm",
+      "topic": "general",
+      "ex": "When the police started asking questions, the suspect clammed up.",
+      "id": "vw_1112"
+    },
+    {
+      "w": "candidate",
+      "pos": "n",
+      "vi": "ứng viên",
+      "topic": "general",
+      "ex": "Any candidates caught cheating in the examination will be disqualified.",
+      "id": "vw_1113"
+    },
+    {
+      "w": "prestigious",
+      "pos": "adj",
+      "vi": "có uy tín cao",
+      "topic": "general",
+      "ex": "Jane would never forget being awarded first prize in such a prestigious competition.",
+      "id": "vw_1114"
+    },
+    {
+      "w": "permission",
+      "pos": "n",
+      "vi": "sự cho phép",
+      "topic": "general",
+      "ex": "The teacher gave us permission to leave the room.",
+      "id": "vw_1115"
+    },
+    {
+      "w": "conference",
+      "pos": "n",
+      "vi": "hội nghị",
+      "topic": "general",
+      "ex": "We need to send to the conference a representative that we can count on.",
+      "id": "vw_1116"
+    },
+    {
+      "w": "heritage",
+      "pos": "n",
+      "vi": "di sản",
+      "topic": "general",
+      "ex": "Hue, a World Cultural Heritage by UNESCO in 1993, was founded by the Nguyen Dynasty.",
+      "id": "vw_1117"
+    },
+    {
+      "w": "endangered",
+      "pos": "adj",
+      "vi": "có nguy cơ tuyệt chủng",
+      "topic": "general",
+      "ex": "A lot of different conservation efforts have been made to save endangered species.",
+      "id": "vw_1118"
+    },
+    {
+      "w": "severe",
+      "pos": "adj",
+      "vi": "nghiêm trọng",
+      "topic": "general",
+      "ex": "The location means transporting goods without severe difficulties.",
+      "id": "vw_1119"
+    },
+    {
+      "w": "formal",
+      "pos": "adj",
+      "vi": "trang trọng",
+      "topic": "general",
+      "ex": "The Korean are more formal than the American in addressing their bosses.",
+      "id": "vw_1120"
+    },
+    {
+      "w": "attitude",
+      "pos": "n",
+      "vi": "thái độ",
+      "topic": "general",
+      "ex": "I will not stand for your bad attitude any longer.",
+      "id": "vw_1121"
+    },
+    {
+      "w": "caution",
+      "pos": "n",
+      "vi": "sự thận trọng",
+      "topic": "general",
+      "ex": "Nowadays, people use social networks with more and more caution.",
+      "id": "vw_1122"
+    },
+    {
+      "w": "secretary",
+      "pos": "n",
+      "vi": "thư ký",
+      "topic": "general",
+      "ex": "The secretary didn’t leave until she had finished her work.",
+      "id": "vw_1123"
+    },
+    {
+      "w": "industrial",
+      "pos": "adj",
+      "vi": "thuộc công nghiệp",
+      "topic": "general",
+      "ex": "By 2025 this area will have been turned into an industrial centre.",
+      "id": "vw_1124"
+    },
+    {
+      "w": "finance",
+      "pos": "v",
+      "vi": "cấp vốn",
+      "topic": "general",
+      "ex": "We waited over five hours for Sam Willis in the hope of getting his sisters and him to finance the project.",
+      "id": "vw_1125"
+    },
+    {
+      "w": "injury",
+      "pos": "n",
+      "vi": "chấn thương",
+      "topic": "general",
+      "ex": "Such objects might be swallowed, causing serious injury or even death.",
+      "id": "vw_1126"
+    },
+    {
+      "w": "nuclear",
+      "pos": "adj",
+      "vi": "thuộc hạt nhân",
+      "topic": "general",
+      "ex": "What would happen if there were a serious nuclear accident.",
+      "id": "vw_1127"
+    },
+    {
+      "w": "prison",
+      "pos": "n",
+      "vi": "nhà tù",
+      "topic": "general",
+      "ex": "Mrs Florida felt that her marriage had become a prison.",
+      "id": "vw_1128"
+    },
+    {
+      "w": "overtime",
+      "pos": "n",
+      "vi": "thời gian làm thêm giờ",
+      "topic": "general",
+      "ex": "You should take a rest instead of working overtime.",
+      "id": "vw_1129"
+    },
+    {
+      "w": "relationship",
+      "pos": "n",
+      "vi": "mối quan hệ",
+      "topic": "general",
+      "ex": "Over the course of the next few years, their relationship changed completely.",
+      "id": "vw_1130"
+    },
+    {
+      "w": "threaten",
+      "pos": "v",
+      "vi": "đe dọa",
+      "topic": "general",
+      "ex": "The boss threatened to dismiss him because he was always behind the deadlines.",
+      "id": "vw_1131"
+    },
+    {
+      "w": "dismiss",
+      "pos": "v",
+      "vi": "sa thải",
+      "topic": "general",
+      "ex": "I am sorry I have to dismiss you.",
+      "id": "vw_1132"
+    },
+    {
+      "w": "foundation",
+      "pos": "n",
+      "vi": "nền móng; nền tảng",
+      "topic": "general",
+      "ex": "The building work is still on schedule despite a problem in digging the foundation.",
+      "id": "vw_1133"
+    },
+    {
+      "w": "disease",
+      "pos": "n",
+      "vi": "bệnh tật",
+      "topic": "general",
+      "ex": "Dehydration is the underlying cause of many chronic diseases.\"",
+      "id": "vw_1134"
+    },
+    {
+      "w": "extinct",
+      "pos": "adj",
+      "vi": "tuyệt chủng",
+      "topic": "general",
+      "ex": "That giant pandas are becoming extinct is of great concern to zoologists.",
+      "id": "vw_1135"
+    },
+    {
+      "w": "minister",
+      "pos": "n",
+      "vi": "bộ trưởng",
+      "topic": "general",
+      "ex": "He let it drop that the Prime Minister was a friend of his.",
+      "id": "vw_1136"
+    },
+    {
+      "w": "productive",
+      "pos": "adj",
+      "vi": "có năng suất cao",
+      "topic": "general",
+      "ex": "Farmers make their soil more productive by distributing fertilizers.",
+      "id": "vw_1137"
+    },
+    {
+      "w": "jealous",
+      "pos": "adj",
+      "vi": "ghen tị",
+      "topic": "general",
+      "ex": "Why are you always so jealous of other people?",
+      "id": "vw_1138"
+    },
+    {
+      "w": "robbery",
+      "pos": "n",
+      "vi": "vụ cướp",
+      "topic": "general",
+      "ex": "The robbery last night took place in a busy shopping street.",
+      "id": "vw_1139"
+    },
+    {
+      "w": "extinction",
+      "pos": "n",
+      "vi": "sự tuyệt chủng",
+      "topic": "general",
+      "ex": "Rare animal extinction is one of the worst things that could have happened.",
+      "id": "vw_1140"
+    },
+    {
+      "w": "overseas",
+      "pos": "adv",
+      "vi": "ở nước ngoài",
+      "topic": "general",
+      "ex": "Johnny asked his father if he could continue with his study overseas.",
+      "id": "vw_1141"
+    },
+    {
+      "w": "brochure",
+      "pos": "n",
+      "vi": "tờ giới thiệu",
+      "topic": "general",
+      "ex": "“Why didn't you send me the brochure?” Mr. William asked the agent.",
+      "id": "vw_1142"
+    },
+    {
+      "w": "seminar",
+      "pos": "n",
+      "vi": "hội thảo chuyên đề",
+      "topic": "general",
+      "ex": "The trainees helped each other out during the seminar.",
+      "id": "vw_1143"
+    },
+    {
+      "w": "discipline",
+      "pos": "n",
+      "vi": "ngành học",
+      "topic": "general",
+      "ex": "It was not until the end of the nineteenth century that plant breeding became a scientific discipline.",
+      "id": "vw_1144"
+    },
+    {
+      "w": "consideration",
+      "pos": "n",
+      "vi": "sự cân nhắc",
+      "topic": "general",
+      "ex": "Take the doctor's advice into consideration.",
+      "id": "vw_1145"
+    },
+    {
+      "w": "physics",
+      "pos": "n",
+      "vi": "vật lý học",
+      "topic": "general",
+      "ex": "Physics was my favorite subject when I was at high school.",
+      "id": "vw_1146"
+    },
+    {
+      "w": "semester",
+      "pos": "n",
+      "vi": "học kỳ",
+      "topic": "general",
+      "ex": "You're walking on thin ice in this semester.",
+      "id": "vw_1147"
+    },
+    {
+      "w": "regulation",
+      "pos": "n",
+      "vi": "quy định",
+      "topic": "general",
+      "ex": "The regulations governing animal research contain many provisions to safeguard animal welfare.",
+      "id": "vw_1148"
+    },
+    {
+      "w": "medical",
+      "pos": "adj",
+      "vi": "thuộc y khoa",
+      "topic": "general",
+      "ex": "Waiting for the result of my medical tests, I was like a cat on hot tin roof.",
+      "id": "vw_1149"
+    },
+    {
+      "w": "rescue",
+      "pos": "v",
+      "vi": "cứu",
+      "topic": "general",
+      "ex": "We can’t count on being rescued by our parents every time we get into financial difficulty.",
+      "id": "vw_1150"
+    },
+    {
+      "w": "opposition",
+      "pos": "n",
+      "vi": "sự phản đối",
+      "topic": "general",
+      "ex": "The government's choice for the new Defense Secretary seemed pretty far-fetched to the opposition party.",
+      "id": "vw_1151"
+    },
+    {
+      "w": "distrustful",
+      "pos": "adj",
+      "vi": "không tin tưởng",
+      "topic": "general",
+      "ex": "If I knew how to get all those distrustful teenagers to speak frankly to me about their personal problems, I wouldn’t need a psychologist.",
+      "id": "vw_1152"
+    },
+    {
+      "w": "luggage",
+      "pos": "n",
+      "vi": "hành lý",
+      "topic": "general",
+      "ex": "What will you do if they don’t agree to have their luggage searched?",
+      "id": "vw_1153"
+    },
+    {
+      "w": "lawyer",
+      "pos": "n",
+      "vi": "luật sư",
+      "topic": "general",
+      "ex": "I suggested that she should consult her lawyer before signing the contract.",
+      "id": "vw_1154"
+    },
+    {
+      "w": "fiction",
+      "pos": "n",
+      "vi": "tác phẩm hư cấu",
+      "topic": "general",
+      "ex": "Much of her fiction describes women in unhappy marriage.",
+      "id": "vw_1155"
+    },
+    {
+      "w": "department",
+      "pos": "n",
+      "vi": "phòng ban",
+      "topic": "general",
+      "ex": "The meteorology department was quite off the mark in predicting rainfall this week.",
+      "id": "vw_1156"
+    },
+    {
+      "w": "qualified",
+      "pos": "adj",
+      "vi": "có đủ năng lực hoặc bằng cấp",
+      "topic": "general",
+      "ex": "If he were better qualified, he could get the job.",
+      "id": "vw_1157"
+    },
+    {
+      "w": "commit",
+      "pos": "v",
+      "vi": "phạm một hành vi",
+      "topic": "general",
+      "ex": "He can't have committed the crime because he was with me on that day.",
+      "id": "vw_1158"
+    },
+    {
+      "w": "antibiotic",
+      "pos": "n",
+      "vi": "thuốc kháng sinh",
+      "topic": "general",
+      "ex": "You have to take the full course of your antibiotics even if you feel better, otherwise your illness will simply return.",
+      "id": "vw_1159"
+    },
+    {
+      "w": "migrate",
+      "pos": "v",
+      "vi": "di cư",
+      "topic": "general",
+      "ex": "That birds migrate to the South in the winter is a popular fact.",
+      "id": "vw_1160"
+    },
+    {
+      "w": "impressive",
+      "pos": "adj",
+      "vi": "ấn tượng",
+      "topic": "general",
+      "ex": "That was an impressive performance from such a young tennis player.",
+      "id": "vw_1161"
+    },
+    {
+      "w": "theory",
+      "pos": "n",
+      "vi": "lý thuyết",
+      "topic": "general",
+      "ex": "The most impressive chapter in the book is the chapter on Stuart's scientific theory.",
+      "id": "vw_1162"
+    },
+    {
+      "w": "cultivate",
+      "pos": "v",
+      "vi": "nuôi dưỡng; phát triển",
+      "topic": "general",
+      "ex": "Not only knowledge and skills, but also attitudes need to be cultivated in school for students' future adjustment to society.",
+      "id": "vw_1163"
+    },
+    {
+      "w": "conventional",
+      "pos": "adj",
+      "vi": "thông thường; truyền thống",
+      "topic": "general",
+      "ex": "Issues from price, promotion, and product are among the most conventional concerns of marketing strategies' planning, despite growing calls to expand the range of issues in today's more complex world.",
+      "id": "vw_1164"
+    },
+    {
+      "w": "discrimination",
+      "pos": "n",
+      "vi": "sự phân biệt đối xử",
+      "topic": "general",
+      "ex": "We all need to cooperate to fight against racism and gender discrimination.",
+      "id": "vw_1165"
+    },
+    {
+      "w": "diversity",
+      "pos": "n",
+      "vi": "sự đa dạng",
+      "topic": "general",
+      "ex": "Many countries' cultural diversity is a result of taking in immigrants from all over the world.",
+      "id": "vw_1166"
+    },
+    {
+      "w": "gender",
+      "pos": "n",
+      "vi": "giới tính",
+      "topic": "general",
+      "ex": "We all need to cooperate to fight against racism and gender discrimination.",
+      "id": "vw_1167"
+    },
+    {
+      "w": "employment",
+      "pos": "n",
+      "vi": "việc làm",
+      "topic": "general",
+      "ex": "The women's movement has affirmed women's right to non-discrimination in education, employment and economic and social activities.",
+      "id": "vw_1168"
+    },
+    {
+      "w": "investigate",
+      "pos": "v",
+      "vi": "điều tra",
+      "topic": "general",
+      "ex": "The government has set up an inquiry to investigate bribery in local elections.",
+      "id": "vw_1169"
+    },
+    {
+      "w": "resemble",
+      "pos": "v",
+      "vi": "giống",
+      "topic": "general",
+      "ex": "The child doesn't resemble either of her parents.",
+      "id": "vw_1170"
+    },
+    {
+      "w": "undergraduate",
+      "pos": "adj",
+      "vi": "thuộc bậc đại học",
+      "topic": "general",
+      "ex": "It is really a (n) interesting economics undergraduate course which is suitable for my daughter.",
+      "id": "vw_1171"
+    },
+    {
+      "w": "intriguing",
+      "pos": "adj",
+      "vi": "hấp dẫn vì gây tò mò",
+      "topic": "general",
+      "ex": "I’d give anything to have a look at the intriguing modern British wizard world.",
+      "id": "vw_1172"
+    },
+    {
+      "w": "fashionable",
+      "pos": "adj",
+      "vi": "hợp thời trang",
+      "topic": "general",
+      "ex": "“Can I help you, sir?” – “I’m looking for a fashionable round wooden desk for my son.”",
+      "id": "vw_1173"
+    },
+    {
+      "w": "illegal",
+      "pos": "adj",
+      "vi": "trái pháp luật",
+      "topic": "general",
+      "ex": "Many companies refused to take part in the illegal logging.",
+      "id": "vw_1174"
+    },
+    {
+      "w": "drastic",
+      "pos": "adj",
+      "vi": "mạnh mẽ; triệt để",
+      "topic": "general",
+      "ex": "To solve this problem, it is advisable that a drastic measure be adopted.",
+      "id": "vw_1175"
+    },
+    {
+      "w": "urgent",
+      "pos": "adj",
+      "vi": "khẩn cấp",
+      "topic": "general",
+      "ex": "All staff in this restaurant are attending an urgent meeting right now.",
+      "id": "vw_1176"
+    },
+    {
+      "w": "treatment",
+      "pos": "n",
+      "vi": "việc điều trị",
+      "topic": "general",
+      "ex": "My brother is now in hospital, under treatment of his upset stomach.",
+      "id": "vw_1177"
+    },
+    {
+      "w": "retire",
+      "pos": "v",
+      "vi": "nghỉ hưu",
+      "topic": "general",
+      "ex": "I’m going to retire soon.",
+      "id": "vw_1178"
+    },
+    {
+      "w": "presentation",
+      "pos": "n",
+      "vi": "bài thuyết trình",
+      "topic": "general",
+      "ex": "Please, carry on with your presentation.",
+      "id": "vw_1179"
+    },
+    {
+      "w": "excursion",
+      "pos": "n",
+      "vi": "chuyến tham quan ngắn",
+      "topic": "general",
+      "ex": "She will have returned from the excursion by 6 o’clock.",
+      "id": "vw_1180"
+    },
+    {
+      "w": "unemployment",
+      "pos": "n",
+      "vi": "tình trạng thất nghiệp",
+      "topic": "general",
+      "ex": "The unemployed have to live on the unemployment benefits.",
+      "id": "vw_1181"
+    },
+    {
+      "w": "hazardous",
+      "pos": "adj",
+      "vi": "nguy hiểm",
+      "topic": "general",
+      "ex": "Authorities should warn people against using hazardous foods containing additives.",
+      "id": "vw_1182"
+    },
+    {
+      "w": "electricity",
+      "pos": "n",
+      "vi": "điện",
+      "topic": "general",
+      "ex": "You should turn off the lights before going out to save electricity.",
+      "id": "vw_1183"
+    },
+    {
+      "w": "consult",
+      "pos": "v",
+      "vi": "tham khảo ý kiến",
+      "topic": "general",
+      "ex": "I suggested that she should consult her lawyer before signing the contract.",
+      "id": "vw_1184"
+    },
+    {
+      "w": "advisable",
+      "pos": "adj",
+      "vi": "nên làm",
+      "topic": "general",
+      "ex": "It was advisable that he not go there alone.",
+      "id": "vw_1185"
+    },
+    {
+      "w": "desirable",
+      "pos": "adj",
+      "vi": "đáng mong muốn",
+      "topic": "general",
+      "ex": "It is desirable that the hotel manager remember to call the maintenance staff every 6 months to clean up the air conditioners.",
+      "id": "vw_1186"
+    },
+    {
+      "w": "acupuncture",
+      "pos": "n",
+      "vi": "châm cứu",
+      "topic": "general",
+      "ex": "Acupuncture may not be recommended if you have low white blood cell counts or low platelet counts.",
+      "id": "vw_1187"
+    },
+    {
+      "w": "accommodation",
+      "pos": "n",
+      "vi": "chỗ ở",
+      "topic": "general",
+      "ex": "In the peak season, travellers should book their accommodation in advance.",
+      "id": "vw_1188"
+    },
+    {
+      "w": "intelligence",
+      "pos": "n",
+      "vi": "trí thông minh",
+      "topic": "general",
+      "ex": "He believes that all children are born with equal intelligence, doesn’t he?",
+      "id": "vw_1189"
+    },
+    {
+      "w": "crisis",
+      "pos": "n",
+      "vi": "cuộc khủng hoảng",
+      "topic": "general",
+      "ex": "It was a crisis for which she was totally unprepared.",
+      "id": "vw_1190"
+    },
+    {
+      "w": "vowel",
+      "pos": "n",
+      "vi": "nguyên âm",
+      "topic": "general",
+      "ex": "The Hawaiian alphabet, introduced by missionaries in the 1820s, consists of five vowels and only seven consonants.",
+      "id": "vw_1191"
+    },
+    {
+      "w": "impose",
+      "pos": "v",
+      "vi": "áp đặt",
+      "topic": "general",
+      "ex": "Many teenagers do not like it when their parents impose their decision on them.",
+      "id": "vw_1192"
+    },
+    {
+      "w": "advertising",
+      "pos": "n",
+      "vi": "hoạt động quảng cáo",
+      "topic": "general",
+      "ex": "We've spent a lot of money on advertising and we're beginning to see the results.",
+      "id": "vw_1193"
+    },
+    {
+      "w": "prospect",
+      "pos": "n",
+      "vi": "triển vọng",
+      "topic": "general",
+      "ex": "Southern Europe is experiencing a high “brain drain” these days because of the lack of economic prospects.",
+      "id": "vw_1194"
+    },
+    {
+      "w": "violence",
+      "pos": "n",
+      "vi": "bạo lực",
+      "topic": "general",
+      "ex": "The government set up a commission to investigate the problem of inner city violence.",
+      "id": "vw_1195"
+    },
+    {
+      "w": "protection",
+      "pos": "n",
+      "vi": "sự bảo vệ",
+      "topic": "general",
+      "ex": "They have planted a row of trees forming a natural protection from the sun's ray.",
+      "id": "vw_1196"
+    },
+    {
+      "w": "deforestation",
+      "pos": "n",
+      "vi": "nạn phá rừng",
+      "topic": "general",
+      "ex": "The rainforests around the world are under threat of deforestation.",
+      "id": "vw_1197"
+    },
+    {
+      "w": "voluntary",
+      "pos": "adj",
+      "vi": "tự nguyện",
+      "topic": "general",
+      "ex": "You will have a good feeling about yourself and others when you do voluntary work.",
+      "id": "vw_1198"
+    },
+    {
+      "w": "sympathetic",
+      "pos": "adj",
+      "vi": "biết cảm thông",
+      "topic": "general",
+      "ex": "Jane is a sympathetic listener.",
+      "id": "vw_1199"
+    },
+    {
+      "w": "emergency",
+      "pos": "n",
+      "vi": "tình huống khẩn cấp",
+      "topic": "general",
+      "ex": "When the alarm went off, everyone proceeded calmly to the emergency exits.",
+      "id": "vw_1200"
+    },
+    {
+      "w": "threat",
+      "pos": "n",
+      "vi": "mối đe dọa",
+      "topic": "general",
+      "ex": "The whole area has been cordoned off following a bomb threat.",
+      "id": "vw_1201"
+    },
+    {
+      "w": "completion",
+      "pos": "n",
+      "vi": "sự hoàn thành",
+      "topic": "general",
+      "ex": "The completion of the tunnel has been held up owing to a strike.",
+      "id": "vw_1202"
+    },
+    {
+      "w": "self-propelled",
+      "pos": "adj",
+      "vi": "tự hành",
+      "topic": "general",
+      "ex": "It was Giovanni Luppis, an officer in the army of the Austrian empire, who first came up with the idea of a self-propelled anti-ship weapon.",
+      "id": "vw_1203"
     }
   ],
   "phrases": [
@@ -9353,6 +12081,1150 @@
       "vi": "dĩ nhiên",
       "topic": "general",
       "ex": ""
+    },
+    {
+      "w": "broaden one's horizons",
+      "pos": "idiom",
+      "vi": "mở rộng hiểu biết và tầm nhìn",
+      "topic": "idiom",
+      "ex": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons.",
+      "id": "vp_0309"
+    },
+    {
+      "w": "step outside one's comfort zone",
+      "pos": "expr",
+      "vi": "bước ra khỏi vùng an toàn",
+      "topic": "general",
+      "ex": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons.",
+      "id": "vp_0310"
+    },
+    {
+      "w": "at one's own pace",
+      "pos": "expr",
+      "vi": "theo nhịp độ phù hợp với bản thân",
+      "topic": "general",
+      "ex": "Instead of rushing between popular attractions, they can enjoy local experiences and discover hidden gems at their own pace.",
+      "id": "vp_0311"
+    },
+    {
+      "w": "in greater depth",
+      "pos": "expr",
+      "vi": "sâu hơn; kỹ hơn",
+      "topic": "general",
+      "ex": "They simply rush from one attraction to another, following the schedule without having a chance to explore things in greater depth.",
+      "id": "vp_0312"
+    },
+    {
+      "w": "price tag",
+      "pos": "expr",
+      "vi": "mức giá được gắn cho sản phẩm hoặc dịch vụ",
+      "topic": "general",
+      "ex": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay.",
+      "id": "vp_0313"
+    },
+    {
+      "w": "living conditions",
+      "pos": "expr",
+      "vi": "điều kiện sống",
+      "topic": "general",
+      "ex": "The good living conditions for these people contribute to the success of this factory.",
+      "id": "vp_0314"
+    },
+    {
+      "w": "strength training",
+      "pos": "expr",
+      "vi": "việc tập luyện tăng sức mạnh cơ bắp",
+      "topic": "general",
+      "ex": "He started high school in the new country, and in his free time he did some strength training.",
+      "id": "vp_0315"
+    },
+    {
+      "w": "starring role",
+      "pos": "expr",
+      "vi": "vai diễn chính",
+      "topic": "general",
+      "ex": "At one of those events, an acting agency saw home and gave him a starring role.",
+      "id": "vp_0316"
+    },
+    {
+      "w": "rush hour",
+      "pos": "expr",
+      "vi": "giờ cao điểm",
+      "topic": "general",
+      "ex": "Sky train is a wise choice during rush hour.",
+      "id": "vp_0317"
+    },
+    {
+      "w": "parking space",
+      "pos": "expr",
+      "vi": "chỗ đỗ xe",
+      "topic": "general",
+      "ex": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car.",
+      "id": "vp_0318"
+    },
+    {
+      "w": "bank balance",
+      "pos": "expr",
+      "vi": "số dư tài khoản ngân hàng",
+      "topic": "general",
+      "ex": "But I should slow down because my bank balance is suffering.",
+      "id": "vp_0319"
+    },
+    {
+      "w": "customer service",
+      "pos": "expr",
+      "vi": "dịch vụ chăm sóc khách hàng",
+      "topic": "general",
+      "ex": "Who feels satisfied with the customer service?",
+      "id": "vp_0320"
+    },
+    {
+      "w": "live music",
+      "pos": "expr",
+      "vi": "nhạc biểu diễn trực tiếp",
+      "topic": "general",
+      "ex": "Unfortunately, the staff needed our table for another group, so we had to leave before the live music began.",
+      "id": "vp_0321"
+    },
+    {
+      "w": "short of money",
+      "pos": "expr",
+      "vi": "thiếu tiền",
+      "topic": "general",
+      "ex": "Who hopes to eat at the restaurant again but is short of money?",
+      "id": "vp_0322"
+    },
+    {
+      "w": "mass tourism",
+      "pos": "expr",
+      "vi": "du lịch đại trà",
+      "topic": "general",
+      "ex": "However, mass tourism has raised concerns about environmental problems, as large numbers of tourists visit popular destinations every season.",
+      "id": "vp_0323"
+    },
+    {
+      "w": "fixed itinerary",
+      "pos": "expr",
+      "vi": "lịch trình cố định",
+      "topic": "general",
+      "ex": "Tour groups often follow fixed itineraries and visit popular tourist attractions.",
+      "id": "vp_0324"
+    },
+    {
+      "w": "hidden gem",
+      "pos": "expr",
+      "vi": "địa điểm tuyệt vời còn ít người biết",
+      "topic": "general",
+      "ex": "Instead of rushing between popular attractions, they can enjoy local experiences and discover hidden gems at their own pace.",
+      "id": "vp_0325"
+    },
+    {
+      "w": "local community",
+      "pos": "expr",
+      "vi": "cộng đồng địa phương",
+      "topic": "general",
+      "ex": "In contrast, experiential travel allows visitors to become more involved in the local community.",
+      "id": "vp_0326"
+    },
+    {
+      "w": "cultural values",
+      "pos": "expr",
+      "vi": "các giá trị văn hóa",
+      "topic": "general",
+      "ex": "It helps them recognise their personal values while gaining a deeper understanding of different cultural values and traditions.",
+      "id": "vp_0327"
+    },
+    {
+      "w": "personal values",
+      "pos": "expr",
+      "vi": "các giá trị cá nhân",
+      "topic": "general",
+      "ex": "It helps them recognise their personal values while gaining a deeper understanding of different cultural values and traditions.",
+      "id": "vp_0328"
+    },
+    {
+      "w": "sustainable travel",
+      "pos": "expr",
+      "vi": "du lịch bền vững",
+      "topic": "general",
+      "ex": "Ecotourism is a form of sustainable travel that supports the local environment instead of putting more pressure on it and exploiting its resources.",
+      "id": "vp_0329"
+    },
+    {
+      "w": "waggle dance",
+      "pos": "expr",
+      "vi": "điệu nhảy lắc lư truyền tin của ong",
+      "topic": "general",
+      "ex": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily.",
+      "id": "vp_0330"
+    },
+    {
+      "w": "food source",
+      "pos": "expr",
+      "vi": "nguồn thức ăn",
+      "topic": "general",
+      "ex": "However, they could not find the expected food source because they could not actually see the flowers.",
+      "id": "vp_0331"
+    },
+    {
+      "w": "queen bee",
+      "pos": "expr",
+      "vi": "ong chúa",
+      "topic": "general",
+      "ex": "The queen bee releases specific pheromones to attract male bees (drones) during mating.",
+      "id": "vp_0332"
+    },
+    {
+      "w": "worker bee",
+      "pos": "expr",
+      "vi": "ong thợ",
+      "topic": "general",
+      "ex": "Surprisingly, the worker bees followed the robot and successfully arrived at the field.",
+      "id": "vp_0333"
+    },
+    {
+      "w": "sense of smell",
+      "pos": "expr",
+      "vi": "khứu giác",
+      "topic": "general",
+      "ex": "For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources.",
+      "id": "vp_0334"
+    },
+    {
+      "w": "social behaviour",
+      "pos": "expr",
+      "vi": "hành vi xã hội",
+      "topic": "general",
+      "ex": "However, the dance is only one part of their social behaviour.",
+      "id": "vp_0335"
+    },
+    {
+      "w": "food delivery",
+      "pos": "expr",
+      "vi": "dịch vụ giao đồ ăn",
+      "topic": "general",
+      "ex": "However, with the development of fast food, restaurants and food delivery services, many people have gradually lost interest in preparing their own meals.",
+      "id": "vp_0336"
+    },
+    {
+      "w": "food waste",
+      "pos": "expr",
+      "vi": "thực phẩm bị lãng phí",
+      "topic": "general",
+      "ex": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively.",
+      "id": "vp_0337"
+    },
+    {
+      "w": "leftover ingredients",
+      "pos": "expr",
+      "vi": "nguyên liệu còn thừa",
+      "topic": "general",
+      "ex": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively.",
+      "id": "vp_0338"
+    },
+    {
+      "w": "residential blocks",
+      "pos": "expr",
+      "vi": "các khối nhà ở",
+      "topic": "general",
+      "ex": "Green areas were often considered less important than shopping centres, offices and residential blocks.",
+      "id": "vp_0339"
+    },
+    {
+      "w": "environmental impact",
+      "pos": "expr",
+      "vi": "tác động đến môi trường",
+      "topic": "general",
+      "ex": "Land pollution can have huge environmental impact in the form of air pollution and soil pollution which in turn can have adverse effect on human health.",
+      "id": "vp_0340"
+    },
+    {
+      "w": "mutual respect",
+      "pos": "expr",
+      "vi": "sự tôn trọng lẫn nhau",
+      "topic": "general",
+      "ex": "Mutual respect and effective communication create an environment where different strengths can be combined to produce better results.",
+      "id": "vp_0341"
+    },
+    {
+      "w": "work together",
+      "pos": "expr",
+      "vi": "cùng nhau làm việc",
+      "topic": "general",
+      "ex": "All these activities work together to ensure the survival and development of the colony.",
+      "id": "vp_0342"
+    },
+    {
+      "w": "on silent",
+      "pos": "expr",
+      "vi": "ở chế độ im lặng",
+      "topic": "general",
+      "ex": "They put their phones on silent, close their email, and tell family or colleagues that they need one hour without questions.",
+      "id": "vp_0343"
+    },
+    {
+      "w": "nerve cell",
+      "pos": "expr",
+      "vi": "tế bào thần kinh",
+      "topic": "general",
+      "ex": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort.",
+      "id": "vp_0344"
+    },
+    {
+      "w": "neural pathway",
+      "pos": "expr",
+      "vi": "đường dẫn truyền thần kinh",
+      "topic": "general",
+      "ex": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks.",
+      "id": "vp_0345"
+    },
+    {
+      "w": "memory capacity",
+      "pos": "expr",
+      "vi": "khả năng ghi nhớ",
+      "topic": "general",
+      "ex": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics.",
+      "id": "vp_0346"
+    },
+    {
+      "w": "steady pace",
+      "pos": "expr",
+      "vi": "nhịp độ đều đặn",
+      "topic": "general",
+      "ex": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre.",
+      "id": "vp_0347"
+    },
+    {
+      "w": "jot down",
+      "pos": "phr.v",
+      "vi": "ghi nhanh",
+      "topic": "general",
+      "ex": "I carry a notebook so that I can jot down any ideas.",
+      "id": "vp_0348"
+    },
+    {
+      "w": "set aside",
+      "pos": "phr.v",
+      "vi": "dành riêng thời gian hoặc tiền",
+      "topic": "general",
+      "ex": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm.",
+      "id": "vp_0349"
+    },
+    {
+      "w": "rising pressure",
+      "pos": "expr",
+      "vi": "áp lực ngày càng tăng",
+      "topic": "general",
+      "ex": "Crowded beaches, piles of rubbish and rising pressure on water supplies have led residents in some popular places to complain loudly.",
+      "id": "vp_0350"
+    },
+    {
+      "w": "entry fee",
+      "pos": "expr",
+      "vi": "phí vào cửa",
+      "topic": "general",
+      "ex": "Some governments now limit visitor numbers or charge entry fees, and a number of companies are reviewing the way they operate.",
+      "id": "vp_0351"
+    },
+    {
+      "w": "on the house",
+      "pos": "idiom",
+      "vi": "được cửa hàng mời miễn phí",
+      "topic": "idiom",
+      "ex": "“These beers are on the house!” whispered the grinning tenant to his customers on Sunday.",
+      "id": "vp_0352"
+    },
+    {
+      "w": "out of practice",
+      "pos": "expr",
+      "vi": "kém thành thạo do lâu không luyện tập",
+      "topic": "general",
+      "ex": "We are so out of practice.",
+      "id": "vp_0353"
+    },
+    {
+      "w": "out of the question",
+      "pos": "idiom",
+      "vi": "hoàn toàn không thể",
+      "topic": "idiom",
+      "ex": "I can't possibly lend you any more money; it is quite out of the question.",
+      "id": "vp_0354"
+    },
+    {
+      "w": "chalk and cheese",
+      "pos": "idiom",
+      "vi": "khác nhau một trời một vực",
+      "topic": "idiom",
+      "ex": "They are chalk and cheese.",
+      "id": "vp_0355"
+    },
+    {
+      "w": "a piece of cake",
+      "pos": "idiom",
+      "vi": "một việc rất dễ",
+      "topic": "idiom",
+      "ex": "It's a piece of cake.",
+      "id": "vp_0356"
+    },
+    {
+      "w": "lend an ear",
+      "pos": "idiom",
+      "vi": "lắng nghe và cảm thông",
+      "topic": "idiom",
+      "ex": "He finds time for them, always being prepared to lend a sympathetic ear or give some friendly confidential advice.",
+      "id": "vp_0357"
+    },
+    {
+      "w": "take stock of",
+      "pos": "idiom",
+      "vi": "xem xét và đánh giá lại",
+      "topic": "idiom",
+      "ex": "You should sit down and take stock of your life and decide whether this is the right thing to do.",
+      "id": "vp_0358"
+    },
+    {
+      "w": "read up on",
+      "pos": "phr.v",
+      "vi": "đọc để tìm hiểu kỹ về",
+      "topic": "general",
+      "ex": "I have to give talk about history so I spent the weekend reading up on the Second World War.",
+      "id": "vp_0359"
+    },
+    {
+      "w": "drift apart",
+      "pos": "phr.v",
+      "vi": "dần xa cách nhau",
+      "topic": "general",
+      "ex": "The couple were so busy with their careers that they had no time for each other, that's when they started to drift apart.",
+      "id": "vp_0360"
+    },
+    {
+      "w": "go down with",
+      "pos": "phr.v",
+      "vi": "mắc một căn bệnh",
+      "topic": "general",
+      "ex": "Jim's gone down with flu again.",
+      "id": "vp_0361"
+    },
+    {
+      "w": "cheer up",
+      "pos": "phr.v",
+      "vi": "làm ai vui lên; trở nên vui hơn",
+      "topic": "general",
+      "ex": "I cheered up my mom by cooking dinner for her.",
+      "id": "vp_0362"
+    },
+    {
+      "w": "think over",
+      "pos": "phr.v",
+      "vi": "suy nghĩ kỹ",
+      "topic": "general",
+      "ex": "When you have thought over what I have said, you will understand.",
+      "id": "vp_0363"
+    },
+    {
+      "w": "add up",
+      "pos": "phr.v",
+      "vi": "hợp lý; khớp với sự thật",
+      "topic": "general",
+      "ex": "The facts don't add up.”",
+      "id": "vp_0364"
+    },
+    {
+      "w": "hold up",
+      "pos": "phr.v",
+      "vi": "làm chậm; cản trở",
+      "topic": "general",
+      "ex": "The traffic jam is holding up thousands of daily commuters into Hanoi.",
+      "id": "vp_0365"
+    },
+    {
+      "w": "take back",
+      "pos": "phr.v",
+      "vi": "rút lại lời đã nói",
+      "topic": "general",
+      "ex": "I wish I could take back a lot of the things I said.",
+      "id": "vp_0366"
+    },
+    {
+      "w": "give off",
+      "pos": "phr.v",
+      "vi": "tỏa ra; phát ra",
+      "topic": "general",
+      "ex": "They give off a wonderful honey smell that scents the entire garden.",
+      "id": "vp_0367"
+    },
+    {
+      "w": "die out",
+      "pos": "phr.v",
+      "vi": "tuyệt chủng",
+      "topic": "general",
+      "ex": "If we don't do something now, the birds are going to die out soon.",
+      "id": "vp_0368"
+    },
+    {
+      "w": "put down to",
+      "pos": "phr.v",
+      "vi": "quy điều gì là do một nguyên nhân",
+      "topic": "general",
+      "ex": "There has been a steady rise in the average temperature around the planet over the last hundred years or so, and the majority of scientists put it down to human activity.",
+      "id": "vp_0369"
+    },
+    {
+      "w": "be deprived of",
+      "pos": "expr",
+      "vi": "bị tước mất",
+      "topic": "general",
+      "ex": "In some countries, girls are deprived of access to health care or proper nutrition, leading to a higher mortality rate.",
+      "id": "vp_0370"
+    },
+    {
+      "w": "result in",
+      "pos": "expr",
+      "vi": "dẫn đến một hậu quả",
+      "topic": "general",
+      "ex": "Global warming will result in crop failures and famine.",
+      "id": "vp_0371"
+    },
+    {
+      "w": "result from",
+      "pos": "expr",
+      "vi": "bắt nguồn từ",
+      "topic": "general",
+      "ex": "His difficulty in understanding math results from a childhood illness.",
+      "id": "vp_0372"
+    },
+    {
+      "w": "account for",
+      "pos": "expr",
+      "vi": "chiếm một tỷ lệ",
+      "topic": "general",
+      "ex": "Practice accounted for roughly a fifth of the differences in performance in music and sport, and about a quarter in games such as chess.",
+      "id": "vp_0373"
+    },
+    {
+      "w": "lay claim to",
+      "pos": "expr",
+      "vi": "khẳng định quyền đối với",
+      "topic": "general",
+      "ex": "It is the classical Athenians who can probably lay claim to the invention of commercial advertising as we know it today.",
+      "id": "vp_0374"
+    },
+    {
+      "w": "make a difference",
+      "pos": "expr",
+      "vi": "tạo ra sự khác biệt",
+      "topic": "general",
+      "ex": "A few kind words at the right time make all the difference.",
+      "id": "vp_0375"
+    },
+    {
+      "w": "make an attempt",
+      "pos": "expr",
+      "vi": "nỗ lực; cố gắng",
+      "topic": "general",
+      "ex": "Although we had told them not to keep us waiting, they made no attempt to speed up deliveries.",
+      "id": "vp_0376"
+    },
+    {
+      "w": "take responsibility for",
+      "pos": "expr",
+      "vi": "chịu trách nhiệm về",
+      "topic": "general",
+      "ex": "Each of us must take responsibility for our own actions.",
+      "id": "vp_0377"
+    },
+    {
+      "w": "take advantage of",
+      "pos": "expr",
+      "vi": "tận dụng",
+      "topic": "general",
+      "ex": "Who takes advantage of returning purchases?",
+      "id": "vp_0378"
+    },
+    {
+      "w": "in spite of",
+      "pos": "expr",
+      "vi": "mặc dù",
+      "topic": "general",
+      "ex": "In spite of being extremely tired, I went to school.",
+      "id": "vp_0379"
+    },
+    {
+      "w": "in contrast",
+      "pos": "expr",
+      "vi": "trái lại; đối lập với",
+      "topic": "general",
+      "ex": "In contrast, experiential travel places greater emphasis on sustainability.",
+      "id": "vp_0380"
+    },
+    {
+      "w": "at risk",
+      "pos": "expr",
+      "vi": "có nguy cơ",
+      "topic": "general",
+      "ex": "The latest heritage at risk register revealed that 5,831 listed buildings, monuments, archaeological sites, and landscapes in England are at risk of being lost.",
+      "id": "vp_0381"
+    },
+    {
+      "w": "at first hand",
+      "pos": "expr",
+      "vi": "trực tiếp trải nghiệm",
+      "topic": "general",
+      "ex": "Seeing these connections at first hand is often more powerful than reading about them.",
+      "id": "vp_0382"
+    },
+    {
+      "w": "at the right time",
+      "pos": "expr",
+      "vi": "đúng thời điểm",
+      "topic": "general",
+      "ex": "A few kind words at the right time make all the difference.",
+      "id": "vp_0383"
+    },
+    {
+      "w": "on a regular basis",
+      "pos": "expr",
+      "vi": "một cách đều đặn",
+      "topic": "general",
+      "ex": "Scheduling a family meeting on a regular basis is a good way to make sure this activity happens.",
+      "id": "vp_0384"
+    },
+    {
+      "w": "in no time",
+      "pos": "idiom",
+      "vi": "rất nhanh",
+      "topic": "idiom",
+      "ex": "Don't worry - you'll learn how to use this computer program in no time.",
+      "id": "vp_0385"
+    },
+    {
+      "w": "out of sight",
+      "pos": "expr",
+      "vi": "khuất tầm nhìn",
+      "topic": "general",
+      "ex": "They continued waving until the train was out of sight.",
+      "id": "vp_0386"
+    },
+    {
+      "w": "in luck",
+      "pos": "expr",
+      "vi": "gặp may",
+      "topic": "general",
+      "ex": "A: “Do you have a copy of The Last Leaf?” B: “You are in luck. I have just one copy left.”",
+      "id": "vp_0387"
+    },
+    {
+      "w": "under pressure",
+      "pos": "expr",
+      "vi": "chịu áp lực",
+      "topic": "general",
+      "ex": "Ms. Kim doesn’t work very well when she’s under pressure.",
+      "id": "vp_0388"
+    },
+    {
+      "w": "under the weather",
+      "pos": "idiom",
+      "vi": "cảm thấy không khỏe",
+      "topic": "idiom",
+      "ex": "She’s recently been under the weather, hasn’t she?",
+      "id": "vp_0389"
+    },
+    {
+      "w": "come to mind",
+      "pos": "expr",
+      "vi": "nảy ra trong đầu",
+      "topic": "general",
+      "ex": "Spend ten minutes jotting down every thought that comes to mind: weaknesses you want to fix, exercises you could try and ways to measure your progress.",
+      "id": "vp_0390"
+    },
+    {
+      "w": "have in common",
+      "pos": "expr",
+      "vi": "có điểm chung",
+      "topic": "general",
+      "ex": "They allow guests and hosts to ask questions, share jokes and find out what they have in common, even when their lives are very different.",
+      "id": "vp_0391"
+    },
+    {
+      "w": "be aware of",
+      "pos": "expr",
+      "vi": "nhận thức được",
+      "topic": "general",
+      "ex": "Neither the parents nor the children are aware of the danger.",
+      "id": "vp_0392"
+    },
+    {
+      "w": "be responsible for",
+      "pos": "expr",
+      "vi": "chịu trách nhiệm về",
+      "topic": "general",
+      "ex": "It seems that you are responsible for that mistake, aren’t you?",
+      "id": "vp_0393"
+    },
+    {
+      "w": "be similar to",
+      "pos": "expr",
+      "vi": "tương tự",
+      "topic": "general",
+      "ex": "Professor Blumstein says that ecotourism is similar to domesticating or urbanizing the animals.",
+      "id": "vp_0394"
+    },
+    {
+      "w": "vulnerable to",
+      "pos": "expr",
+      "vi": "dễ bị tổn thương trước",
+      "topic": "general",
+      "ex": "Current environmental problems make us vulnerable to disasters and tragedies, now and in the future.",
+      "id": "vp_0395"
+    },
+    {
+      "w": "dependent on",
+      "pos": "expr",
+      "vi": "phụ thuộc vào",
+      "topic": "general",
+      "ex": "Educated women are becoming less dependent on their husbands' decisions.",
+      "id": "vp_0396"
+    },
+    {
+      "w": "be involved in",
+      "pos": "expr",
+      "vi": "tham gia vào",
+      "topic": "general",
+      "ex": "He didn't want to be involved in the organization for the conference, although he was willing to attend and speak.",
+      "id": "vp_0397"
+    },
+    {
+      "w": "content with",
+      "pos": "expr",
+      "vi": "hài lòng với",
+      "topic": "general",
+      "ex": "She quit her job because she was not content with her salary.",
+      "id": "vp_0398"
+    },
+    {
+      "w": "good with",
+      "pos": "expr",
+      "vi": "giỏi giao tiếp hoặc chăm sóc một nhóm người",
+      "topic": "general",
+      "ex": "Some people tend to wrongly believe that men are not as good with children as women.",
+      "id": "vp_0399"
+    },
+    {
+      "w": "be famous for",
+      "pos": "expr",
+      "vi": "nổi tiếng vì",
+      "topic": "general",
+      "ex": "This policewoman is famous for her courage and strong will.",
+      "id": "vp_0400"
+    },
+    {
+      "w": "proud of",
+      "pos": "expr",
+      "vi": "tự hào về",
+      "topic": "general",
+      "ex": "His parents must have been very proud of him.",
+      "id": "vp_0401"
+    },
+    {
+      "w": "concentrate on",
+      "pos": "expr",
+      "vi": "tập trung vào",
+      "topic": "general",
+      "ex": "It was so noisy outside that she couldn't concentrate on her work.",
+      "id": "vp_0402"
+    },
+    {
+      "w": "object to",
+      "pos": "expr",
+      "vi": "phản đối",
+      "topic": "general",
+      "ex": "And I strongly object to being forced to spend long hours in the waiting-room.",
+      "id": "vp_0403"
+    },
+    {
+      "w": "succeed in",
+      "pos": "expr",
+      "vi": "thành công trong",
+      "topic": "general",
+      "ex": "In spite of all the difficulties the Vietnam team did succeed in climbing Mt. Everest.",
+      "id": "vp_0404"
+    },
+    {
+      "w": "apply for",
+      "pos": "expr",
+      "vi": "nộp đơn xin",
+      "topic": "general",
+      "ex": "If you can, apply for it.",
+      "id": "vp_0405"
+    },
+    {
+      "w": "agree on",
+      "pos": "expr",
+      "vi": "thống nhất về",
+      "topic": "general",
+      "ex": "I agree on one point with Chris: it will be hard for us to walk 80km.",
+      "id": "vp_0406"
+    },
+    {
+      "w": "agree with",
+      "pos": "expr",
+      "vi": "đồng ý với",
+      "topic": "general",
+      "ex": "I think he will agree with our plan, won’t he?",
+      "id": "vp_0407"
+    },
+    {
+      "w": "discriminate against",
+      "pos": "expr",
+      "vi": "phân biệt đối xử với",
+      "topic": "general",
+      "ex": "Many people say that the retirement age in Vietnam for men and women discriminates against women.",
+      "id": "vp_0408"
+    },
+    {
+      "w": "benefit from",
+      "pos": "expr",
+      "vi": "hưởng lợi từ",
+      "topic": "general",
+      "ex": "Like children elsewhere, children in the US have greatly benefited from modern technology.",
+      "id": "vp_0409"
+    },
+    {
+      "w": "stem from",
+      "pos": "expr",
+      "vi": "bắt nguồn từ",
+      "topic": "general",
+      "ex": "His financial problems stem from the difficulties he encountered in the recession.",
+      "id": "vp_0410"
+    },
+    {
+      "w": "consist of",
+      "pos": "expr",
+      "vi": "bao gồm",
+      "topic": "general",
+      "ex": "It is suggested that half of your plate should consist of vegetables and fruits.",
+      "id": "vp_0411"
+    },
+    {
+      "w": "be made up of",
+      "pos": "expr",
+      "vi": "được cấu thành từ",
+      "topic": "general",
+      "ex": "A family is made up of people who care about one another.",
+      "id": "vp_0412"
+    },
+    {
+      "w": "protect from",
+      "pos": "expr",
+      "vi": "bảo vệ khỏi",
+      "topic": "general",
+      "ex": "The ozone layer is an invisible layer of protection around the planet that protects us from the sun's harmful rays.",
+      "id": "vp_0413"
+    },
+    {
+      "w": "be used to",
+      "pos": "expr",
+      "vi": "quen với",
+      "topic": "general",
+      "ex": "Mary’s children are used to being picked up after school every day.",
+      "id": "vp_0414"
+    },
+    {
+      "w": "used to",
+      "pos": "expr",
+      "vi": "đã từng thường làm trong quá khứ",
+      "topic": "general",
+      "ex": "We used to go a lot.",
+      "id": "vp_0415"
+    },
+    {
+      "w": "would rather",
+      "pos": "expr",
+      "vi": "thích làm một việc hơn",
+      "topic": "general",
+      "ex": "I would rather play basketball than football.",
+      "id": "vp_0416"
+    },
+    {
+      "w": "had better",
+      "pos": "expr",
+      "vi": "nên làm",
+      "topic": "general",
+      "ex": "You had better give it up.",
+      "id": "vp_0417"
+    },
+    {
+      "w": "no matter",
+      "pos": "expr",
+      "vi": "bất kể; cho dù",
+      "topic": "general",
+      "ex": "No matter how badly you treat him, he'll help you.",
+      "id": "vp_0418"
+    },
+    {
+      "w": "provided that",
+      "pos": "conj",
+      "vi": "với điều kiện là",
+      "topic": "general",
+      "ex": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks.",
+      "id": "vp_0419"
+    },
+    {
+      "w": "as soon as",
+      "pos": "conj",
+      "vi": "ngay khi",
+      "topic": "general",
+      "ex": "I will be back as soon as I can afford it.",
+      "id": "vp_0420"
+    },
+    {
+      "w": "so that",
+      "pos": "conj",
+      "vi": "để mà",
+      "topic": "general",
+      "ex": "I carry a notebook so that I can jot down any ideas.",
+      "id": "vp_0421"
+    },
+    {
+      "w": "in order to",
+      "pos": "expr",
+      "vi": "để làm gì",
+      "topic": "general",
+      "ex": "If you want to eat, give your body the water that is needed in order to digest food.",
+      "id": "vp_0422"
+    },
+    {
+      "w": "in order that",
+      "pos": "conj",
+      "vi": "để mà",
+      "topic": "general",
+      "ex": "They are moving house in order that they can live near their grandparents.",
+      "id": "vp_0423"
+    },
+    {
+      "w": "not until",
+      "pos": "expr",
+      "vi": "mãi đến khi",
+      "topic": "general",
+      "ex": "It is not until December 25th that the exam will be designed.",
+      "id": "vp_0424"
+    },
+    {
+      "w": "rather than",
+      "pos": "expr",
+      "vi": "thay vì",
+      "topic": "general",
+      "ex": "The job is evolving rather than disappearing.",
+      "id": "vp_0425"
+    },
+    {
+      "w": "thanks to",
+      "pos": "expr",
+      "vi": "nhờ vào",
+      "topic": "general",
+      "ex": "Susan has achieved great success in her career thanks to her hard work.",
+      "id": "vp_0426"
+    },
+    {
+      "w": "endangered species",
+      "pos": "expr",
+      "vi": "các loài có nguy cơ tuyệt chủng",
+      "topic": "general",
+      "ex": "A lot of different conservation efforts have been made to save endangered species.",
+      "id": "vp_0427"
+    },
+    {
+      "w": "global warming",
+      "pos": "expr",
+      "vi": "sự nóng lên toàn cầu",
+      "topic": "general",
+      "ex": "I guess that is the result of global warming.",
+      "id": "vp_0428"
+    },
+    {
+      "w": "natural resources",
+      "pos": "expr",
+      "vi": "tài nguyên thiên nhiên",
+      "topic": "general",
+      "ex": "This can put pressure on natural resources and damage the local environment.",
+      "id": "vp_0429"
+    },
+    {
+      "w": "fossil fuels",
+      "pos": "expr",
+      "vi": "nhiên liệu hóa thạch",
+      "topic": "general",
+      "ex": "Most of the air pollution results from the burning of fossil fuels, motor vehicles, factories, aircraft and rockets.",
+      "id": "vp_0430"
+    },
+    {
+      "w": "artificial intelligence",
+      "pos": "expr",
+      "vi": "trí tuệ nhân tạo",
+      "topic": "general",
+      "ex": "With the rapid development of artificial intelligence nowadays, in the near future, human beings can soon have all their household chores done by the robots.",
+      "id": "vp_0431"
+    },
+    {
+      "w": "cultural diversity",
+      "pos": "expr",
+      "vi": "sự đa dạng văn hóa",
+      "topic": "general",
+      "ex": "Many countries' cultural diversity is a result of taking in immigrants from all over the world.",
+      "id": "vp_0432"
+    },
+    {
+      "w": "gender discrimination",
+      "pos": "expr",
+      "vi": "sự phân biệt đối xử về giới",
+      "topic": "general",
+      "ex": "We all need to cooperate to fight against racism and gender discrimination.",
+      "id": "vp_0433"
+    },
+    {
+      "w": "maternity leave",
+      "pos": "expr",
+      "vi": "thời gian nghỉ thai sản",
+      "topic": "general",
+      "ex": "Maternity leave and the reproductive role may also result in discrimination against women in the prospects for promotion.",
+      "id": "vp_0434"
+    },
+    {
+      "w": "life expectancy",
+      "pos": "expr",
+      "vi": "tuổi thọ trung bình",
+      "topic": "general",
+      "ex": "These statistics show that life expectancy is quite significantly longer in cold climates than that in warm ones.",
+      "id": "vp_0435"
+    },
+    {
+      "w": "higher education",
+      "pos": "expr",
+      "vi": "giáo dục đại học",
+      "topic": "general",
+      "ex": "A university is an institution of higher education and research, which grants academic degrees.",
+      "id": "vp_0436"
+    },
+    {
+      "w": "tertiary education",
+      "pos": "expr",
+      "vi": "giáo dục sau bậc trung học",
+      "topic": "general",
+      "ex": "colleges and universities are the main institutions that provide  tertiary education.",
+      "id": "vp_0437"
+    },
+    {
+      "w": "non-verbal language",
+      "pos": "expr",
+      "vi": "ngôn ngữ phi ngôn từ",
+      "topic": "general",
+      "ex": "non-verbal language is an important aspect of interpersonal communication.",
+      "id": "vp_0438"
+    },
+    {
+      "w": "field trip",
+      "pos": "expr",
+      "vi": "chuyến tham quan học tập",
+      "topic": "general",
+      "ex": "Neither Mary nor her brothers need a consent form for tomorrow’s field trip.",
+      "id": "vp_0439"
+    },
+    {
+      "w": "renewable energy",
+      "pos": "expr",
+      "vi": "năng lượng tái tạo",
+      "topic": "general",
+      "ex": "Scientists are looking for ways to cut back the cost of renewable energy sources.",
+      "id": "vp_0440"
+    },
+    {
+      "w": "alternative energy",
+      "pos": "expr",
+      "vi": "năng lượng thay thế",
+      "topic": "general",
+      "ex": "If oil supplies run out in 2050 then we need to find alternative energy sources soon.",
+      "id": "vp_0441"
+    },
+    {
+      "w": "household chores",
+      "pos": "expr",
+      "vi": "công việc nhà",
+      "topic": "general",
+      "ex": "Let me help you do the household chores, may I?",
+      "id": "vp_0442"
+    },
+    {
+      "w": "nursing home",
+      "pos": "expr",
+      "vi": "viện dưỡng lão",
+      "topic": "general",
+      "ex": "In some countries, many old-aged parents like to live in a nursing home.",
+      "id": "vp_0443"
+    },
+    {
+      "w": "working environment",
+      "pos": "expr",
+      "vi": "môi trường làm việc",
+      "topic": "general",
+      "ex": "You should apply for a job with a friendly working environment in which you can get on well with your colleagues.",
+      "id": "vp_0444"
+    },
+    {
+      "w": "credit card",
+      "pos": "expr",
+      "vi": "thẻ tín dụng",
+      "topic": "general",
+      "ex": "Susan will make credit card payments until her debt is all paid off.",
+      "id": "vp_0445"
+    },
+    {
+      "w": "job interview",
+      "pos": "expr",
+      "vi": "buổi phỏng vấn xin việc",
+      "topic": "general",
+      "ex": "Most young men do not have good preparation for the job interview.",
+      "id": "vp_0446"
+    },
+    {
+      "w": "get rid of",
+      "pos": "expr",
+      "vi": "loại bỏ",
+      "topic": "general",
+      "ex": "We got rid of our unwelcome guests by saying we had to go to bed.",
+      "id": "vp_0447"
+    },
+    {
+      "w": "pay attention to",
+      "pos": "expr",
+      "vi": "chú ý đến",
+      "topic": "general",
+      "ex": "I stopped worrying about what people think about me and I tried to pay attention to what people were saying.",
+      "id": "vp_0448"
+    },
+    {
+      "w": "drop a brick",
+      "pos": "idiom",
+      "vi": "lỡ lời gây ngượng ngùng",
+      "topic": "idiom",
+      "ex": "You really dropped a brick the other day when you told Brian you'd seen his wife at the cinema.",
+      "id": "vp_0449"
+    },
+    {
+      "w": "join hands",
+      "pos": "idiom",
+      "vi": "chung tay hợp tác",
+      "topic": "idiom",
+      "ex": "All nations should join hands to work out a plan to solve the problem of global warming.",
+      "id": "vp_0450"
+    },
+    {
+      "w": "bring home to",
+      "pos": "idiom",
+      "vi": "làm ai nhận rõ một sự thật",
+      "topic": "idiom",
+      "ex": "The sight of his face brought home to me how ill he really was.",
+      "id": "vp_0451"
     }
   ]
 }

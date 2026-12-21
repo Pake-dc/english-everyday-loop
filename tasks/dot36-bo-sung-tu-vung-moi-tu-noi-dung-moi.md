@@ -1,6 +1,6 @@
 # Đợt 36 — Bàn giao Codex: quét bổ sung Từ vựng mới từ nội dung mới thêm
 
-Trạng thái: **Chờ Codex xử lý**
+Trạng thái: **Đã hoàn tất — chưa commit/push**
 
 ## Yêu cầu gốc (chủ dự án, 2026-12-21)
 Trong đợt nội dung mới thêm gần đây (Ngữ pháp 1210 câu Đợt 30, giải thích chuẩn 766 câu Đợt 35, đề
@@ -53,3 +53,20 @@ vào `public/data/vocab_learn.json` để người học luyện thêm.
 - Nguồn quét (file nào, phạm vi id nào) để Claude Code tiện đối chiếu khi QC.
 - Kết quả `check:data` + `build`.
 - Không tự `git push`.
+
+
+## Kết quả Codex ngày 2026-12-21
+
+- Đã thêm **341 từ đơn** (`vw_0863`–`vw_1203`) và **143 cụm từ/thành ngữ** (`vp_0309`–`vp_0451`). Tổng kho hiện có **1203 từ đơn + 450 cụm từ**. Kho cụm từ vốn khuyết ID `vp_0112`, nên số lượng không bằng số cuối ID.
+- Quét **3224 câu Ngữ pháp** thuộc `g_adv_*` (và kiểm tra nhánh `g_` có số >2612), cùng **23 bài Reading mới** gồm 2 `r1_sv2026_*`, 8 `r2_sv2026_*`, 4 `r3_0053`–`r3_0056`, 9 `r4_0050`–`r4_0058`.
+- Chọn các từ/cụm hữu ích từ phần tiếng Anh, soạn nghĩa theo cách dùng trong nguồn. Không lấy bản dịch tiếng Việt làm nguồn từ tiếng Anh. Không mở rộng sang các phần Nghe/Nói/Viết trong đợt này.
+- Lọc trùng không phân biệt hoa/thường, số nhiều, các biến thể động từ và một số biến thể chính tả Anh/Mỹ. Giữ riêng danh từ `finding` (kết quả nghiên cứu) với động từ `find` đã có vì khác từ loại và nghĩa.
+- Mỗi mục mới có `ex` lấy từ nguồn. Với câu điền chỗ trống, điền đúng phương án nguồn để tạo câu ví dụ. Các câu có lỗi đã ghi nhận ở báo cáo QC Đợt 35 được bỏ qua khi chọn ví dụ. Các ứng viên chưa tìm được ví dụ rõ ràng được bỏ qua.
+- Dùng các từ loại hiện được app hỗ trợ, gồm `n`, `v`, `adj`, `adv`, `conj`, `expr`, `phr.v`, `idiom`. Các cụm danh từ/tính từ được ghi `expr`, không thêm loại mới vào giao diện.
+- Đối chiếu từng object xác nhận **toàn bộ 862 từ + 307 cụm cũ giữ nguyên**, đúng thứ tự và ID; chỉ nối thêm vào cuối hai mảng.
+- Ví dụ từ mới: `ecotourism` = du lịch sinh thái; `sustainability` = tính bền vững; `pollen` = phấn hoa; `contemplation` = sự suy ngẫm sâu sắc; `hazardous` = nguy hiểm.
+- Ví dụ cụm mới: `at one's own pace` = theo nhịp độ phù hợp với bản thân; `take stock of` = xem xét và đánh giá lại; `drift apart` = dần xa cách nhau; `on the house` = được cửa hàng mời miễn phí.
+- Chi tiết 484 mục bổ sung, file/ID/trường nguồn, ví dụ và các ứng viên bỏ qua nằm tại **`tasks/dot36/provenance.json`**. Có SHA-256 các file nguồn tại thời điểm quét để đối chiếu.
+- `python3 tools/check_data.py` **PASS** — 6508 ID duy nhất, Ngữ pháp vẫn 3822 câu.
+- `npm run build` **PASS**.
+- Chưa commit/push. Không sửa mã giao diện, câu hỏi hoặc dữ liệu các kỹ năng khác.

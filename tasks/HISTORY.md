@@ -602,3 +602,10 @@ thêm dòng mới ở trên cùng.
   đợt nội dung vừa thêm (1210 câu Ngữ pháp Đợt 30, 766 giải thích Đợt 35, 13 bài Đọc Đợt 34) vào
   `vocab_learn.json` (862 từ đơn + 307 cụm từ hiện có). Viết task `dot36` nêu rõ phạm vi quét ưu
   tiên, format thêm mục mới, quy tắc không bịa nghĩa/không sửa mục cũ.
+- 2026-12-21: Đợt 36 (tiếp). Codex hoàn tất quét bổ sung Từ vựng: 341 từ đơn + 143 cụm từ/thành
+  ngữ mới (từ 3224 câu Ngữ pháp `g_adv_*`/`g_` id>2612 và 23 bài Đọc mới), kho từ vựng 862→1203 từ
+  đơn, 307→450 cụm từ. Claude Code tự kiểm độc lập: so object xác nhận toàn bộ dữ liệu cũ giữ
+  nguyên (prefix khớp 100%, đúng thứ tự/ID), không phát sinh thêm trùng lặp (case-insensitive) so
+  với trước, đọc mẫu ngẫu nhiên nội dung mới xác nhận có câu ví dụ thật lấy từ nguồn, nghĩa tiếng
+  Việt chính xác (vd "ecotourism", "slippery slope", "spill the beans"...). check:data (6508 id) +
+  build PASS. Đã commit, chưa push.

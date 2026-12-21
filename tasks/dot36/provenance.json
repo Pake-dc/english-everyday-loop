@@ -1,0 +1,4478 @@
+{
+  "source_counts": {
+    "grammar": 3224,
+    "reading_p1": 2,
+    "reading_p2": 8,
+    "reading_p3": 4,
+    "reading_p4": 9
+  },
+  "added": [
+    {
+      "id": "vw_0863",
+      "w": "experiential",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[1]",
+      "example": "However, an alternative approach known as experiential travel has emerged."
+    },
+    {
+      "id": "vw_0864",
+      "w": "ecotourism",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[5]",
+      "example": "Ecotourism can provide plenty of this."
+    },
+    {
+      "id": "vw_0865",
+      "w": "pollen",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[1]",
+      "example": "By observing these movements, other bees can easily find the flowers and collect pollen."
+    },
+    {
+      "id": "vw_0866",
+      "w": "colony",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "All these activities work together to ensure the survival and development of the colony."
+    },
+    {
+      "id": "vw_0867",
+      "w": "itinerary",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour groups often follow fixed itineraries and visit popular tourist attractions."
+    },
+    {
+      "id": "vw_0868",
+      "w": "pheromone",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "The queen bee releases specific pheromones to attract male bees (drones) during mating."
+    },
+    {
+      "id": "vw_0869",
+      "w": "suitcase",
+      "group": "words",
+      "file": "reading_p1.json",
+      "source_id": "r1_sv2026_0002",
+      "field": "i[1]",
+      "example": "My suitcase was very heavy, so I needed help carrying it."
+    },
+    {
+      "id": "vw_0870",
+      "w": "furniture",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_9dde8be8e1f2",
+      "field": "q + o[a]",
+      "example": "We've got much furniture, but we still need a table."
+    },
+    {
+      "id": "vw_0871",
+      "w": "railway",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0001",
+      "field": "s",
+      "example": "Its owner chose this place because it was near a river and railway."
+    },
+    {
+      "id": "vw_0872",
+      "w": "strength",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0002",
+      "field": "s",
+      "example": "He started high school in the new country, and in his free time he did some strength training."
+    },
+    {
+      "id": "vw_0873",
+      "w": "bodybuilding",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0002",
+      "field": "s",
+      "example": "Jay was very good at this, and he entered bodybuilding competitions."
+    },
+    {
+      "id": "vw_0874",
+      "w": "agency",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0002",
+      "field": "s",
+      "example": "At one of those events, an acting agency saw home and gave him a starring role."
+    },
+    {
+      "id": "vw_0875",
+      "w": "souvenir",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0003",
+      "field": "s",
+      "example": "They sell a lot of things, including Bronte’s books and souvenirs."
+    },
+    {
+      "id": "vw_0876",
+      "w": "security",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0006",
+      "field": "s",
+      "example": "When you arrive at the main entrance, the security staff will ask your name and student number."
+    },
+    {
+      "id": "vw_0877",
+      "w": "register",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0006",
+      "field": "s",
+      "example": "He will check your details, register you on the system, and give you a library card."
+    },
+    {
+      "id": "vw_0878",
+      "w": "reserve",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0006",
+      "field": "s",
+      "example": "Besides using their resources, you can reserve one of their study rooms."
+    },
+    {
+      "id": "vw_0879",
+      "w": "blender",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0007",
+      "field": "s",
+      "example": "Put all the fruit into a blender, press the button and wait until the juice is thick."
+    },
+    {
+      "id": "vw_0880",
+      "w": "passport",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0008",
+      "field": "f",
+      "example": "If you want to visit my country as a tourist, you must have a passport."
+    },
+    {
+      "id": "vw_0881",
+      "w": "narrow",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0053",
+      "field": "p[0]",
+      "example": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car."
+    },
+    {
+      "id": "vw_0882",
+      "w": "parking",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0053",
+      "field": "p[0]",
+      "example": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car."
+    },
+    {
+      "id": "vw_0883",
+      "w": "intend",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0053",
+      "field": "q[2].q",
+      "example": "Who intends to change their means of transport?"
+    },
+    {
+      "id": "vw_0884",
+      "w": "persuade",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0053",
+      "field": "p[3]",
+      "example": "I even persuaded two colleagues to join me."
+    },
+    {
+      "id": "vw_0885",
+      "w": "mobility",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[1]",
+      "example": "I've bought a lot of clothes from Fashion Factory because I struggle with mobility, so a quality online shop is very important to me."
+    },
+    {
+      "id": "vw_0886",
+      "w": "patience",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[0]",
+      "example": "I don't have the patience to wait for my items."
+    },
+    {
+      "id": "vw_0887",
+      "w": "exception",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[2]",
+      "example": "Shopping at the Fashion Factory is no exception."
+    },
+    {
+      "id": "vw_0888",
+      "w": "enthusiastic",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[2]",
+      "example": "They are friendlier and more enthusiastic than some of the staff in other shops in town, and they understand the products."
+    },
+    {
+      "id": "vw_0889",
+      "w": "clothing",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[3]",
+      "example": "Fashion Factory doesn't have a lot of men's clothing."
+    },
+    {
+      "id": "vw_0890",
+      "w": "purchase",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "q[3].q",
+      "example": "Who takes advantage of returning purchases?"
+    },
+    {
+      "id": "vw_0891",
+      "w": "waiter",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[0]",
+      "example": "We arrived on time and the waiter was friendly."
+    },
+    {
+      "id": "vw_0892",
+      "w": "flavour",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[1]",
+      "example": "Every dish we ordered was full of flavour, and the chef came to ask if we were happy."
+    },
+    {
+      "id": "vw_0893",
+      "w": "excellent",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[3]",
+      "example": "I chose this restaurant because a friend said the music was excellent, and he was right."
+    },
+    {
+      "id": "vw_0894",
+      "w": "afford",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[1]",
+      "example": "I will be back as soon as I can afford it."
+    },
+    {
+      "id": "vw_0895",
+      "w": "portion",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[2]",
+      "example": "A small plate of pasta cost almost twenty pounds, which seems far too high for the size of the portion."
+    },
+    {
+      "id": "vw_0896",
+      "w": "dessert",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[2]",
+      "example": "By the time we finished dessert, I was ready to go home."
+    },
+    {
+      "id": "vw_0897",
+      "w": "glare",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[3]",
+      "example": "I had to move my chair to avoid the glare, and my eyes hurt by the end of the night."
+    },
+    {
+      "id": "vw_0898",
+      "w": "reservation",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "q[0].q",
+      "example": "Who found it difficult to make a reservation at the restaurant?"
+    },
+    {
+      "id": "vw_0899",
+      "w": "tasty",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "q[1].q",
+      "example": "Who thinks the dishes were very tasty?"
+    },
+    {
+      "id": "vw_0900",
+      "w": "unreasonable",
+      "group": "words",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "q[3].q",
+      "example": "Who thinks the cost of the meals was unreasonable?"
+    },
+    {
+      "id": "vw_0901",
+      "w": "highlight",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there."
+    },
+    {
+      "id": "vw_0902",
+      "w": "pause",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there."
+    },
+    {
+      "id": "vw_0903",
+      "w": "briefly",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there."
+    },
+    {
+      "id": "vw_0904",
+      "w": "proof",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour guides show them the highlights and pause briefly to allow tourists to take photos as proof that they have been there."
+    },
+    {
+      "id": "vw_0905",
+      "w": "contemplation",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "However, visitors rarely have enough time for real contemplation and engagement with these places."
+    },
+    {
+      "id": "vw_0906",
+      "w": "engagement",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "However, visitors rarely have enough time for real contemplation and engagement with these places."
+    },
+    {
+      "id": "vw_0907",
+      "w": "emerge",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[1]",
+      "example": "However, an alternative approach known as experiential travel has emerged."
+    },
+    {
+      "id": "vw_0908",
+      "w": "necessarily",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[1]",
+      "example": "It allows tourists to explore places freely without necessarily following a fixed schedule."
+    },
+    {
+      "id": "vw_0909",
+      "w": "authentic",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[2]",
+      "example": "They can enjoy authentic experiences, such as living with local people, cooking, cleaning or taking part in seasonal festivals."
+    },
+    {
+      "id": "vw_0910",
+      "w": "observer",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[2]",
+      "example": "As a result, they rarely have enough time to truly experience the places they visit and often remain mere observers of local life."
+    },
+    {
+      "id": "vw_0911",
+      "w": "seasonal",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[2]",
+      "example": "They can enjoy authentic experiences, such as living with local people, cooking, cleaning or taking part in seasonal festivals."
+    },
+    {
+      "id": "vw_0912",
+      "w": "self-awareness",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "In addition, experiential travel provides tourists with an opportunity to develop self-awareness and learn more about themselves."
+    },
+    {
+      "id": "vw_0913",
+      "w": "broaden",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons."
+    },
+    {
+      "id": "vw_0914",
+      "w": "rewarding",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "Therefore, this type of travel is not only rewarding but also highly educational."
+    },
+    {
+      "id": "vw_0915",
+      "w": "holidaymaker",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[4]",
+      "example": "Traditional tours often involve holidaymakers queuing at popular tourist attractions, staying in standard hotels and following fixed itineraries."
+    },
+    {
+      "id": "vw_0916",
+      "w": "queue",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[4]",
+      "example": "Traditional tours often involve holidaymakers queuing at popular tourist attractions, staying in standard hotels and following fixed itineraries."
+    },
+    {
+      "id": "vw_0917",
+      "w": "pre-arranged",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[4]",
+      "example": "They have to move quickly from one pre-arranged destination to another, leaving little opportunity to explore new places."
+    },
+    {
+      "id": "vw_0918",
+      "w": "expansion",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "The expansion of tourism is inevitable, and experiential travel is no exception."
+    },
+    {
+      "id": "vw_0919",
+      "w": "inevitable",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "The expansion of tourism is inevitable, and experiential travel is no exception."
+    },
+    {
+      "id": "vw_0920",
+      "w": "emphasis",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "In contrast, experiential travel places greater emphasis on sustainability."
+    },
+    {
+      "id": "vw_0921",
+      "w": "sustainability",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "In contrast, experiential travel places greater emphasis on sustainability."
+    },
+    {
+      "id": "vw_0922",
+      "w": "sightseeing",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "It encourages tourists to respect the local environment, cultural values and traditions rather than simply focusing on sightseeing."
+    },
+    {
+      "id": "vw_0923",
+      "w": "preserve",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "By promoting responsible travel practices, this approach can help protect destinations and preserve their unique identities for future generations."
+    },
+    {
+      "id": "vw_0924",
+      "w": "identity",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[3]",
+      "example": "These features do more than improve its visual appeal; they can also express local history and cultural identity."
+    },
+    {
+      "id": "vw_0925",
+      "w": "hefty",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[6]",
+      "example": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay."
+    },
+    {
+      "id": "vw_0926",
+      "w": "outlay",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[6]",
+      "example": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay."
+    },
+    {
+      "id": "vw_0927",
+      "w": "hive",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "They can also detect vibrations and sounds produced by other bees inside the hive."
+    },
+    {
+      "id": "vw_0928",
+      "w": "waggle",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily."
+    },
+    {
+      "id": "vw_0929",
+      "w": "duration",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[1]",
+      "example": "The direction of its movements indicates where the flowers are located, while the duration of the waggle dance tells other bees how far away the food source is."
+    },
+    {
+      "id": "vw_0930",
+      "w": "distinguish",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[2]",
+      "example": "Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources."
+    },
+    {
+      "id": "vw_0931",
+      "w": "distant",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[2]",
+      "example": "Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources."
+    },
+    {
+      "id": "vw_0932",
+      "w": "circular",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[2]",
+      "example": "When flowers are located within 50 metres of the hive, worker bees usually perform a circular dance to inform others about the food."
+    },
+    {
+      "id": "vw_0933",
+      "w": "substance",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "Honey bees use special chemical substances called pheromones to communicate with each other and protect their colony."
+    },
+    {
+      "id": "vw_0934",
+      "w": "queen",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "The queen bee releases specific pheromones to attract male bees (drones) during mating."
+    },
+    {
+      "id": "vw_0935",
+      "w": "drone",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "The queen bee releases specific pheromones to attract male bees (drones) during mating."
+    },
+    {
+      "id": "vw_0936",
+      "w": "intruder",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings."
+    },
+    {
+      "id": "vw_0937",
+      "w": "sting",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings."
+    },
+    {
+      "id": "vw_0938",
+      "w": "scent",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources."
+    },
+    {
+      "id": "vw_0939",
+      "w": "detect",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "They can also detect vibrations and sounds produced by other bees inside the hive."
+    },
+    {
+      "id": "vw_0940",
+      "w": "vibration",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "They can also detect vibrations and sounds produced by other bees inside the hive."
+    },
+    {
+      "id": "vw_0941",
+      "w": "robotic",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[5]",
+      "example": "Scientists once conducted an interesting experiment by introducing a small robotic bee into a honey bee colony."
+    },
+    {
+      "id": "vw_0942",
+      "w": "nectar",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[5]",
+      "example": "The robot performed movements similar to the waggle dance to guide real bees towards a field where flowers were believed to contain nectar."
+    },
+    {
+      "id": "vw_0943",
+      "w": "locate",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[5]",
+      "example": "This experiment showed that following dance instructions alone was not always enough for bees to locate food successfully."
+    },
+    {
+      "id": "vw_0944",
+      "w": "remarkable",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "The honey bee dance is a remarkable communication system that involves several different activities within the colony."
+    },
+    {
+      "id": "vw_0945",
+      "w": "coordinate",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "Through their movements, bees can share information about food availability, guide other workers and coordinate their daily tasks."
+    },
+    {
+      "id": "vw_0946",
+      "w": "survival",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "All these activities work together to ensure the survival and development of the colony."
+    },
+    {
+      "id": "vw_0947",
+      "w": "consume",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[0]",
+      "example": "More young adults are becoming interested in homemade dishes because they want to eat healthier, save money and have greater control over what they consume."
+    },
+    {
+      "id": "vw_0948",
+      "w": "replace",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[2]",
+      "example": "For example, you could replace an ingredient with another one, add a new flavour or combine foods that you have never put together before."
+    },
+    {
+      "id": "vw_0949",
+      "w": "combine",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily."
+    },
+    {
+      "id": "vw_0950",
+      "w": "attempt",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[2]",
+      "example": "Not every attempt will be successful, but mistakes can provide valuable lessons."
+    },
+    {
+      "id": "vw_0951",
+      "w": "geographical",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[3]",
+      "example": "It can introduce people to different cultures, traditions and geographical regions."
+    },
+    {
+      "id": "vw_0952",
+      "w": "newcomer",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[4]",
+      "example": "These activities can help newcomers make friends and feel less isolated."
+    },
+    {
+      "id": "vw_0953",
+      "w": "isolated",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[4]",
+      "example": "These activities can help newcomers make friends and feel less isolated."
+    },
+    {
+      "id": "vw_0954",
+      "w": "leftover",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[5]",
+      "example": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively."
+    },
+    {
+      "id": "vw_0955",
+      "w": "pleasure",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[6]",
+      "example": "Best of all, the pleasure of enjoying the final result makes every effort worthwhile."
+    },
+    {
+      "id": "vw_0956",
+      "w": "architect",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[0]",
+      "example": "For many years, architects and city planners believed that the main purpose of a city was to provide buildings, roads and facilities for economic activities."
+    },
+    {
+      "id": "vw_0957",
+      "w": "residential",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[0]",
+      "example": "Green areas were often considered less important than shopping centres, offices and residential blocks."
+    },
+    {
+      "id": "vw_0958",
+      "w": "construction",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[1]",
+      "example": "Living in a crowded city can sometimes be exhausting because of traffic noise, construction work and large numbers of people."
+    },
+    {
+      "id": "vw_0959",
+      "w": "surroundings",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[4]",
+      "example": "In addition, using environmentally friendly materials when constructing buildings can help reduce damage to nature and create healthier surroundings for future generations."
+    },
+    {
+      "id": "vw_0960",
+      "w": "lonely",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[2]",
+      "example": "In large cities, some residents may feel lonely because they have limited contact with their neighbours."
+    },
+    {
+      "id": "vw_0961",
+      "w": "bench",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[2]",
+      "example": "Creating open areas with benches, playgrounds and outdoor cafés can encourage people to meet naturally."
+    },
+    {
+      "id": "vw_0962",
+      "w": "playground",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[2]",
+      "example": "Creating open areas with benches, playgrounds and outdoor cafés can encourage people to meet naturally."
+    },
+    {
+      "id": "vw_0963",
+      "w": "sculpture",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[3]",
+      "example": "Colourful paintings, sculptures, flower arrangements and creative lighting can completely change the appearance of an area."
+    },
+    {
+      "id": "vw_0964",
+      "w": "visual",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[3]",
+      "example": "These features do more than improve its visual appeal; they can also express local history and cultural identity."
+    },
+    {
+      "id": "vw_0965",
+      "w": "appeal",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[3]",
+      "example": "These features do more than improve its visual appeal; they can also express local history and cultural identity."
+    },
+    {
+      "id": "vw_0966",
+      "w": "urban",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[4]",
+      "example": "Improving the quality of city life requires practical actions from local authorities and urban planners."
+    },
+    {
+      "id": "vw_0967",
+      "w": "pedestrian-friendly",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[4]",
+      "example": "One effective measure is to increase the number of trees, create pedestrian-friendly streets and provide better public transport."
+    },
+    {
+      "id": "vw_0968",
+      "w": "layout",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[6]",
+      "example": "A well-planned layout should include suitable walking paths, comfortable seating, attractive plants and facilities for different age groups."
+    },
+    {
+      "id": "vw_0969",
+      "w": "disability",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[6]",
+      "example": "It is also important to make sure that the location is accessible to everyone, including elderly people and those with disabilities."
+    },
+    {
+      "id": "vw_0970",
+      "w": "mutual",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[1]",
+      "example": "Mutual respect and effective communication create an environment where different strengths can be combined to produce better results."
+    },
+    {
+      "id": "vw_0971",
+      "w": "overcome",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[2]",
+      "example": "A strong sense of purpose also encourages people to overcome difficulties instead of giving up too easily."
+    },
+    {
+      "id": "vw_0972",
+      "w": "contribution",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[3]",
+      "example": "Although cooperation is important, managers should never forget the value of each person's contribution."
+    },
+    {
+      "id": "vw_0973",
+      "w": "assign",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[3]",
+      "example": "For example, allowing someone who is good at communication to lead a presentation may produce better results than assigning tasks without considering personal strengths."
+    },
+    {
+      "id": "vw_0974",
+      "w": "misunderstanding",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[4]",
+      "example": "Misunderstandings, personal disagreements and unclear responsibilities can prevent people from completing their tasks effectively."
+    },
+    {
+      "id": "vw_0975",
+      "w": "conflict",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[4]",
+      "example": "It is also important to deal with disagreements early rather than allowing small issues to become serious conflicts."
+    },
+    {
+      "id": "vw_0976",
+      "w": "adjust",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[4]",
+      "example": "Finally, the coach checks progress every few weeks and adjusts the plan when necessary."
+    },
+    {
+      "id": "vw_0977",
+      "w": "resist",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[5]",
+      "example": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged."
+    },
+    {
+      "id": "vw_0978",
+      "w": "principle",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[5]",
+      "example": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged."
+    },
+    {
+      "id": "vw_0979",
+      "w": "objective",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[5]",
+      "example": "Instead of resisting new situations, successful organisations encourage their staff to remain flexible while keeping their main principles and objectives unchanged."
+    },
+    {
+      "id": "vw_0980",
+      "w": "external",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[5]",
+      "example": "This balance helps businesses continue operating effectively despite external pressures."
+    },
+    {
+      "id": "vw_0981",
+      "w": "predict",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[6]",
+      "example": "Planning for the future has become increasingly challenging because nobody can predict exactly what will happen next."
+    },
+    {
+      "id": "vw_0982",
+      "w": "uncertainty",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[6]",
+      "example": "This uncertainty makes it difficult for managers to make long-term decisions."
+    },
+    {
+      "id": "vw_0983",
+      "w": "long-term",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[6]",
+      "example": "This uncertainty makes it difficult for managers to make long-term decisions."
+    },
+    {
+      "id": "vw_0984",
+      "w": "arise",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[6]",
+      "example": "Rather than depending on one fixed plan, businesses need to prepare different possibilities and be ready to respond when unexpected situations arise."
+    },
+    {
+      "id": "vw_0985",
+      "w": "judgement",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[0]",
+      "example": "They also have the vocabulary to explain a judgement clearly instead of simply saying that something was good or bad."
+    },
+    {
+      "id": "vw_0986",
+      "w": "verdict",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[0]",
+      "example": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction."
+    },
+    {
+      "id": "vw_0987",
+      "w": "trustworthy",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[0]",
+      "example": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction."
+    },
+    {
+      "id": "vw_0988",
+      "w": "reaction",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[0]",
+      "example": "For these reasons, their verdicts are often seen as more trustworthy than a quick first reaction."
+    },
+    {
+      "id": "vw_0989",
+      "w": "praise",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[1]",
+      "example": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks."
+    },
+    {
+      "id": "vw_0990",
+      "w": "thoughtful",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[1]",
+      "example": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks."
+    },
+    {
+      "id": "vw_0991",
+      "w": "drama",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[1]",
+      "example": "A reviewer may praise a slow, thoughtful drama that few people buy tickets for, while an action adventure that receives poor reviews can still fill theatres for weeks."
+    },
+    {
+      "id": "vw_0992",
+      "w": "originality",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[1]",
+      "example": "Reviewers tend to value originality and artistic ambition, whereas many viewers are simply looking for excitement or comfort."
+    },
+    {
+      "id": "vw_0993",
+      "w": "ambition",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[1]",
+      "example": "Reviewers tend to value originality and artistic ambition, whereas many viewers are simply looking for excitement or comfort."
+    },
+    {
+      "id": "vw_0994",
+      "w": "harsh",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[3]",
+      "example": "A warm review in a respected newspaper may draw attention to a small independent movie that would otherwise be ignored, and a harsh one may put viewers off a big production."
+    },
+    {
+      "id": "vw_0995",
+      "w": "studio",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[3]",
+      "example": "Some researchers, however, believe the effect on ticket sales is smaller than studios fear."
+    },
+    {
+      "id": "vw_0996",
+      "w": "steer",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[3]",
+      "example": "Even so, hardly anyone doubts that opinions published in the media can steer an audience's choices."
+    },
+    {
+      "id": "vw_0997",
+      "w": "blockbuster",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[4]",
+      "example": "Readers learn that today's blockbusters grew out of earlier experiments with editing, sound and colour."
+    },
+    {
+      "id": "vw_0998",
+      "w": "editing",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[4]",
+      "example": "Readers learn that today's blockbusters grew out of earlier experiments with editing, sound and colour."
+    },
+    {
+      "id": "vw_0999",
+      "w": "reject",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[5]",
+      "example": "At this stage, do not judge or reject anything; the aim is to produce as many possibilities as you can."
+    },
+    {
+      "id": "vw_1000",
+      "w": "transform",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[5]",
+      "example": "Digital tools have transformed the daily work of people who review movies."
+    },
+    {
+      "id": "vw_1001",
+      "w": "downside",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[5]",
+      "example": "On the downside, a short post or a single number leaves little room for detailed explanation, and the huge number of voices on the internet has made it harder for many writers to earn a decent living."
+    },
+    {
+      "id": "vw_1002",
+      "w": "decent",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[5]",
+      "example": "On the downside, a short post or a single number leaves little room for detailed explanation, and the huge number of voices on the internet has made it harder for many writers to earn a decent living."
+    },
+    {
+      "id": "vw_1003",
+      "w": "evolve",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[5]",
+      "example": "The job is evolving rather than disappearing."
+    },
+    {
+      "id": "vw_1004",
+      "w": "expert",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[6]",
+      "example": "Despite all this expert advice, many people still turn first to the people closest to them."
+    },
+    {
+      "id": "vw_1005",
+      "w": "casual",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[6]",
+      "example": "For a lot of people, a casual comment from a colleague at lunch carries more weight than a full-page review from a famous writer, and such personal advice is the most dependable guide of all."
+    },
+    {
+      "id": "vw_1006",
+      "w": "dependable",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[6]",
+      "example": "For a lot of people, a casual comment from a colleague at lunch carries more weight than a full-page review from a famous writer, and such personal advice is the most dependable guide of all."
+    },
+    {
+      "id": "vw_1007",
+      "w": "psychologist",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm."
+    },
+    {
+      "id": "vw_1008",
+      "w": "factor",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[1]",
+      "example": "According to researchers, the most important factor is the level of difficulty."
+    },
+    {
+      "id": "vw_1009",
+      "w": "advanced",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[1]",
+      "example": "A beginner guitar player, for example, will not enjoy repeating the same simple song for an hour, but a very advanced piece will not be enjoyable either."
+    },
+    {
+      "id": "vw_1010",
+      "w": "occur",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[2]",
+      "example": "When flow does occur, it can be very powerful."
+    },
+    {
+      "id": "vw_1011",
+      "w": "session",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[4]",
+      "example": "It includes sessions of around an hour, with short breaks and at least one rest day each week."
+    },
+    {
+      "id": "vw_1012",
+      "w": "interrupt",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[5]",
+      "example": "Every time a person is interrupted, the process has to start again."
+    },
+    {
+      "id": "vw_1013",
+      "w": "concentration",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[5]",
+      "example": "One study suggests that after a phone call or a message, it can take more than twenty minutes to return to the same level of concentration."
+    },
+    {
+      "id": "vw_1014",
+      "w": "notification",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[5]",
+      "example": "Notifications, noisy colleagues and even a quick look at social media can all break the state."
+    },
+    {
+      "id": "vw_1015",
+      "w": "headphones",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[5]",
+      "example": "Some wear headphones, which tells other people that they are busy."
+    },
+    {
+      "id": "vw_1016",
+      "w": "automatic",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[6]",
+      "example": "Athletes often say that their movements feel automatic, as if the body knows what to do without being told."
+    },
+    {
+      "id": "vw_1017",
+      "w": "self-criticism",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[6]",
+      "example": "Brain studies suggest that, during flow, the areas connected with self-criticism become quieter, while the rest of the brain stays very active."
+    },
+    {
+      "id": "vw_1018",
+      "w": "musician",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[6]",
+      "example": "Musicians and dancers describe a similar feeling of being one with their instrument or their partner."
+    },
+    {
+      "id": "vw_1019",
+      "w": "athlete",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[6]",
+      "example": "Athletes often say that their movements feel automatic, as if the body knows what to do without being told."
+    },
+    {
+      "id": "vw_1020",
+      "w": "monitor",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[0]",
+      "example": "Training is organised preparation: a teacher or coach designs exercises, sets targets and monitors your progress in controlled conditions, such as a classroom or a gym."
+    },
+    {
+      "id": "vw_1021",
+      "w": "boost",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Each small improvement boosts self-confidence, which makes people more willing to take on unfamiliar challenges."
+    },
+    {
+      "id": "vw_1022",
+      "w": "self-confidence",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Each small improvement boosts self-confidence, which makes people more willing to take on unfamiliar challenges."
+    },
+    {
+      "id": "vw_1023",
+      "w": "embarrassed",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Because progress is rarely quick, learners gradually become more tolerant of slow results and learn to treat their errors calmly instead of feeling embarrassed."
+    },
+    {
+      "id": "vw_1024",
+      "w": "absorbing",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Many people also say that an absorbing hobby, such as painting or playing an instrument, helps them forget their worries and recover from a stressful day."
+    },
+    {
+      "id": "vw_1025",
+      "w": "recover",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Many people also say that an absorbing hobby, such as painting or playing an instrument, helps them forget their worries and recover from a stressful day."
+    },
+    {
+      "id": "vw_1026",
+      "w": "anxiety",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "In this way, time spent on an activity we enjoy can help guard against anxiety and low mood."
+    },
+    {
+      "id": "vw_1027",
+      "w": "pursuit",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm."
+    },
+    {
+      "id": "vw_1028",
+      "w": "comforting",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm."
+    },
+    {
+      "id": "vw_1029",
+      "w": "rhythm",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm."
+    },
+    {
+      "id": "vw_1030",
+      "w": "vital",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Repeating an action also plays a vital part in how the mind grows and learns."
+    },
+    {
+      "id": "vw_1031",
+      "w": "recall",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort."
+    },
+    {
+      "id": "vw_1032",
+      "w": "nerve",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort."
+    },
+    {
+      "id": "vw_1033",
+      "w": "cell",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort."
+    },
+    {
+      "id": "vw_1034",
+      "w": "conscious",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort."
+    },
+    {
+      "id": "vw_1035",
+      "w": "adapt",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Young people are especially quick to adapt, since their minds are still forming."
+    },
+    {
+      "id": "vw_1036",
+      "w": "neural",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks."
+    },
+    {
+      "id": "vw_1037",
+      "w": "pathway",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks."
+    },
+    {
+      "id": "vw_1038",
+      "w": "excellence",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Even so, scientists doubt that practice alone can explain excellence."
+    },
+    {
+      "id": "vw_1039",
+      "w": "finding",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "In the United States, psychologists from Princeton, Michigan State and Rice universities combined the findings of earlier studies involving more than 11,000 people."
+    },
+    {
+      "id": "vw_1040",
+      "w": "roughly",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Practice accounted for roughly a fifth of the differences in performance in music and sport, and about a quarter in games such as chess."
+    },
+    {
+      "id": "vw_1041",
+      "w": "capacity",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics."
+    },
+    {
+      "id": "vw_1042",
+      "w": "inherit",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics."
+    },
+    {
+      "id": "vw_1043",
+      "w": "characteristic",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics."
+    },
+    {
+      "id": "vw_1044",
+      "w": "marathon",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "Imagine two marathon runners of equal fitness."
+    },
+    {
+      "id": "vw_1045",
+      "w": "straightforward",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre."
+    },
+    {
+      "id": "vw_1046",
+      "w": "steady",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre."
+    },
+    {
+      "id": "vw_1047",
+      "w": "tactic",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "Complicated tactics tend to fall apart under pressure, whereas a clear, uncomplicated approach is easy to remember and usually works."
+    },
+    {
+      "id": "vw_1048",
+      "w": "uncomplicated",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "Complicated tactics tend to fall apart under pressure, whereas a clear, uncomplicated approach is easy to remember and usually works."
+    },
+    {
+      "id": "vw_1049",
+      "w": "muscle",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "Muscles matter, but intelligent decisions turn physical skill into success."
+    },
+    {
+      "id": "vw_1050",
+      "w": "engine",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "In other words, fitness provides the engine, but a plan provides the direction."
+    },
+    {
+      "id": "vw_1051",
+      "w": "jot",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[5]",
+      "example": "Spend ten minutes jotting down every thought that comes to mind: weaknesses you want to fix, exercises you could try and ways to measure your progress."
+    },
+    {
+      "id": "vw_1052",
+      "w": "achievable",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[5]",
+      "example": "Afterwards, select two or three achievable targets and arrange them from the easiest to the most demanding, so that each session has a clear purpose."
+    },
+    {
+      "id": "vw_1053",
+      "w": "tedious",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[6]",
+      "example": "Practising for long periods can become tedious, so it helps to find ways of staying motivated."
+    },
+    {
+      "id": "vw_1054",
+      "w": "episode",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[6]",
+      "example": "It need not be expensive: your favourite meal, an episode of a series or an hour in the park will do."
+    },
+    {
+      "id": "vw_1055",
+      "w": "incentive",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[6]",
+      "example": "Such incentives remind you that your efforts are worthwhile and make you eager to carry on."
+    },
+    {
+      "id": "vw_1056",
+      "w": "eager",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[6]",
+      "example": "Such incentives remind you that your efforts are worthwhile and make you eager to carry on."
+    },
+    {
+      "id": "vw_1057",
+      "w": "presence",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[1]",
+      "example": "Instead of asking what a place can offer the visitor, it also asks how the visitor's presence affects the place."
+    },
+    {
+      "id": "vw_1058",
+      "w": "guesthouse",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[1]",
+      "example": "An ecotourist might stay in a small guesthouse built from local materials, travel on foot or by bicycle, and join a walk led by someone who knows the forest well."
+    },
+    {
+      "id": "vw_1059",
+      "w": "monument",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[2]",
+      "example": "Some return home saying that a quiet morning beside a river affected them more than any famous monument."
+    },
+    {
+      "id": "vw_1060",
+      "w": "resort",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[3]",
+      "example": "In many large resorts, the only local people that guests meet are those serving drinks or cleaning rooms."
+    },
+    {
+      "id": "vw_1061",
+      "w": "host",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[3]",
+      "example": "They allow guests and hosts to ask questions, share jokes and find out what they have in common, even when their lives are very different."
+    },
+    {
+      "id": "vw_1062",
+      "w": "coastal",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[4]",
+      "example": "Visitors may learn that certain trees need bats or birds to spread their seeds, or that coastal forests help to protect villages from storms."
+    },
+    {
+      "id": "vw_1063",
+      "w": "species",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[4]",
+      "example": "When a species disappears, others may soon suffer too, including humans who rely on the land for food and clean water."
+    },
+    {
+      "id": "vw_1064",
+      "w": "weave",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[5]",
+      "example": "One day might involve looking for frogs with a torch, and the next might be spent learning to weave a basket or paddle a small boat."
+    },
+    {
+      "id": "vw_1065",
+      "w": "paddle",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[5]",
+      "example": "One day might involve looking for frogs with a torch, and the next might be spent learning to weave a basket or paddle a small boat."
+    },
+    {
+      "id": "vw_1066",
+      "w": "nevertheless",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[6]",
+      "example": "Nevertheless, its growing popularity suggests that more and more people accept that something has to be done differently."
+    },
+    {
+      "id": "vw_1067",
+      "w": "label",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[6]",
+      "example": "Ecotourism alone will not solve everything, and some businesses use the label just to attract money."
+    },
+    {
+      "id": "vw_1068",
+      "w": "wooden",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_02542dd86500",
+      "field": "q + o[a]",
+      "example": "Look at that huge wooden sailing ship!"
+    },
+    {
+      "id": "vw_1069",
+      "w": "intelligent",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_73fcc02abfef",
+      "field": "q + o[a]",
+      "example": "Laura is the most intelligent girl I've ever known"
+    },
+    {
+      "id": "vw_1070",
+      "w": "leather",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_fbd52e2af71d",
+      "field": "q + o[a]",
+      "example": "My friend bought a nice brown leather belt from a shop on Tran Phu street."
+    },
+    {
+      "id": "vw_1071",
+      "w": "borrow",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_6c7bad417e8d",
+      "field": "q + o[a]",
+      "example": "May I borrow your pen for a minute?"
+    },
+    {
+      "id": "vw_1072",
+      "w": "accident",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1d1aad5eab47",
+      "field": "q + o[a]",
+      "example": "Peter and Tom were hurt in an accident yesterday."
+    },
+    {
+      "id": "vw_1073",
+      "w": "realize",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_12fc4e0a04f9",
+      "field": "q + o[a]",
+      "example": "When she realized her mistake, she apologized."
+    },
+    {
+      "id": "vw_1074",
+      "w": "admit",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_8373184bbbea",
+      "field": "q + o[a]",
+      "example": "At last, he admitted opening that box."
+    },
+    {
+      "id": "vw_1075",
+      "w": "apologize",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_8ef79f83d4f2",
+      "field": "q + o[a]",
+      "example": "I demand that he apologize immediately."
+    },
+    {
+      "id": "vw_1076",
+      "w": "complicated",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_be80fcf09b86",
+      "field": "q + o[a]",
+      "example": "John found it hard to answer so complicated a question."
+    },
+    {
+      "id": "vw_1077",
+      "w": "marriage",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_344ab7f44dff",
+      "field": "q + o[a]",
+      "example": "\"Have you heard of her marriage?\""
+    },
+    {
+      "id": "vw_1078",
+      "w": "submit",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_2a737c98924d",
+      "field": "q + o[a]",
+      "example": "It isn't mandatory to submit my assignment today."
+    },
+    {
+      "id": "vw_1079",
+      "w": "responsibility",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_269e30bef8aa",
+      "field": "q + o[a]",
+      "example": "You have to bear a lot of responsibility."
+    },
+    {
+      "id": "vw_1080",
+      "w": "domestic",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bc747f89263e",
+      "field": "q + o[a]",
+      "example": "In terms of GDP (Gross Domestic Product), Tokyo is much wealthier than Paris."
+    },
+    {
+      "id": "vw_1081",
+      "w": "impossible",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_b625519ce4e9",
+      "field": "q + o[a]",
+      "example": "It was impossible that he forgot to wear the helmet."
+    },
+    {
+      "id": "vw_1082",
+      "w": "force",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_708ef7d87037",
+      "field": "q + o[a]",
+      "example": "There is no way we can force them."
+    },
+    {
+      "id": "vw_1083",
+      "w": "aware",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bb86cedb636f",
+      "field": "q + o[a]",
+      "example": "At no time was I aware of anything out of usual."
+    },
+    {
+      "id": "vw_1084",
+      "w": "assignment",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_2a737c98924d",
+      "field": "q + o[a]",
+      "example": "It isn't mandatory to submit my assignment today."
+    },
+    {
+      "id": "vw_1085",
+      "w": "authority",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[5]",
+      "example": "They can also report damaged facilities to local authorities."
+    },
+    {
+      "id": "vw_1086",
+      "w": "prize",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_53c0609b5c56",
+      "field": "q + o[a]",
+      "example": "Only after John received the first prize was he pleased with himself."
+    },
+    {
+      "id": "vw_1087",
+      "w": "award",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d13af3a7794a",
+      "field": "q + o[a]",
+      "example": "Jane would never forget being awarded first prize in such a prestigious competition."
+    },
+    {
+      "id": "vw_1088",
+      "w": "invent",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_aa96b7c0ce29",
+      "field": "q + o[a]",
+      "example": "Somebody invented radio in 1954, didn’t they?"
+    },
+    {
+      "id": "vw_1089",
+      "w": "cotton",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_000f1aa2ff49",
+      "field": "q + o[a]",
+      "example": "Cotton shirts feel much softer than polyester ones."
+    },
+    {
+      "id": "vw_1090",
+      "w": "temperature",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d28e4ae17b3c",
+      "field": "q + o[a]",
+      "example": "The shade temperature there can reach 45°C in June."
+    },
+    {
+      "id": "vw_1091",
+      "w": "crime",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_ba61c490cb90",
+      "field": "q + o[a]",
+      "example": "Since it was a minor crime, Derk was sent to an open prison."
+    },
+    {
+      "id": "vw_1092",
+      "w": "antique",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1ab0efec91f0",
+      "field": "q + o[a]",
+      "example": "Many artists still collect antique musical instruments."
+    },
+    {
+      "id": "vw_1093",
+      "w": "contract",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_ddc6e7700244",
+      "field": "q + o[a]",
+      "example": "The case came to a head when he signed this contract."
+    },
+    {
+      "id": "vw_1094",
+      "w": "precious",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_5ff81801877f",
+      "field": "q + o[a]",
+      "example": "This information is very precious."
+    },
+    {
+      "id": "vw_1095",
+      "w": "equal",
+      "group": "words",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "Imagine two marathon runners of equal fitness."
+    },
+    {
+      "id": "vw_1096",
+      "w": "sibling",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_50ff031b45ce",
+      "field": "q + o[a]",
+      "example": "While most siblings at their age quarrel a lot, they got on well with each other."
+    },
+    {
+      "id": "vw_1097",
+      "w": "argument",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_3e3aa6a4dea2",
+      "field": "q + o[a]",
+      "example": "Hardly had he arrived when the argument began."
+    },
+    {
+      "id": "vw_1098",
+      "w": "illness",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_9b64a13cec71",
+      "field": "q + o[a]",
+      "example": "A number of sheep have died of a strange illness."
+    },
+    {
+      "id": "vw_1099",
+      "w": "harmful",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_9d0e905b1cbe",
+      "field": "q + o[a]",
+      "example": "They've set up a research project to investigate the harmful effects of air pollution."
+    },
+    {
+      "id": "vw_1100",
+      "w": "failure",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bdb1c2eba735",
+      "field": "q + o[a]",
+      "example": "Global warming will result in crop failures and famine."
+    },
+    {
+      "id": "vw_1101",
+      "w": "application",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0008",
+      "field": "s",
+      "example": "Next, fill in an application form with your personal information."
+    },
+    {
+      "id": "vw_1102",
+      "w": "arrest",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_2d1e777884f6",
+      "field": "q + o[a]",
+      "example": "Police said they arrested Maria because her evidences did not add up."
+    },
+    {
+      "id": "vw_1103",
+      "w": "mechanic",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_a5fe50b84ca5",
+      "field": "q + o[a]",
+      "example": "He took the car to his nearest garage so that a mechanic could look at it."
+    },
+    {
+      "id": "vw_1104",
+      "w": "repair",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_124672dfcbbc",
+      "field": "q + o[a]",
+      "example": "David is repairing the TV set at the moment."
+    },
+    {
+      "id": "vw_1105",
+      "w": "polite",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_960dd481e0cc",
+      "field": "q + o[a]",
+      "example": "I don’t think he is a polite person, is he?"
+    },
+    {
+      "id": "vw_1106",
+      "w": "jewelry",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e06448e93b25",
+      "field": "q + o[a]",
+      "example": "He gave me a small square metal jewelry box to say sorry to me for what he had done."
+    },
+    {
+      "id": "vw_1107",
+      "w": "circumstance",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_8ba1cbbf5789",
+      "field": "q + o[a]",
+      "example": "In no circumstances should we be impolite to our parents."
+    },
+    {
+      "id": "vw_1108",
+      "w": "invention",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e745ba0a236c",
+      "field": "q + o[a]",
+      "example": "Housewives find it easier to do domestic chores thanks to the invention of labour-saving devices."
+    },
+    {
+      "id": "vw_1109",
+      "w": "survey",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1d5ebe9f49b1",
+      "field": "q + o[a]",
+      "example": "This survey is to find out the young people's attitudes toward love."
+    },
+    {
+      "id": "vw_1110",
+      "w": "absence",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e9ec426bcabc",
+      "field": "q + o[a]",
+      "example": "“Absence makes your heart grow fonder “"
+    },
+    {
+      "id": "vw_1111",
+      "w": "instrument",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1ab0efec91f0",
+      "field": "q + o[a]",
+      "example": "Many artists still collect antique musical instruments."
+    },
+    {
+      "id": "vw_1112",
+      "w": "suspect",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_12db661db3e7",
+      "field": "q + o[a]",
+      "example": "When the police started asking questions, the suspect clammed up."
+    },
+    {
+      "id": "vw_1113",
+      "w": "candidate",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_68afad95bd3b",
+      "field": "q + o[a]",
+      "example": "Any candidates caught cheating in the examination will be disqualified."
+    },
+    {
+      "id": "vw_1114",
+      "w": "prestigious",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d13af3a7794a",
+      "field": "q + o[a]",
+      "example": "Jane would never forget being awarded first prize in such a prestigious competition."
+    },
+    {
+      "id": "vw_1115",
+      "w": "permission",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_68096dd0b301",
+      "field": "q + o[a]",
+      "example": "The teacher gave us permission to leave the room."
+    },
+    {
+      "id": "vw_1116",
+      "w": "conference",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_57d803ebf006",
+      "field": "q + o[a]",
+      "example": "We need to send to the conference a representative that we can count on."
+    },
+    {
+      "id": "vw_1117",
+      "w": "heritage",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_91a516e4848e",
+      "field": "q + o[a]",
+      "example": "Hue, a World Cultural Heritage by UNESCO in 1993, was founded by the Nguyen Dynasty."
+    },
+    {
+      "id": "vw_1118",
+      "w": "endangered",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d32055fa828c",
+      "field": "q + o[a]",
+      "example": "A lot of different conservation efforts have been made to save endangered species."
+    },
+    {
+      "id": "vw_1119",
+      "w": "severe",
+      "group": "words",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0001",
+      "field": "s",
+      "example": "The location means transporting goods without severe difficulties."
+    },
+    {
+      "id": "vw_1120",
+      "w": "formal",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_672cfbc6be1b",
+      "field": "q + o[a]",
+      "example": "The Korean are more formal than the American in addressing their bosses."
+    },
+    {
+      "id": "vw_1121",
+      "w": "attitude",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_338f05c3cd27",
+      "field": "q + o[a]",
+      "example": "I will not stand for your bad attitude any longer."
+    },
+    {
+      "id": "vw_1122",
+      "w": "caution",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_49f05d5fbed7",
+      "field": "q + o[a]",
+      "example": "Nowadays, people use social networks with more and more caution."
+    },
+    {
+      "id": "vw_1123",
+      "w": "secretary",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_5e3614f06ba7",
+      "field": "q + o[a]",
+      "example": "The secretary didn’t leave until she had finished her work."
+    },
+    {
+      "id": "vw_1124",
+      "w": "industrial",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_9880771d0e33",
+      "field": "q + o[a]",
+      "example": "By 2025 this area will have been turned into an industrial centre."
+    },
+    {
+      "id": "vw_1125",
+      "w": "finance",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d26e4204100d",
+      "field": "q + o[a]",
+      "example": "We waited over five hours for Sam Willis in the hope of getting his sisters and him to finance the project."
+    },
+    {
+      "id": "vw_1126",
+      "w": "injury",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bd169b3d5ccd",
+      "field": "q + o[a]",
+      "example": "Such objects might be swallowed, causing serious injury or even death."
+    },
+    {
+      "id": "vw_1127",
+      "w": "nuclear",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e0815279315d",
+      "field": "q + o[a]",
+      "example": "What would happen if there were a serious nuclear accident."
+    },
+    {
+      "id": "vw_1128",
+      "w": "prison",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_036078ec4242",
+      "field": "q + o[a]",
+      "example": "Mrs Florida felt that her marriage had become a prison."
+    },
+    {
+      "id": "vw_1129",
+      "w": "overtime",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4a82bb5b6364",
+      "field": "q + o[a]",
+      "example": "You should take a rest instead of working overtime."
+    },
+    {
+      "id": "vw_1130",
+      "w": "relationship",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_36642f9ac5e3",
+      "field": "q + o[a]",
+      "example": "Over the course of the next few years, their relationship changed completely."
+    },
+    {
+      "id": "vw_1131",
+      "w": "threaten",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_945d8fd3cd2e",
+      "field": "q + o[a]",
+      "example": "The boss threatened to dismiss him because he was always behind the deadlines."
+    },
+    {
+      "id": "vw_1132",
+      "w": "dismiss",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_c0990b6497e0",
+      "field": "q + o[a]",
+      "example": "I am sorry I have to dismiss you."
+    },
+    {
+      "id": "vw_1133",
+      "w": "foundation",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_cdaa54c345e2",
+      "field": "q + o[a]",
+      "example": "The building work is still on schedule despite a problem in digging the foundation."
+    },
+    {
+      "id": "vw_1134",
+      "w": "disease",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_404a4276e019",
+      "field": "q + o[a]",
+      "example": "Dehydration is the underlying cause of many chronic diseases.\""
+    },
+    {
+      "id": "vw_1135",
+      "w": "extinct",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e67e5bb0bd3b",
+      "field": "q + o[a]",
+      "example": "That giant pandas are becoming extinct is of great concern to zoologists."
+    },
+    {
+      "id": "vw_1136",
+      "w": "minister",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_64933b35f87b",
+      "field": "q + o[a]",
+      "example": "He let it drop that the Prime Minister was a friend of his."
+    },
+    {
+      "id": "vw_1137",
+      "w": "productive",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d5d48d2a32e4",
+      "field": "q + o[a]",
+      "example": "Farmers make their soil more productive by distributing fertilizers."
+    },
+    {
+      "id": "vw_1138",
+      "w": "jealous",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_44b3579352ad",
+      "field": "q + o[a]",
+      "example": "Why are you always so jealous of other people?"
+    },
+    {
+      "id": "vw_1139",
+      "w": "robbery",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_7709445b5950",
+      "field": "q + o[a]",
+      "example": "The robbery last night took place in a busy shopping street."
+    },
+    {
+      "id": "vw_1140",
+      "w": "extinction",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_7f98a33145cc",
+      "field": "q + o[a]",
+      "example": "Rare animal extinction is one of the worst things that could have happened."
+    },
+    {
+      "id": "vw_1141",
+      "w": "overseas",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_809cb4f68a16",
+      "field": "q + o[a]",
+      "example": "Johnny asked his father if he could continue with his study overseas."
+    },
+    {
+      "id": "vw_1142",
+      "w": "brochure",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_aa59ada934ed",
+      "field": "q + o[a]",
+      "example": "“Why didn't you send me the brochure?” Mr. William asked the agent."
+    },
+    {
+      "id": "vw_1143",
+      "w": "seminar",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_7b8894178e31",
+      "field": "q + o[a]",
+      "example": "The trainees helped each other out during the seminar."
+    },
+    {
+      "id": "vw_1144",
+      "w": "discipline",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_a05beafd0a65",
+      "field": "q + o[a]",
+      "example": "It was not until the end of the nineteenth century that plant breeding became a scientific discipline."
+    },
+    {
+      "id": "vw_1145",
+      "w": "consideration",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_330df8ef40ce",
+      "field": "q + o[a]",
+      "example": "Take the doctor's advice into consideration."
+    },
+    {
+      "id": "vw_1146",
+      "w": "physics",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4b230a4575f8",
+      "field": "q + o[a]",
+      "example": "Physics was my favorite subject when I was at high school."
+    },
+    {
+      "id": "vw_1147",
+      "w": "semester",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_f95ff8b630d8",
+      "field": "q + o[a]",
+      "example": "You're walking on thin ice in this semester."
+    },
+    {
+      "id": "vw_1148",
+      "w": "regulation",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_01fd060c3fb6",
+      "field": "q + o[a]",
+      "example": "The regulations governing animal research contain many provisions to safeguard animal welfare."
+    },
+    {
+      "id": "vw_1149",
+      "w": "medical",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_939640dd11ff",
+      "field": "q + o[a]",
+      "example": "Waiting for the result of my medical tests, I was like a cat on hot tin roof."
+    },
+    {
+      "id": "vw_1150",
+      "w": "rescue",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_191cb06e7a08",
+      "field": "q + o[a]",
+      "example": "We can’t count on being rescued by our parents every time we get into financial difficulty."
+    },
+    {
+      "id": "vw_1151",
+      "w": "opposition",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_a67a4dc6b202",
+      "field": "q + o[a]",
+      "example": "The government's choice for the new Defense Secretary seemed pretty far-fetched to the opposition party."
+    },
+    {
+      "id": "vw_1152",
+      "w": "distrustful",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_3a018bf30a70",
+      "field": "q + o[a]",
+      "example": "If I knew how to get all those distrustful teenagers to speak frankly to me about their personal problems, I wouldn’t need a psychologist."
+    },
+    {
+      "id": "vw_1153",
+      "w": "luggage",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_708ef7d87037",
+      "field": "q + o[a]",
+      "example": "What will you do if they don’t agree to have their luggage searched?"
+    },
+    {
+      "id": "vw_1154",
+      "w": "lawyer",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_41db626a5408",
+      "field": "q + o[a]",
+      "example": "I suggested that she should consult her lawyer before signing the contract."
+    },
+    {
+      "id": "vw_1155",
+      "w": "fiction",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4cde212f533f",
+      "field": "q + o[a]",
+      "example": "Much of her fiction describes women in unhappy marriage."
+    },
+    {
+      "id": "vw_1156",
+      "w": "department",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_77f74ba27a64",
+      "field": "q + o[a]",
+      "example": "The meteorology department was quite off the mark in predicting rainfall this week."
+    },
+    {
+      "id": "vw_1157",
+      "w": "qualified",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_8fa6589f8897",
+      "field": "q + o[a]",
+      "example": "If he were better qualified, he could get the job."
+    },
+    {
+      "id": "vw_1158",
+      "w": "commit",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_2efd5f4dbb30",
+      "field": "q + o[a]",
+      "example": "He can't have committed the crime because he was with me on that day."
+    },
+    {
+      "id": "vw_1159",
+      "w": "antibiotic",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_f5eda4219be6",
+      "field": "q + o[a]",
+      "example": "You have to take the full course of your antibiotics even if you feel better, otherwise your illness will simply return."
+    },
+    {
+      "id": "vw_1160",
+      "w": "migrate",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_c0683c63ecf3",
+      "field": "q + o[a]",
+      "example": "That birds migrate to the South in the winter is a popular fact."
+    },
+    {
+      "id": "vw_1161",
+      "w": "impressive",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_c2931f77a533",
+      "field": "q + o[a]",
+      "example": "That was an impressive performance from such a young tennis player."
+    },
+    {
+      "id": "vw_1162",
+      "w": "theory",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d2095e99a8ef",
+      "field": "q + o[a]",
+      "example": "The most impressive chapter in the book is the chapter on Stuart's scientific theory."
+    },
+    {
+      "id": "vw_1163",
+      "w": "cultivate",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e2079a9ad2ee",
+      "field": "q + o[a]",
+      "example": "Not only knowledge and skills, but also attitudes need to be cultivated in school for students' future adjustment to society."
+    },
+    {
+      "id": "vw_1164",
+      "w": "conventional",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_5719c5d60315",
+      "field": "q + o[a]",
+      "example": "Issues from price, promotion, and product are among the most conventional concerns of marketing strategies' planning, despite growing calls to expand the range of issues in today's more complex world."
+    },
+    {
+      "id": "vw_1165",
+      "w": "discrimination",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_442eba770d6f",
+      "field": "q + o[a]",
+      "example": "We all need to cooperate to fight against racism and gender discrimination."
+    },
+    {
+      "id": "vw_1166",
+      "w": "diversity",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_0d647390d145",
+      "field": "q + o[a]",
+      "example": "Many countries' cultural diversity is a result of taking in immigrants from all over the world."
+    },
+    {
+      "id": "vw_1167",
+      "w": "gender",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_442eba770d6f",
+      "field": "q + o[a]",
+      "example": "We all need to cooperate to fight against racism and gender discrimination."
+    },
+    {
+      "id": "vw_1168",
+      "w": "employment",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_5ec392ef54ef",
+      "field": "q + o[a]",
+      "example": "The women's movement has affirmed women's right to non-discrimination in education, employment and economic and social activities."
+    },
+    {
+      "id": "vw_1169",
+      "w": "investigate",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_f506bb1d5eef",
+      "field": "q + o[a]",
+      "example": "The government has set up an inquiry to investigate bribery in local elections."
+    },
+    {
+      "id": "vw_1170",
+      "w": "resemble",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_6297cfa00946",
+      "field": "q + o[a]",
+      "example": "The child doesn't resemble either of her parents."
+    },
+    {
+      "id": "vw_1171",
+      "w": "undergraduate",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_314b3d8f2e71",
+      "field": "q + o[a]",
+      "example": "It is really a (n) interesting economics undergraduate course which is suitable for my daughter."
+    },
+    {
+      "id": "vw_1172",
+      "w": "intriguing",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_65b9d310a41e",
+      "field": "q + o[a]",
+      "example": "I’d give anything to have a look at the intriguing modern British wizard world."
+    },
+    {
+      "id": "vw_1173",
+      "w": "fashionable",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_674187802448",
+      "field": "q + o[a]",
+      "example": "“Can I help you, sir?” – “I’m looking for a fashionable round wooden desk for my son.”"
+    },
+    {
+      "id": "vw_1174",
+      "w": "illegal",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_8ae562e67d77",
+      "field": "q + o[a]",
+      "example": "Many companies refused to take part in the illegal logging."
+    },
+    {
+      "id": "vw_1175",
+      "w": "drastic",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e0949b2c2fb1",
+      "field": "q + o[a]",
+      "example": "To solve this problem, it is advisable that a drastic measure be adopted."
+    },
+    {
+      "id": "vw_1176",
+      "w": "urgent",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_baa0d1ae2b3e",
+      "field": "q + o[a]",
+      "example": "All staff in this restaurant are attending an urgent meeting right now."
+    },
+    {
+      "id": "vw_1177",
+      "w": "treatment",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_c609b94a67ab",
+      "field": "q + o[a]",
+      "example": "My brother is now in hospital, under treatment of his upset stomach."
+    },
+    {
+      "id": "vw_1178",
+      "w": "retire",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_71dfcf99d9e1",
+      "field": "q + o[a]",
+      "example": "I’m going to retire soon."
+    },
+    {
+      "id": "vw_1179",
+      "w": "presentation",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e4d4153253e1",
+      "field": "q + o[a]",
+      "example": "Please, carry on with your presentation."
+    },
+    {
+      "id": "vw_1180",
+      "w": "excursion",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_402504972b44",
+      "field": "q + o[a]",
+      "example": "She will have returned from the excursion by 6 o’clock."
+    },
+    {
+      "id": "vw_1181",
+      "w": "unemployment",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_0323d428d291",
+      "field": "q + o[a]",
+      "example": "The unemployed have to live on the unemployment benefits."
+    },
+    {
+      "id": "vw_1182",
+      "w": "hazardous",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_2473a09f7184",
+      "field": "q + o[a]",
+      "example": "Authorities should warn people against using hazardous foods containing additives."
+    },
+    {
+      "id": "vw_1183",
+      "w": "electricity",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_193afe3de031",
+      "field": "q + o[a]",
+      "example": "You should turn off the lights before going out to save electricity."
+    },
+    {
+      "id": "vw_1184",
+      "w": "consult",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_41db626a5408",
+      "field": "q + o[a]",
+      "example": "I suggested that she should consult her lawyer before signing the contract."
+    },
+    {
+      "id": "vw_1185",
+      "w": "advisable",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e8a278c9f58c",
+      "field": "q + o[a]",
+      "example": "It was advisable that he not go there alone."
+    },
+    {
+      "id": "vw_1186",
+      "w": "desirable",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4910688e477c",
+      "field": "q + o[a]",
+      "example": "It is desirable that the hotel manager remember to call the maintenance staff every 6 months to clean up the air conditioners."
+    },
+    {
+      "id": "vw_1187",
+      "w": "acupuncture",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4b55bc1d3e8d",
+      "field": "q + o[a]",
+      "example": "Acupuncture may not be recommended if you have low white blood cell counts or low platelet counts."
+    },
+    {
+      "id": "vw_1188",
+      "w": "accommodation",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1fa7e7b6849c",
+      "field": "q + o[a]",
+      "example": "In the peak season, travellers should book their accommodation in advance."
+    },
+    {
+      "id": "vw_1189",
+      "w": "intelligence",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_e667d1b50ccc",
+      "field": "q + o[a]",
+      "example": "He believes that all children are born with equal intelligence, doesn’t he?"
+    },
+    {
+      "id": "vw_1190",
+      "w": "crisis",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_b22f10ab9943",
+      "field": "q + o[a]",
+      "example": "It was a crisis for which she was totally unprepared."
+    },
+    {
+      "id": "vw_1191",
+      "w": "vowel",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_d9ad921ffeed",
+      "field": "q + o[a]",
+      "example": "The Hawaiian alphabet, introduced by missionaries in the 1820s, consists of five vowels and only seven consonants."
+    },
+    {
+      "id": "vw_1192",
+      "w": "impose",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_86562682b68e",
+      "field": "q + o[a]",
+      "example": "Many teenagers do not like it when their parents impose their decision on them."
+    },
+    {
+      "id": "vw_1193",
+      "w": "advertising",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bcb4636be03b",
+      "field": "q + o[a]",
+      "example": "We've spent a lot of money on advertising and we're beginning to see the results."
+    },
+    {
+      "id": "vw_1194",
+      "w": "prospect",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_1de32cdb155c",
+      "field": "q + o[a]",
+      "example": "Southern Europe is experiencing a high “brain drain” these days because of the lack of economic prospects."
+    },
+    {
+      "id": "vw_1195",
+      "w": "violence",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_489eb0b19960",
+      "field": "q + o[a]",
+      "example": "The government set up a commission to investigate the problem of inner city violence."
+    },
+    {
+      "id": "vw_1196",
+      "w": "protection",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_4a9842fb5379",
+      "field": "q + o[a]",
+      "example": "They have planted a row of trees forming a natural protection from the sun's ray."
+    },
+    {
+      "id": "vw_1197",
+      "w": "deforestation",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_fde416864ffc",
+      "field": "q + o[a]",
+      "example": "The rainforests around the world are under threat of deforestation."
+    },
+    {
+      "id": "vw_1198",
+      "w": "voluntary",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_939e3844c502",
+      "field": "q + o[a]",
+      "example": "You will have a good feeling about yourself and others when you do voluntary work."
+    },
+    {
+      "id": "vw_1199",
+      "w": "sympathetic",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_ad98a9ddbfaa",
+      "field": "q + o[a]",
+      "example": "Jane is a sympathetic listener."
+    },
+    {
+      "id": "vw_1200",
+      "w": "emergency",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_6c81d748db52",
+      "field": "q + o[a]",
+      "example": "When the alarm went off, everyone proceeded calmly to the emergency exits."
+    },
+    {
+      "id": "vw_1201",
+      "w": "threat",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_226dda79fe43",
+      "field": "q + o[a]",
+      "example": "The whole area has been cordoned off following a bomb threat."
+    },
+    {
+      "id": "vw_1202",
+      "w": "completion",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_6bd8ce33e741",
+      "field": "q + o[a]",
+      "example": "The completion of the tunnel has been held up owing to a strike."
+    },
+    {
+      "id": "vw_1203",
+      "w": "self-propelled",
+      "group": "words",
+      "file": "grammar.json",
+      "source_id": "g_adv_bfefcf6abfcf",
+      "field": "q + o[a]",
+      "example": "It was Giovanni Luppis, an officer in the army of the Austrian empire, who first came up with the idea of a self-propelled anti-ship weapon."
+    },
+    {
+      "id": "vp_0309",
+      "w": "broaden one's horizons",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons."
+    },
+    {
+      "id": "vp_0310",
+      "w": "step outside one's comfort zone",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "By stepping outside their comfort zones and experiencing local lifestyles, they can broaden their horizons and gain valuable life lessons."
+    },
+    {
+      "id": "vp_0311",
+      "w": "at one's own pace",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[1]",
+      "example": "Instead of rushing between popular attractions, they can enjoy local experiences and discover hidden gems at their own pace."
+    },
+    {
+      "id": "vp_0312",
+      "w": "in greater depth",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "They simply rush from one attraction to another, following the schedule without having a chance to explore things in greater depth."
+    },
+    {
+      "id": "vp_0313",
+      "w": "price tag",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[6]",
+      "example": "As the demand for experiential travel increases, many companies offer travel packages with a hefty price tag, requiring a significant outlay."
+    },
+    {
+      "id": "vp_0314",
+      "w": "living conditions",
+      "group": "phrases",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0001",
+      "field": "s",
+      "example": "The good living conditions for these people contribute to the success of this factory."
+    },
+    {
+      "id": "vp_0315",
+      "w": "strength training",
+      "group": "phrases",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0002",
+      "field": "s",
+      "example": "He started high school in the new country, and in his free time he did some strength training."
+    },
+    {
+      "id": "vp_0316",
+      "w": "starring role",
+      "group": "phrases",
+      "file": "reading_p2.json",
+      "source_id": "r2_sv2026_0002",
+      "field": "s",
+      "example": "At one of those events, an acting agency saw home and gave him a starring role."
+    },
+    {
+      "id": "vp_0317",
+      "w": "rush hour",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_0936b8fa1f09",
+      "field": "q + o[a]",
+      "example": "Sky train is a wise choice during rush hour."
+    },
+    {
+      "id": "vp_0318",
+      "w": "parking space",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0053",
+      "field": "p[0]",
+      "example": "My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car."
+    },
+    {
+      "id": "vp_0319",
+      "w": "bank balance",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "p[2]",
+      "example": "But I should slow down because my bank balance is suffering."
+    },
+    {
+      "id": "vp_0320",
+      "w": "customer service",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "q[5].q",
+      "example": "Who feels satisfied with the customer service?"
+    },
+    {
+      "id": "vp_0321",
+      "w": "live music",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[0]",
+      "example": "Unfortunately, the staff needed our table for another group, so we had to leave before the live music began."
+    },
+    {
+      "id": "vp_0322",
+      "w": "short of money",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "q[5].q",
+      "example": "Who hopes to eat at the restaurant again but is short of money?"
+    },
+    {
+      "id": "vp_0323",
+      "w": "mass tourism",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "However, mass tourism has raised concerns about environmental problems, as large numbers of tourists visit popular destinations every season."
+    },
+    {
+      "id": "vp_0324",
+      "w": "fixed itinerary",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[0]",
+      "example": "Tour groups often follow fixed itineraries and visit popular tourist attractions."
+    },
+    {
+      "id": "vp_0325",
+      "w": "hidden gem",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[1]",
+      "example": "Instead of rushing between popular attractions, they can enjoy local experiences and discover hidden gems at their own pace."
+    },
+    {
+      "id": "vp_0326",
+      "w": "local community",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[2]",
+      "example": "In contrast, experiential travel allows visitors to become more involved in the local community."
+    },
+    {
+      "id": "vp_0327",
+      "w": "cultural values",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "It helps them recognise their personal values while gaining a deeper understanding of different cultural values and traditions."
+    },
+    {
+      "id": "vp_0328",
+      "w": "personal values",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[3]",
+      "example": "It helps them recognise their personal values while gaining a deeper understanding of different cultural values and traditions."
+    },
+    {
+      "id": "vp_0329",
+      "w": "sustainable travel",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_a7545d9bea9f",
+      "field": "q + o[a]",
+      "example": "Ecotourism is a form of sustainable travel that supports the local environment instead of putting more pressure on it and exploiting its resources."
+    },
+    {
+      "id": "vp_0330",
+      "w": "waggle dance",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily."
+    },
+    {
+      "id": "vp_0331",
+      "w": "food source",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[5]",
+      "example": "However, they could not find the expected food source because they could not actually see the flowers."
+    },
+    {
+      "id": "vp_0332",
+      "w": "queen bee",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[3]",
+      "example": "The queen bee releases specific pheromones to attract male bees (drones) during mating."
+    },
+    {
+      "id": "vp_0333",
+      "w": "worker bee",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[5]",
+      "example": "Surprisingly, the worker bees followed the robot and successfully arrived at the field."
+    },
+    {
+      "id": "vp_0334",
+      "w": "sense of smell",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[4]",
+      "example": "For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources."
+    },
+    {
+      "id": "vp_0335",
+      "w": "social behaviour",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "However, the dance is only one part of their social behaviour."
+    },
+    {
+      "id": "vp_0336",
+      "w": "food delivery",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[0]",
+      "example": "However, with the development of fast food, restaurants and food delivery services, many people have gradually lost interest in preparing their own meals."
+    },
+    {
+      "id": "vp_0337",
+      "w": "food waste",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[5]",
+      "example": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively."
+    },
+    {
+      "id": "vp_0338",
+      "w": "leftover ingredients",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0052",
+      "field": "p[5]",
+      "example": "When families make their own dishes, they may reduce food waste by using leftover ingredients more effectively."
+    },
+    {
+      "id": "vp_0339",
+      "w": "residential blocks",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0053",
+      "field": "p[0]",
+      "example": "Green areas were often considered less important than shopping centres, offices and residential blocks."
+    },
+    {
+      "id": "vp_0340",
+      "w": "environmental impact",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_3dba4ec6a29b",
+      "field": "q + o[a]",
+      "example": "Land pollution can have huge environmental impact in the form of air pollution and soil pollution which in turn can have adverse effect on human health."
+    },
+    {
+      "id": "vp_0341",
+      "w": "mutual respect",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0054",
+      "field": "p[1]",
+      "example": "Mutual respect and effective communication create an environment where different strengths can be combined to produce better results."
+    },
+    {
+      "id": "vp_0342",
+      "w": "work together",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0051",
+      "field": "p[6]",
+      "example": "All these activities work together to ensure the survival and development of the colony."
+    },
+    {
+      "id": "vp_0343",
+      "w": "on silent",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0056",
+      "field": "p[5]",
+      "example": "They put their phones on silent, close their email, and tell family or colleagues that they need one hour without questions."
+    },
+    {
+      "id": "vp_0344",
+      "w": "nerve cell",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "Each time we perform a movement or recall a word, the connections between nerve cells become stronger, so the task gradually needs less conscious effort."
+    },
+    {
+      "id": "vp_0345",
+      "w": "neural pathway",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks."
+    },
+    {
+      "id": "vp_0346",
+      "w": "memory capacity",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Experts suggest that the remaining differences may come from the age at which people start, memory capacity and inherited characteristics."
+    },
+    {
+      "id": "vp_0347",
+      "w": "steady pace",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[4]",
+      "example": "The other follows a straightforward game plan: run at a steady pace for the opening half, save energy for the climb and speed up only in the last kilometre."
+    },
+    {
+      "id": "vp_0348",
+      "w": "jot down",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_901f76ae01d6",
+      "field": "q + o[a]",
+      "example": "I carry a notebook so that I can jot down any ideas."
+    },
+    {
+      "id": "vp_0349",
+      "w": "set aside",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[1]",
+      "example": "Psychologists also note that setting aside regular time for a favourite pursuit gives daily life a comforting rhythm."
+    },
+    {
+      "id": "vp_0350",
+      "w": "rising pressure",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[6]",
+      "example": "Crowded beaches, piles of rubbish and rising pressure on water supplies have led residents in some popular places to complain loudly."
+    },
+    {
+      "id": "vp_0351",
+      "w": "entry fee",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[6]",
+      "example": "Some governments now limit visitor numbers or charge entry fees, and a number of companies are reviewing the way they operate."
+    },
+    {
+      "id": "vp_0352",
+      "w": "on the house",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_4b6b6d132006",
+      "field": "q + o[a]",
+      "example": "“These beers are on the house!” whispered the grinning tenant to his customers on Sunday."
+    },
+    {
+      "id": "vp_0353",
+      "w": "out of practice",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_26df2be3b46c",
+      "field": "q + o[a]",
+      "example": "We are so out of practice."
+    },
+    {
+      "id": "vp_0354",
+      "w": "out of the question",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_2e32a7438709",
+      "field": "q + o[a]",
+      "example": "I can't possibly lend you any more money; it is quite out of the question."
+    },
+    {
+      "id": "vp_0355",
+      "w": "chalk and cheese",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_b0ac92650512",
+      "field": "q + o[a]",
+      "example": "They are chalk and cheese."
+    },
+    {
+      "id": "vp_0356",
+      "w": "a piece of cake",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_a7a687e3418e",
+      "field": "q + o[a]",
+      "example": "It's a piece of cake."
+    },
+    {
+      "id": "vp_0357",
+      "w": "lend an ear",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_720e0aef4bf8",
+      "field": "q + o[a]",
+      "example": "He finds time for them, always being prepared to lend a sympathetic ear or give some friendly confidential advice."
+    },
+    {
+      "id": "vp_0358",
+      "w": "take stock of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_ac71c9d3d43f",
+      "field": "q + o[a]",
+      "example": "You should sit down and take stock of your life and decide whether this is the right thing to do."
+    },
+    {
+      "id": "vp_0359",
+      "w": "read up on",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_8c4c26018946",
+      "field": "q + o[a]",
+      "example": "I have to give talk about history so I spent the weekend reading up on the Second World War."
+    },
+    {
+      "id": "vp_0360",
+      "w": "drift apart",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_3127ef85668c",
+      "field": "q + o[a]",
+      "example": "The couple were so busy with their careers that they had no time for each other, that's when they started to drift apart."
+    },
+    {
+      "id": "vp_0361",
+      "w": "go down with",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_abae8de91936",
+      "field": "q + o[a]",
+      "example": "Jim's gone down with flu again."
+    },
+    {
+      "id": "vp_0362",
+      "w": "cheer up",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_a74fdded70e2",
+      "field": "q + o[a]",
+      "example": "I cheered up my mom by cooking dinner for her."
+    },
+    {
+      "id": "vp_0363",
+      "w": "think over",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_99453580f4cc",
+      "field": "q + o[a]",
+      "example": "When you have thought over what I have said, you will understand."
+    },
+    {
+      "id": "vp_0364",
+      "w": "add up",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_b0de703037a1",
+      "field": "q + o[a]",
+      "example": "The facts don't add up.”"
+    },
+    {
+      "id": "vp_0365",
+      "w": "hold up",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_f0d4c6f15635",
+      "field": "q + o[a]",
+      "example": "The traffic jam is holding up thousands of daily commuters into Hanoi."
+    },
+    {
+      "id": "vp_0366",
+      "w": "take back",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_5e8ba01beea1",
+      "field": "q + o[a]",
+      "example": "I wish I could take back a lot of the things I said."
+    },
+    {
+      "id": "vp_0367",
+      "w": "give off",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_3c809b954d7f",
+      "field": "q + o[a]",
+      "example": "They give off a wonderful honey smell that scents the entire garden."
+    },
+    {
+      "id": "vp_0368",
+      "w": "die out",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_c322fea7badf",
+      "field": "q + o[a]",
+      "example": "If we don't do something now, the birds are going to die out soon."
+    },
+    {
+      "id": "vp_0369",
+      "w": "put down to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_5d87df4c00bb",
+      "field": "q + o[a]",
+      "example": "There has been a steady rise in the average temperature around the planet over the last hundred years or so, and the majority of scientists put it down to human activity."
+    },
+    {
+      "id": "vp_0370",
+      "w": "be deprived of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_47517edeeac9",
+      "field": "q + o[a]",
+      "example": "In some countries, girls are deprived of access to health care or proper nutrition, leading to a higher mortality rate."
+    },
+    {
+      "id": "vp_0371",
+      "w": "result in",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_bdb1c2eba735",
+      "field": "q + o[a]",
+      "example": "Global warming will result in crop failures and famine."
+    },
+    {
+      "id": "vp_0372",
+      "w": "result from",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_7e24c7160f0f",
+      "field": "q + o[a]",
+      "example": "His difficulty in understanding math results from a childhood illness."
+    },
+    {
+      "id": "vp_0373",
+      "w": "account for",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[3]",
+      "example": "Practice accounted for roughly a fifth of the differences in performance in music and sport, and about a quarter in games such as chess."
+    },
+    {
+      "id": "vp_0374",
+      "w": "lay claim to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_fef4b563f4a9",
+      "field": "q + o[a]",
+      "example": "It is the classical Athenians who can probably lay claim to the invention of commercial advertising as we know it today."
+    },
+    {
+      "id": "vp_0375",
+      "w": "make a difference",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_8ad4f93bacff",
+      "field": "q + o[a]",
+      "example": "A few kind words at the right time make all the difference."
+    },
+    {
+      "id": "vp_0376",
+      "w": "make an attempt",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_6a84451ea247",
+      "field": "q + o[a]",
+      "example": "Although we had told them not to keep us waiting, they made no attempt to speed up deliveries."
+    },
+    {
+      "id": "vp_0377",
+      "w": "take responsibility for",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_be860d79ea77",
+      "field": "q + o[a]",
+      "example": "Each of us must take responsibility for our own actions."
+    },
+    {
+      "id": "vp_0378",
+      "w": "take advantage of",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0054",
+      "field": "q[3].q",
+      "example": "Who takes advantage of returning purchases?"
+    },
+    {
+      "id": "vp_0379",
+      "w": "in spite of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_83ddcf27014c",
+      "field": "q + o[a]",
+      "example": "In spite of being extremely tired, I went to school."
+    },
+    {
+      "id": "vp_0380",
+      "w": "in contrast",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "In contrast, experiential travel places greater emphasis on sustainability."
+    },
+    {
+      "id": "vp_0381",
+      "w": "at risk",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_aa8b7e77bd59",
+      "field": "q + o[a]",
+      "example": "The latest heritage at risk register revealed that 5,831 listed buildings, monuments, archaeological sites, and landscapes in England are at risk of being lost."
+    },
+    {
+      "id": "vp_0382",
+      "w": "at first hand",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[4]",
+      "example": "Seeing these connections at first hand is often more powerful than reading about them."
+    },
+    {
+      "id": "vp_0383",
+      "w": "at the right time",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_8ad4f93bacff",
+      "field": "q + o[a]",
+      "example": "A few kind words at the right time make all the difference."
+    },
+    {
+      "id": "vp_0384",
+      "w": "on a regular basis",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_84264aaf4dba",
+      "field": "q + o[a]",
+      "example": "Scheduling a family meeting on a regular basis is a good way to make sure this activity happens."
+    },
+    {
+      "id": "vp_0385",
+      "w": "in no time",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_a7a687e3418e",
+      "field": "q + o[a]",
+      "example": "Don't worry - you'll learn how to use this computer program in no time."
+    },
+    {
+      "id": "vp_0386",
+      "w": "out of sight",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_991b89a47ebb",
+      "field": "q + o[a]",
+      "example": "They continued waving until the train was out of sight."
+    },
+    {
+      "id": "vp_0387",
+      "w": "in luck",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_8f389c42c180",
+      "field": "q + o[a]",
+      "example": "A: “Do you have a copy of The Last Leaf?” B: “You are in luck. I have just one copy left.”"
+    },
+    {
+      "id": "vp_0388",
+      "w": "under pressure",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_fd54c56d7c05",
+      "field": "q + o[a]",
+      "example": "Ms. Kim doesn’t work very well when she’s under pressure."
+    },
+    {
+      "id": "vp_0389",
+      "w": "under the weather",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_9ced6885957e",
+      "field": "q + o[a]",
+      "example": "She’s recently been under the weather, hasn’t she?"
+    },
+    {
+      "id": "vp_0390",
+      "w": "come to mind",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[5]",
+      "example": "Spend ten minutes jotting down every thought that comes to mind: weaknesses you want to fix, exercises you could try and ways to measure your progress."
+    },
+    {
+      "id": "vp_0391",
+      "w": "have in common",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0058",
+      "field": "p[3]",
+      "example": "They allow guests and hosts to ask questions, share jokes and find out what they have in common, even when their lives are very different."
+    },
+    {
+      "id": "vp_0392",
+      "w": "be aware of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_4fd5d2e05847",
+      "field": "q + o[a]",
+      "example": "Neither the parents nor the children are aware of the danger."
+    },
+    {
+      "id": "vp_0393",
+      "w": "be responsible for",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_e0b558dc55c8",
+      "field": "q + o[a]",
+      "example": "It seems that you are responsible for that mistake, aren’t you?"
+    },
+    {
+      "id": "vp_0394",
+      "w": "be similar to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_602fe6adcc33",
+      "field": "q + o[a]",
+      "example": "Professor Blumstein says that ecotourism is similar to domesticating or urbanizing the animals."
+    },
+    {
+      "id": "vp_0395",
+      "w": "vulnerable to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_c76c85c27a4f",
+      "field": "q + o[a]",
+      "example": "Current environmental problems make us vulnerable to disasters and tragedies, now and in the future."
+    },
+    {
+      "id": "vp_0396",
+      "w": "dependent on",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_e47f25f743f2",
+      "field": "q + o[a]",
+      "example": "Educated women are becoming less dependent on their husbands' decisions."
+    },
+    {
+      "id": "vp_0397",
+      "w": "be involved in",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_9010e9d20ff3",
+      "field": "q + o[a]",
+      "example": "He didn't want to be involved in the organization for the conference, although he was willing to attend and speak."
+    },
+    {
+      "id": "vp_0398",
+      "w": "content with",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_b6fbee4d5adb",
+      "field": "q + o[a]",
+      "example": "She quit her job because she was not content with her salary."
+    },
+    {
+      "id": "vp_0399",
+      "w": "good with",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_63eb390b29f5",
+      "field": "q + o[a]",
+      "example": "Some people tend to wrongly believe that men are not as good with children as women."
+    },
+    {
+      "id": "vp_0400",
+      "w": "be famous for",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_9d8b6ec7da6e",
+      "field": "q + o[a]",
+      "example": "This policewoman is famous for her courage and strong will."
+    },
+    {
+      "id": "vp_0401",
+      "w": "proud of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_c52ea9aaea37",
+      "field": "q + o[a]",
+      "example": "His parents must have been very proud of him."
+    },
+    {
+      "id": "vp_0402",
+      "w": "concentrate on",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_3424c4ab7be9",
+      "field": "q + o[a]",
+      "example": "It was so noisy outside that she couldn't concentrate on her work."
+    },
+    {
+      "id": "vp_0403",
+      "w": "object to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_2626be263784",
+      "field": "q + o[a]",
+      "example": "And I strongly object to being forced to spend long hours in the waiting-room."
+    },
+    {
+      "id": "vp_0404",
+      "w": "succeed in",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_ace4f0884168",
+      "field": "q + o[a]",
+      "example": "In spite of all the difficulties the Vietnam team did succeed in climbing Mt. Everest."
+    },
+    {
+      "id": "vp_0405",
+      "w": "apply for",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_6e295b083028",
+      "field": "q + o[a]",
+      "example": "If you can, apply for it."
+    },
+    {
+      "id": "vp_0406",
+      "w": "agree on",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_985616725d8c",
+      "field": "q + o[a]",
+      "example": "I agree on one point with Chris: it will be hard for us to walk 80km."
+    },
+    {
+      "id": "vp_0407",
+      "w": "agree with",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_085344ff8ab2",
+      "field": "q + o[a]",
+      "example": "I think he will agree with our plan, won’t he?"
+    },
+    {
+      "id": "vp_0408",
+      "w": "discriminate against",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_15ce0dc707f6",
+      "field": "q + o[a]",
+      "example": "Many people say that the retirement age in Vietnam for men and women discriminates against women."
+    },
+    {
+      "id": "vp_0409",
+      "w": "benefit from",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_aa5f6e91df51",
+      "field": "q + o[a]",
+      "example": "Like children elsewhere, children in the US have greatly benefited from modern technology."
+    },
+    {
+      "id": "vp_0410",
+      "w": "stem from",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_bb2c79677275",
+      "field": "q + o[a]",
+      "example": "His financial problems stem from the difficulties he encountered in the recession."
+    },
+    {
+      "id": "vp_0411",
+      "w": "consist of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_3f10598a34bb",
+      "field": "q + o[a]",
+      "example": "It is suggested that half of your plate should consist of vegetables and fruits."
+    },
+    {
+      "id": "vp_0412",
+      "w": "be made up of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_68913e1235da",
+      "field": "q + o[a]",
+      "example": "A family is made up of people who care about one another."
+    },
+    {
+      "id": "vp_0413",
+      "w": "protect from",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_e9577b93c21e",
+      "field": "q + o[a]",
+      "example": "The ozone layer is an invisible layer of protection around the planet that protects us from the sun's harmful rays."
+    },
+    {
+      "id": "vp_0414",
+      "w": "be used to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_bdff744a76da",
+      "field": "q + o[a]",
+      "example": "Mary’s children are used to being picked up after school every day."
+    },
+    {
+      "id": "vp_0415",
+      "w": "used to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_35195bd3007c",
+      "field": "q + o[a]",
+      "example": "We used to go a lot."
+    },
+    {
+      "id": "vp_0416",
+      "w": "would rather",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_0a8363501366",
+      "field": "q + o[a]",
+      "example": "I would rather play basketball than football."
+    },
+    {
+      "id": "vp_0417",
+      "w": "had better",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_68854d6df2e7",
+      "field": "q + o[a]",
+      "example": "You had better give it up."
+    },
+    {
+      "id": "vp_0418",
+      "w": "no matter",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_823d69579754",
+      "field": "q + o[a]",
+      "example": "No matter how badly you treat him, he'll help you."
+    },
+    {
+      "id": "vp_0419",
+      "w": "provided that",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0057",
+      "field": "p[2]",
+      "example": "However, adults continue to build fresh neural pathways throughout life, provided that they continue to challenge themselves with unfamiliar tasks."
+    },
+    {
+      "id": "vp_0420",
+      "w": "as soon as",
+      "group": "phrases",
+      "file": "reading_p3.json",
+      "source_id": "r3_0055",
+      "field": "p[1]",
+      "example": "I will be back as soon as I can afford it."
+    },
+    {
+      "id": "vp_0421",
+      "w": "so that",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_901f76ae01d6",
+      "field": "q + o[a]",
+      "example": "I carry a notebook so that I can jot down any ideas."
+    },
+    {
+      "id": "vp_0422",
+      "w": "in order to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_31583792db60",
+      "field": "q + o[a]",
+      "example": "If you want to eat, give your body the water that is needed in order to digest food."
+    },
+    {
+      "id": "vp_0423",
+      "w": "in order that",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_030ff6394cc9",
+      "field": "q + o[a]",
+      "example": "They are moving house in order that they can live near their grandparents."
+    },
+    {
+      "id": "vp_0424",
+      "w": "not until",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_bd94b6440cf8",
+      "field": "q + o[a]",
+      "example": "It is not until December 25th that the exam will be designed."
+    },
+    {
+      "id": "vp_0425",
+      "w": "rather than",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0055",
+      "field": "p[5]",
+      "example": "The job is evolving rather than disappearing."
+    },
+    {
+      "id": "vp_0426",
+      "w": "thanks to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_caf23c1ec5b5",
+      "field": "q + o[a]",
+      "example": "Susan has achieved great success in her career thanks to her hard work."
+    },
+    {
+      "id": "vp_0427",
+      "w": "endangered species",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_d32055fa828c",
+      "field": "q + o[a]",
+      "example": "A lot of different conservation efforts have been made to save endangered species."
+    },
+    {
+      "id": "vp_0428",
+      "w": "global warming",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_aa017dddf002",
+      "field": "q + o[a]",
+      "example": "I guess that is the result of global warming."
+    },
+    {
+      "id": "vp_0429",
+      "w": "natural resources",
+      "group": "phrases",
+      "file": "reading_p4.json",
+      "source_id": "r4_0050",
+      "field": "p[5]",
+      "example": "This can put pressure on natural resources and damage the local environment."
+    },
+    {
+      "id": "vp_0430",
+      "w": "fossil fuels",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_b4283e0170d9",
+      "field": "q + o[a]",
+      "example": "Most of the air pollution results from the burning of fossil fuels, motor vehicles, factories, aircraft and rockets."
+    },
+    {
+      "id": "vp_0431",
+      "w": "artificial intelligence",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_5dbbbd15af68",
+      "field": "q + o[a]",
+      "example": "With the rapid development of artificial intelligence nowadays, in the near future, human beings can soon have all their household chores done by the robots."
+    },
+    {
+      "id": "vp_0432",
+      "w": "cultural diversity",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_0d647390d145",
+      "field": "q + o[a]",
+      "example": "Many countries' cultural diversity is a result of taking in immigrants from all over the world."
+    },
+    {
+      "id": "vp_0433",
+      "w": "gender discrimination",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_442eba770d6f",
+      "field": "q + o[a]",
+      "example": "We all need to cooperate to fight against racism and gender discrimination."
+    },
+    {
+      "id": "vp_0434",
+      "w": "maternity leave",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_f0fd2ec47691",
+      "field": "q + o[a]",
+      "example": "Maternity leave and the reproductive role may also result in discrimination against women in the prospects for promotion."
+    },
+    {
+      "id": "vp_0435",
+      "w": "life expectancy",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_23530b918e0f",
+      "field": "q + o[a]",
+      "example": "These statistics show that life expectancy is quite significantly longer in cold climates than that in warm ones."
+    },
+    {
+      "id": "vp_0436",
+      "w": "higher education",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_469560f45cab",
+      "field": "q + o[a]",
+      "example": "A university is an institution of higher education and research, which grants academic degrees."
+    },
+    {
+      "id": "vp_0437",
+      "w": "tertiary education",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_7bb67308d162",
+      "field": "q + o[a]",
+      "example": "colleges and universities are the main institutions that provide  tertiary education."
+    },
+    {
+      "id": "vp_0438",
+      "w": "non-verbal language",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_39c960464cbc",
+      "field": "q + o[a]",
+      "example": "non-verbal language is an important aspect of interpersonal communication."
+    },
+    {
+      "id": "vp_0439",
+      "w": "field trip",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_4f5495ed6d22",
+      "field": "q + o[a]",
+      "example": "Neither Mary nor her brothers need a consent form for tomorrow’s field trip."
+    },
+    {
+      "id": "vp_0440",
+      "w": "renewable energy",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_d21025679f8d",
+      "field": "q + o[a]",
+      "example": "Scientists are looking for ways to cut back the cost of renewable energy sources."
+    },
+    {
+      "id": "vp_0441",
+      "w": "alternative energy",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_17b4337e3c45",
+      "field": "q + o[a]",
+      "example": "If oil supplies run out in 2050 then we need to find alternative energy sources soon."
+    },
+    {
+      "id": "vp_0442",
+      "w": "household chores",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_2e8bd74a848e",
+      "field": "q + o[a]",
+      "example": "Let me help you do the household chores, may I?"
+    },
+    {
+      "id": "vp_0443",
+      "w": "nursing home",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_11e76642d4a6",
+      "field": "q + o[a]",
+      "example": "In some countries, many old-aged parents like to live in a nursing home."
+    },
+    {
+      "id": "vp_0444",
+      "w": "working environment",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_6fd622f4a4dd",
+      "field": "q + o[a]",
+      "example": "You should apply for a job with a friendly working environment in which you can get on well with your colleagues."
+    },
+    {
+      "id": "vp_0445",
+      "w": "credit card",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_8576f32eddbb",
+      "field": "q + o[a]",
+      "example": "Susan will make credit card payments until her debt is all paid off."
+    },
+    {
+      "id": "vp_0446",
+      "w": "job interview",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_cada7f2aa868",
+      "field": "q + o[a]",
+      "example": "Most young men do not have good preparation for the job interview."
+    },
+    {
+      "id": "vp_0447",
+      "w": "get rid of",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_83b97251b27c",
+      "field": "q + o[a]",
+      "example": "We got rid of our unwelcome guests by saying we had to go to bed."
+    },
+    {
+      "id": "vp_0448",
+      "w": "pay attention to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_a4b44a09434b",
+      "field": "q + o[a]",
+      "example": "I stopped worrying about what people think about me and I tried to pay attention to what people were saying."
+    },
+    {
+      "id": "vp_0449",
+      "w": "drop a brick",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_50fac6858900",
+      "field": "q + o[a]",
+      "example": "You really dropped a brick the other day when you told Brian you'd seen his wife at the cinema."
+    },
+    {
+      "id": "vp_0450",
+      "w": "join hands",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_75e7a3b9bcd6",
+      "field": "q + o[a]",
+      "example": "All nations should join hands to work out a plan to solve the problem of global warming."
+    },
+    {
+      "id": "vp_0451",
+      "w": "bring home to",
+      "group": "phrases",
+      "file": "grammar.json",
+      "source_id": "g_adv_c1e996d763a7",
+      "field": "q + o[a]",
+      "example": "The sight of his face brought home to me how ill he really was."
+    }
+  ],
+  "skipped": [
+    {
+      "w": "landmark",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "influx",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "sense of achievement",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "public space",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "green space",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "long-term goals",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "short-term goals",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "team spirit",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "adapt to",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "resist change",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "film critic",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "box office",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "flow state",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "lose track of time",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "natural ability",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "heat up",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "cool down",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "in charge of",
+      "reason": "existing word or inflection"
+    },
+    {
+      "w": "make a decision",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "in the long run",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "keep in mind",
+      "reason": "no clean source example"
+    },
+    {
+      "w": "as long as",
+      "reason": "no clean source example"
+    }
+  ],
+  "before_counts": {
+    "words": 862,
+    "phrases": 307
+  },
+  "after_counts": {
+    "words": 1203,
+    "phrases": 450
+  },
+  "added_counts": {
+    "words": 341,
+    "phrases": 143
+  },
+  "existing_entries_unchanged": true,
+  "source_sha256": {
+    "grammar.json": "7f69f71598c99d471b770ce2252295abde0a4798996267cf710b2a330e0a4452",
+    "reading_p1.json": "4a1b50b759be3d835df6bd3ee794a4e39df48db72d757a607b879c64c3d775be",
+    "reading_p2.json": "709f3271c255707004cc92715715c2cb2daacfec2842ff87a510091278ff2d2b",
+    "reading_p3.json": "471488b6ffed67851f084c3f443802683a6b3d93d0ba646d826a531e979cf2fe",
+    "reading_p4.json": "3f3989148a4e500f7cac6e217f6882ff0652c20d6ffb2c90e1dc7f5d689391c1"
+  },
+  "method": "Quét nội dung tiếng Anh, chọn từ/cụm hữu ích và soạn nghĩa tiếng Việt theo câu nguồn. Lọc trùng không phân biệt hoa/thường và biến thể số nhiều, động từ, chính tả Anh/Mỹ. Ví dụ là câu nguồn, hoặc câu hỏi điền đáp án nguồn; không tạo câu ví dụ mới. Bỏ câu có lỗi đã được ghi nhận trong QC Đợt 35 khi chọn ví dụ."
+}
