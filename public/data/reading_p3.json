@@ -501,42 +501,49 @@
       {
         "q": "Who likes to eat with friends?",
         "a": 2,
-        "e": "—"
+        "e": "Person C nói “I often eat with colleagues or close friends”, nghĩa là thường ăn với đồng nghiệp hoặc bạn thân sau giờ làm."
       },
       {
         "q": "Who likes to eat a wide range of dishes?",
         "a": 1,
-        "e": "—"
+        "e": "Person B nói “the variety of dishes” và “as many different places as possible”, cho thấy thích món đa dạng và thử nhiều nơi."
       },
       {
         "q": "Who likes home cooked food?",
         "a": 0,
-        "e": "—"
+        "e": "Person A nói bố nấu ăn giỏi và “I love being home and eating with my family”, thể hiện thích đồ ăn nấu ở nhà."
       },
       {
         "q": "Who takes a cookery course?",
         "a": 1,
-        "e": "—"
+        "e": "Person B đã “joined the cooking club” để học công thức mới. Đây là cách diễn đạt tương ứng với học nấu ăn trong câu hỏi."
       },
       {
         "q": "Who only wants to eat a small range of food?",
         "a": 0,
-        "e": "—"
+        "e": "Person A biết rõ mình thích gì, chỉ ăn đúng những món ấy và không thích khá nhiều nguyên liệu, nên chỉ muốn ăn một số món quen."
       },
       {
         "q": "Who prefers to eat alone?",
         "a": 3,
-        "e": "—"
+        "e": "Đáp án nguồn chọn Person D. Tuy nhiên đoạn D chỉ nói tự nấu để tiết kiệm và tập trung học, không khẳng định thích ăn một mình. Person B nói không ngại ăn một mình nhưng cũng chưa có nghĩa là thích hơn. Câu này có căn cứ chưa đủ rõ, cần đọc với ghi chú này."
       },
       {
         "q": "Who needs to save money?",
         "a": 3,
-        "e": "—"
+        "e": "Person D nói “my finances won’t stretch that far”, nghĩa là tài chính không đủ chi cho nhà hàng sang trọng, nên tự nấu để tiết kiệm."
       }
     ],
     "id": "r3_0011",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Cá nhân tôi không hiểu vì sao nhiều người muốn tìm bao nhiêu công thức khác nhau cho chỉ một món. Tôi biết rõ mình thích gì và ăn đúng món ấy. Bố tôi nấu ăn rất giỏi và biết tôi không thích nguyên liệu nào. Rõ ràng có khá nhiều thứ như thế. Vì vậy hơn hết tôi thích ở nhà và ăn cùng gia đình.",
+      "Với tôi, đến nhà hàng chủ yếu để tận hưởng không khí giao tiếp. Dù vậy, ăn một mình cũng không làm tôi bận tâm. Điều quan trọng với tôi là món ăn đa dạng. Vì thế tôi cố ăn ở nhiều nơi khác nhau nhất có thể dù thường hơi đắt. Đó cũng là lý do tôi tham gia câu lạc bộ nấu ăn, nơi có thể học nhiều công thức mới và gặp nhiều bạn.",
+      "Khi còn nhỏ, tôi thường được cho ăn đồ làm sẵn hoặc đồ ăn vặt ở nhà, dù tôi không muốn trách bố mẹ. Từ đó tôi cố ăn nhà hàng càng nhiều càng tốt. Món ăn ở đó không đa dạng lắm nhưng với tôi không thành vấn đề. Khi ăn ngoài, điều quan trọng là đi với ai. Tôi thường ăn cùng đồng nghiệp hoặc bạn thân sau giờ làm. Rất vui.",
+      "Trước kia tôi rất hay đến những nhà hàng thời thượng và sang trọng nhất thành phố. Tuy nhiên nay trở lại làm sinh viên nên tài chính không cho phép như vậy. Vì thế tôi thường tự nấu. Tôi còn xem công thức và cách nấu trên mạng để học món mới. Tự nấu ở nhà giúp tôi có thể tập trung học mà không mất tập trung."
+    ],
+    "audio": "audio/r3_0011.m4a"
   },
   {
     "t": "12 | EDUCATION AND WORK — Phiên bản 1",
@@ -1187,42 +1194,49 @@
       {
         "q": "Who likes seeing tourist attractions?",
         "a": 3,
-        "e": "—"
+        "e": "Person D muốn tới “famous tourist destinations” càng nhanh càng tốt và nói đây là nơi muốn khám phá nhất."
       },
       {
         "q": "Who likes going walking?",
         "a": 2,
-        "e": "—"
+        "e": "Person C nói sau chuyến leo núi đã có “a strong passion for walking” và đi bộ mỗi ngày như sở thích."
       },
       {
         "q": "Who prefers to stay at home?",
         "a": 2,
-        "e": "—"
+        "e": "Person C lớn tuổi, không còn thích đi xa, muốn nằm sofa thoải mái xem chương trình yêu thích, nên chọn ở nhà."
       },
       {
         "q": "Who has never been abroad?",
         "a": 0,
-        "e": "—"
+        "e": "Person A nói chuyến tháng sau là “the first time I travel to another country”, nên trước đó chưa từng ra nước ngoài."
       },
       {
         "q": "Who thinks a holiday requires good weather?",
         "a": 1,
-        "e": "—"
+        "e": "Person B nói thời tiết đẹp thì đi như dự định, thời tiết xấu thì hoãn, đồng thời coi gió nhẹ và nắng ấm là quan trọng."
       },
       {
         "q": "Who thinks going to the beach is boring?",
         "a": 3,
-        "e": "—"
+        "e": "Person D thấy ngồi yên ở biển “uninteresting and time-consuming”, tức không thú vị và tốn thời gian."
       },
       {
         "q": "Who wants to go on a mountaineering trip?",
         "a": 1,
-        "e": "—"
+        "e": "Person B từng từ chối leo núi vì sợ độ cao nhưng nói “in the future I really want to try mountain climbing once”, muốn thử trong tương lai."
       }
     ],
     "id": "r3_0025",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Chuyến đi tháng sau sẽ là lần đầu tôi đến một nước khác. Thường tôi chỉ đến những điểm nổi tiếng ở địa phương hoặc vùng khác trong nước. Các nơi ấy rất đẹp, và nhiều năm qua tôi luôn thích ghé thăm. Dù vậy tôi rất háo hức vì cuối cùng được đến nơi ở nước ngoài ít nhất một lần trong đời. Nhìn thấy những nơi xa lạ sẽ là trải nghiệm hoàn toàn mới.",
+      "Gia đình tôi thường lên kế hoạch đi du lịch mỗi khi có kỳ nghỉ. Nếu thời tiết đẹp, kế hoạch diễn ra bình thường. Nếu không, chúng tôi hoãn kỳ nghỉ. Với gia đình tôi, gió nhẹ và nắng ấm quan trọng khi ra ngoài. Vài bạn mời tôi leo núi nhưng tôi sợ độ cao nên từ chối. Tuy nhiên trong tương lai tôi rất muốn thử một lần.",
+      "Năm ngoái tôi đi leo núi với bạn. Đó là chuyến đi khủng khiếp nhất tôi từng trải qua. Tuy nhiên sau chuyến ấy tôi lại rất mê đi bộ. Bây giờ tôi đi bộ hằng ngày như sở thích, cũng giúp sức khỏe nhiều. Tôi đã lớn tuổi nên không còn hứng thú đi đến nơi xa. Tôi muốn nằm trên ghế sofa thoải mái và xem chương trình truyền hình yêu thích hơn.",
+      "Khi đến nơi nào, tôi thường hỏi tuyến xe buýt đến các điểm du lịch nổi tiếng. Như vậy có thể tới nhanh nhất, tránh phí giờ đi vòng. Những điểm nổi tiếng là nơi tôi muốn khám phá nhất khi du lịch. Tôi không hiểu vì sao nhiều người chỉ thích ngồi yên ở biển, vì tôi thấy không thú vị và phí thời gian."
+    ],
+    "audio": "audio/r3_0025.m4a"
   },
   {
     "t": "26 | HOLIDAYS — Phiên bản 3",
@@ -2589,7 +2603,14 @@
     ],
     "id": "r3_0053",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Tôi không thích giao thông công cộng lắm. Xe buýt thường đông, đôi lúc chật đến mức tôi phải đợi chuyến sau. Giờ cao điểm buổi sáng là tệ nhất. Tiếc là tôi không có lựa chọn khác. Công ty tôi ở một khu nhỏ có đường hẹp và gần như không có chỗ đỗ xe nên không thể đến đó bằng ô tô. Vì vậy tôi đi xe buýt đến chỗ làm, dù thích tự lái xe hơn.",
+      "Thỉnh thoảng tôi đi xe buýt đến chỗ làm và thấy cũng ổn. Hiện tôi chưa có ô tô. Tuy nhiên mẹ nghĩ tôi nên mua một chiếc. Mẹ nói như vậy sẽ an toàn, thoải mái và thuận tiện hơn, nhất là vào mùa đông. Ban đầu tôi không đồng ý nhưng giờ bắt đầu thấy mẹ nói đúng. Tôi đã xem một số xe trên mạng nên định đổi phương tiện và sớm ngừng đi xe buýt.",
+      "Tôi chưa từng đi phương tiện công cộng. Tôi sống gần văn phòng nên hằng ngày đi bộ đi làm, cuối tuần anh hoặc em trai thường chở tôi đến trung tâm mua sắm. Một số bạn nói tàu trong thành phố khá tốt nhưng tôi chưa có lý do để thử. Có thể một ngày nào đó tôi sẽ đi, chẳng hạn khi đến một khu khác của thành phố, nhưng hiện tại tôi không cần.",
+      "Tôi đi xe buýt gần như mỗi ngày và rất quan tâm đến môi trường. Ô tô gây nhiều ô nhiễm nên tôi nghĩ mọi người nên sử dụng giao thông công cộng thường xuyên hơn. Khi bắt đầu công việc mới, tôi đã có thể mua một chiếc ô tô rẻ nhưng quyết định không mua. Xe buýt rẻ hơn và tôi thấy vui vì góp phần giữ không khí thành phố sạch. Đó là việc nhỏ nhưng có ý nghĩa với tôi. Tôi thậm chí đã thuyết phục hai đồng nghiệp cùng tham gia."
+    ],
+    "audio": "audio/r3_0053.m4a"
   },
   {
     "t": "54 | FASHION FACTORY (mua sắm trực tuyến) — Phiên bản 1 · Đề cập nhật SV",
@@ -2638,7 +2659,14 @@
     ],
     "id": "r3_0054",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Tôi nghe nói Fashion Factory là trang web mới rất phổ biến và nhiều người yêu thích, nhưng nó không hợp với tôi. Tôi thấy cách mua sắm ấy hơi không ổn. Với tôi, mua sắm là dịp đi chơi cùng bạn bè chứ không chỉ là ngồi trước màn hình. Việc giao hàng có thể mất nhiều ngày. Bạn không thể biết mình có thích món hàng hay không. Tôi không đủ kiên nhẫn để chờ hàng.",
+      "Tôi đã mua nhiều quần áo từ Fashion Factory vì việc di chuyển của tôi khó khăn nên một cửa hàng trực tuyến chất lượng rất quan trọng. Họ có nhiều quần áo đẹp nên tôi có thể mua nhiều. Ngày giao hàng cũng rất thú vị vì tôi thích thử mọi món đồ. Tôi chọn những món ưa thích rồi gửi trả một nửa qua bưu điện. Có vẻ việc đó rất bình thường khi mua sắm trực tuyến.",
+      "Tôi mua sắm trên mạng rất nhiều. Nhưng tôi nên giảm lại vì số dư ngân hàng đang bị ảnh hưởng. Tôi không thích trả hàng nên đã học cách hỏi nhiều trước khi mua. Mua tại Fashion Factory cũng vậy. Tôi hỏi nhiều về sản phẩm và nhân viên trả lời tất cả. Họ thân thiện, nhiệt tình hơn một số nhân viên cửa hàng trong thành phố và hiểu sản phẩm.",
+      "Fashion Factory không có nhiều quần áo nam. Tôi thấy hàng trên mạng trông rẻ tiền. Tuy nhiên tôi quyết định thử và chi nhiều tiền mua vài món. Tôi nghĩ chúng không đáng tiền vì trông rẻ tiền. Tôi đoán họ chỉ muốn bán tống chúng đi vì người mua không thể chạm vào trước. Tôi đã gọi nhưng không được trả lời."
+    ],
+    "audio": "audio/r3_0054.m4a"
   },
   {
     "t": "55 | RESTAURANT — Phiên bản 1 · Đề cập nhật SV",
@@ -2687,7 +2715,14 @@
     ],
     "id": "r3_0055",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Tôi đã mong chờ bữa tối ở nhà hàng này suốt nhiều tuần nhưng đặt bàn rất khó. Tôi gọi bốn lần mới có người nghe, và giờ trống duy nhất là sáu giờ. Chúng tôi đến đúng giờ và người phục vụ thân thiện. Tiếc là nhân viên cần bàn cho nhóm khác nên chúng tôi phải đi trước khi nhạc sống bắt đầu. Tôi rất muốn ngồi thêm một giờ nghe ban nhạc. Buổi tối kết thúc thật đáng thất vọng.",
+      "Đây là một trong những bữa ăn ngon nhất tôi có trong năm. Mọi món chúng tôi gọi đều đậm đà và đầu bếp đến hỏi chúng tôi có hài lòng không. Tôi đã lên kế hoạch quay lại cùng gia đình. Vấn đề là tháng này tôi đã dùng phần lớn lương trả tiền thuê nhà, nên gần như chẳng còn tiền đến kỳ lương tiếp theo. Tôi đặt bàn trực tuyến trong hai phút và buổi tối rất tuyệt. Tôi sẽ quay lại ngay khi đủ tiền.",
+      "Chúng tôi đến nhà hàng này mừng sinh nhật chị hoặc em gái tôi. Ai cũng vui vẻ và tôi ngạc nhiên về giá. Một đĩa mì Ý nhỏ gần hai mươi bảng, quá cao so với khẩu phần. Người phục vụ mang món nhanh và phòng thoải mái, nhưng tôi cứ nghĩ đến hóa đơn. Ăn xong món tráng miệng là tôi đã muốn về. Tôi không muốn nán lại uống cà phê nên chúng tôi thanh toán và ra về.",
+      "Tôi chọn nhà hàng vì bạn nói nhạc ở đây rất hay, và bạn ấy nói đúng. Ban nhạc chơi jazz cả tối và tôi thích mọi bài. Đáng tiếc những trải nghiệm còn lại không tốt. Miếng gà còn lạnh bên trong và rau chẳng có vị gì. Đèn trên bàn sáng đến mức tôi gần như không nhìn thấy đĩa. Tôi phải chuyển ghế để tránh chói và cuối tối mắt đã đau."
+    ],
+    "audio": "audio/r3_0055.m4a"
   },
   {
     "t": "56 | HOLIDAY (gia đình & thiên nhiên) — Phiên bản 5 · Đề cập nhật SV",
@@ -2736,6 +2771,13 @@
     ],
     "id": "r3_0056",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "p_vi": [
+      "Tôi không thường đi xa vào kỳ nghỉ. Tôi thích ở trong khu vực mình sống và dành thời gian cho bạn thân. Chúng tôi thường đến quán cà phê, trò chuyện và chia sẻ chuyện cuộc sống. Với tôi không cần đi xa mới tận hưởng được kỳ nghỉ. Những hoạt động đơn giản với bạn cũng khiến tôi vui và thư giãn. Chúng tôi thường gặp nhau ở vài nơi gần nhà và luôn có nhiều chuyện để nói.",
+      "Tôi sống ở vùng núi có nhiều điểm du lịch hấp dẫn. Dịp nghỉ lễ có nhiều du khách đến. Tôi và bạn thích làm tình nguyện khi ấy, chẳng hạn chỉ đường, giới thiệu nơi đẹp hoặc cung cấp thông tin cần thiết. Tôi thích gặp người mới và kết bạn với khách từ nhiều nơi. Đôi khi chúng tôi kể với họ về cuộc sống miền núi và những nơi họ đến từ.",
+      "Tôi rất quan tâm đến lịch sử nên vào kỳ nghỉ thích đến bảo tàng tìm hiểu quá khứ. Gia đình không cùng sở thích nên tôi thường đi một mình và thích như vậy. Tôi thường ở mỗi bảo tàng nhiều giờ, xem mọi trưng bày và đọc kỹ thông tin. Khi về nhà, chúng tôi kể cho nhau những chuyến đi và nói về những điều thú vị đã khám phá.",
+      "Khi có kỳ nghỉ, tôi thích dành thời gian cho con gái. Chúng tôi thích nơi có thiên nhiên đẹp, chẳng hạn leo núi hoặc khám phá phong cảnh tự nhiên. Tôi thường chụp ảnh để lưu kỷ niệm. Với tôi đây là dịp thư giãn và cũng là cách tuyệt vời để gần gũi con gái. Chúng tôi thường cùng lên kế hoạch và luôn mong đợi chuyến tiếp theo."
+    ],
+    "audio": "audio/r3_0056.m4a"
   }
 ]

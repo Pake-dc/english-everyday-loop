@@ -29,6 +29,11 @@ import {
   WritingClubP4Practice,
 } from './WritingClubPractice';
 
+const ReadingAudio: React.FC<{ src?: string }> = ({ src }) => {
+  if (!src) return null;
+  return <div className="card"><p className="m">Nghe bài đọc tiếng Anh</p><audio controls preload="none" src={`./data/${src}`} style={{ width: '100%' }} /></div>;
+};
+
 /** Nút "Gợi ý câu trả lời" cho đề Nói thật (s1-s4) — chỉ hiện sau khi đã nhập điểm AI,
  * để người luyện tự trả lời trước, tránh nhìn thấy gợi ý rồi học thuộc. Ở "Thi thử" không
  * hiện ngay lúc làm bài nữa — chuyển hẳn sang màn "Kết quả" (xem ResultView). */
@@ -775,6 +780,7 @@ export const QuestionBody: React.FC<{
     return (
       <>
         {topicTitle ? <h2>{topicTitle}</h2> : null}
+        {rev ? <ReadingAudio src={d.audio} /> : null}
         {d.i.map((q, i) => {
           const val = it.a[i];
           const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
@@ -839,6 +845,7 @@ export const QuestionBody: React.FC<{
         />
         {rev ? (
           <div className="why">
+            <ReadingAudio src={d.audio} />
             <div>
               <b>Thứ tự đúng</b>
               <ol style={{ paddingLeft: 18, marginTop: 4 }}>
@@ -867,10 +874,12 @@ export const QuestionBody: React.FC<{
     return (
       <>
         <h2>{topicTitle || d.t.replace(/^\d+ \| /, '')}</h2>
+        {rev ? <ReadingAudio src={d.audio} /> : null}
         {d.p.map((p, i) => (
           <div className="card" key={i}>
             <b>Person {'ABCD'[i]}</b>
             <p>{p}</p>
+            {rev && d.p_vi?.[i] ? <div className="why"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
           </div>
         ))}
         {d.q.map((q, i) => {
@@ -915,6 +924,7 @@ export const QuestionBody: React.FC<{
       <>
         <h2>{topicTitle || d.title}</h2>
         <div className="card m">{d.instr}</div>
+        {rev ? <ReadingAudio src={d.audio} /> : null}
         {d.p.map((p, i) => {
           const val = it.a[i];
           const cls = rev ? (val === d.a[i] ? 'ok' : 'no') : '';
@@ -946,6 +956,7 @@ export const QuestionBody: React.FC<{
                 </div>
               ) : null}
               {rev && d.e?.[i] ? <div className="m">{d.e[i]}</div> : null}
+              {rev && d.p_vi?.[i] ? <div className="why"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
             </div>
           );
         })}

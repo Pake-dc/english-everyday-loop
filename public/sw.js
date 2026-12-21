@@ -1,4 +1,4 @@
-const CACHE = 'aptis-shell-v5';
+const CACHE = 'aptis-shell-v6';
 const HTML_TIMEOUT_MS = 1500;
 
 const save = async (request, response) => {

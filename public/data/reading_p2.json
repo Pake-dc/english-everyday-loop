@@ -354,7 +354,8 @@
     "prov": false,
     "id": "r2_0021",
     "source": "own",
-    "status": "ready"
+    "status": "ready",
+    "audio": "audio/r2_0021.m4a"
   },
   {
     "t": "Family sports day / Weekend activities · v1",
@@ -1426,5 +1427,149 @@
     "id": "r2_0084",
     "source": "own",
     "status": "ready"
+  },
+  {
+    "t": "The Broc Town · Đề cập nhật SV",
+    "f": "Broc is a beautiful and peaceful town in Switzerland and Europe.",
+    "s": [
+      "It was a famous place because there was a large chocolate factory.",
+      "Its owner chose this place because it was near a river and railway.",
+      "The location means transporting goods without severe difficulties.",
+      "Besides easy transportation, there were large spaces for building houses for workers and their families to live in.",
+      "The good living conditions for these people contribute to the success of this factory."
+    ],
+    "e": "Nhà máy được nhắc trước khi nói đến chủ sở hữu. Vị trí gần sông và đường sắt dẫn đến lợi thế vận chuyển, rồi đến nhà ở và điều kiện sống của công nhân.",
+    "vi": "Broc là một thị trấn đẹp và yên bình ở Thụy Sĩ, thuộc châu Âu. Nơi đây nổi tiếng nhờ một nhà máy sô cô la lớn. Chủ nhà máy chọn địa điểm này vì gần sông và đường sắt. Vị trí giúp việc vận chuyển hàng hóa không gặp nhiều khó khăn. Ngoài giao thông thuận tiện, nơi đây có nhiều đất xây nhà cho công nhân và gia đình. Điều kiện sống tốt của họ góp phần vào thành công của nhà máy.",
+    "prov": false,
+    "id": "r2_sv2026_0001",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0001.m4a"
+  },
+  {
+    "t": "Diễn viên nổi tiếng Jay Mist · Đề cập nhật SV",
+    "f": "Jay Mist is a famous American actor, but his parents were from India.",
+    "s": [
+      "Their family left their home country to move to the United States.",
+      "He started high school in the new country, and in his free time he did some strength training.",
+      "Jay was very good at this, and he entered bodybuilding competitions.",
+      "At one of those events, an acting agency saw home and gave him a starring role.",
+      "It was a major action film, and Jay quickly became very famous."
+    ],
+    "e": "Đất nước mới là Mỹ. This chỉ việc tập thể lực, those events chỉ các cuộc thi, và it chỉ bộ phim.",
+    "vi": "Jay Mist là diễn viên Mỹ nổi tiếng, bố mẹ anh đến từ Ấn Độ. Gia đình họ rời quê hương đến Mỹ. Anh học trung học tại đất nước mới và tập thể lực lúc rảnh. Anh giỏi việc này và tham gia các cuộc thi thể hình. Tại một cuộc thi, một công ty diễn xuất phát hiện và trao cho anh vai chính. Đó là một bộ phim hành động lớn và anh nhanh chóng nổi tiếng.",
+    "prov": false,
+    "id": "r2_sv2026_0002",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0002.m4a"
+  },
+  {
+    "t": "Gia đình nhà văn Charlotte Brontë · Đề cập nhật SV",
+    "f": "Howorth is a small town in English, and every year it attracts thousands of tourists.",
+    "s": [
+      "They come because in the 1800s, Charlotte, Emily and Bonte lived there.",
+      "The three sisters lived in a traditional house with a nice garden.",
+      "It is open to the public all day from Wednesday to Sunday.",
+      "Visitors can visit the house and the nearby local shops.",
+      "They sell a lot of things, including Bronte’s books and souvenirs."
+    ],
+    "e": "They come nối với du khách. It chỉ ngôi nhà, còn they sell chỉ các cửa hàng. Tên riêng và lỗi tiếng Anh được giữ theo nguồn.",
+    "vi": "Howorth là một thị trấn nhỏ ở Anh, thu hút hàng nghìn du khách mỗi năm. Họ đến vì Charlotte, Emily và Bonte từng sống ở đó vào thế kỷ 19. Ba chị em sống trong một ngôi nhà truyền thống có vườn đẹp. Nhà mở cửa cho công chúng từ thứ Tư đến Chủ nhật. Du khách có thể tham quan nhà và các cửa hàng gần đó. Các cửa hàng bán sách của Brontë và đồ lưu niệm.",
+    "prov": false,
+    "id": "r2_sv2026_0003",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0003.m4a"
+  },
+  {
+    "t": "Football Club Membership · Đề cập nhật SV",
+    "f": "The football club has a membership programme for people who want to join.",
+    "s": [
+      "First, you need to contact a member of the club.",
+      "Then you have to fill in an application form with your personal information.",
+      "You must send the form back before the first day of September.",
+      "After that, the club will check your form.",
+      "Finally, they will send your membership card to you."
+    ],
+    "e": "Trình tự được chỉ rõ bằng First, Then, After that và Finally. Đơn phải được điền và gửi trước khi câu lạc bộ kiểm tra.",
+    "vi": "Câu lạc bộ bóng đá có chương trình dành cho người muốn gia nhập. Đầu tiên liên hệ với một thành viên. Sau đó điền thông tin cá nhân vào đơn. Gửi lại đơn trước ngày đầu tháng Chín. Tiếp theo câu lạc bộ kiểm tra đơn. Cuối cùng họ gửi thẻ thành viên cho bạn.",
+    "prov": false,
+    "id": "r2_sv2026_0004",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0004.m4a"
+  },
+  {
+    "t": "Booking an appointment with a teacher · Đề cập nhật SV",
+    "f": "Follow the steps below if you would like to book an appointment with a teacher.",
+    "s": [
+      "First, open your school’s website and press the button for booking appointments.",
+      "The next screen will show the days when the teacher is available.",
+      "Pick one of these days that suits your schedule and leave a message.",
+      "In this message, you should explain the question you want to ask.",
+      "This explanation lets the teacher understand your situation before the meeting."
+    ],
+    "e": "These days chỉ những ngày giáo viên rảnh. This message chỉ lời nhắn vừa để lại, còn this explanation chỉ nội dung giải thích trong lời nhắn.",
+    "vi": "Hãy làm theo các bước để đặt lịch hẹn với giáo viên. Trước tiên mở trang trường và bấm nút đặt lịch. Màn hình tiếp theo hiển thị những ngày giáo viên rảnh. Chọn ngày phù hợp và để lại lời nhắn. Trong lời nhắn hãy giải thích câu hỏi của bạn. Lời giải thích giúp giáo viên hiểu tình huống trước buổi gặp.",
+    "prov": false,
+    "id": "r2_sv2026_0005",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0005.m4a"
+  },
+  {
+    "t": "Instructions to the Library · Đề cập nhật SV",
+    "f": "The library is open to all our students every day of the week.",
+    "s": [
+      "When you arrive at the main entrance, the security staff will ask your name and student number.",
+      "He will check your details, register you on the system, and give you a library card.",
+      "You will need this to enter the main part of the building, and borrow books.",
+      "Besides using their resources, you can reserve one of their study rooms.",
+      "They provide you with a quiet place, so that you can concentrate on your individual work."
+    ],
+    "e": "He chỉ nhân viên an ninh, this chỉ thẻ thư viện, và they chỉ các phòng học.",
+    "vi": "Thư viện mở cửa cho mọi sinh viên mỗi ngày trong tuần. Khi đến cửa chính, nhân viên an ninh hỏi tên và mã sinh viên. Người đó kiểm tra thông tin, đăng ký bạn vào hệ thống và cấp thẻ thư viện. Bạn cần thẻ để vào khu chính và mượn sách. Ngoài việc sử dụng tài nguyên, bạn có thể đặt phòng học. Các phòng cung cấp không gian yên tĩnh để tập trung làm việc cá nhân.",
+    "prov": false,
+    "id": "r2_sv2026_0006",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0006.m4a"
+  },
+  {
+    "t": "Making Fruit Juice · Đề cập nhật SV",
+    "f": "You can make a healthy drink at home with oranges and apples.",
+    "s": [
+      "First, peel the oranges and cut them into small pieces.",
+      "Then cut the apples in the same way.",
+      "Put all the fruit into a blender, press the button and wait until the juice is thick.",
+      "If you want it thicker, add some ice and water.",
+      "Finally, pour the juice straight into a glass and drink it."
+    ],
+    "e": "First, Then và Finally xác định thứ tự. Câu thêm đá và nước được giữ theo đáp án nguồn, dù thêm nước thông thường làm đồ uống loãng hơn.",
+    "vi": "Bạn có thể làm đồ uống tốt cho sức khỏe tại nhà bằng cam và táo. Đầu tiên bóc vỏ và cắt cam thành miếng nhỏ. Sau đó cắt táo tương tự. Cho trái cây vào máy xay và xay đến khi hỗn hợp đặc. Nếu muốn đặc hơn, thêm đá và nước. Cuối cùng rót nước quả vào cốc và uống.",
+    "prov": false,
+    "id": "r2_sv2026_0007",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0007.m4a"
+  },
+  {
+    "t": "Applying for a passport · Đề cập nhật SV",
+    "f": "If you want to visit my country as a tourist, you must have a passport.",
+    "s": [
+      "First, go to your local government office.",
+      "This kind of office can be found anywhere in the country.",
+      "Next, fill in an application form with your personal information.",
+      "Then, check the form carefully for mistakes.",
+      "Finally, when you are sure that there are no mistakes, hand in your form."
+    ],
+    "e": "This kind of office chỉ cơ quan chính quyền vừa được nhắc đến. Next, Then và Finally dẫn dắt trình tự điền, kiểm tra và nộp đơn.",
+    "vi": "Nếu muốn đến nước tôi du lịch, bạn phải có hộ chiếu. Trước tiên đến cơ quan chính quyền địa phương. Có thể tìm thấy loại cơ quan này ở khắp đất nước. Tiếp theo điền thông tin cá nhân vào đơn. Sau đó kiểm tra lỗi trong đơn. Cuối cùng nộp đơn khi chắc chắn không có lỗi.",
+    "prov": false,
+    "id": "r2_sv2026_0008",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r2_sv2026_0008.m4a"
   }
 ]

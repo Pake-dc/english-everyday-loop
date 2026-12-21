@@ -1,0 +1,250 @@
+[
+  {
+    "source_part": "Part 1",
+    "test": 1,
+    "status": "imported",
+    "ids": [
+      "r1_sv2026_0001"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 1",
+    "test": 2,
+    "status": "imported",
+    "ids": [
+      "r1_sv2026_0002"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 1",
+    "test": 3,
+    "status": "incomplete_source",
+    "ids": [],
+    "note": "Nguồn chỉ có câu hoàn chỉnh và đáp án, thiếu 3 lựa chọn. Không tự tạo phương án nhiễu."
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 1,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0001"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 2,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0002"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 3,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0003"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 4,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0004"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 5,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0005"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 6,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0006"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 7,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0007"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 8,
+    "status": "imported",
+    "ids": [
+      "r2_sv2026_0008"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 9,
+    "status": "existing_variant",
+    "ids": [
+      "r2_0021"
+    ],
+    "note": "Đã có phiên bản tương đương về nộp báo cáo."
+  },
+  {
+    "source_part": "Part 2–3",
+    "test": 10,
+    "status": "incomplete_source",
+    "ids": [],
+    "note": "Có 5 câu sắp xếp, không có câu mở đầu cố định. Không tự tạo câu thứ sáu."
+  },
+  {
+    "source_part": "Part 4",
+    "test": 1,
+    "status": "existing_variant",
+    "ids": [
+      "r3_0011"
+    ],
+    "note": "Đã có phiên bản cùng chủ đề trong kho; không nhập trùng."
+  },
+  {
+    "source_part": "Part 4",
+    "test": 2,
+    "status": "existing_variant",
+    "ids": [
+      "r3_0025"
+    ],
+    "note": "Đã có phiên bản cùng chủ đề trong kho; không nhập trùng."
+  },
+  {
+    "source_part": "Part 4",
+    "test": 3,
+    "status": "imported",
+    "ids": [
+      "r3_0053"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 4",
+    "test": 4,
+    "status": "imported",
+    "ids": [
+      "r3_0054"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 4",
+    "test": 5,
+    "status": "imported",
+    "ids": [
+      "r3_0055"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 4",
+    "test": 6,
+    "status": "imported",
+    "ids": [
+      "r3_0056"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 1,
+    "status": "imported",
+    "ids": [
+      "r4_0050"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 2,
+    "status": "imported",
+    "ids": [
+      "r4_0051"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 3,
+    "status": "imported",
+    "ids": [
+      "r4_0052"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 4,
+    "status": "imported",
+    "ids": [
+      "r4_0053"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 5,
+    "status": "imported",
+    "ids": [
+      "r4_0054"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 6,
+    "status": "imported",
+    "ids": [
+      "r4_0055"
+    ],
+    "note": ""
+  },
+  {
+    "source_part": "Part 5",
+    "test": 7,
+    "status": "imported",
+    "ids": [
+      "r4_0056"
+    ],
+    "note": "Nguồn tự ghi đề soạn bằng AI theo trí nhớ, chưa có giáo viên xác nhận."
+  },
+  {
+    "source_part": "Part 5",
+    "test": 8,
+    "status": "imported",
+    "ids": [
+      "r4_0057"
+    ],
+    "note": "Nguồn tự ghi đề soạn bằng AI theo trí nhớ, chưa có giáo viên xác nhận."
+  },
+  {
+    "source_part": "Part 5",
+    "test": 9,
+    "status": "imported",
+    "ids": [
+      "r4_0058"
+    ],
+    "note": "Nguồn tự ghi đề soạn bằng AI theo trí nhớ, chưa có giáo viên xác nhận."
+  }
+]

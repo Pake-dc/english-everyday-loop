@@ -52,11 +52,13 @@ export interface ReadingP1Sub {
 }
 
 export interface ReadingP1Item extends BaseMeta {
+  audio?: string;
   t: string;
   i: ReadingP1Sub[];
 }
 
 export interface ReadingP2Item extends BaseMeta {
+  audio?: string;
   t: string;
   f: string;
   s: string[];
@@ -72,12 +74,16 @@ export interface ReadingP3Sub {
 }
 
 export interface ReadingP3Item extends BaseMeta {
+  audio?: string;
+  p_vi?: string[];
   t: string;
   p: string[];
   q: ReadingP3Sub[];
 }
 
 export interface ReadingP4Item extends BaseMeta {
+  audio?: string;
+  p_vi?: string[];
   title: string;
   instr: string;
   headings: string[];

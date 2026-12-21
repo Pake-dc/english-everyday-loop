@@ -1042,5 +1042,123 @@
     "id": "r1_0018",
     "source": "own",
     "status": "ready"
+  },
+  {
+    "t": "Reading cập nhật SV – Part 1 – Test 1",
+    "i": [
+      {
+        "q": "I have a kitchen, but it is very [ ... ].",
+        "o": [
+          "expensive",
+          "small",
+          "comfortable"
+        ],
+        "a": 1,
+        "e": "“But” báo hiệu hạn chế của căn bếp. Nguồn chọn small (nhỏ), dù câu thiếu ngữ cảnh nên expensive cũng có thể hợp lý. Tôi có một căn bếp nhưng nó rất nhỏ."
+      },
+      {
+        "q": "I work at a [ ... ] and I sell clothes.",
+        "o": [
+          "hospital",
+          "shop",
+          "school"
+        ],
+        "a": 1,
+        "e": "Shop là cửa hàng, phù hợp với việc bán quần áo. Tôi làm việc ở một cửa hàng và bán quần áo."
+      },
+      {
+        "q": "I really [ ... ] this house. It is beautiful and comfortable.",
+        "o": [
+          "hate",
+          "forget",
+          "love"
+        ],
+        "a": 2,
+        "e": "Love phù hợp với nhận xét ngôi nhà đẹp và thoải mái. Tôi rất yêu ngôi nhà này. Nó đẹp và tiện nghi."
+      },
+      {
+        "q": "I like to talk to many [ ... ] when I go to social events.",
+        "o": [
+          "people",
+          "places",
+          "things"
+        ],
+        "a": 0,
+        "e": "Talk to people nghĩa là nói chuyện với mọi người. Tôi thích nói chuyện với nhiều người khi tham gia các sự kiện xã hội."
+      },
+      {
+        "q": "I hope to [ ... ] you soon.",
+        "o": [
+          "visit",
+          "visiting",
+          "visits"
+        ],
+        "a": 0,
+        "e": "Sau hope to dùng động từ nguyên mẫu visit. Tôi hy vọng sớm đến thăm bạn."
+      }
+    ],
+    "id": "r1_sv2026_0001",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r1_sv2026_0001.m4a"
+  },
+  {
+    "t": "Reading cập nhật SV – Part 1 – Test 2",
+    "i": [
+      {
+        "q": "The school library is [ ... ] today, so students can come in and read books.",
+        "o": [
+          "closed",
+          "open",
+          "crowded"
+        ],
+        "a": 1,
+        "e": "Open là mở cửa, phù hợp với việc học sinh có thể vào đọc sách. Hôm nay thư viện trường mở cửa nên học sinh có thể vào đọc sách."
+      },
+      {
+        "q": "My suitcase was very [ ... ], so I needed help carrying it.",
+        "o": [
+          "light",
+          "small",
+          "heavy"
+        ],
+        "a": 2,
+        "e": "Heavy nghĩa là nặng, giải thích vì sao cần người giúp mang. Va li của tôi rất nặng nên tôi cần giúp đỡ để mang nó."
+      },
+      {
+        "q": "I have some chocolate, and I want to [ ... ] it with my sister.",
+        "o": [
+          "share",
+          "borrow",
+          "collect"
+        ],
+        "a": 0,
+        "e": "Share something with somebody là chia sẻ thứ gì với ai. Tôi có một ít sô cô la và muốn chia sẻ với chị hoặc em gái."
+      },
+      {
+        "q": "My old phone doesn't work well, so I want to [ ... ] a new one.",
+        "o": [
+          "sell",
+          "buy",
+          "lend"
+        ],
+        "a": 1,
+        "e": "Buy a new one là mua một chiếc mới để thay điện thoại cũ. Điện thoại cũ hoạt động không tốt nên tôi muốn mua chiếc mới."
+      },
+      {
+        "q": "My mother is cooking dinner, so she needs to get some [ ... ] from the supermarket.",
+        "o": [
+          "clothes",
+          "furniture",
+          "food"
+        ],
+        "a": 2,
+        "e": "Food là thực phẩm cần để nấu bữa tối. Mẹ tôi đang nấu bữa tối nên cần mua thực phẩm ở siêu thị."
+      }
+    ],
+    "id": "r1_sv2026_0002",
+    "source": "own",
+    "status": "ready",
+    "audio": "audio/r1_sv2026_0002.m4a"
   }
 ]
