@@ -2541,5 +2541,201 @@
     "id": "r3_0052",
     "source": "own",
     "status": "ready"
+  },
+  {
+    "t": "53 | PUBLIC TRANSPORT (đi làm) — Phiên bản 2 · Đề cập nhật SV",
+    "p": [
+      "I don't like public transport very much. The buses are usually crowded, and sometimes they are so full that I have to wait for the next one. The morning rush hour is the worst time of all. Unfortunately, I have no other choice. My company is in a small area with narrow streets, and there is almost no parking space, so it is impossible to go there by car. That is why I take the bus to work, even though I would prefer to drive.",
+      "I sometimes take the bus to work, and it is fine. At the moment I do not have a car. However, my mother thinks I should buy one. She says it would be safer, more comfortable and easier for me, especially in winter. At first, I did not agree, but now I am starting to think she is right. I have already looked at some cars online, so I intend to change my means of transport and stop taking the bus soon.",
+      "I have never taken public transport. I live close to my office, so I walk to work every day, and at the weekend my brother usually drives me to the shopping centre. Some of my friends say the trains in our city are quite good, but I have never had a reason to try them. Maybe I will use them one day, for example when I visit a different part of the city, but at the moment I do not need to.",
+      "I take the bus almost every day, and I really care about the environment. Cars produce a lot of pollution, so I think we should all use public transport more often. When I started my new job, I could have bought a cheap car, but I decided not to. The bus is cheaper, and I feel good about helping to keep the air in my city clean. It is a small thing, but it matters to me. I even persuaded two colleagues to join me."
+    ],
+    "q": [
+      {
+        "q": "Who has to use public transport because there is no other option?",
+        "a": 0,
+        "e": "“I have no other choice... impossible to go there by car” = không có lựa chọn nào khác ngoài đi xe buýt vì không thể lái xe tới công ty."
+      },
+      {
+        "q": "Who thinks public transport is too crowded?",
+        "a": 0,
+        "e": "“The buses are usually crowded... have to wait for the next one” = xe buýt thường rất đông đúc."
+      },
+      {
+        "q": "Who intends to change their means of transport?",
+        "a": 1,
+        "e": "“I intend to change my means of transport” = định đổi phương tiện di chuyển."
+      },
+      {
+        "q": "Who will soon stop using public transport?",
+        "a": 1,
+        "e": "“...and stop taking the bus soon” = sắp ngừng đi xe buýt."
+      },
+      {
+        "q": "Who has never used public transport?",
+        "a": 2,
+        "e": "“I have never taken public transport” = chưa từng đi phương tiện công cộng."
+      },
+      {
+        "q": "Who uses public transport to help the environment?",
+        "a": 3,
+        "e": "“I really care about the environment... helping to keep the air in my city clean” = đi xe buýt để bảo vệ môi trường."
+      },
+      {
+        "q": "Who uses public transport most days?",
+        "a": 3,
+        "e": "“I take the bus almost every day” = đi xe buýt gần như mỗi ngày."
+      }
+    ],
+    "id": "r3_0053",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "54 | FASHION FACTORY (mua sắm trực tuyến) — Phiên bản 1 · Đề cập nhật SV",
+    "p": [
+      "I've heard that Fashion Factory is a very popular new website and that lots of people love it, but it isn't for me. That way of shopping seems a bit wrong. For me, shopping is a day out with friends instead of just something done in front of a screen. For delivery, it may take days for the items to arrive. You will never know whether you will like an item. I don't have the patience to wait for my items.",
+      "I've bought a lot of clothes from Fashion Factory because I struggle with mobility, so a quality online shop is very important to me. They have many nice clothes, so I can buy a lot. In addition, delivery days are also exciting because I like to try on all the items. I can choose my favorite ones and send half of them back by post. Apparently, it's normal when shopping online.",
+      "I do a lot of shopping online. But I should slow down because my bank balance is suffering. I don't like to return things, so I've learnt to ask a lot of questions before buying. Shopping at the Fashion Factory is no exception. I asked a lot about the products, and the staff answered all my questions. They are friendlier and more enthusiastic than some of the staff in other shops in town, and they understand the products.",
+      "Fashion Factory doesn't have a lot of men's clothing. I think online items look cheap. However, I decided to give it a chance and paid a lot of money to buy some items from them. But I think they are not worth the money because they are cheap-looking. I guess they just want to get rid of them because you can't touch the items first. I tried calling them but got no response."
+    ],
+    "q": [
+      {
+        "q": "Who doesn't want to wait at home for items to arrive?",
+        "a": 0,
+        "e": "“I don't have the patience to wait for my items” = không đủ kiên nhẫn chờ hàng giao đến."
+      },
+      {
+        "q": "Who prefers shopping at a real shop in town?",
+        "a": 0,
+        "e": "“shopping is a day out with friends instead of... in front of a screen” = thích mua sắm trực tiếp cùng bạn bè hơn là trên mạng."
+      },
+      {
+        "q": "Who has a huge collection of clothes?",
+        "a": 1,
+        "e": "“They have many nice clothes, so I can buy a lot” = mua được rất nhiều quần áo."
+      },
+      {
+        "q": "Who takes advantage of returning purchases?",
+        "a": 1,
+        "e": "“I can choose my favorite ones and send half of them back by post” = tận dụng việc trả lại hàng không ưng ý."
+      },
+      {
+        "q": "Who spends a lot of money online?",
+        "a": 2,
+        "e": "“I do a lot of shopping online. But... my bank balance is suffering” = tiêu khá nhiều tiền mua sắm online."
+      },
+      {
+        "q": "Who feels satisfied with the customer service?",
+        "a": 2,
+        "e": "“the staff answered all my questions. They are friendlier...” = hài lòng với dịch vụ chăm sóc khách hàng."
+      },
+      {
+        "q": "Who finds the quality of products poor?",
+        "a": 3,
+        "e": "“they are not worth the money because they are cheap-looking” = thấy chất lượng sản phẩm kém."
+      }
+    ],
+    "id": "r3_0054",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "55 | RESTAURANT — Phiên bản 1 · Đề cập nhật SV",
+    "p": [
+      "I had been looking forward to dinner at this restaurant for weeks, but trying to book a table was very difficult. I phoned four times before someone finally answered, and the only free time was at six o'clock. We arrived on time and the waiter was friendly. Unfortunately, the staff needed our table for another group, so we had to leave before the live music began. I would have loved to sit there for another hour and listen to the band. It was a disappointing end to the evening.",
+      "This was one of the best meals I have had all year. Every dish we ordered was full of flavour, and the chef came to ask if we were happy. I am already planning to come back with my family. The problem is that I spent most of my salary on rent this month, so I have almost nothing left until next payday. I booked the table online in two minutes and the evening was lovely. I will be back as soon as I can afford it.",
+      "We went to this restaurant for my sister's birthday. Everyone was in a good mood, and I was surprised by the prices. A small plate of pasta cost almost twenty pounds, which seems far too high for the size of the portion. The waiter brought our dishes quickly and the room was comfortable, but I kept thinking about the bill. By the time we finished dessert, I was ready to go home. I did not want to stay for coffee, so we paid and left.",
+      "I chose this restaurant because a friend said the music was excellent, and he was right. The band played jazz all evening and I enjoyed every song. Sadly, the rest of the experience was not good. My chicken was cold in the middle and the vegetables had no taste at all. The lights above our table were also so strong that I could hardly see my plate. I had to move my chair to avoid the glare, and my eyes hurt by the end of the night."
+    ],
+    "q": [
+      {
+        "q": "Who found it difficult to make a reservation at the restaurant?",
+        "a": 0,
+        "e": "“trying to book a table was very difficult. I phoned four times” = đặt bàn rất khó khăn."
+      },
+      {
+        "q": "Who thinks the dishes were very tasty?",
+        "a": 1,
+        "e": "“Every dish we ordered was full of flavour” = món ăn rất ngon."
+      },
+      {
+        "q": "Who was annoyed by how bright the lights were?",
+        "a": 3,
+        "e": "“The lights above our table were also so strong that I could hardly see... my eyes hurt” = khó chịu vì đèn quá sáng."
+      },
+      {
+        "q": "Who thinks the cost of the meals was unreasonable?",
+        "a": 2,
+        "e": "“A small plate of pasta cost almost twenty pounds, which seems far too high” = thấy giá món ăn quá đắt."
+      },
+      {
+        "q": "Who wanted to remain at the restaurant for more time?",
+        "a": 0,
+        "e": "“I would have loved to sit there for another hour and listen to the band” = muốn ở lại lâu hơn."
+      },
+      {
+        "q": "Who hopes to eat at the restaurant again but is short of money?",
+        "a": 1,
+        "e": "“I will be back as soon as I can afford it” = muốn quay lại nhưng hiện đang thiếu tiền."
+      },
+      {
+        "q": "Who preferred not to spend a long time at the restaurant?",
+        "a": 2,
+        "e": "“I was ready to go home... did not want to stay for coffee” = không muốn ở lại lâu."
+      }
+    ],
+    "id": "r3_0055",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "56 | HOLIDAY (gia đình & thiên nhiên) — Phiên bản 5 · Đề cập nhật SV",
+    "p": [
+      "I do not often travel far on holiday. Instead, I prefer to stay in my local area and spend time with my close friends. We usually go to coffee shops, chat and share stories about our lives. For me, it is not necessary to go far away to enjoy a holiday. Simple activities with my friends also make me feel happy and relaxed. We usually meet in the same few places near our homes, and we always have a lot to talk about.",
+      "I live in a mountain area where there are many attractive tourist places. On holidays, a lot of tourists come to visit. My friends and I like to volunteer during this time, for example by showing visitors the way, recommending beautiful places or giving them the information they need. I love meeting new people and making new friends with visitors from many different places. Sometimes we also talk with them about life in the mountains and about the places they come from.",
+      "I am very interested in history, so on holiday I love travelling to museums to learn about the past. However, my family does not share this interest. For this reason, I usually travel by myself, and I like it that way. I often spend several hours in each museum, looking at every exhibition and reading the information carefully. When I get back home, we tell each other about our trips and talk about the interesting things we have discovered.",
+      "When I have a holiday, I like to spend it with my daughter. We prefer places with beautiful nature, for example climbing mountains or exploring areas with natural scenery. I often take photos on these trips so that we can keep the memories. For me, these holidays are a chance to relax, and they are also a wonderful way to feel close to my daughter. We usually plan the trips together, and we always look forward to the next one."
+    ],
+    "q": [
+      {
+        "q": "Who prefers nature?",
+        "a": 3,
+        "e": "“We prefer places with beautiful nature, for example climbing mountains” = thích thiên nhiên."
+      },
+      {
+        "q": "Who likes travelling alone?",
+        "a": 2,
+        "e": "“I usually travel by myself, and I like it that way” = thích đi một mình."
+      },
+      {
+        "q": "Who spends holiday with a family member?",
+        "a": 3,
+        "e": "“I like to spend it with my daughter” = đi nghỉ cùng con gái."
+      },
+      {
+        "q": "Who stays in the local area during holiday?",
+        "a": 0,
+        "e": "“I prefer to stay in my local area” = ở lại khu vực mình sống."
+      },
+      {
+        "q": "Who likes making new friends?",
+        "a": 1,
+        "e": "“I love meeting new people and making new friends” = thích kết bạn mới."
+      },
+      {
+        "q": "Who likes doing volunteer work on holiday?",
+        "a": 1,
+        "e": "“My friends and I like to volunteer during this time” = thích làm tình nguyện viên."
+      },
+      {
+        "q": "Who likes travelling to learn about history?",
+        "a": 2,
+        "e": "“I love travelling to museums to learn about the past” = thích tìm hiểu lịch sử."
+      }
+    ],
+    "id": "r3_0056",
+    "source": "own",
+    "status": "ready"
   }
 ]
