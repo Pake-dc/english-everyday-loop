@@ -27,6 +27,47 @@ vòng 1. Đề nghị: nếu chủ dự án vẫn thấy "chưa cân đối", xi
 nào cụ thể — tránh đoán mò sửa CSS đã được tinh chỉnh qua nhiều đợt trước (rủi ro gây lỗi mới ở chỗ
 đang đúng). `tsc` + `build` PASS (không đổi code, chỉ kiểm tra).
 
+## Vòng 3 — chủ dự án gửi ảnh chụp cụ thể, tìm ra lỗi thật (2026-12-21)
+Chủ dự án gửi 3 ảnh chụp màn hình desktop (cỡ ~1900px) cho thấy lỗi mà vòng 1+2 chưa phát hiện vì
+chưa test ở độ rộng desktop lớn (>1000px). Dựng lại CDP, đo chính xác `getBoundingClientRect()`/
+`getComputedStyle()` của `.dock` để xác định nguyên nhân gốc trước khi sửa:
+
+**Lỗi 1 — nút trong `.dock` (thanh nút nổi cuối màn làm bài) để trống 1 khoảng ở bên phải tại màn
+hình rộng.** Nguyên nhân gốc xác nhận bằng số đo: `.dock` dùng CSS Grid
+`grid-template-columns: repeat(auto-fit, minmax(min(42%,190px), 1fr))`. Khi dock có thêm 1 phần tử
+chiếm trọn hàng (`grid-column:1/-1`, vd nút "Xem lại câu đã làm" hoặc dòng chữ "Nhập điểm AI chấm…"),
+phần tử đó khiến trình duyệt coi MỌI cột đều "có nội dung" nên Grid không co (collapse) cột trống
+nữa — kết quả: ở màn hình rộng Grid tạo ra 3 cột bằng nhau, 2 nút thường chỉ chiếm 2/3 cột đầu, cột
+thứ 3 bỏ trống = khoảng trắng chết nhìn thấy trong ảnh (đo được bằng `gridTemplateColumns` trả về
+`"253px 253px 253px"` dù chỉ có 1-2 nút thật). Ở màn hình hẹp (test vòng 1+2: 360-768px) Grid chỉ
+tạo đúng 2 cột nên không lộ ra.
+**Sửa:** đổi `.dock` từ CSS Grid sang Flexbox (`display:flex; flex-wrap:wrap`) + mỗi nút
+`flex:1 1 min(42%,190px)`, phần tử chiếm trọn hàng dùng `flex-basis:100%` thay cho `grid-column`.
+Flexbox không có khái niệm "cột ẩn" nên không bị lỗi này — đã xác nhận lại bằng số đo thật (nút giờ
+chiếm đủ 100% bề rộng, không còn khoảng trắng) ở cả màn rộng (1200px, trường hợp 1 nút và 3 nút) lẫn
+màn hẹp (360px, không đổi hành vi so với trước).
+
+**Lỗi 2 — phần "gợi ý trả lời"/"bản dịch"/"thứ tự đúng" bị chia làm 2 cột hẹp khó đọc, chữ nhìn như
+bị nhỏ lại.** Nguyên nhân: class `.why` dùng `display:flex` theo hàng ngang, thiết kế ban đầu cho nội
+dung ngắn kiểu "Đáp án: C" (1 dòng). Nhưng 1 số chỗ nhét 2 khối nội dung dài vào cùng `.why` (nhãn
+câu hỏi + đoạn gợi ý; "Bản dịch" + đoạn dịch; audio + "Thứ tự đúng") khiến Flex chia đôi thành 2 cột
+hẹp thay vì xếp chồng — y hệt lỗi chủ dự án chỉ ra ở ảnh thứ 3. **Sửa:** thêm class phụ `.why.col`
+(flex-direction:column) và gắn vào đúng 5 chỗ bị ảnh hưởng trong `QuestionBody.tsx` (gợi ý Nói, gợi ý
+Viết, bản dịch Đọc Part 2 ×2, "Thứ tự đúng" Đọc Part 2) — các chỗ `.why` khác (nội dung 1 dòng ngắn,
+vd "Đáp án: X") giữ nguyên hàng ngang, không đổi.
+
+**Yêu cầu đổi tên r1 (Đọc Part 1 · Hoàn thành câu):** ảnh thứ 2 cho thấy tên hiện "Bộ đề 1 – Bài 1",
+"Bộ đề 1 – Bài 2"... lấy nguyên văn từ dữ liệu nguồn — số "Bài" lặp lại theo từng bộ (reset về 1 ở
+"Bộ đề 2") trong khi huy hiệu tròn bên cạnh lại đếm liên tục 01→20, gây rối. Đã sửa `getTopicsRaw('r1')`
+trong `data.ts`: đặt tên tuần tự "Bài 1".."Bài 20" khớp đúng huy hiệu, bỏ hẳn cách gọi "Bộ đề X – Bài
+Y" không còn ý nghĩa với người dùng cuối (giống quy ước đã dùng cho Từ vựng v1-v4).
+
+Đã kiểm lại bằng CDP đo số thật (không chỉ nhìn ảnh): `.dock` lấp đầy 100% bề rộng ở cả 2 trường hợp
+lỗi (1 nút — màn Viết; 3 nút — màn Ngữ pháp) tại 1200px, không đổi hành vi ở 360px. `.why.col` xếp
+dọc đúng, chữ không còn bị bóp. Tên "Bài N" r1 khớp huy hiệu 01-20. `tsc`+`build`+`check_data.py`
+PASS (8034 id, không đổi dữ liệu nào). Chỉ sửa `styles.css` + `data.ts` + `QuestionBody.tsx`, không
+đụng logic chọn đáp án/điều hướng/lưu tiến trình.
+
 ## Yêu cầu gốc (chủ dự án, 2026-12-21)
 "Hiện tại toàn bộ website đang chưa cân đối kích thước các button, hiển thị bị lỗi." — yêu cầu xem
 lại toàn bộ các button trên site và sửa cho cân đối. Chủ dự án không đính kèm ảnh chụp cụ thể lần

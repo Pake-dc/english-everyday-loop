@@ -341,6 +341,13 @@ button.tag { min-width: 44px; }
   overflow-wrap: anywhere;
 }
 
+/* Khi .why có 2 khối nội dung đáng kể (nhãn + đoạn dài, vd gợi ý trả lời/bản dịch/thứ tự
+   đúng) thay vì 1 câu ngắn, xếp dọc thay vì để flex chia đôi thành 2 cột hẹp khó đọc. */
+.why.col {
+  flex-direction: column;
+  align-items: stretch;
+}
+
 select, input[type="search"], input[type="text"], input[type="number"], textarea {
   width: 100%;
   background: var(--card);
@@ -887,13 +894,18 @@ details.ts p {
   border: 1px solid var(--line);
   border-radius: 1.35rem;
   background: var(--card);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(42%, 190px), 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: .55rem;
   box-shadow: 0 4px 20px #14264a12;
 }
+/* Flexbox (không phải CSS Grid) để tránh lỗi: khi có thêm 1 phần tử chiếm trọn
+   hàng (vd "Xem lại câu đã làm") nằm cùng cấp, Grid vẫn tính đủ số cột theo bề
+   rộng màn hình cho phần tử đó dù các nút thường chỉ chiếm 1-2 cột, để lại
+   khoảng trắng chết bên phải ở màn hình rộng (lỗi thực tế gặp trên desktop). */
+.dock > * { flex: 1 1 min(42%, 190px); min-width: 0; }
 .dock .btn { margin: 0; padding: .6rem; font-size: .9rem; }
-.dock .row, .dock p, .dock .review { grid-column: 1/-1; }
+.dock .row, .dock p, .dock .review { flex-basis: 100%; }
 .dock .review { min-height: 44px; }
 .pl { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; align-items: center; }
 .play { grid-row: span 2; margin: 0; padding-inline: 1rem; border-radius: 1rem; }

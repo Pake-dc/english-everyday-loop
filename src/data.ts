@@ -393,6 +393,12 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
     }
     return groups;
   }
+  if (t === 'r1') {
+    // Mỗi câu là 1 "chủ đề" độc lập (không ghép theo bộ đề nguồn) — đặt tên tuần tự
+    // "Bài N" khớp đúng số thứ tự hiển thị ở huy hiệu tròn, tránh lẫn 2 cách đếm khác
+    // nhau ("Bộ đề X – Bài Y" lấy nguyên từ dữ liệu nguồn, số Y lặp lại ở mỗi bộ).
+    return all.map((d, i) => ({ n: `Bài ${i + 1}`, items: [d], t }));
+  }
   const exams = PART_META[t].k === 'w' || PART_META[t].k === 's' ? await loadExams() : [];
   const map = new Map<string, TopicGroup>();
   for (const d of all) {

@@ -70,7 +70,7 @@ export const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
           <div className="m">Đang tải…</div>
         ) : matched.length ? (
           matched.map((m, i) => (
-            <div className="why" key={i} style={{ marginTop: 6 }}>
+            <div className="why col" key={i} style={{ marginTop: 6 }}>
               <b>{m.l}</b>
               <div>{m.h}</div>
             </div>
@@ -118,7 +118,7 @@ const WritingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
           <div className="m">Đang tải…</div>
         ) : matched.length ? (
           matched.map((m, i) => (
-            <div className="why" key={i} style={{ marginTop: 6 }}>
+            <div className="why col" key={i} style={{ marginTop: 6 }}>
               <b>{m.l}</b>
               <div>{m.h}</div>
             </div>
@@ -844,7 +844,7 @@ export const QuestionBody: React.FC<{
           onSwapR2={onSwapR2}
         />
         {rev ? (
-          <div className="why">
+          <div className="why col">
             <ReadingAudio src={d.audio} />
             <div>
               <b>Thứ tự đúng</b>
@@ -879,7 +879,7 @@ export const QuestionBody: React.FC<{
           <div className="card" key={i}>
             <b>Person {'ABCD'[i]}</b>
             <p>{p}</p>
-            {rev && d.p_vi?.[i] ? <div className="why"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
+            {rev && d.p_vi?.[i] ? <div className="why col"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
           </div>
         ))}
         {d.q.map((q, i) => {
@@ -956,7 +956,7 @@ export const QuestionBody: React.FC<{
                 </div>
               ) : null}
               {rev && d.e?.[i] ? <div className="m">{d.e[i]}</div> : null}
-              {rev && d.p_vi?.[i] ? <div className="why"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
+              {rev && d.p_vi?.[i] ? <div className="why col"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
             </div>
           );
         })}
