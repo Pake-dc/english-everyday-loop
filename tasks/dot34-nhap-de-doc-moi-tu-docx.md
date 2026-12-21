@@ -44,3 +44,25 @@ nhắc đổi sang `tools/gen_audio.py` nếu muốn đồng bộ.
 ## Việc còn treo
 - Audio cho Đọc (Part 2/3/4) — chưa làm, cần task riêng nếu chủ dự án muốn.
 - Chưa `git push` — gộp cùng các commit Đợt 33 khác khi chủ dự án xác nhận.
+
+## Bổ sung Codex — 2026-12-21
+
+- Đã kiểm kê toàn bộ 28 test nguồn trong `tasks/dot34-source-coverage.json`, bao gồm các phiên bản đã có trong kho và hai bài nguồn thiếu dữ liệu để tạo bài chấm điểm. Part 1 Test 3 chỉ có câu hoàn chỉnh, thiếu lựa chọn. Part 2–3 Test 10 có năm câu nhưng thiếu câu đầu cố định. Giữ nguyên nguồn, không tự tạo phương án hoặc câu mở đầu.
+- Đã thêm bản dịch đầy đủ cho 16 đoạn thuộc `r3_0053`–`r3_0056` và 63 đoạn thuộc `r4_0050`–`r4_0058`, trong field `p_vi`. Giao diện hiển thị bản dịch sau khi kiểm tra đáp án, kèm lời giải có sẵn.
+- Đã thay nút browser speechSynthesis tạm bằng trình phát audio file trong phần xem lời giải. Audio dùng lại pipeline Edge Neural TTS của `tools/gen_audio.py` qua `tools/gen_reading_audio.py`, tốc độ -12%, AAC mono 24 kHz / 36 kbps, faststart. Không đọc sẵn đáp án khi đang làm bài.
+- Có thể tái tạo các audio bài SV bằng `.venv/bin/python tools/gen_reading_audio.py`. Script tái sử dụng file đã sinh, cập nhật đường dẫn sau khi tạo thành công.
+- Các cảnh báo nguồn soạn bằng AI và tiêu đề Ecotourism không khớp vẫn được giữ trong hướng dẫn bài.
+- Không push, không thay định danh dữ liệu hoặc khóa lưu tiến độ.
+
+### Kiểm tra bổ sung
+
+- Đã sinh và kiểm tra bằng ffprobe đủ 23 file audio, thời lượng từ 20,42 đến 349,01 giây. Danh sách thời lượng nằm ở `tasks/dot34-audio-verification.json`.
+- `python3 tools/check_data.py` PASS, `npm run build` PASS.
+- Chromium 430×932 đã thử làm bài, kiểm tra đáp án, hiển thị bản dịch cho Public Transport và Practice Makes Perfect. Cả hai không cuộn ngang, audio phát thật và currentTime tăng, không có lỗi media. Đây là kiểm tra bằng trình duyệt tự động, chưa thử trên iPhone vật lý.
+
+### Phủ các bài được tái sử dụng từ kho
+
+- Đối chiếu lại cho thấy Part 4 Test 1 gần nhất với `r3_0011` và Test 2 gần nhất với `r3_0025`. Các bản trong kho đổi thứ tự người nói so với tài liệu, nên giữ nguyên đáp án và thứ tự của bản đã phát hành. Đã sửa manifest sang hai định danh này.
+- Bổ sung bản dịch đủ tám đoạn, audio và 14 giải thích cho hai bài tái sử dụng (giải thích trước đây chỉ là dấu gạch). Câu thích ăn một mình của Eating and Cooking có đáp án nguồn thiếu căn cứ rõ trong đoạn văn, đã ghi rõ ở lời giải và giữ nguyên khóa đáp án.
+- Bổ sung audio cho bài báo cáo `r2_0021`. Như vậy có 26 bài nguồn được phủ bởi bài luyện hoặc phiên bản có sẵn, với audio đi kèm. Hai test thiếu dữ liệu nguồn vẫn được ghi rõ trong manifest.
+- Việc giữ nguyên bài cũ áp dụng cho nội dung câu hỏi, phương án, đáp án, thứ tự và định danh. Hai bài tái sử dụng nêu trên được bổ sung giải thích, bản dịch và audio.

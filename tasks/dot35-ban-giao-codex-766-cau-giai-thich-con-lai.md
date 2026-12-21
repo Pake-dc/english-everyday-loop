@@ -1,6 +1,6 @@
 # Đợt 35 — Bàn giao Codex: 766 câu Ngữ pháp còn thiếu giải thích chuẩn
 
-Trạng thái: **Chờ Codex xử lý** (chủ dự án yêu cầu dừng 3 agent nền của Đợt 33 đang viết dở, đóng
+Trạng thái: **Đã hoàn tất nội dung và kiểm tra, chưa commit/push** (chủ dự án yêu cầu dừng 3 agent nền của Đợt 33 đang viết dở, đóng
 gói phần còn lại thành task riêng để Codex làm tiếp, thay vì Claude Code tiếp tục).
 
 ## Bối cảnh
@@ -74,3 +74,14 @@ phong này:
 - Số câu đã sửa, có còn sót câu nào không đạt điều kiện lọc (`e` không bắt đầu "Đáp án") không.
 - Kết quả `check:data` + `build`.
 - Không tự `git push` — để chủ dự án/Claude Code xem lại rồi mới đẩy lên.
+
+
+## Kết quả Codex ngày 2026-12-21
+
+- Đã viết lại đúng 766 trường `e`, còn 0 câu thiếu tiền tố `Đáp án `. Mỗi câu có đáp án, giải thích và bản dịch trên một đoạn liền mạch.
+- Đối chiếu snapshot trước sửa xác nhận đủ 3822 câu, mọi trường ngoài `e` và toàn bộ khóa đáp án giữ nguyên.
+- Bổ sung bản dịch còn thiếu, sử dụng và chỉnh lại các bản dịch/lời giải nguồn khi cần. Câu nguồn có lỗi được ghi rõ trong lời giải, không tự sửa `a`.
+- Danh sách ID đã sửa và 27 câu nguồn cần rà nằm tại `tasks/dot35/qc.json`.
+- `python3 tools/check_data.py` PASS. `npm run build` PASS.
+- Kiểm tra Chromium 430×932 trên câu `g_adv_b26fbf33ac5a` ở màn xem lại xác nhận đủ ba phần, không tràn ngang.
+- Chưa commit hoặc push.

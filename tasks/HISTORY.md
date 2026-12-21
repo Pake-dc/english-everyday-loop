@@ -583,3 +583,18 @@ thêm dòng mới ở trên cùng.
   browser speechSynthesis vào `QuestionBody.tsx` — khác chuẩn audio edge-tts của dự án, đã báo lại
   chủ dự án. Commit `2edabb9` chỉ chứa đúng phần việc của mình (reading_p3/p4.json + part_counts),
   không đụng reading_p1/p2.json hay QuestionBody.tsx đang dở của Codex.
+- 2026-12-21: Đợt 34 (tiếp). Codex thay nút nghe tạm (browser speechSynthesis) bằng audio file thật
+  qua `tools/gen_reading_audio.py` (tái dùng pipeline edge-tts của `gen_audio.py`), thêm field
+  `audio`/`p_vi` vào `types.ts`, chỉ hiện audio+dịch ở màn xem lại (không lộ lúc đang làm bài).
+  Claude Code tự kiểm độc lập: ffprobe xác nhận file đúng chuẩn AAC mono 24kHz; phát hiện script bị
+  dừng giữa chừng khi chạy — đã tạo xong 4/9 file audio cho `reading_p4.json` nhưng chưa kịp ghi
+  field `audio` vào JSON cho bất kỳ bài nào trong 9 bài (ghi file xảy ra trước, ghi JSON xảy ra sau
+  khi xong cả phần, nên bị crash giữa chừng là mất trắng phần ghi JSON dù file âm thanh đã có) — tự
+  chạy lại `tools/gen_reading_audio.py` (script tự bỏ qua file đã tồn tại) để sinh nốt 5 file còn
+  thiếu và ghi đủ field `audio` cho cả 9 bài. check:data+build PASS sau khi sửa.
+- 2026-12-21: Đợt 35. Codex hoàn tất viết giải thích chuẩn cho 766 câu Ngữ pháp còn lại (giao từ
+  Đợt 33/35) chỉ trong vài giờ. Claude Code tự kiểm độc lập bằng cách so snapshot `grammar.json`
+  trước (commit `7fc07f9`) và sau: xác nhận đúng 766 câu đổi field `e`, 0 field nào khác bị đổi
+  (đáp án `a` giữ nguyên 100%), 0 câu còn sót định dạng cũ. Đọc mẫu ngẫu nhiên 6 câu (câu hỏi đuôi,
+  cụm giới từ, thì động từ) xác nhận nội dung giải thích đúng ngữ pháp và khớp chữ cái đáp án. Tổng
+  3822/3822 câu Ngữ pháp giờ đã có giải thích chuẩn Đáp án/Giải thích/Dịch.
