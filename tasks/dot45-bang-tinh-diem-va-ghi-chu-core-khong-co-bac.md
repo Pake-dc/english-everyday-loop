@@ -11,6 +11,15 @@ tham khảo `../Tong_hop_cach_tinh_diem_APTIS.pdf` (bản tổng hợp từ 5 �
    đó, bạn xem lại giúp tôi để kiểm tra lever" — sau khi thi thử, 2 dòng điểm Ngữ pháp/Từ vựng (Core)
    không có huy hiệu bậc (A0..C) như 4 kỹ năng còn lại.
 
+**Cập nhật 2026-12-22 (ảnh thật màn kết quả "Rút gọn"):** chủ dự án gửi thêm ảnh chụp màn kết quả thật
+(`Downloads/1797923814541_..._7d488749e51469130098205b589cc9e8.jpg`), xác nhận cụ thể hơn ý 2 — **điểm số
+Ngữ pháp/Từ vựng vẫn hiện đủ** (ví dụ "Ngữ pháp · Đúng 5/25 · 10/50"), **không hề thiếu**. Thứ thiếu chỉ
+là ô nhãn bậc màu vàng (kiểu "A2", "B1") đặt bên phải mỗi dòng — Đọc/Nghe/Viết đều có ô này, còn 2 dòng
+Ngữ pháp/Từ vựng thì chỗ đó bị **bỏ trống trơn** (không có gì thay thế), nhìn vào rất dễ tưởng lầm là
+thiếu dữ liệu dù điểm vẫn nằm ngay cạnh. Chủ dự án yêu cầu thêm: "nếu hiển thị thì cần làm rõ cách gộp
+để tính xếp hạng rõ hơn" — tức là ở đúng chỗ trống đó, nên có 1 nhãn khác (không phải A0-C) giải thích
+ngắn gọn vai trò của Core trong cách tính xếp hạng chung, thay vì để trống.
+
 ## Đã điều tra (Claude Code — BA/QC)
 
 **Ý 2 — không phải lỗi, mà đúng theo quy chế Aptis thật.** Đối chiếu PDF chủ dự án gửi (mục 1):
@@ -32,15 +41,27 @@ phải thêm bậc giả cho Core (thêm bậc giả sẽ sai quy chế thật).
 
 ## Việc cần làm
 
-### FIX-A — Thêm ghi chú rõ ràng ngay tại dòng điểm Core
+### FIX-A — Thay ô trống bằng nhãn "Core" ngay tại dòng điểm Ngữ pháp/Từ vựng
 
-File: `src/components/ResultView.tsx` (quanh dòng 89-117, khối `.map((k) => ...)` cho từng kỹ năng).
+File: `src/components/ResultView.tsx` dòng 115-117:
+```
+{k !== 'g' && k !== 'v' && !isQuickMock ? (
+  <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span>
+) : null}
+```
 
-- Khi `k === 'g' || k === 'v'` **và** `v != null` (đã có điểm), hiện thêm 1 dòng ghi chú nhỏ dạng `.m`
-  ngay dưới điểm số, ví dụ: *"Theo quy chế Aptis, Core không có bậc CEFR riêng — chỉ dùng để tham khảo
-  thêm khi điểm 1 kỹ năng khác nằm sát mốc lên bậc."* (câu chữ có thể tinh chỉnh, giữ ý chính: (1) không
-  phải lỗi thiếu, (2) Core vẫn có vai trò tham khảo — xem mục 3 PDF "Vùng xám").
-- Không đổi `lvl()`, `CUT`, hay bất kỳ logic chấm điểm/xếp hạng nào — đây thuần là bổ sung chữ giải thích.
+Hiện khối này chỉ render huy hiệu cho `r/l/w/s`, còn `g`/`v` thì render `null` → để trống hẳn, đúng
+chỗ chủ dự án chỉ ra trong ảnh. Đổi thành: khi `k === 'g' || k === 'v'` và `v != null` (đã có điểm),
+vẫn render 1 span cùng class `.lv` (để thẳng hàng với các dòng khác) nhưng với **nhãn khác**, ví dụ
+`"Core"` hoặc `"Không xếp bậc"` — cần có màu/kiểu riêng (không dùng màu vàng như A0-C để tránh hiểu lầm
+đây cũng là 1 bậc CEFR, ví dụ xám trung tính) — đặt tên lớp CSS mới `lv muted` hay tương tự.
+- Bấm/chạm vào nhãn này (hoặc đặt cạnh 1 icon "i" nhỏ) mở ra đúng câu giải thích ngắn: *"Core không có
+  bậc CEFR riêng theo quy chế Aptis — điểm này được dùng để xét thêm khi 1 kỹ năng khác nằm sát ngưỡng
+  lên bậc."* Có thể dùng cơ chế đang có sẵn (ví dụ thẻ `title`, hoặc mở rộng xuống dòng `.m` có sẵn ngay
+  dưới điểm số, tuỳ cách nào khớp UI hiện tại hơn — ưu tiên để dòng chữ luôn hiện sẵn, không ẩn trong
+  tooltip khó bấm trên mobile).
+- Không đổi `lvl()`, `CUT`, hay bất kỳ logic chấm điểm/xếp hạng nào — đây thuần là bổ sung UI + chữ giải
+  thích tại đúng vị trí đang trống.
 
 ### FIX-B — Chuyển panel "cách tính điểm" sang dạng bảng
 

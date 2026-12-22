@@ -18,6 +18,14 @@ thêm dòng mới ở trên cùng.
   [dot45-bang-tinh-diem-va-ghi-chu-core-khong-co-bac.md](dot45-bang-tinh-diem-va-ghi-chu-core-khong-co-bac.md),
   giao Codex, chưa code/chưa push.
 
+- **2026-12-22** — Đợt 45 (bổ sung, ảnh thật). Chủ dự án gửi ảnh chụp màn kết quả "Rút gọn" thật, chỉ
+  rõ hơn: điểm Ngữ pháp/Từ vựng **đã hiện đủ số** ("Đúng 5/25 · 10/50"), không hề thiếu như lo ngại ban
+  đầu — thứ thiếu chỉ là ô nhãn bậc màu vàng bên phải (chỗ Đọc/Nghe/Viết có "A2"/"B1" thì Ngữ pháp/Từ
+  vựng bị bỏ trống trơn), và đề nghị thêm làm rõ cách Core ảnh hưởng xếp hạng chung ngay tại chỗ đó.
+  Cập nhật FIX-A trong task: thay vì chỉ thêm 1 dòng ghi chú chung, giờ yêu cầu Codex thay ô trống bằng
+  nhãn "Core" (màu trung tính, không vàng như A0-C để tránh hiểu lầm là 1 bậc CEFR) kèm giải thích ngắn
+  ngay tại đó. Đã cập nhật task, chưa code/chưa push.
+
 - **2026-12-21** — Đợt 33 (giai đoạn 1, Nghe). Sửa triệt để lỗi tô sáng transcript theo từng từ:
   root-cause 2 lỗi tokenize riêng của edge-tts (dấu gạch ngang đứng 1 mình không sinh WordBoundary;
   1 mốc có thể gộp nhiều từ hiển thị như tên riêng "Main Street"). Viết lại `alignWordsToLines`
