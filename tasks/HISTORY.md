@@ -7,6 +7,17 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-22** — Đợt 45 (mở task). Chủ dự án gửi ảnh "CEFR Level" + tài liệu
+  `Tong_hop_cach_tinh_diem_APTIS.pdf`, phản ánh 2 việc: (1) panel "cách tính điểm" nên hiện dạng bảng/hình
+  thay vì đoạn văn dày đặc; (2) sau thi thử, Ngữ pháp+Từ vựng (Core) không hiện bậc CEFR, nghi là thiếu
+  xếp hạng. Claude Code (BA/QC) đọc PDF + đối chiếu `scoring.ts`/`ResultView.tsx`: xác nhận (2) không phải
+  lỗi — PDF ghi rõ "Ngữ pháp & Từ vựng chỉ có điểm, không có bậc CEFR riêng" theo đúng quy chế Aptis, và
+  mảng `CUT` trong code (mốc điểm Nghe/Đọc/Viết/Nói) khớp chính xác bảng mốc điểm chính thức trong PDF —
+  không hề tự chế số. Quyết định không thêm bậc giả cho Core (sai quy chế thật), chỉ bổ sung UI: ghi chú
+  rõ ràng tại dòng điểm Core + đổi panel giải thích sang bảng mốc điểm lấy trực tiếp từ `CUT`. Viết task
+  [dot45-bang-tinh-diem-va-ghi-chu-core-khong-co-bac.md](dot45-bang-tinh-diem-va-ghi-chu-core-khong-co-bac.md),
+  giao Codex, chưa code/chưa push.
+
 - **2026-12-21** — Đợt 33 (giai đoạn 1, Nghe). Sửa triệt để lỗi tô sáng transcript theo từng từ:
   root-cause 2 lỗi tokenize riêng của edge-tts (dấu gạch ngang đứng 1 mình không sinh WordBoundary;
   1 mốc có thể gộp nhiều từ hiển thị như tên riêng "Main Street"). Viết lại `alignWordsToLines`
