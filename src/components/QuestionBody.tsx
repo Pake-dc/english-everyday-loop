@@ -775,7 +775,11 @@ export const QuestionBody: React.FC<{
             </button>
           );
         })}
-        {rev && 'e' in d && d.e ? <div className="why">{d.e}</div> : null}
+        {rev && 'e' in d && d.e ? (
+          <div className="why col">
+            {d.e.split('\n\n').map((para, i) => <p key={i}>{para}</p>)}
+          </div>
+        ) : null}
       </>
     );
   }
