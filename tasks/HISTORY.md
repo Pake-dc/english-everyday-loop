@@ -700,3 +700,14 @@ thêm dòng mới ở trên cùng.
   tải lại trang — trước khi sửa sẽ trống, sau khi sửa hiện đủ 5 câu trong khu kéo thả (đếm DOM xác
   nhận). `tsc`+`build`+`check_data.py` (8034 id)+`npm run test:regression` (4/4) đều PASS. Thêm hàng
   42 vào `TASKS.md`, chờ `git push` để deploy.
+
+- **2026-12-22 · Đợt 43 (mở task): giải thích Ngữ pháp bị lặp câu.** Chủ dự án gửi ảnh chụp câu
+  `g_0229` ("The cat jumped ___ the chair."), hỏi vì sao đoạn giải thích lặp đi lặp lại cùng 1 câu.
+  Claude Code (BA/QC) đọc câu trong `grammar.json`, xác nhận đúng: câu lý do của đáp án đúng ("Giới từ
+  'onto' diễn tả chuyển động...") bị dán lại nguyên văn thêm 2 lần nữa trong phần phân tích "into" và
+  "on". Quét script toàn bộ 3.822 câu để biết quy mô thật (không chỉ tin 1 câu lẻ): 1.673/3.822 (44%)
+  có ít nhất 1 câu con >15 ký tự lặp y hệt trong cùng giải thích — lỗi hệ thống của script Đợt 37, do
+  dán lại câu giải thích đáp án đúng vào phần phân tích từng lựa chọn sai thay vì viết lý do riêng cho
+  từng lựa chọn. Không sai đáp án/ngữ pháp, chỉ là lỗi chất lượng văn bản (khó đọc, lặp máy móc). Mở
+  `dot43-loi-lap-cau-giai-thich-ngu-phap.md`, thêm hàng 43 vào `TASKS.md`, đề nghị thêm assertion chặn
+  tái diễn vào `check_data.py`. Chưa code, chờ Codex viết lại 1.673 câu bị lỗi.
