@@ -25,6 +25,7 @@ export const ResultView: React.FC<{
   const rawAuto = autoScore(h);
   const r = rank(h);
   const t = total(h);
+  const lastCoreSkill = h.sc.v != null ? 'v' : h.sc.g != null ? 'g' : null;
   const prev = hist.filter((item) => item !== h && item.n === run.name);
   const gradable = allItems.filter((it) => grade(it) !== null);
   const wrongItems = gradable.filter((it) => {
@@ -91,6 +92,7 @@ export const ResultView: React.FC<{
         .map((k) => {
           const v = h.sc[k];
           const m = run.sum[k];
+          const isCore = k === 'g' || k === 'v';
           return (
             <div className="card row" style={{ flexWrap: 'wrap' }} key={k}>
               <div className="grow">
@@ -112,8 +114,17 @@ export const ResultView: React.FC<{
                   </>
                 )}
               </div>
-              {k !== 'g' && k !== 'v' && !isQuickMock ? (
+              {isCore && v != null ? (
+                <span className="lv core">Core</span>
+              ) : !isCore && !isQuickMock ? (
                 <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span>
+              ) : null}
+              {k === lastCoreSkill ? (
+                <p className="m core-score-note">
+                  Core (Ngữ pháp + Từ vựng) không có bậc CEFR riêng. Theo quy chế Aptis, điểm Core có thể
+                  được xét thêm khi một kỹ năng sát ngưỡng lên bậc. Ứng dụng hiện ghi điểm Core riêng,
+                  chưa áp dụng cách xét sát ngưỡng này.
+                </p>
               ) : null}
               {v == null && (k === 'w' || k === 's') ? (
                 <label className="row" style={{ width: '100%', marginTop: 8 }}>

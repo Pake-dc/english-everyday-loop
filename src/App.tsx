@@ -27,7 +27,7 @@ import {
   type MockConfig,
   type TopicGroup,
 } from './data';
-import { answerProgress, autoScore, grade, LV, onlyG, rank, total } from './scoring';
+import { answerProgress, autoScore, CUT, grade, LV, onlyG, rank, total } from './scoring';
 import {
   clearActiveSession,
   loadState,
@@ -883,14 +883,33 @@ export const App: React.FC = () => {
           <Icon name="info" /> {showScoreInfo ? 'Ẩn cách tính điểm' : 'Ứng dụng tính điểm thế nào?'}
         </button>
         {showScoreInfo ? (
-          <div className="why" style={{ marginBottom: 12 }}>
-            <div>
-              <b>Bài đầy đủ</b>
-              <p>Ứng dụng quy đổi tỉ lệ đúng của Đọc và Nghe sang thang 50. Điểm Viết và Nói lấy từ điểm bạn nhập. Tổng bốn kỹ năng tối đa 200 điểm, không cộng Ngữ pháp.</p>
-              <p>Mỗi kỹ năng được quy ra một bậc từ A0 đến C. Ứng dụng đánh số các bậc từ 0 đến 5, lấy trung bình rồi làm tròn đến bậc gần nhất. Đây là ước tính để ôn tập.</p>
-              <b>Bài rút gọn và bài nhanh</b>
-              <p>Bài rút gọn chỉ tính ba kỹ năng trên thang 150. Bài nhanh ước tính bậc từ tỉ lệ đúng của Ngữ pháp, Đọc và Nghe. Điểm Core (Ngữ pháp và Từ vựng) được ghi riêng, không cộng vào tổng bốn kỹ năng.</p>
+          <div className="card score-info">
+            <b>Bài đầy đủ</b>
+            <p>Ứng dụng quy đổi tỉ lệ đúng của Đọc và Nghe sang thang 50. Điểm Viết và Nói lấy từ điểm bạn nhập. Tổng bốn kỹ năng tối đa 200 điểm.</p>
+            <p>Mỗi kỹ năng được quy ra một bậc từ A0 đến C. Ứng dụng đánh số các bậc từ 0 đến 5, lấy trung bình rồi làm tròn đến bậc gần nhất. Đây là ước tính để ôn tập.</p>
+            <b>Bài rút gọn và bài nhanh</b>
+            <p>Bài rút gọn chỉ tính ba kỹ năng trên thang 150. Bài nhanh ước tính bậc từ tỉ lệ đúng của Ngữ pháp, Đọc và Nghe.</p>
+            <div className="score-table-scroll" role="region" aria-label="Bảng mốc điểm CEFR" tabIndex={0}>
+              <table className="score-table">
+                <caption>Mốc điểm tối thiểu (/50)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Kỹ năng</th>
+                    {LV.slice(1).map((level) => <th scope="col" key={level}>{level}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {(['l', 'r', 'w', 's'] as const).map((k) => (
+                    <tr key={k}>
+                      <th scope="row">{SKILL_NAMES[k]}</th>
+                      {CUT[k]?.map((point, i) => <td key={LV[i + 1]}>{point}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
+            <p className="m">Các số trong bảng là mức điểm tối thiểu để đạt từng bậc. Ví dụ Nghe 36/50 thuộc B2. Dưới mốc A1 là A0.</p>
+            <p className="m">Core (Ngữ pháp + Từ vựng) có điểm riêng, không có bậc CEFR riêng và không cộng vào tổng điểm bốn kỹ năng. Theo quy chế Aptis, Core có thể được xét thêm khi một kỹ năng sát ngưỡng. Ứng dụng hiện chưa xét vùng xám này.</p>
           </div>
         ) : null}
         {last && <>

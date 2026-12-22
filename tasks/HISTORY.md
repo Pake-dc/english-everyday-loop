@@ -7,6 +7,16 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-22** — Đợt 45 (QC xong, deploy). Codex triển khai FIX-A (nhãn "Core" xám thay ô trống ở
+  dòng Ngữ pháp/Từ vựng, kèm câu giải thích) và FIX-B (panel "cách tính điểm" có thêm bảng mốc điểm
+  4 kỹ năng × 5 bậc, dựng trực tiếp từ `CUT`/`LV`). Claude Code (BA/QC) rà lại độc lập: đọc diff xác
+  nhận không đụng `lvl()`/`rank()`/`total()`, ghi chú Core chỉ hiện 1 lần (không lặp khi có cả g và v).
+  Tự dựng Chrome headless, tiêm lịch sử giả lập **y hệt số liệu trong ảnh chủ dự án gửi** (Ngữ pháp
+  10/50, Từ vựng 22/50, Đọc 19/50 A2, Nghe 18/50 A2, Viết 28/50 B1) — xác nhận đúng: nhãn "Core" + giải
+  thích hiện đúng chỗ ô từng bị trống, 3 dòng kia vẫn giữ nguyên bậc A2/B1. Kiểm thêm bảng mốc điểm ở cả
+  2 theme sáng/tối — đọc rõ, đúng số liệu PDF. `tsc`+`build`+`check_data`(8034 id)+`test:regression`(5/5)
+  PASS. Đã `git push` `main`, GitHub Actions deploy.
+
 - **2026-12-22** — Đợt 45 (mở task). Chủ dự án gửi ảnh "CEFR Level" + tài liệu
   `Tong_hop_cach_tinh_diem_APTIS.pdf`, phản ánh 2 việc: (1) panel "cách tính điểm" nên hiện dạng bảng/hình
   thay vì đoạn văn dày đặc; (2) sau thi thử, Ngữ pháp+Từ vựng (Core) không hiện bậc CEFR, nghi là thiếu

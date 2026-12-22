@@ -1,5 +1,7 @@
 # Đợt 45 — Bảng cách tính điểm + ghi chú Core không có bậc CEFR riêng
 
+Trạng thái: **Codex hoàn thành FIX-A và FIX-B, kiểm tra PASS, chờ QC/deploy.**
+
 ## Bối cảnh
 
 Chủ dự án gửi ảnh chụp trang "CEFR Level" (`Ảnh màn hình 2026-12-22 lúc 14.03.03.png`) và tài liệu
@@ -102,3 +104,22 @@ Giữ nguyên nội dung/ý nghĩa hiện có (đừng đổi quy tắc tính đ
 - Không thêm bậc CEFR giả cho Core — sai quy chế thật, đã xác nhận qua PDF nguồn.
 - Không cần dựng lại bảng "bậc tổng" (mục 6 PDF, 12 dòng ví dụ tổ hợp 4 kỹ năng) — quá chi tiết so với
   nhu cầu, để dành nếu sau này chủ dự án yêu cầu riêng.
+
+## Bàn giao Codex — 2026-12-22
+
+- FIX-A: `ResultView.tsx` hiển thị huy hiệu Core màu trung tính ở hàng Ngữ pháp và Từ vựng khi đã có điểm,
+  kể cả điểm 0. Ghi chú luôn hiện dưới hàng Core cuối cùng, giải thích Core theo tài liệu quy chế và
+  app hiện chưa mô phỏng xét sát ngưỡng. Huy hiệu bậc của Đọc/Nghe/Viết/Nói, số câu đúng, điểm /50,
+  tổng điểm và trạng thái chờ điểm được kiểm tra.
+- FIX-B: panel CEFR Level hiển thị bảng HTML 4 kỹ năng × 5 bậc từ `CUT` và `LV.slice(1)`, kèm ví dụ
+  Nghe 36/50 thuộc B2, dưới mốc A1 là A0. Đối chiếu đủ 20 giá trị với PDF được cung cấp. Hai phần
+  giải thích bài đầy đủ, rút gọn/bài nhanh được giữ nội dung và trình bày trong thẻ sáng/tối.
+- Chrome headless 430×932: bảng đủ 20 số đúng, chế độ sáng/tối ở cỡ chữ 16px và Rất lớn (20px) đều
+  PASS; cỡ chữ bảng tương ứng 14,4px và 18px, toàn bộ cột thấy được trên 430px. Với 320px, bảng
+  cuộn ngang đến cột C, trang không tràn ngang. Kiểm tra mở/ẩn panel và lịch sử Rút gọn, Đầy đủ,
+  Nhanh, điểm Core 0, một phần Core, chưa có Core, kỹ năng chờ nhập điểm đều PASS.
+- Kiểm thử nộp bài trực tiếp từ phiên Rút gọn giả lập bằng dữ liệu đề hiện có: Ngữ pháp 50/50 và
+  Từ vựng 0/50 hiện nhãn Core, điểm ba kỹ năng 136/150 và lịch sử lưu đúng. Test này dùng hồ sơ
+  trình duyệt phụ để kiểm tra.
+- `npx tsc -b`, `npm run build`, `npm run check:data` (8.034 ID), `npm run test:regression`
+  (5/5) và `git diff --check` PASS. `src/scoring.ts` giữ nguyên. Chưa push/deploy.
