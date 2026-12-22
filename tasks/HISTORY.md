@@ -723,3 +723,19 @@ thêm dòng mới ở trên cùng.
   chưa đổi. Cập nhật chuẩn `CLAUDE.md`/`AGENTS.md` và mở rộng AC `dot43` cho Codex: viết lại toàn bộ
   3.822 câu theo cấu trúc 3 đoạn, gộp chung với yêu cầu hết lặp câu, kèm thay đổi tương ứng cho
   `check_data.py` (đổi assertion cấm `\n` thành yêu cầu đúng 2 lần `\n\n`). Chưa đổi `grammar.json`.
+
+- **2026-12-22 · Đợt 44 (mở task + fix nhỏ): Nghe Part 3 thiếu nút Man first/Woman first.** Chủ dự án
+  gửi 2 ảnh mockup thiết kế gốc (chủ đề ACTORS) có thanh chuyển "Man first/Woman first" cạnh nút Play,
+  hỏi layout hiện tại đã có chưa. Claude Code (BA/QC) đọc file đặc tả
+  `Source de thi/Source App/Listening - Ghep y kien.docx` (bảng Man first/Woman first cho từng câu,
+  quy tắc đảo vai Man↔Woman giữ nguyên Both), xác nhận app thật sự chưa có nút này. Trước khi kết luận
+  có phải lỗi sai đáp án diện rộng không (rủi ro chính chủ dự án lo ngại: giọng đọc sai thứ tự thì
+  toàn bộ đáp án sai theo), đọc lại `tools/gen_audio.py:201` xác nhận giọng gán cố định đúng theo nhãn
+  M/W (không lẫn), rồi đọc kỹ từng câu trong cả 14 bài `listening_p3.json` (56 câu) đối chiếu lời
+  thoại thật — khớp đúng 13/14 bài. Phát hiện `l3_0013` (music) câu 2 "Taste in music..." để Both
+  nhưng chỉ Woman nói, câu 3 "Music is a universal language" để Woman nhưng Man có đồng tình ở câu
+  cuối — trích dẫn nguyên văn để xác nhận trước khi sửa trực tiếp 2 giá trị `a` (diff tối thiểu, chỉ
+  đổi đúng 2 số). `tsc`+`build`+`check_data` (8034 id) PASS. Mở `dot44-nghe-p3-nut-chon-man-first-
+  woman-first.md` cho phần còn lại (thêm nút chọn + sinh audio đảo vai thật cho 14 bài, không suy luận
+  được bằng code) — việc lớn, để Codex làm, kèm bảng xác nhận cấu hình mặc định hiện tại của từng bài
+  (Man first/Woman first) để không đổi hành vi mặc định khi thêm tính năng.
