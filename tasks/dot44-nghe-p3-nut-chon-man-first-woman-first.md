@@ -1,6 +1,6 @@
 # Đợt 44 — [P1] Nghe Part 3 (Ghép ý kiến): thêm nút chọn "Man first / Woman first" + fix 1 câu sai key
 
-Trạng thái: **Chờ Codex xử lý**
+Trạng thái: **Codex hoàn thành FIX-B cho 14/14 bài, đã xác nhận FIX-A do Claude sửa, kiểm tra PASS, chờ QC/deploy.**
 
 Nguồn: chủ dự án gửi ảnh chụp bản thiết kế gốc (2 ảnh mockup, chủ đề "ACTORS", có thanh chuyển
 "Man first / Woman first" phía trên nút Play/Stop) và file đặc tả
@@ -95,3 +95,52 @@ bàn thêm thì báo riêng, không tự làm trong đợt này.
 - Xác nhận đã sửa `l3_0013` theo FIX-A.
 - `check:data` + `build` PASS.
 - Không tự `git push`.
+
+## Bàn giao Codex — 2026-12-22
+
+Đã đối chiếu yêu cầu đảo vai trong tài liệu Word và dữ liệu hiện có. Cấu hình mặc định lấy trực tiếp
+từ người nói đầu tiên của từng transcript.
+
+| ID | Chủ đề | Mặc định | Cấu hình bổ sung |
+|---|---|---|---|
+| l3_0001 | Changes in the workplace | Woman first | Man first |
+| l3_0002 | The subject of beauty | Woman first | Man first |
+| l3_0003 | Actors | Woman first | Man first |
+| l3_0004 | Information and technology | Man first | Woman first |
+| l3_0005 | Internet | Woman first | Man first |
+| l3_0006 | Arts | Woman first | Man first |
+| l3_0007 | Politics | Man first | Woman first |
+| l3_0008 | Urban farming | Man first | Woman first |
+| l3_0009 | Community | Man first | Woman first |
+| l3_0010 | Children and Teenagers with Technology | Man first | Woman first |
+| l3_0011 | Environmental volunteer program | Man first | Woman first |
+| l3_0012 | Local Cultural Differences | Man first | Woman first |
+| l3_0013 | Music | Man first | Woman first |
+| l3_0014 | University and technology | Man first | Woman first |
+
+- FIX-A: đọc lại toàn bộ 9 lượt thoại của `l3_0013`, xác nhận khóa đã sửa trong commit `e142cd0`.
+  Câu 2 Woman, câu 3 Both. Khóa gốc sau sửa `[0,1,2,2]`, khóa hiển thị khi đảo vai `[1,0,2,2]`.
+- FIX-B: thêm thanh Man first/Woman first sát nút Nghe, đồng bộ audio, nhãn transcript, mốc từ
+  và dropdown. Đổi cấu hình trong lúc nghe sẽ dừng audio hiện tại, giữ tốc độ đã chọn và đưa tiến độ
+  về đầu. Bấm Nghe để phát cấu hình mới. Bản dịch vẫn theo đúng lượt thoại gốc. Giao diện ghi Audio tổng hợp.
+- Dữ liệu lưu một trường `audioFlip` cho mỗi bài. Phiên làm bài và lịch sử lưu thêm
+  `audioFlipped` tùy chọn; đáp án `a` lưu theo chỉ số vai gốc. Dropdown ánh xạ Man/Woman theo
+  cấu hình chọn, Both giữ nguyên. Khi chuyển trước lúc chấm, câu đã chọn vẫn trỏ tới cùng lượt/ý
+  trong hội thoại, nhãn hiển thị tự đổi. Cách chấm `grade()` và phiên cũ tương thích. Khi kiểm tra
+  đáp án, xem lại hoặc dùng hết hai lượt nghe thi thử, cấu hình được khóa. Hai lượt nghe áp dụng
+  chung cho cả hai cấu hình.
+- Tạo mới 14 audio đảo vai tốc độ thường + 14 bản chậm, tổng **28 file M4A mới** và 28 file mốc từ.
+  Cộng 28 file M4A gốc đã có, Nghe P3 hiện có **56 file M4A**. Dùng Edge TTS Ryan/Sonia,
+  đảo giọng theo đúng từng lượt nói; tên `l3_XXXX_flip.m4a`, `l3_XXXX_flip_slow.m4a`.
+  Có thể tạo lại bằng `APTIS_SKIP_EXISTING=1 .venv/bin/python tools/gen_audio.py --p3-flip-only`.
+- FFprobe kiểm tra 28/28 audio mới đều AAC mono, 24 kHz; chênh lệch thời lượng tối đa 2,6% so với
+  audio gốc cùng tốc độ. Toàn bộ mốc từ khớp lời thoại và nằm trong trục thời gian hợp lệ. Xem
+  [dot44/audio-qc.json](dot44/audio-qc.json) để đối chiếu thời lượng từng file.
+- `npm run check:data` PASS (8.034 ID), `npm run build` PASS,
+  `npm run test:regression` PASS (5/5).
+- Chrome headless 430×932: kiểm thử 14/14 bài, cấu hình mặc định, đảo vai, nhãn và 4/4 câu đúng;
+  phát thật audio gốc/đảo vai/đảo vai chậm, tải mốc từ tương ứng, dừng bản đang phát khi đổi vai;
+  giữ cấu hình và lựa chọn khi reload, chấm cả câu sai, giới hạn 2 lượt nghe, mở lại lịch sử
+  thi thử sau reload, kiểm tra dark mode, nút đạt 44px và không tràn ngang. PASS.
+- Tăng cache PWA lên v9 để bản phát hành nhận dữ liệu có field audioFlip. Chưa push/deploy.
+  Phạm vi triển khai đúng 14 bài hiện có.

@@ -211,6 +211,7 @@ export const Runner: React.FC<{
             onPlaceAtR2={handlePlaceAtR2}
             onSwapR2={handleSwapR2}
             onPlayCount={() => updateItem({ plays: (it.plays || 0) + 1 })}
+            onAudioFlip={(audioFlipped) => updateItem({ audioFlipped })}
           />
 
           <div className="dock">

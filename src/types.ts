@@ -128,6 +128,7 @@ export interface ListeningP3Item extends BaseMeta {
   d_vi?: string[];
   q: ListeningP3Sub[];
   audio?: string;
+  audioFlip?: string;
 }
 
 export interface ListeningP4Sub {
@@ -282,6 +283,8 @@ export interface RunItem {
   placed?: (number | undefined)[];
   checked?: boolean;
   plays?: number;
+  /** l3: phát bản đảo vai. Đáp án a vẫn lưu chỉ số vai theo transcript gốc. */
+  audioFlipped?: boolean;
 }
 
 export interface RunSection {
@@ -296,6 +299,7 @@ export interface StoredItem {
   a: Record<string, number | string | undefined>;
   ord?: number[];
   placed?: (number | undefined)[];
+  audioFlipped?: boolean;
 }
 
 export type MockMode = 'standard' | 'mixed';
@@ -338,6 +342,7 @@ export interface ActiveSession {
       placed?: (number | undefined)[];
       checked?: boolean;
       plays?: number;
+      audioFlipped?: boolean;
     }>;
   }>;
   s: number;

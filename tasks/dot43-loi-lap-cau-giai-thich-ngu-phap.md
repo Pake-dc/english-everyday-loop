@@ -1,7 +1,6 @@
 # Đợt 43 — [P1] Giải thích Ngữ pháp bị lặp câu y hệt + đổi sang 3 đoạn xuống hàng (toàn bộ 3.822 câu)
 
-Trạng thái: **Chờ Codex xử lý — đã mở rộng phạm vi sau khi chủ dự án góp ý thêm (xem mục cập nhật
-2026-12-22 bên dưới)**
+Trạng thái: **Codex đã sửa đủ 3.822/3.822 câu, kiểm tra PASS, chờ QC/deploy.**
 
 Nguồn: chủ dự án chụp ảnh khi luyện tập, câu `g_0229` ("The cat jumped ___ the chair."), hỏi vì
 sao giải thích lặp đi lặp lại. Claude Code (BA/QC) xác nhận đây là lỗi nội dung trên diện rộng, không
@@ -73,3 +72,12 @@ không chỉ 1.673 câu bị lặp:
 ## Kết quả cần báo lại
 - Số câu đã sửa / tổng số câu cần sửa (toàn bộ 3.822, trong đó 1.673 câu vừa sửa lặp vừa đổi cấu trúc).
 - Không tự `git push`.
+
+## Bàn giao Codex — 2026-12-22
+
+- Đã cập nhật `public/data/grammar.json` đủ 3.822/3.822 câu theo cấu trúc ba đoạn. Số câu có câu con lặp nguyên văn giảm từ 1.673 xuống 0.
+- Khôi phục dữ liệu phân tích có cấu trúc từ Đợt 37, loại bỏ quy tắc bị sao chép vào các lựa chọn sai, giữ phần phân tích riêng, gộp các lựa chọn cùng lỗi khi thích hợp và bổ sung phân biệt cấu trúc/dạng từ. Viết lại riêng các trường hợp được phát hiện khi rà soát, gồm `g_0229`, `g_0021`, `g_0022`.
+- Giữ nguyên tất cả trường ngoài `e`, nguyên văn lựa chọn, khóa chấm và bản dịch. Với `g_0229`, giải thích thêm khả năng dùng `jump on` và lý do khóa nguồn ưu tiên `onto`. Các câu nguồn cần thẩm định chuyên môn từ Đợt 37 vẫn thuộc phạm vi QC đó.
+- Đã cập nhật `tools/check_data.py` để yêu cầu đúng ba đoạn, đủ các lựa chọn và chặn câu con lặp dài hơn 15 ký tự.
+- `npm run check:data` PASS (8.034 ID), `npm run build` PASS, `npm run test:regression` PASS (4/4). Kiểm tra Chrome headless trên màn hình 430×932 cho ba câu nêu trên, hiển thị đủ ba đoạn, đúng đáp án theo lựa chọn đã đảo thứ tự, không tràn ngang.
+- Kết quả quét toàn bộ tại [dot43/qc.json](dot43/qc.json), tiến độ theo ID tại [dot43/progress.json](dot43/progress.json), script và dữ liệu gốc để tái tạo tại `tasks/dot43/`. Phân tích được chỉnh theo quy tắc kết hợp hiệu đính các câu cụ thể, đã kiểm định cấu trúc tự động toàn bộ kho. Chưa có thẩm định chuyên môn thủ công cho từng câu sau chỉnh sửa. Chưa push.

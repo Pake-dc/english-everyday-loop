@@ -137,9 +137,20 @@ const AudioPlayer: React.FC<{
   rev: boolean;
   mock: boolean;
   onPlayCount?: () => void;
-}> = ({ playerKey, it, rev, mock, onPlayCount }) => {
-  const est = estimateSecs(it.t, it.d);
-  const hasRealAudio = Boolean((it.d as { audio?: string }).audio);
+  onAudioFlip?: (flipped: boolean) => void;
+}> = ({ playerKey, it, rev, mock, onPlayCount, onAudioFlip }) => {
+  const p3 = it.t === 'l3' ? it.d as ListeningP3Item : undefined;
+  const flipped = Boolean(p3?.audioFlip && it.audioFlipped);
+  const data = useMemo(() => {
+    if (!p3 || !flipped) return it.d;
+    return {
+      ...p3, audio: p3.audioFlip,
+      d: p3.d.map(([who, text]) => [who === 'M' ? 'W' : 'M', text]),
+    } satisfies ListeningP3Item;
+  }, [it.d, p3, flipped]);
+  const est = estimateSecs(it.t, data);
+  const audioPath = (data as { audio?: string }).audio;
+  const hasRealAudio = Boolean(audioPath);
   const hasAudio = hasRealAudio || est > 0;
   const allowTranscript = !mock || rev;
   const [pos, setPos] = useState(0);
@@ -153,8 +164,8 @@ const AudioPlayer: React.FC<{
   const rate = slow ? 0.75 : 1;
   const [displayRate, setDisplayRate] = useState(1);
   const [actualSlow, setActualSlow] = useState(false);
-  const linesVi = useMemo(() => getLinesVi(it.t, it.d), [it.t, it.d]);
-  const lines = useMemo(() => getLines(it.t, it.d).flatMap(([, speaker, text], entryIdx) => {
+  const linesVi = useMemo(() => getLinesVi(it.t, data), [it.t, data]);
+  const lines = useMemo(() => getLines(it.t, data).flatMap(([, speaker, text], entryIdx) => {
     const sentences = text.split(/(?<=[.!?])\s+/);
     const viSentences = (linesVi[entryIdx] || '').split(/(?<=[.!?])\s+/);
     // Chỉ ghép câu Việt song song khi số câu khớp đúng từng dòng Anh — tránh ghép sai dòng.
@@ -166,9 +177,9 @@ const AudioPlayer: React.FC<{
         textVi: viMatches ? (viSentences[index] || '').trim() : '',
       }))
       .filter((line) => line.text);
-  }), [it.t, it.d, linesVi]);
+  }), [it.t, data, linesVi]);
   const [marks, setMarks] = useState<WordMark[] | null>(null);
-  const itemId = (it.d as { id: string }).id;
+  const itemId = audioPath?.split('/').pop()?.replace(/\.m4a$/, '') || data.id;
   useEffect(() => {
     setMarks(null);
     if (!hasRealAudio) return;
@@ -224,6 +235,18 @@ const AudioPlayer: React.FC<{
     setDisplayRate(next && !hasRealAudio ? 0.75 : 1);
   };
   const out = !rev && mock && ((it.plays || 0) >= 2 || !onPlayCount);
+  const firstMan = Boolean(p3 && (p3.d[0]?.[0] === 'M') !== flipped);
+  const chooseFirst = (manFirst: boolean) => {
+    if (!p3 || !onAudioFlip || firstMan === manFirst || out) return;
+    if (audioCtrl.activeKey === playerKey) audioCtrl.stop();
+    reset();
+    setErr('');
+    setMarks(null);
+    setDur(est);
+    setActualSlow(slow && hasRealAudio);
+    setDisplayRate(1);
+    onAudioFlip((p3.d[0][0] === 'M') !== manFirst);
+  };
   const handlePlay = () => {
     if (audioCtrl.activeKey === playerKey) {
       audioCtrl.stop(reset);
@@ -234,7 +257,7 @@ const AudioPlayer: React.FC<{
     setPlaying(true);
     setErr('');
     audioCtrl.play(
-      playerKey, it.t, it.d,
+      playerKey, it.t, data,
       (sec, totalDur, playbackRate, usingSlowFile) => { setPos(sec); setDur(totalDur || est || 1); setDisplayRate(playbackRate); setActualSlow(usingSlowFile); },
       reset,
       (msg) => { reset(); setErr(msg); },
@@ -251,6 +274,14 @@ const AudioPlayer: React.FC<{
           <button type="button" className={slow ? 'sel' : ''} aria-pressed={slow} onClick={() => chooseSpeed(true)}>Chậm · rõ hơn</button>
         </div>
       ) : null}
+      {p3?.audioFlip ? (
+        <div className="seg" role="group" aria-label="Người nói trước">
+          <button type="button" className={firstMan ? 'sel' : ''} aria-pressed={firstMan}
+            disabled={!onAudioFlip || rev || out} onClick={() => chooseFirst(true)}>Man first</button>
+          <button type="button" className={!firstMan ? 'sel' : ''} aria-pressed={!firstMan}
+            disabled={!onAudioFlip || rev || out} onClick={() => chooseFirst(false)}>Woman first</button>
+        </div>
+      ) : null}
       <div className="card pl">
         <button type="button" className="play" disabled={!hasAudio || (out && !playing)} onClick={handlePlay}>
           <Icon name={playing ? 'stop' : 'play'} size={16} /> {playing ? 'Dừng' : 'Nghe'}
@@ -263,7 +294,7 @@ const AudioPlayer: React.FC<{
         <div className="m">
           {err || (!hasAudio ? 'Chưa có file nghe' : mock && !rev
             ? `Còn ${Math.max(0, 2 - (it.plays || 0))} lượt nghe`
-            : hasRealAudio ? 'Audio chuẩn' : 'Giọng đọc máy (tạm thời)')}
+            : hasRealAudio ? (p3 ? 'Audio tổng hợp' : 'Audio chuẩn') : 'Giọng đọc máy (tạm thời)')}
         </div>
       </div>
       {allowTranscript ? (
@@ -710,6 +741,7 @@ export const QuestionBody: React.FC<{
   /** r2: kéo 1 ô đã xếp thả lên ô khác — đổi chỗ 2 câu cho nhau để dễ sửa khi lỡ xếp sai. */
   onSwapR2?: (a: number, b: number) => void;
   onPlayCount?: () => void;
+  onAudioFlip?: (flipped: boolean) => void;
   /** Chỉ xem lại câu đã làm (quay lại từ "Câu trước" sau khi đã bấm Tiếp theo) —
    * khoá mọi thao tác chỉnh sửa như rev, nhưng KHÔNG hiện đáp án đúng/giải thích
    * (khác với rev thật, vốn dùng khi đã "Kiểm tra đáp án"/nộp bài). */
@@ -726,6 +758,7 @@ export const QuestionBody: React.FC<{
   onPlaceAtR2,
   onSwapR2,
   onPlayCount,
+  onAudioFlip,
   locked,
   topicTitle,
 }) => {
@@ -1091,8 +1124,14 @@ export const QuestionBody: React.FC<{
 
   if (t === 'l2' || t === 'l3') {
     const d = it.d as ListeningP2Item | ListeningP3Item;
+    // The stored answer always identifies the original dialogue role. Swap
+    // the displayed labels and option values together, so grade() and old
+    // saved attempts continue using exactly the same answer indices.
+    const flipped = t === 'l3' && Boolean((d as ListeningP3Item).audioFlip && it.audioFlipped);
     const labels =
-      t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D'] : ['Man', 'Woman', 'Both'];
+      t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D']
+        : flipped ? ['Woman', 'Man', 'Both'] : ['Man', 'Woman', 'Both'];
+    const optionOrder = flipped ? [1, 0, 2] : labels.map((_, i) => i);
     return (
       <>
         <h2>{topicTitle || d.t.replace(/^Topic:\s*/i, '')}</h2>
@@ -1103,6 +1142,7 @@ export const QuestionBody: React.FC<{
           rev={rev}
           mock={mock}
           onPlayCount={onPlayCount}
+          onAudioFlip={effRev ? undefined : onAudioFlip}
         />
         {d.q.map((q, i) => {
           const val = it.a[i];
@@ -1122,9 +1162,9 @@ export const QuestionBody: React.FC<{
                 }
               >
                 <option value="">Chọn…</option>
-                {labels.map((lab, j) => (
+                {optionOrder.map((j) => (
                   <option key={j} value={j}>
-                    {lab}
+                    {labels[j]}
                   </option>
                 ))}
               </select>

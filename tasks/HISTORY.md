@@ -739,3 +739,17 @@ thêm dòng mới ở trên cùng.
   woman-first.md` cho phần còn lại (thêm nút chọn + sinh audio đảo vai thật cho 14 bài, không suy luận
   được bằng code) — việc lớn, để Codex làm, kèm bảng xác nhận cấu hình mặc định hiện tại của từng bài
   (Man first/Woman first) để không đổi hành vi mặc định khi thêm tính năng.
+
+- **2026-12-22 · QC Đợt 43/44 (Codex đã triển khai).** Chủ dự án báo đã xong, Claude Code (BA/QC)
+  rà lại độc lập, không chỉ tin báo cáo tự thuật trong 2 file task. Đợt 43: tự quét script toàn bộ
+  3.822 câu `grammar.json`, xác nhận 0 câu còn lặp nguyên văn (từ 1.673) và 0 câu sai cấu trúc 3 đoạn;
+  đọc lại nguyên văn `g_0229`/`g_0021`/`g_0022` xác nhận chất lượng tốt hơn, mỗi lựa chọn sai có lý do
+  riêng, không còn dán lại câu đáp án đúng. Đợt 44: đọc diff `App.tsx`/`QuestionBody.tsx`/
+  `Runner.tsx`/`storage.ts`/`types.ts`, xác nhận cơ chế hoán nhãn hiển thị nhưng giữ nguyên chỉ số
+  chấm điểm gốc là thiết kế đúng (không cần sửa `grade()`, tương thích phiên cũ); đối chiếu `ffprobe`
+  thật trên 2 file audio đảo vai khớp đúng báo cáo; kiểm bằng Chrome headless xác nhận cấu hình mặc
+  định đúng (phát hiện và tự sửa 1 lần nhiễu do cache localStorage từ test trước, không phải lỗi
+  thật), đổi sang "Woman first" thấy dropdown đảo đúng nhãn+giá trị, trả lời đúng khóa gốc vẫn chấm
+  đúng 4/4. `tsc`+`build`+`check_data`(8034 id)+`test:regression`(5/5) đều PASS cho cả 2 đợt. Cập nhật
+  `TASKS.md` hàng 43/44 sang trạng thái QC với ghi chú độc lập của Claude Code (không chỉ chép báo cáo
+  Codex). Chưa push — chờ xác nhận bước tiếp theo.

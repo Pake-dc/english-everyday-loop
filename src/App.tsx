@@ -260,6 +260,7 @@ export const App: React.FC = () => {
         a: x.a,
         ord: x.ord,
         placed: x.placed,
+        audioFlipped: x.audioFlipped,
       })),
     };
     updateState((prev) => {
@@ -428,7 +429,14 @@ export const App: React.FC = () => {
       for (const item of h.items || []) {
         const d = await findItemById(item.t, item.id);
         if (d) {
-          resolved.push({ t: item.t, d, a: item.a || {}, ord: item.ord, placed: item.placed });
+          resolved.push({
+            t: item.t,
+            d,
+            a: item.a || {},
+            ord: item.ord,
+            placed: item.placed,
+            audioFlipped: item.t === 'l3' && item.audioFlipped === true ? true : undefined,
+          });
         }
       }
       if (id !== requestId.current) return;

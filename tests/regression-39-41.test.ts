@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import { MOCK_CONFIGS, realItemCount, pickFromPool, loadPartData } from '../src/data';
 import { grade, total, rank, fields } from '../src/scoring';
 import { secondsLeft, sectionEndTime, displayedSectionLeft } from '../src/timing';
-import { loadState, restoreActiveSession } from '../src/storage';
+import { loadState, restoreActiveSession, saveActiveSession } from '../src/storage';
 import type { RunItem } from '../src/types';
 const data = async (f: string) => JSON.parse(await fs.readFile('public/data/'+f,'utf8'));
 const storage = new Map<string,string>();
@@ -36,4 +36,25 @@ test('clock uses absolute time and preserves configured 2-minute reading/writing
 test('old state keeps practice ratio and defaults mock preference; restore by stable id',async()=>{
  storage.set('aptis_v2',JSON.stringify({hist:[],done:{},ratio:30}));assert.equal(loadState().ratio,30);assert.equal(loadState().mockMode,'standard');
  const g=(await data('grammar.json'))[0];storage.set('aptis_active_v1',JSON.stringify({name:'Thi thử',secs:[{k:'g',min:25,items:[{t:'g',id:g.id,a:{0:g.a},ord:[2,0,1]}]}],s:0,i:0,end:5000,t0:0,mock:true}));const run=await restoreActiveSession();assert.equal(run?.secs[0].items[0].d.id,g.id);assert.deepEqual(run?.secs[0].items[0].ord,[2,0,1]);assert.equal(run?.end,5000);
+});
+test('Listening Part 3 keeps original answer indices and restores speaker selection', async () => {
+ const items = await data('listening_p3.json');
+ for (const d of items) {
+  const a = Object.fromEntries(d.q.map((q: { a: number }, i: number) => [i, q.a]));
+  assert.deepEqual(grade({ t: 'l3', d, a, audioFlipped: true }), [4, 4]);
+ }
+ const d = items.find((q: { id: string }) => q.id === 'l3_0013');
+ assert.deepEqual(d.q.map((q: { a: number }) => q.a), [0, 1, 2, 2]);
+ const a = { 0: 0, 1: 1, 2: 2, 3: 2 };
+ storage.set('aptis_active_v1', JSON.stringify({
+  name: 'Thi thử', secs: [{ k: 'l', min: 40, items: [{ t: 'l3', id: d.id, a, audioFlipped: true, plays: 1 }] }],
+  s: 0, i: 0, end: 5000, t0: 0, mock: true,
+ }));
+ const run = await restoreActiveSession();
+ assert.ok(run);
+ assert.equal(run.secs[0].items[0].audioFlipped, true);
+ assert.equal(run.secs[0].items[0].plays, 1);
+ assert.deepEqual(grade(run.secs[0].items[0]), [4, 4]);
+ saveActiveSession(run);
+ assert.equal(JSON.parse(storage.get('aptis_active_v1')!).secs[0].items[0].audioFlipped, true);
 });

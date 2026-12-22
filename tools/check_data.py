@@ -36,9 +36,17 @@ def main():
         e = q.get("e", "")
         assert isinstance(e, str) and e.strip(), f"{q['id']}: thiếu giải thích"
         assert not re.search(r"Đáp án\s+[A-D]\b", e, re.I), f"{q['id']}: giải thích dùng chữ cái đáp án cố định"
-        assert q["o"][q["a"]] in e, f"{q['id']}: giải thích thiếu nguyên văn đáp án đúng"
-        assert all(option in e for option in q["o"]), f"{q['id']}: giải thích thiếu lựa chọn"
-        assert "Giải thích:" in e and "Dịch:" in e and "\n" not in e and "\r" not in e, f"{q['id']}: giải thích hoặc bản dịch thiếu/sai định dạng"
+        paragraphs = e.split("\n\n")
+        assert len(paragraphs) == 3 and all(p.strip() for p in paragraphs), f"{q['id']}: cần đúng 3 đoạn giải thích"
+        assert "\n" not in "".join(paragraphs) and "\r" not in e, f"{q['id']}: xuống hàng sai định dạng"
+        answer, analysis, translation = paragraphs
+        assert answer.startswith("Đáp án đúng:") and answer.partition("Giải thích:")[2].strip(), f"{q['id']}: thiếu giải thích đáp án đúng"
+        assert analysis.startswith("Phân tích từng lựa chọn:") and analysis.partition(":")[2].strip(), f"{q['id']}: thiếu phân tích lựa chọn"
+        assert translation.startswith("Dịch:") and translation.partition(":")[2].strip(), f"{q['id']}: thiếu bản dịch"
+        assert q["o"][q["a"]] in answer, f"{q['id']}: giải thích thiếu nguyên văn đáp án đúng"
+        assert all(option in analysis for option in q["o"]), f"{q['id']}: phân tích thiếu lựa chọn"
+        sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", e) if len(s.strip()) > 15]
+        assert len(sentences) == len(set(sentences)), f"{q['id']}: giải thích có câu lặp nguyên văn"
         if q.get("duplicateOf"):
             original = grammar_by_id.get(q["duplicateOf"])
             assert original and original is not q and not original.get("duplicateOf"), f"{q['id']}: duplicateOf không hợp lệ"
@@ -106,6 +114,17 @@ def main():
     for idx, item in enumerate(l3):
         check_meta(item, f"listening_p3[{idx}]")
         assert item.get("t") and isinstance(item.get("d"), list) and len(item["d"]) > 0, f"{item['id']}: thiếu hội thoại"
+        assert all(isinstance(turn, list) and len(turn) == 2 and turn[0] in ("M", "W")
+                   and isinstance(turn[1], str) and turn[1].strip()
+                   for turn in item["d"]), f"{item['id']}: lượt thoại M/W không hợp lệ"
+        assert item.get("audioFlip") == f"audio/{item['id']}_flip.m4a", f"{item['id']}: thiếu hoặc sai đường dẫn audio đảo vai"
+        for suffix in ("", "_slow"):
+            stem = f"{item['id']}_flip{suffix}"
+            audio = DATA / "audio" / f"{stem}.m4a"
+            marks = DATA / "audio_words" / f"{stem}.json"
+            assert audio.is_file() and audio.stat().st_size > 0, f"{item['id']}: thiếu {audio.name}"
+            assert marks.is_file() and marks.stat().st_size > 0, f"{item['id']}: thiếu {marks.name}"
+            assert json.loads(marks.read_text(encoding="utf-8")), f"{item['id']}: mốc từ rỗng {marks.name}"
         assert isinstance(item.get("q"), list) and len(item["q"]) >= 3, f"{item['id']}: thiếu câu hỏi"
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"

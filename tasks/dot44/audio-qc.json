@@ -1,0 +1,436 @@
+[
+  {
+    "id": "l3_0001",
+    "topic": "changes in the workplace",
+    "default": "Woman first",
+    "answers": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "audio": [
+      {
+        "file": "l3_0001_flip.m4a",
+        "original_seconds": 119.976,
+        "flip_seconds": 118.32,
+        "ratio": 0.986,
+        "words": 256,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0001_flip_slow.m4a",
+        "original_seconds": 160.872,
+        "flip_seconds": 158.568,
+        "ratio": 0.986,
+        "words": 256,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0002",
+    "topic": "the subject of beauty",
+    "default": "Woman first",
+    "answers": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "audio": [
+      {
+        "file": "l3_0002_flip.m4a",
+        "original_seconds": 80.424,
+        "flip_seconds": 79.032,
+        "ratio": 0.983,
+        "words": 154,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0002_flip_slow.m4a",
+        "original_seconds": 107.232,
+        "flip_seconds": 105.456,
+        "ratio": 0.983,
+        "words": 154,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0003",
+    "topic": "actors",
+    "default": "Woman first",
+    "answers": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0003_flip.m4a",
+        "original_seconds": 107.088,
+        "flip_seconds": 105.24,
+        "ratio": 0.983,
+        "words": 234,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0003_flip_slow.m4a",
+        "original_seconds": 143.208,
+        "flip_seconds": 140.592,
+        "ratio": 0.982,
+        "words": 234,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0004",
+    "topic": "information and technology",
+    "default": "Man first",
+    "answers": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0004_flip.m4a",
+        "original_seconds": 110.232,
+        "flip_seconds": 109.272,
+        "ratio": 0.991,
+        "words": 227,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0004_flip_slow.m4a",
+        "original_seconds": 147.72,
+        "flip_seconds": 146.352,
+        "ratio": 0.991,
+        "words": 227,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0005",
+    "topic": "internet",
+    "default": "Woman first",
+    "answers": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0005_flip.m4a",
+        "original_seconds": 78.048,
+        "flip_seconds": 76.416,
+        "ratio": 0.979,
+        "words": 174,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0005_flip_slow.m4a",
+        "original_seconds": 104.736,
+        "flip_seconds": 102.6,
+        "ratio": 0.98,
+        "words": 174,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0006",
+    "topic": "arts",
+    "default": "Woman first",
+    "answers": [
+      1,
+      0,
+      2,
+      0
+    ],
+    "audio": [
+      {
+        "file": "l3_0006_flip.m4a",
+        "original_seconds": 82.008,
+        "flip_seconds": 83.688,
+        "ratio": 1.02,
+        "words": 189,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0006_flip_slow.m4a",
+        "original_seconds": 109.224,
+        "flip_seconds": 111.48,
+        "ratio": 1.021,
+        "words": 189,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0007",
+    "topic": "politics",
+    "default": "Man first",
+    "answers": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0007_flip.m4a",
+        "original_seconds": 101.616,
+        "flip_seconds": 101.64,
+        "ratio": 1.0,
+        "words": 211,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0007_flip_slow.m4a",
+        "original_seconds": 135.936,
+        "flip_seconds": 136.008,
+        "ratio": 1.001,
+        "words": 211,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0008",
+    "topic": "urban farming",
+    "default": "Man first",
+    "answers": [
+      1,
+      2,
+      0,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0008_flip.m4a",
+        "original_seconds": 87.72,
+        "flip_seconds": 88.68,
+        "ratio": 1.011,
+        "words": 198,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0008_flip_slow.m4a",
+        "original_seconds": 117.672,
+        "flip_seconds": 118.944,
+        "ratio": 1.011,
+        "words": 198,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0009",
+    "topic": "community. (học chay đán án)",
+    "default": "Man first",
+    "answers": [
+      2,
+      1,
+      0,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0009_flip.m4a",
+        "original_seconds": 145.632,
+        "flip_seconds": 144.504,
+        "ratio": 0.992,
+        "words": 309,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0009_flip_slow.m4a",
+        "original_seconds": 195.384,
+        "flip_seconds": 193.848,
+        "ratio": 0.992,
+        "words": 309,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0010",
+    "topic": "Children and Teenagers with Technology",
+    "default": "Man first",
+    "answers": [
+      2,
+      2,
+      0,
+      1
+    ],
+    "audio": [
+      {
+        "file": "l3_0010_flip.m4a",
+        "original_seconds": 77.592,
+        "flip_seconds": 77.256,
+        "ratio": 0.996,
+        "words": 160,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0010_flip_slow.m4a",
+        "original_seconds": 103.944,
+        "flip_seconds": 103.464,
+        "ratio": 0.995,
+        "words": 160,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0011",
+    "topic": "Environmental volunteer program",
+    "default": "Man first",
+    "answers": [
+      2,
+      0,
+      1,
+      0
+    ],
+    "audio": [
+      {
+        "file": "l3_0011_flip.m4a",
+        "original_seconds": 88.296,
+        "flip_seconds": 90.576,
+        "ratio": 1.026,
+        "words": 186,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0011_flip_slow.m4a",
+        "original_seconds": 117.744,
+        "flip_seconds": 120.84,
+        "ratio": 1.026,
+        "words": 186,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0012",
+    "topic": "Local Cultural Differences",
+    "default": "Man first",
+    "answers": [
+      0,
+      2,
+      1,
+      1
+    ],
+    "audio": [
+      {
+        "file": "l3_0012_flip.m4a",
+        "original_seconds": 127.944,
+        "flip_seconds": 127.824,
+        "ratio": 0.999,
+        "words": 280,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0012_flip_slow.m4a",
+        "original_seconds": 171.432,
+        "flip_seconds": 171.264,
+        "ratio": 0.999,
+        "words": 280,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0013",
+    "topic": "music",
+    "default": "Man first",
+    "answers": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "audio": [
+      {
+        "file": "l3_0013_flip.m4a",
+        "original_seconds": 103.68,
+        "flip_seconds": 101.208,
+        "ratio": 0.976,
+        "words": 230,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0013_flip_slow.m4a",
+        "original_seconds": 138.576,
+        "flip_seconds": 135.24,
+        "ratio": 0.976,
+        "words": 230,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  },
+  {
+    "id": "l3_0014",
+    "topic": "university and technology",
+    "default": "Man first",
+    "answers": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "audio": [
+      {
+        "file": "l3_0014_flip.m4a",
+        "original_seconds": 125.232,
+        "flip_seconds": 125.616,
+        "ratio": 1.003,
+        "words": 262,
+        "matches_original_words": true,
+        "matches_transcript": true
+      },
+      {
+        "file": "l3_0014_flip_slow.m4a",
+        "original_seconds": 167.256,
+        "flip_seconds": 167.784,
+        "ratio": 1.003,
+        "words": 262,
+        "matches_original_words": true,
+        "matches_transcript": true
+      }
+    ]
+  }
+]

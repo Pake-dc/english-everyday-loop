@@ -12,6 +12,7 @@ không cần API key.
 Chạy lại khi transcript/script trong các file JSON dưới đây thay đổi:
   ./.venv/bin/python tools/gen_audio.py
 """
+import argparse
 import asyncio
 import json
 import os
@@ -193,19 +194,26 @@ async def process_p2():
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-async def process_p3():
+async def process_p3(flip_only: bool = False):
     p = DATA / "listening_p3.json"
     items = json.loads(p.read_text(encoding="utf-8"))
     tasks = []
     for item in items:
-        lines = [(VOICE_MAN if who == "M" else VOICE_WOMAN, text) for who, text in item["d"]]
-        out = AUDIO_DIR / f"{item['id']}.m4a"
-        words_out = WORDS_DIR / f"{item['id']}.json"
-        tasks.append(build_and_log("l3: " + item["id"], lines, out, words_out))
-        out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
-        words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
-        tasks.append(build_and_log("l3 chậm: " + item["id"], lines, out_slow, words_out_slow, RATE_SLOW))
-        item["audio"] = f"audio/{item['id']}.m4a"
+        for flipped in ((True,) if flip_only else (False, True)):
+            # Swap the voices for every turn, preserving the text and turn order.
+            lines = [
+                (VOICE_MAN if (who == "M") != flipped else VOICE_WOMAN, text)
+                for who, text in item["d"]
+            ]
+            stem = item["id"] + ("_flip" if flipped else "")
+            for suffix, rate in (("", RATE), ("_slow", RATE_SLOW)):
+                audio_stem = stem + suffix
+                tasks.append(build_and_log(
+                    "l3: " + audio_stem, lines,
+                    AUDIO_DIR / f"{audio_stem}.m4a",
+                    WORDS_DIR / f"{audio_stem}.json", rate,
+                ))
+            item["audioFlip" if flipped else "audio"] = f"audio/{stem}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -244,6 +252,12 @@ async def process_s5():
 
 
 async def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--p3-flip-only", action="store_true", help="Chỉ tạo audio đảo vai Nghe Part 3")
+    args = parser.parse_args()
+    if args.p3_flip_only:
+        await process_p3(flip_only=True)
+        return
     await process_p1()
     await process_p2()
     await process_p3()

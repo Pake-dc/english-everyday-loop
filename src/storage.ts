@@ -76,6 +76,7 @@ export function saveActiveSession(run: RunState | null): void {
           placed: it.placed,
           checked: it.checked,
           plays: it.plays,
+          audioFlipped: it.audioFlipped,
         })),
       })),
     };
@@ -113,6 +114,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
           placed: it.placed?.map((v) => v ?? undefined),
           checked: it.checked,
           plays: it.plays,
+          audioFlipped: it.t === 'l3' && it.audioFlipped === true ? true : undefined,
         });
       }
       if (!items.length) return null;

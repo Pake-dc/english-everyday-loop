@@ -1,0 +1,24 @@
+{
+  "total": 3822,
+  "updated": 3822,
+  "duplicates_before": 1673,
+  "duplicates_after": 0,
+  "three_paragraphs": 3822,
+  "correct_header_and_all_options": 3822,
+  "non_explanation_fields_changed": 0,
+  "translations_changed": 0,
+  "unbalanced_curly_quotes": 0,
+  "check_data": "PASS",
+  "build": "PASS",
+  "test_regression": "4/4 PASS",
+  "browser_mobile": {
+    "viewport": "430x932",
+    "ids": [
+      "g_0229",
+      "g_0021",
+      "g_0022"
+    ],
+    "result": "PASS: exact 3 paragraphs, original correct option with shuffled display order, no horizontal overflow"
+  },
+  "review_scope": "Rule-based revision of all explanation texts, targeted manual overrides, full structural audit. Source questions and answer keys preserved."
+}
