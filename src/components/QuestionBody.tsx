@@ -151,6 +151,8 @@ const AudioPlayer: React.FC<{
   const [showVi, setShowVi] = useState(false);
   const transcriptRef = useRef<HTMLDivElement>(null);
   const rate = slow ? 0.75 : 1;
+  const [displayRate, setDisplayRate] = useState(1);
+  const [actualSlow, setActualSlow] = useState(false);
   const linesVi = useMemo(() => getLinesVi(it.t, it.d), [it.t, it.d]);
   const lines = useMemo(() => getLines(it.t, it.d).flatMap(([, speaker, text], entryIdx) => {
     const sentences = text.split(/(?<=[.!?])\s+/);
@@ -173,9 +175,9 @@ const AudioPlayer: React.FC<{
     let active = true;
     // Bài "Chậm" dùng audio+mốc từ riêng (tools/gen_audio.py, hậu tố _slow); nếu bài đó
     // chưa có bản chậm riêng, fetchWords trả null và transcript tự rơi về ước lượng theo câu.
-    fetchWords(slow ? `${itemId}_slow` : itemId).then((m) => { if (active) setMarks(m); });
+    fetchWords(actualSlow ? `${itemId}_slow` : itemId).then((m) => { if (active) setMarks(m); });
     return () => { active = false; };
-  }, [itemId, hasRealAudio, slow]);
+  }, [itemId, hasRealAudio, actualSlow]);
   const lineSpans = useMemo(
     () => (marks ? alignWordsToLines(it.t, lines, marks) : null),
     [marks, lines, it.t]
@@ -217,6 +219,9 @@ const AudioPlayer: React.FC<{
     if (audioCtrl.activeKey === playerKey) audioCtrl.stop();
     reset();
     setSlow(next);
+    setActualSlow(next && hasRealAudio);
+    setDur(est);
+    setDisplayRate(next && !hasRealAudio ? 0.75 : 1);
   };
   const out = !rev && mock && ((it.plays || 0) >= 2 || !onPlayCount);
   const handlePlay = () => {
@@ -230,7 +235,7 @@ const AudioPlayer: React.FC<{
     setErr('');
     audioCtrl.play(
       playerKey, it.t, it.d,
-      (sec, totalDur) => { setPos(sec); setDur(totalDur || est || 1); },
+      (sec, totalDur, playbackRate, usingSlowFile) => { setPos(sec); setDur(totalDur || est || 1); setDisplayRate(playbackRate); setActualSlow(usingSlowFile); },
       reset,
       (msg) => { reset(); setErr(msg); },
       rate,
@@ -251,9 +256,9 @@ const AudioPlayer: React.FC<{
           <Icon name={playing ? 'stop' : 'play'} size={16} /> {playing ? 'Dừng' : 'Nghe'}
         </button>
         <div className="track">
-          <span className="now">{mmss(pos / rate)}</span>
+          <span className="now">{mmss(pos / displayRate)}</span>
           <input type="range" value={pos} max={dur || 1} readOnly disabled aria-label="Tiến độ nghe" />
-          <span>{mmss(dur / rate)}</span>
+          <span>{mmss(dur / displayRate)}</span>
         </div>
         <div className="m">
           {err || (!hasAudio ? 'Chưa có file nghe' : mock && !rev
@@ -506,7 +511,7 @@ const ScoreInput: React.FC<{
   onAnswer: (key: string, val: number | string | undefined) => void;
 }> = ({ rev, value, onAnswer }) => (
   <label className="row" style={{ marginTop: 10 }}>
-    <b className="grow">Nhập điểm AI chấm (0–50)</b>
+    <b className="grow">Nhập điểm AI chấm (0–50)<span className="m" style={{ display: 'block' }}>Điểm ước tính để ôn tập, không phải điểm Aptis chính thức.</span></b>
     <input
       type="number"
       inputMode="numeric"
@@ -879,7 +884,7 @@ export const QuestionBody: React.FC<{
           <div className="card" key={i}>
             <b>Person {'ABCD'[i]}</b>
             <p>{p}</p>
-            {rev && d.p_vi?.[i] ? <div className="why col"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
+            {rev && d.p_vi?.[i] ? <details className="why"><summary>Bản dịch</summary><p>{d.p_vi[i]}</p></details> : null}
           </div>
         ))}
         {d.q.map((q, i) => {
@@ -956,7 +961,7 @@ export const QuestionBody: React.FC<{
                 </div>
               ) : null}
               {rev && d.e?.[i] ? <div className="m">{d.e[i]}</div> : null}
-              {rev && d.p_vi?.[i] ? <div className="why col"><b>Bản dịch</b><p>{d.p_vi[i]}</p></div> : null}
+              {rev && d.p_vi?.[i] ? <details className="why"><summary>Bản dịch</summary><p>{d.p_vi[i]}</p></details> : null}
             </div>
           );
         })}
@@ -1144,8 +1149,8 @@ export const QuestionBody: React.FC<{
   const partLabel = PART_META[t].n;
   const aiHint =
     PART_META[t].k === 'w'
-      ? `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Viết Aptis (${partLabel}) và bài làm của một thí sinh. Hãy chấm bài làm theo đúng tiêu chí Aptis, chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`
-      : `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Nói Aptis (${partLabel}). Tôi sẽ trả lời bằng lời nói ngay sau khi bạn đọc đề. Hãy nghe câu trả lời của tôi, chấm theo đúng tiêu chí Aptis, chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`;
+      ? `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Viết Aptis (${partLabel}) và bài làm của một thí sinh. Hãy đánh giá đủ các yêu cầu đề bài và số từ, mức độ phù hợp văn phong (email bạn bè thân mật, email quản lý trang trọng), độ chính xác và phạm vi ngữ pháp, độ chính xác và phạm vi từ vựng/chính tả, sự mạch lạc và liên kết ý. Chấm điểm ước tính cho phần đang làm, không phải kết quả thi chính thức; chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`
+      : `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Nói Aptis (${partLabel}). Tôi sẽ trả lời bằng lời nói ngay sau khi bạn đọc đề. Hãy nghe câu trả lời của tôi, đánh giá mức độ đáp ứng câu hỏi, phạm vi và độ chính xác ngữ pháp/từ vựng, mạch lạc, phát âm dễ hiểu (âm, trọng âm, ngữ điệu) và độ trôi chảy (ngập ngừng, tốc độ, liên kết). Nếu chỉ có văn bản thì không suy đoán phát âm hay độ trôi chảy từ âm thanh chưa nghe. Chấm điểm ước tính cho phần đang làm, chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`;
 
   if (PART_META[t].k === 'w') {
     const flds = fields(it);

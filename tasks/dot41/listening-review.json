@@ -1,0 +1,69 @@
+{
+  "restored_dialogues": [
+    {
+      "index": 151,
+      "id": "l1_0152",
+      "script": "Man: Good evening. I know my son is struggling with maths. Can you suggest a way to help him? Woman: Yes, he may not be very interested in maths. Perhaps you could teach him at home. That might help him improve his marks. Man: That's a nice idea, but I'm afraid I can't do that because I have to work all day. Could you be his tutor? Woman: I'm sorry, but my classes are full. However, I know a very good teacher. You could arrange extra classes with her. Man: Really? Please send me her contact details. Thank you very much."
+    },
+    {
+      "index": 163,
+      "id": "l1_0164",
+      "script": "Man: Hi there, I need some help buying gifts for my friends. Shop Assistant: Of course, what kind of gifts are you looking for? How about mugs? We have many colorful designs. Would you like to buy some? Man: They're nice, but I think my friends have enough mugs already. Is there anything else? Shop Assistant: Candles can also be a great choice. We have some lovely scented ones. Man: I like them, but I'm looking for something else. Shop Assistant: How about clothes? We have some stylish shirts and sweaters. Man: That sounds good. I think I'll buy some clothes for my friends in the end. Thank you for your help."
+    },
+    {
+      "index": 165,
+      "id": "l1_0166",
+      "script": "Girl: Mum, could you come get me at the airport? Mother: Sure! Are you okay? Girl: I'm glad to be back, but I'm exhausted from the flight and feeling unwell. I have a headache and an upset stomach, so I don't want to deal with a crowded bus. Mother: Oh no! I'm on my way. Girl: Thanks. I'll wait by the information desk for you."
+    },
+    {
+      "index": 186,
+      "id": "l1_0187",
+      "script": "Man: Hello, I would like to buy a top, please. Woman: Sure, do you have anything particular in mind? Man: I like the design of that green one over there. Do you have it in blue? Woman: Maybe. What size are you? Man: I am wearing large. Woman: Let me see. Ohh. We have that one in blue but small. The red and black ones, however, are available in large. Man: Red is not my cup of tea. Well, I will go with the other option then."
+    },
+    {
+      "index": 198,
+      "id": "l1_0199",
+      "script": "Woman: Excuse me, officer. I need help, please. Police Officers: Of course. What happened? Woman: I was walking in the park, and I think I lost my phone. I thought it was in my bag, but now I can't find it. Police Officer: I see. Don't worry, we'll help you. Can you remember where you last saw it? Woman: I had it with me when I sat on the bench, but after that, I'm not sure. Police Officer: Okay, we'll check the area. Please stay here for a moment, and we'll try to find it for you. Woman: Thank you so much, officer!"
+    },
+    {
+      "index": 199,
+      "id": "l1_0200",
+      "script": "Man: Hey, do you remember our old school days? You were on the football team, right? Woman: Yeah, I played for the school team. Those were some of my best memories! We even won a few medals. What about you? Were you into football? Man: Not really. I wasn't great at football, but I was pretty good at swimming. I actually won a medal in a competition once. Woman: That's right, I remember! Swimming was totally your strength. Just like football was mine. My team also brought home some medals—it was such a good feeling! Man: Yeah, those were good times. We really had our own things going on back then!"
+    },
+    {
+      "index": 204,
+      "id": "l1_0205",
+      "script": "Woman: Excuse me, Professor. I wanted to ask about the project. Is Thursday our deadline? Man: I told you earlier that you would have the rest of the week to work on it. Woman: Oh, I missed that information. That's lucky! So we have an extra day to do it? Man: Actually, two days. You will need to send it to me on Saturday."
+    },
+    {
+      "index": 216,
+      "id": "l1_0217",
+      "script": "Man: Hey, sis, your new house is so large! Woman: Thank you. Have a seat. Would you like some tea or coffee? Man: I think I'd prefer something cold. Do you have any juice? Woman: How about water? I don't have any juice at the moment. Man: That's fine, thank you. Woman: Sorry, I've only just moved in, so I haven't had time to get everything yet."
+    },
+    {
+      "index": 217,
+      "id": "l1_0218",
+      "script": "Friend: Jorge, what time does our match start? I thought it was three. Jorge: No, three is when the next game begins. Five o'clock is when we expect to be home. Our match starts at 1pm. Friend: Oh, that's much earlier than I thought! Jorge: Yes. We should arrive by half past twelve to find seats and buy food. I'll meet you outside the main gate near the ticket office. Friend: Perfect, I'll be there by twelve."
+    },
+    {
+      "index": 237,
+      "id": "l1_0238",
+      "script": "Man: There's a new Batman film out this weekend. Did you want to go to the cinema to watch it on Sunday at 9 p.m.? Woman: I would love to, but I can't. I'm having dinner with my sister, and it'll probably be a late one. Man: Ah, no worries. We are still on for Sunday though, right? Our weekly fitness class. Woman: Definitely! Can't wait to sweat out this busy week."
+    }
+  ],
+  "source_flags": [
+    {
+      "id": "l1_0032",
+      "issue": "Đại từ câu hỏi không khớp lời thoại"
+    },
+    {
+      "id": "l1_0098",
+      "issue": "Đại từ câu hỏi không khớp lời thoại"
+    },
+    {
+      "id": "l1_0132",
+      "issue": "Khóa nguồn trái transcript"
+    }
+  ],
+  "new_explanations": 271
+}

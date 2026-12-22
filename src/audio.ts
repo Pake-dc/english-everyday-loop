@@ -119,6 +119,7 @@ export class AudioController {
     }
     if (this.audioEl) {
       this.audioEl.ontimeupdate = null;
+      this.audioEl.onloadedmetadata = null;
       this.audioEl.onended = null;
       this.audioEl.onerror = null;
       this.audioEl.pause();
@@ -136,7 +137,7 @@ export class AudioController {
     key: string,
     t: PartCode,
     d: AnyItemData,
-    onTick: (sec: number, dur: number) => void,
+    onTick: (sec: number, dur: number, playbackRate: number, usingSlowFile: boolean) => void,
     onEnd: () => void,
     onError: (msg: string) => void,
     rate = 1,
@@ -159,23 +160,27 @@ export class AudioController {
       this.audioEl = el;
       el.playbackRate = usingSlowFile ? 1 : rate;
       el.preservesPitch = true;
-      el.ontimeupdate = () => onTick(el.currentTime, el.duration || 1);
-      el.onended = () => this.stop(onEnd);
-      el.onerror = () => {
-        if (usingSlowFile && this.audioEl === el) {
-          // Chưa sinh bản audio chậm riêng cho bài này -> quay về tua chậm như cũ.
-          this.audioEl = null;
-          this.activeKey = null;
-          this.play(key, t, d, onTick, onEnd, onError, rate, false);
-          return;
-        }
-        this.stop();
-        onError('Không phát được file âm thanh');
-      };
-      el.play().catch(() => {
+      const tick = () => { if (this.audioEl === el && Number.isFinite(el.duration)) onTick(el.currentTime, el.duration || 1, el.playbackRate, usingSlowFile); };
+      el.ontimeupdate = tick;
+      el.onloadedmetadata = tick;
+      const failLoad = () => {
         if (this.audioEl !== el) return;
-        this.stop();
-        onError('Trình duyệt chặn tự phát âm thanh');
+        if (usingSlowFile) {
+          this.stop();
+          this.play(key, t, d, onTick, onEnd, onError, rate, false);
+        } else {
+          this.stop();
+          onError(!navigator.onLine ? 'Mất kết nối mạng. Hãy kết nối Internet để nghe lại.' : 'Không tải được âm thanh. Kiểm tra kết nối và thử lại.');
+        }
+      };
+      el.onended = () => this.stop(onEnd);
+      el.onerror = failLoad;
+      el.play().catch((error: DOMException) => {
+        if (this.audioEl !== el) return;
+        if (error.name === 'NotAllowedError') {
+          this.stop();
+          onError('Trình duyệt chưa cho phép phát âm thanh. Bấm Nghe để thử lại.');
+        } else failLoad();
       });
       return;
     }
@@ -216,7 +221,7 @@ export class AudioController {
     this.timer = window.setInterval(() => {
       if (this.activeKey !== key) return;
       const elapsed = Math.min(dur, (Date.now() - t0) / 1000 * rate);
-      onTick(elapsed, dur);
+      onTick(elapsed, dur, rate, false);
     }, 250);
   }
 }

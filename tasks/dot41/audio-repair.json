@@ -1,0 +1,102 @@
+[
+  {
+    "id": "l1_0152",
+    "duration": 46.56,
+    "words": 101
+  },
+  {
+    "id": "l1_0152_slow",
+    "duration": 63.048,
+    "words": 101
+  },
+  {
+    "id": "l1_0164",
+    "duration": 53.496,
+    "words": 112
+  },
+  {
+    "id": "l1_0164_slow",
+    "duration": 72.432,
+    "words": 112
+  },
+  {
+    "id": "l1_0166",
+    "duration": 29.64,
+    "words": 65
+  },
+  {
+    "id": "l1_0166_slow",
+    "duration": 40.128,
+    "words": 65
+  },
+  {
+    "id": "l1_0187",
+    "duration": 43.968,
+    "words": 87
+  },
+  {
+    "id": "l1_0187_slow",
+    "duration": 59.544,
+    "words": 87
+  },
+  {
+    "id": "l1_0199",
+    "duration": 49.728,
+    "words": 103
+  },
+  {
+    "id": "l1_0199_slow",
+    "duration": 67.344,
+    "words": 103
+  },
+  {
+    "id": "l1_0200",
+    "duration": 54.096,
+    "words": 112
+  },
+  {
+    "id": "l1_0200_slow",
+    "duration": 73.248,
+    "words": 112
+  },
+  {
+    "id": "l1_0205",
+    "duration": 30.912,
+    "words": 64
+  },
+  {
+    "id": "l1_0205_slow",
+    "duration": 41.856,
+    "words": 64
+  },
+  {
+    "id": "l1_0217",
+    "duration": 35.256,
+    "words": 67
+  },
+  {
+    "id": "l1_0217_slow",
+    "duration": 47.76,
+    "words": 67
+  },
+  {
+    "id": "l1_0218",
+    "duration": 37.152,
+    "words": 77
+  },
+  {
+    "id": "l1_0218_slow",
+    "duration": 50.304,
+    "words": 77
+  },
+  {
+    "id": "l1_0238",
+    "duration": 32.616,
+    "words": 71
+  },
+  {
+    "id": "l1_0238_slow",
+    "duration": 44.16,
+    "words": 71
+  }
+]

@@ -670,3 +670,19 @@ thêm dòng mới ở trên cùng.
   đề thật/tỉ lệ đề thật thấp/khóa nút giữa giờ, ưu tiên cao), `dot40` (P1 — đồng hồ audio "Chậm" sai,
   nhãn số từ Email 1 sai, rubric chấm AI, đề thiếu part, tài liệu lỗi thời), `dot41` (P2 — thiếu bản
   dịch Đọc P3/P4, thiếu giải thích Nghe P1, file thừa, UX màn xem lại dài). Chưa code gì, chờ Codex.
+
+- **2026-12-22 · QC Đợt 39/40/41 (Codex đã triển khai).** Claude Code (BA/QC) không chỉ tin báo cáo
+  tự thuật của Codex trong 3 file task mà rà lại bằng công cụ: đọc diff từng file nguồn liên quan
+  (`src/data.ts`, `App.tsx`, `Runner.tsx`, `audio.ts`, `QuestionBody.tsx`, `scoring.ts`, `storage.ts`,
+  `types.ts`, `ResultView.tsx`, `WritingClubPractice.tsx`, `timing.ts` mới, `sw.js`, `check_data.py`),
+  chạy `tsc -b`, `npm run build`, `python3 tools/check_data.py` (8034 id) và `npm run test:regression`
+  (4/4 PASS, đọc cả nội dung bài test xác nhận không hời hợt). Tự tính tay số liệu "60 mục/23 real"
+  trong báo cáo FIX-01/FIX-02 khớp đúng công thức trong code. Tự đếm lại bằng script số `p_vi`
+  (16/56 P3, 12/58 P4) và `e` Nghe P1 (283/283) — khớp đúng báo cáo Codex, không chênh. Xác nhận
+  `grammar.json` không bị đụng vào (112 câu Đợt 37 vẫn chờ chuyên môn như yêu cầu). Phát hiện 10 hội
+  thoại Nghe P1 được Codex khôi phục từ Word nguồn (bị cắt trước đó) kèm sinh lại 20 file audio +
+  mốc từ — đối chiếu `ffprobe` xác nhận file mới khớp script mới, không phải audio cũ không khớp.
+  Xác nhận `listening_extra.json` xóa sạch, không còn tham chiếu nào trong `src/`. Không phát hiện
+  sai lệch nào giữa báo cáo và thực tế code/dữ liệu. Cập nhật `TASKS.md` hàng 39/40/41 sang trạng
+  thái QC với ghi chú chi tiết, `git push` lên `main` để deploy (chỉ gồm thay đổi của Đợt 39-41, không
+  đụng các file rời rạc chưa commit từ trước của phiên khác).

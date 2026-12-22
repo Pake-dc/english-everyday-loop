@@ -48,13 +48,7 @@ import type {
   UserState,
 } from './types';
 
-// Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật, bù thời gian chụp màn
-// hình/gửi AI chấm; đồng hồ hiển thị (Runner.tsx) tự trừ lại đúng 2 phút đó.
-const sectionEndTime = (sec: { k: SkillCode; min: number }, now: number): number => {
-  if (!sec.min) return 0;
-  const buf = sec.k === 'r' || sec.k === 'w' ? 2 : 0;
-  return now + (sec.min + buf) * 60000;
-};
+import { sectionEndTime } from './timing';
 
 export const App: React.FC = () => {
   const [state, setState] = useState<UserState>(loadState);
@@ -71,6 +65,23 @@ export const App: React.FC = () => {
     null
   );
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
+  const mockMode = state.mockMode ?? 'standard';
+  const mockRatio = mockMode === 'standard' ? 100 : Math.min(100, Math.max(0, state.ratio));
+  const [mockMix, setMockMix] = useState<{ real: number; own: number; missing: number } | null>(null);
+  useEffect(() => {
+    setMockMix(null);
+    if (!mockDetail) return;
+    let live = true;
+    Promise.all(mockDetail.sec.flatMap(([, , map]) => (Object.entries(map) as [PartCode, number][]).map(async ([t, n]) => {
+      const { own, real } = await loadPartData(t);
+      const nr = realItemCount(own.length, real.length, n, mockRatio);
+      const no = Math.min(own.length, n - nr);
+      return { real: nr, own: no, missing: n - nr - no };
+    }))).then(rows => {
+      if (live) setMockMix(rows.reduce((a, b) => ({ real: a.real + b.real, own: a.own + b.own, missing: a.missing + b.missing }), { real: 0, own: 0, missing: 0 }));
+    }).catch(() => { if (live) setErrMsg('Không tải được thống kê nguồn đề.'); });
+    return () => { live = false; };
+  }, [mockDetail, mockRatio]);
   // Chủ đề có nhiều phiên bản (vd "· v1"/"· v2"): bấm thẻ chủ đề trước, rồi mới hiện
   // màn chọn V1/V2/...VN — không hiện thẳng các nút phiên bản trong danh sách chủ đề.
   const [verChoice, setVerChoice] = useState<TopicGroup | null>(null);
@@ -142,6 +153,7 @@ export const App: React.FC = () => {
       mock?: boolean;
       key?: string;
       mockId?: MockConfig['id'];
+      mockMode?: RunState['mockMode'];
       nav?: RunState['nav'];
     } = {}
   ) => {
@@ -180,6 +192,7 @@ export const App: React.FC = () => {
       mock: Boolean(opts.mock),
       key: opts.key,
       mockId: opts.mockId,
+      mockMode: opts.mockMode,
       pend: [],
       sum: {},
       nav: opts.nav,
@@ -237,6 +250,7 @@ export const App: React.FC = () => {
       sum,
       pend,
       mockId: current.mockId,
+      mockMode: current.mockMode,
       items: allItems.map((x) => ({
         t: x.t,
         id: x.d.id,
@@ -370,6 +384,7 @@ export const App: React.FC = () => {
       await loadAllForMock(m.sec);
       const exams = await loadExams();
       const fullExam = shuf(exams.filter((e) => ['1', '2', '3', '4'].every((p) => e.w[p])))[0];
+      if ((m.id === 'full' || m.id === 'short') && !fullExam) throw new Error('Chưa có bộ đề Viết đủ 4 phần.');
       const secs: RunSection[] = [];
       for (const [k, min, partMap] of m.sec) {
         const items: RunItem[] = [];
@@ -382,7 +397,8 @@ export const App: React.FC = () => {
               continue;
             }
           }
-          const picked = pickFromPool(own, real, count, state.ratio);
+          const picked = pickFromPool(own, real, count, mockRatio);
+          if (picked.length !== count) throw new Error(`Không đủ đề cho ${PART_META[t].n}.`);
           for (const d of picked) items.push({ t, d, a: {} });
         }
         secs.push({ k, min, items });
@@ -391,6 +407,7 @@ export const App: React.FC = () => {
       startSession(m.id === 'full' ? 'Thi thử' : `${m.n} · ${m.label}`, secs, {
         mock: true,
         mockId: m.id,
+        mockMode,
       });
     } catch (e) {
       if (id === requestId.current) setErrMsg(e instanceof Error ? e.message : 'Lỗi tải đề thi');
@@ -422,6 +439,7 @@ export const App: React.FC = () => {
         done: true,
         mock: false,
         mockId: h.mockId,
+        mockMode: h.mockMode,
         h,
         pend: h.pend || [],
         sum: h.sum || {},
@@ -697,7 +715,7 @@ export const App: React.FC = () => {
         <>
           <PageHeader title={m.id === 'full' ? 'Thi thử đầy đủ' : 'Thi thử ' + m.n.toLowerCase()}
             onBack={() => goTab('mock')} />
-          <p className="sub">{MOCK_DESC[m.id]}</p>
+          <p className="sub">{mockMode === 'standard' ? 'Thi thử chuẩn' : 'Thi thử trộn'} · {MOCK_DESC[m.id]}</p>
           <div className="row" style={{ gap: '0.625rem', marginBottom: '0.875rem' }}>
             <div className="statbox grow">
               <div className="m">Số mục làm bài</div>
@@ -708,8 +726,13 @@ export const App: React.FC = () => {
               <b>{fmtMin(totalMin)}</b>
             </div>
           </div>
+          <div className="card col">
+            <b>Ưu tiên đề thực tế {mockRatio}% · Tự soạn {100 - mockRatio}%</b>
+            {mockMode === 'mixed' && <input type="range" aria-label="Tỷ lệ đề thực tế khi thi thử" min={0} max={100} step={10} value={mockRatio} onChange={e => updateState(p => ({ ...p, ratio: Number(e.target.value) }))} />}
+            <p className="m">{mockMix ? `Theo nguồn hiện có: ${mockMix.real} mục thực tế (${Math.round(100 * mockMix.real / Math.max(1, mockMix.real + mockMix.own))}%), ${mockMix.own} mục tự soạn${mockMix.missing ? `, thiếu ${mockMix.missing} mục` : ''}. ${mockMode === 'standard' && mockMix.own ? 'Kho đề thực tế chưa đủ; chế độ chuẩn phải bù đề tự soạn.' : 'Tự động bù từ nhóm còn lại khi thiếu.'}` : 'Đang kiểm tra nguồn đề…'}</p>
+          </div>
           {errMsg ? <div className="card m">{errMsg}</div> : null}
-          <button type="button" className="btn" disabled={loading} onClick={() => startMock(m)}>
+          <button type="button" className="btn" disabled={loading || !mockMix || mockMix.missing > 0} onClick={() => startMock(m)}>
             {loading ? 'Đang tải đề…' : 'Bắt đầu thi'} <Icon name="arrow" />
           </button>
           <p className="m">Mỗi phần có đồng hồ riêng. Bạn có thể xem lại câu đã qua trong cùng phần nhưng không thể sửa. {m.id === 'short' ? 'Phần Viết cần nhập điểm bên ngoài.' : 'Phần Viết và Nói cần nhập điểm bên ngoài.'}</p>
@@ -717,7 +740,7 @@ export const App: React.FC = () => {
           {m.sec.map(([k, min, partMap]) => (
             <div key={k} className="card sec-row">
               <SkillIcon k={k} color={SKILL_LIST.find((item) => item.k === k)!.c} />
-              <b className="grow">{SKILL_NAMES[k]}</b>
+              <b className="grow">{partMap.v1 ? 'Core · Ngữ pháp và Từ vựng' : SKILL_NAMES[k]}</b>
               <span className="m">
                 {Object.values(partMap).reduce((a, b) => a + b, 0)} mục · {min} phút
               </span>
@@ -730,6 +753,11 @@ export const App: React.FC = () => {
       <>
         <h1>Thi thử Aptis</h1>
         <p className="sub">Chọn bài thi theo thời gian và kỹ năng bạn muốn kiểm tra.</p>
+        <div className="seg" aria-label="Chế độ thi thử">
+          <button type="button" className={mockMode === 'standard' ? 'sel' : ''} aria-pressed={mockMode === 'standard'} onClick={() => updateState(p => ({ ...p, mockMode: 'standard' }))}>Thi thử chuẩn</button>
+          <button type="button" className={mockMode === 'mixed' ? 'sel' : ''} aria-pressed={mockMode === 'mixed'} onClick={() => updateState(p => ({ ...p, mockMode: 'mixed' }))}>Thi thử trộn</button>
+        </div>
+        <p className="m">{mockMode === 'standard' ? 'Ưu tiên 100% nguồn thực tế. Khi thiếu, app báo số mục tự soạn được bù trước giờ thi.' : `Thực tế ${mockRatio}% · tự soạn ${100 - mockRatio}%. Điều chỉnh tỷ lệ trước khi bắt đầu.`}</p>
         {MOCK_CONFIGS.map((m) => (
           <button key={m.id} type="button" className={`card examRow ${m.id}`} onClick={() => {
             setMockDetail(m);
@@ -850,7 +878,7 @@ export const App: React.FC = () => {
               <p>Ứng dụng quy đổi tỉ lệ đúng của Đọc và Nghe sang thang 50. Điểm Viết và Nói lấy từ điểm bạn nhập. Tổng bốn kỹ năng tối đa 200 điểm, không cộng Ngữ pháp.</p>
               <p>Mỗi kỹ năng được quy ra một bậc từ A0 đến C. Ứng dụng đánh số các bậc từ 0 đến 5, lấy trung bình rồi làm tròn đến bậc gần nhất. Đây là ước tính để ôn tập.</p>
               <b>Bài rút gọn và bài nhanh</b>
-              <p>Bài rút gọn chỉ tính ba kỹ năng trên thang 150. Bài nhanh ước tính bậc từ tỉ lệ đúng của Ngữ pháp, Đọc và Nghe.</p>
+              <p>Bài rút gọn chỉ tính ba kỹ năng trên thang 150. Bài nhanh ước tính bậc từ tỉ lệ đúng của Ngữ pháp, Đọc và Nghe. Điểm Core (Ngữ pháp và Từ vựng) được ghi riêng, không cộng vào tổng bốn kỹ năng.</p>
             </div>
           </div>
         ) : null}

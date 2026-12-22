@@ -37,9 +37,10 @@ interface Draft {
   locked: boolean;
 }
 
-const AnswerBox = ({ answers, onAnswer, locked, index, minWords }: Draft & {
+const AnswerBox = ({ answers, onAnswer, locked, index, minWords, maxWords }: Draft & {
   index: number;
   minWords?: number;
+  maxWords?: number;
 }) => {
   const val = String(answers[index] ?? '');
   const props = {
@@ -52,7 +53,7 @@ const AnswerBox = ({ answers, onAnswer, locked, index, minWords }: Draft & {
   return (
     <>
       <textarea placeholder="Viết câu trả lời của bạn…" {...props} />
-      <div className="m">{words(val)} từ · gợi ý {minWords}+ từ</div>
+      <div className="m">{words(val)} từ · gợi ý {minWords}{maxWords ? `–${maxWords}` : '+'} từ{maxWords && words(val) > maxWords ? ` · vượt ${maxWords} từ` : ''}</div>
     </>
   );
 };
@@ -122,7 +123,7 @@ export const WritingClubP4Practice: React.FC<Draft & { data: WritingClubP4Item }
     {data.tasks.map((t, i) => (
       <div key={i} style={{ marginTop: 14 }}>
         <p style={{ fontWeight: 600 }}>{t.instr}</p>
-        <AnswerBox {...draft} index={i} minWords={i === 0 ? 50 : 120} />
+        <AnswerBox {...draft} index={i} minWords={i === 0 ? 40 : 120} maxWords={i === 0 ? 50 : 150} />
         <Reveal label="Xem bài mẫu" text={t.model_answer} />
       </div>
     ))}

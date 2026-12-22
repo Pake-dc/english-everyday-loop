@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { audioCtrl, mmss } from '../audio';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
 import { answerProgress } from '../scoring';
+import { secondsLeft, displayedSectionLeft } from '../timing';
 import type { RunState } from '../types';
 import { ConfirmDialog } from './Icons';
 import { Icon } from './Navigation';
@@ -18,20 +19,10 @@ export const Runner: React.FC<{
   const it = sec.items[run.i];
   const last = run.i === sec.items.length - 1;
 
-  // Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật (run.end) để bù thời gian
-  // chụp màn hình/gửi AI chấm, nhưng đồng hồ hiển thị vẫn trừ bớt đúng 2 phút đó
-  // nên người dùng luôn thấy đúng thời lượng gốc như trước.
-  const bufferSec = sec.k === 'r' || sec.k === 'w' ? 120 : 0;
-  const calcRealLeft = () =>
-    run.end
-      ? Math.max(0, Math.ceil((run.end - Date.now()) / 1000))
-      : Math.floor((Date.now() - run.t0) / 1000);
-  const calcLeft = () => (run.end ? Math.max(0, calcRealLeft() - bufferSec) : calcRealLeft());
-
-  const totalMin = run.mock ? run.secs.reduce((a, s) => a + (s.min || 0), 0) : 0;
-  const totalEnd = run.tAll && totalMin ? run.tAll + totalMin * 60000 : 0;
-  const calcTotalLeft = () =>
-    totalEnd ? Math.max(0, Math.ceil((totalEnd - Date.now()) / 1000)) : 0;
+  const calcRealLeft = () => run.end ? secondsLeft(run.end, Date.now()) : Math.floor((Date.now() - run.t0) / 1000);
+  const calcLeft = () => run.end ? displayedSectionLeft(run.end, sec.k, Date.now()) : calcRealLeft();
+  const totalEnd = run.mock && run.end;
+  const calcTotalLeft = () => totalEnd ? calcLeft() + run.secs.slice(run.s + 1).reduce((sum, next) => sum + next.min * 60, 0) : 0;
 
   const [leftSec, setLeftSec] = useState<number>(calcLeft);
   const [totalLeftSec, setTotalLeftSec] = useState<number>(calcTotalLeft);
@@ -55,6 +46,7 @@ export const Runner: React.FC<{
         expire();
       }
     };
+    tick();
     const id = window.setInterval(tick, 500);
     document.addEventListener('visibilitychange', tick);
     return () => {
@@ -145,7 +137,7 @@ export const Runner: React.FC<{
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
   const isExamTask = PART_FILE[it.t] === undefined && (partKind === 'w' || partKind === 's');
   const hasScore = typeof it.a.score === 'number';
-  const blockNext = isExamTask && !hasScore;
+  const blockNext = isExamTask && !hasScore && !run.mock;
 
   return (
     <>
@@ -163,7 +155,7 @@ export const Runner: React.FC<{
           </button>
           <div className="grow">
             <b>
-              {SKILL_NAMES[partKind]}
+              {run.mock && sec.items.some(i => PART_META[i.t].k === 'v') ? 'Core · ' : ''}{SKILL_NAMES[partKind]}
               <span className="kind">{run.mock ? 'Thi thử' : 'Luyện tập'}</span>
             </b>
             <div className="m">
@@ -277,6 +269,7 @@ export const Runner: React.FC<{
           />
 
           <div className="dock">
+            {run.i > 5 && <label className="row"><span className="grow">Đến câu</span><select aria-label="Chọn câu đã làm" value={reviewIdx} onChange={e => { audioCtrl.stop(); setReviewIdx(Number(e.target.value)); window.scrollTo(0, 0); }}>{Array.from({ length: run.i }, (_, i) => <option key={i} value={i}>Câu {i + 1}</option>)}</select></label>}
             <div className="row">
               <button
                 type="button"

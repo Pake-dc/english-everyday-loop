@@ -75,9 +75,9 @@ export interface MockConfig {
 }
 
 const FULL_SECTIONS: MockConfig['sec'] = [
-  ['g', 25, { g: 25 }],
-  ['r', 35, { r1: 1, r2: 2, r3: 1 }],
-  ['l', 40, { l1: 13, l2: 1, l3: 1 }],
+  ['g', 25, { g: 25, v1: 2, v2: 1, v3: 1, v4: 1 }],
+  ['r', 35, { r1: 1, r2: 2, r3: 1, r4: 1 }],
+  ['l', 40, { l1: 13, l2: 1, l3: 1, l4: 2 }],
   ['w', 50, { w1: 1, w2: 1, w3: 1, w4: 1 }],
   ['s', 12, { s1: 1, s2: 1, s3: 1, s4: 1 }],
 ];
@@ -404,6 +404,11 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
   for (const d of all) {
     let n = titleOf(t, d, exams);
     if (PART_META[t].k === 's' && t !== 's5') n = `${n} (đề ${(d as WritingSpeakingTask).n})`;
+    if (!PART_FILE[t] && t !== 'w5') {
+      const exam = exams.find(e => e.n === (d as WritingSpeakingTask).n);
+      const missing = exam ? ['1','2','3','4'].filter(p => !exam.w[p]) : [];
+      if (missing.length) n += ` · Đề ${(d as WritingSpeakingTask).n} thiếu Viết P${missing.join(', P')}`;
+    }
     const key = norm(n);
     if (!map.has(key)) map.set(key, { n, items: [], t });
     map.get(key)!.items.push(d);

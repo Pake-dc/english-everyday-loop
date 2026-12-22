@@ -23,3 +23,5 @@
   có trong JSON bằng script này — không có file ghi âm sẵn, không tự bịa
   transcript. Giọng người thật thu sẵn (nếu có) thì bỏ vào
   `../Voice luyen nghe/` chờ xử lý riêng.
+
+- Kiểm tra hồi quy Thi thử, chấm điểm, đồng hồ và khôi phục phiên: `npm run test:regression`.

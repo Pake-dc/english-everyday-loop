@@ -1,6 +1,6 @@
 # Đợt 41 — [P2] Bổ sung bản dịch Đọc P3/P4, rà nội dung, dọn file thừa, UX màn xem lại dài
 
-Trạng thái: **Chờ Codex xử lý — không khẩn, làm sau khi xong Đợt 39/40**
+Trạng thái: **Đã xử lý DATA-02 (Nghe P1), DATA-03, UI-01; bản dịch DATA-01 hoàn thành lô 13 bài. Nội dung 112 câu Ngữ pháp chờ kết luận QC.**
 
 Nguồn: `../BA_TONG_HOP_FIX_VA_NANG_CAP.md` (mục 2, nhóm P2 + UI-01). Claude Code (BA/QC) đã kiểm tra
 lại số liệu thật bằng script trước khi lên task (không chỉ tin số liệu nguyên văn trong tài liệu).
@@ -76,3 +76,12 @@ lại số liệu thật bằng script trước khi lên task (không chỉ tin 
 ## Kết quả cần báo lại
 - Số liệu trước/sau cho từng mục DATA (bao nhiêu bài đã bổ sung `p_vi`/`e`, trên tổng bao nhiêu).
 - Không tự `git push`.
+
+
+## Kết quả Codex — lô DATA-01 và các mục còn lại
+
+- DATA-01: bổ sung đủ bản dịch từng đoạn cho 10 bài P3 (6 → 16/56) và 3 bài P4 (9 → 12/58), tái sử dụng đoạn trùng nguyên văn giữa các phiên bản. Giữ nguyên nội dung tiếng Anh, câu hỏi và đáp án; còn 40 P3 + 46 P4 để tiếp tục các lô sau theo phạm vi chia đợt đã quy định. ID từng bài trong `dot41/data-progress.json`.
+- DATA-02: bổ sung 271 lời giải Nghe P1, tổng 283/283. Phần 105 câu từ Word dùng lại giải thích/keyword nguồn đúng khóa; các câu còn lại trích đúng đoạn nghe có bằng chứng và bản dịch tương ứng. Phát hiện 10 hội thoại nguồn bị cắt sau lượt nói đầu, khôi phục nguyên văn từ `Listening - nhan biet thong tin.docx`, dịch và tạo lại 10 audio thường + 10 audio chậm cùng 20 bộ mốc từ bằng `tools/gen_audio.py`. Các file đã kiểm tra ffprobe. Có một câu khóa trái transcript và hai câu đại từ không khớp, ghi chú trong lời giải, xem `dot41/listening-review.json`. Không đổi khóa chấm. 112 câu Ngữ pháp giữ nguyên, chờ kết luận chuyên môn từng câu như AC.
+- DATA-03: đã xóa `listening_extra.json` khỏi dữ liệu phát hành (git vẫn lưu nguồn cũ), cải thiện thông báo kết nối audio, cập nhật cache v8. Thêm 4 test hồi quy cho cấu hình đề, chấm, đồng hồ/khôi phục phiên (`npm run test:regression`).
+- UI-01: thêm chọn nhanh số câu ở cả màn xem lại trong phần và kết quả câu sai khi có trên 5 mục. Thu gọn bản dịch P3/P4 bằng details.
+- Kiểm tra dữ liệu và build PASS, 8.034 ID duy nhất. Kiểm thử trình duyệt 430×932 và audio PASS; chưa kiểm thử iPhone vật lý.

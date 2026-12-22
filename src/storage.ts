@@ -14,7 +14,7 @@ export function today(): string {
 const MOCK_NAMES = new Set(['Thi thử', 'Nhanh · 5 phút', 'Vừa · 30 phút', 'Dài · 60 phút', 'Nhanh · 30 phút', 'Rút gọn · 150 phút']);
 
 export function loadState(): UserState {
-  const def: UserState = { hist: [], done: {}, ratio: 30, lastPos: {} };
+  const def: UserState = { hist: [], done: {}, ratio: 30, mockMode: 'standard', lastPos: {} };
   try {
     const raw = localStorage.getItem(STATE_KEY);
     if (raw) {
@@ -63,6 +63,7 @@ export function saveActiveSession(run: RunState | null): void {
       mock: run.mock,
       key: run.key,
       mockId: run.mockId,
+      mockMode: run.mockMode,
       nav: run.nav,
       secs: run.secs.map((sec) => ({
         k: sec.k,
@@ -130,6 +131,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
       mock: saved.mock,
       key: saved.key,
       mockId: saved.mockId,
+      mockMode: saved.mockMode,
       nav: saved.nav,
       pend: [],
       sum: {},

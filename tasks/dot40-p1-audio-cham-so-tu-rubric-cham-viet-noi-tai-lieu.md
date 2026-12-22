@@ -1,6 +1,6 @@
 # Đợt 40 — [P1] Đồng hồ audio "Chậm" sai, số từ Email 1 sai, rubric chấm & tài liệu lỗi thời
 
-Trạng thái: **Chờ Codex xử lý**
+Trạng thái: **Đã triển khai, kiểm tra PASS; chờ QC/deploy**
 
 Nguồn: `../BA_TONG_HOP_FIX_VA_NANG_CAP.md` (mục 2, nhóm P1). Claude Code (BA/QC) đã đọc lại code xác
 nhận từng điểm trước khi lên task.
@@ -103,3 +103,13 @@ trạng thật (Reading P4 có 58 bài, Từ vựng có `v1-v4` + "Từ vựng m
 - Diff từng fix riêng biệt (dễ review độc lập, không gộp chung 1 commit lớn).
 - Với FIX-04: số liệu `ffprobe` đối chiếu trước/sau.
 - Không tự `git push`.
+
+
+## Kết quả Codex
+
+- FIX-04: `AudioController` chuyển tốc độ phát thực cùng metadata sang `AudioPlayer`. File chậm thật ở tốc độ 1; fallback tệp thường phát 0,75. `l1_0152_slow.m4a` ffprobe 63,048 giây, cách cũ sẽ báo 84 giây (01:24), bản mới Chrome hiển thị 01:03. Giả lập thiếu file slow: bản thường 46,56 giây / 0,75 = 62,08 giây, hiển thị 01:02. Xử lý lỗi tải, thông báo mất mạng đã kiểm thử.
+- FIX-05: Email 1 40–50 từ, ô viết Club hiển thị giới hạn 40–50 và 120–150 từ, nhắc khi vượt giới hạn.
+- FIX-06: Rubric Viết/Nói chi tiết theo Candidate Guide, có chú ý register, số từ, nội dung, từ vựng/ ngữ pháp, mạch lạc và phát âm/trôi chảy đối với Nói. Ghi rõ điểm AI ước tính ngay cạnh ô nhập. Bài Nhanh có số câu đúng ở phần tự động và điểm AI /50 riêng; màn hiện tại đã có giải thích đơn vị, giữ cách tính.
+- FIX-07: Gắn nhãn thiếu Viết P1 (đề 6), P4 (đề 7), P1–4 (đề 8), P2 (đề 15) tại các nhóm đề. Thi thử Đầy đủ/Rút gọn chỉ dùng đề Viết đủ 4 part; dữ liệu chưa có nguồn đầy đủ của 4 đề được giữ nguyên.
+- FIX-08: cập nhật `../HANDOFF.md` theo kho dữ liệu và luồng mới, chuẩn Edge TTS và kết quả Đợt 41.
+- check:data, build, test hồi quy PASS; báo cáo `dot39-41/browser.json`.

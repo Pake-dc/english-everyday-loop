@@ -1,0 +1,24 @@
+{
+  "fullSectionItems": [
+    30,
+    5,
+    17,
+    4,
+    4
+  ],
+  "totalTime": 162,
+  "preview": "Aptis\nMỗi Ngày\nKỹ năng\nThi thử\nCEFR Level\nAa\nThi thử đầy đủ\n\nThi thử chuẩn · Thi đủ 5 phần. Ước tính bậc CEFR khi có đủ điểm 4 kỹ năng.\n\nSố mục làm bài\n60\nThời gian\n2 giờ 42 phút\nƯu tiên đề thực tế 100% · Tự soạn 0%\n\nTheo nguồn hiện có: 23 mục thực tế (38%), 37 mục tự soạn. Kho đề thực tế chưa đủ; chế độ chuẩn phải bù đề tự soạn.\n\nBắt đầu thi\n\nMỗi phần có đồng hồ riêng. Bạn có thể xem lại câu đã qua trong cùng phần nhưng không thể sửa. Phần Viết và Nói cần nhập điểm bên ngoài.\n\nCác phần thi\nCore · Ngữ pháp và Từ vựng\n30 mục · 25 phút\nĐọc\n5 mục · 35 phút\nNghe\n17 mục · 40 phút\nViết\n4 mục · 50 phút\nNói\n4 mục · 12 phút",
+  "mixedPreview": "Aptis\nMỗi Ngày\nKỹ năng\nThi thử\nCEFR Level\nAa\nThi thử đầy đủ\n\nThi thử trộn · Thi đủ 5 phần. Ước tính bậc CEFR khi có đủ điểm 4 kỹ năng.\n\nSố mục làm bài\n60\nThời gian\n2 giờ 42 phút\nƯu tiên đề thực tế 30% · Tự soạn 70%\n\nTheo nguồn hiện có: 13 mục thực tế (22%), 47 mục tự soạn. Tự động bù từ nhóm còn lại khi thiếu.\n\nBắt đầu thi\n\nMỗi phần có đồng hồ riêng. Bạn có thể xem lại câu đã qua trong cùng phần nhưng không thể sửa. Phần Viết và Nói cần nhập điểm bên ngoài.\n\nCác phần thi\nCore · Ngữ pháp và Từ vựng\n30 mục · 25 phút\nĐọc\n5 mục · 35 phút\nNghe\n17 mục · 40 phút\nViết\n4 mục · 50 phút\nNói\n4 mục · 12 phút",
+  "standardMode": "standard",
+  "fallbackClock": "01:02",
+  "offlineNotice": true,
+  "submittedItems": 60,
+  "pending": [
+    "w",
+    "s"
+  ],
+  "lateScoreSaved": true,
+  "practiceGated": true,
+  "slowClock": "01:03",
+  "errors": []
+}

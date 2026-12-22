@@ -298,6 +298,8 @@ export interface StoredItem {
   placed?: (number | undefined)[];
 }
 
+export type MockMode = 'standard' | 'mixed';
+
 export type MockId = '5' | '30' | '60' | 'quick' | 'short' | 'full';
 
 export interface HistoryEntry {
@@ -311,12 +313,14 @@ export interface HistoryEntry {
   /** Mã đề thi thử ('5'/'30'/'60'/'full') nếu đây là lượt làm thi thử — dùng để
    * biết bài ngắn (Nhanh/Vừa/Dài) và không coi điểm/CEFR là chính xác như "full". */
   mockId?: MockId;
+  mockMode?: MockMode;
 }
 
 export interface UserState {
   hist: HistoryEntry[];
   done: Record<string, 1>;
   ratio: number;
+  mockMode?: MockMode;
   /** Vị trí hiển thị (0=A,1=B,2=C) của đáp án đúng ở lần làm gần nhất, theo id câu hỏi. */
   lastPos?: Record<string, number>;
 }
@@ -344,6 +348,7 @@ export interface ActiveSession {
   mock: boolean;
   key?: string;
   mockId?: MockId;
+  mockMode?: MockMode;
   nav?: RunState['nav'];
 }
 
@@ -360,6 +365,7 @@ export interface RunState {
   mock: boolean;
   key?: string;
   mockId?: MockId;
+  mockMode?: MockMode;
   h?: HistoryEntry;
   pend: SkillCode[];
   sum: Partial<Record<SkillCode, [number, number]>>;

@@ -37,7 +37,7 @@ export const ResultView: React.FC<{
   return (
     <>
       <PageHeader title={run.name} onBack={onGoResults} />
-      <p className="m">{h.at || h.d}</p>
+      <p className="m">{h.at || h.d}{h.mockMode ? ` · ${h.mockMode === 'standard' ? 'Thi thử chuẩn' : 'Thi thử trộn'}` : ''}</p>
 
       <div className="hero row">
         {!onlyG(h) && !isQuickMock && h.mockId !== 'short' ? <span className="rank">{r || '?'}</span> : null}
@@ -86,7 +86,7 @@ export const ResultView: React.FC<{
         </div>
       ) : null}
 
-      {(['g', 'r', 'l', 'w', 's'] as SkillCode[])
+      {(['g', 'v', 'r', 'l', 'w', 's'] as SkillCode[])
         .filter((k) => h.sc[k] != null || run.pend.includes(k))
         .map((k) => {
           const v = h.sc[k];
@@ -112,12 +112,12 @@ export const ResultView: React.FC<{
                   </>
                 )}
               </div>
-              {k !== 'g' && !isQuickMock ? (
+              {k !== 'g' && k !== 'v' && !isQuickMock ? (
                 <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span>
               ) : null}
               {v == null && (k === 'w' || k === 's') ? (
                 <label className="row" style={{ width: '100%', marginTop: 8 }}>
-                  <b className="grow m">Nhập điểm AI chấm (0–50)</b>
+                  <b className="grow m">Nhập điểm AI ước tính (0–50)</b>
                   <input
                     type="number"
                     inputMode="numeric"
@@ -161,7 +161,9 @@ export const ResultView: React.FC<{
                 ✕
               </button>
             </div>
+            {wrongItems.length > 5 && <label className="row"><span className="grow">Đến câu sai</span><select aria-label="Chọn câu sai" value={reviewIdx} onChange={e => setReviewIdx(Number(e.target.value))}>{wrongItems.map((it, idx) => <option key={it.d.id} value={idx}>{idx + 1}</option>)}</select></label>}
             <QuestionBody
+              key={wrongItems[reviewIdx].d.id}
               it={wrongItems[reviewIdx]}
               rev={true}
               mock={false}

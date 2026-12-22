@@ -64,6 +64,8 @@ def main():
     for idx, item in enumerate(r3):
         check_meta(item, f"reading_p3[{idx}]")
         assert item.get("t") and isinstance(item.get("p"), list) and len(item["p"]) == 4, f"{item['id']}: cần 4 đoạn văn"
+        if "p_vi" in item:
+            assert len(item["p_vi"]) == len(item["p"]) and all(item["p_vi"]), f"{item['id']}: bản dịch phải khớp số đoạn"
         assert isinstance(item.get("q"), list) and len(item["q"]) >= 6, f"{item['id']}: thiếu câu hỏi"
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2, 3), f"{item['id']}[{j}]: đáp án không hợp lệ"
@@ -77,6 +79,8 @@ def main():
         a = item.get("a")
         assert isinstance(headings, list) and len(headings) >= 7, f"{item['id']}: cần >=7 heading"
         assert isinstance(p, list) and len(p) == 7, f"{item['id']}: cần 7 đoạn văn"
+        if "p_vi" in item:
+            assert len(item["p_vi"]) == len(p) and all(item["p_vi"]), f"{item['id']}: bản dịch phải khớp số đoạn"
         assert isinstance(a, list) and len(a) == 7, f"{item['id']}: cần 7 đáp án"
         for j, v in enumerate(a):
             assert isinstance(v, int) and 0 <= v < len(headings), f"{item['id']}[{j}]: đáp án không hợp lệ"

@@ -1,6 +1,6 @@
 # Đợt 39 — [P0] Thi thử: thiếu cấu phần đề thật, tỉ lệ đề thật thấp, khóa nút giữa giờ
 
-Trạng thái: **Chờ Codex xử lý — ưu tiên cao, ảnh hưởng độ tin cậy của toàn bộ "Thi thử"**
+Trạng thái: **Đã triển khai, kiểm tra PASS; chờ QC/deploy**
 
 Nguồn: chủ dự án nhờ 1 agent khác rà soát độc lập, viết thành
 `../BA_TONG_HOP_FIX_VA_NANG_CAP.md` (mục 2, nhóm P0). Claude Code (BA/QC) đã tự đọc lại code, xác
@@ -92,3 +92,12 @@ có sẵn trạng thái "Chờ nhập điểm AI" (dòng 99) cho việc nhập b
 - Diff cụ thể từng fix, kèm số liệu trước/sau (vd tổng số câu/thời lượng Thi thử Đầy đủ mới).
 - Ảnh chụp hoặc mô tả luồng test tay cho FIX-03 (đi hết 1 lượt Thi thử không nhập điểm giữa chừng).
 - Không tự `git push`.
+
+
+## Kết quả Codex
+
+- FIX-01: Core chung 25 phút (25 g + 5 bộ v1–v4, tương đương 25 câu từ vựng), Đọc thêm r4, Nghe thêm 2 l4. Đầy đủ từ 52 lên 60 mục, vẫn 162 phút theo guide 2023; Rút gọn 56 mục, 150 phút. Từ vựng được chấm và hiển thị riêng trong kết quả, không cộng vào điểm bốn kỹ năng.
+- FIX-02: chủ dự án chọn hướng B. Màn Thi thử có hai chế độ **Thi thử chuẩn / Thi thử trộn**. Chuẩn cố định 100% ưu tiên `real`, hiển thị tỷ lệ thực lấy và thông báo phải bù nguồn `own` trước giờ thi. Trộn giữ thanh tỷ lệ cũ. Kiểm thử Đầy đủ: chuẩn 23/60 mục real (38%), trộn ở 30% có 13/60. Giữ khóa lưu trữ, bổ sung thuộc tính tùy chọn `mockMode` để lưu chế độ và phục hồi phiên cũ.
+- FIX-03: bỏ khóa chuyển tiếp khi `run.mock`, giữ khóa luyện tập. Chrome 430×932 đi qua đủ 60 mục, xác nhận Nộp bài, Viết/Nói ở trạng thái chờ điểm, lưu bù điểm Viết 37/50 trong lịch sử. Luyện tập Viết vẫn bị khóa khi chưa nhập điểm.
+- Đồng hồ tổng tính thời gian còn lại trong phần hiện tại và các phần chưa làm, giữ khoảng bù 2 phút của Đọc/Viết theo quy ước trước.
+- Báo cáo `dot39-41/browser.json` và `dot39-41/mixed-run.json`; check:data, build, 4 test hồi quy PASS.

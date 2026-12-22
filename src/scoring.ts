@@ -77,7 +77,7 @@ export function answerProgress(items: RunItem[]) {
 export function autoScore(h: HistoryEntry): [number, number] {
   let correct = 0;
   let count = 0;
-  for (const k of ['g', 'r', 'l'] as const) {
+  for (const k of ['g', 'v', 'r', 'l'] as const) {
     correct += h.sum?.[k]?.[0] ?? 0;
     count += h.sum?.[k]?.[1] ?? 0;
   }
@@ -127,7 +127,7 @@ export function fields(it: RunItem): Array<[string, string, boolean?]> {
   if (p === '2') return [['Câu trả lời của bạn', '20–30 từ']];
   if (p === '3') return qs.slice(-3).map((q) => [q, '30–40 từ']);
   return [
-    ['Email 1 · gửi bạn', 'khoảng 50 từ'],
+    ['Email 1 · gửi bạn', '40–50 từ'],
     ['Email 2 · gửi quản lý', '120–150 từ'],
   ];
 }
