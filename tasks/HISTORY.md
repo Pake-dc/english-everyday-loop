@@ -686,3 +686,17 @@ thêm dòng mới ở trên cùng.
   sai lệch nào giữa báo cáo và thực tế code/dữ liệu. Cập nhật `TASKS.md` hàng 39/40/41 sang trạng
   thái QC với ghi chú chi tiết, `git push` lên `main` để deploy (chỉ gồm thay đổi của Đợt 39-41, không
   đụng các file rời rạc chưa commit từ trước của phiên khác).
+
+- **2026-12-22 · Đợt 42 (fix): Đọc Part 2 trống trơn khi thi thử.** Chủ dự án báo khi thi thử gặp 1
+  đề "Phần 2 · Tính liên kết văn bản" không có câu nào để kéo thả. Claude Code (BA/QC) rà toàn bộ
+  92 bài `reading_p2.json` bằng script — không bài nào thiếu nội dung, không trùng ID, loại trừ lỗi
+  dữ liệu. Lần theo code tìm ra lỗi thật: `it.ord || [0,1,2,3,4]` ở cả `App.tsx` (lúc chuẩn bị phiên)
+  và `QuestionBody.tsx` (lúc hiển thị) không tự thay mặc định nếu `ord` từng bị lưu thành mảng rỗng
+  `[]`, vì JavaScript coi `[]` là giá trị "có" với toán tử `||`, khiến toàn bộ khu kéo thả (kể cả dòng
+  hướng dẫn) không render gì cả — đúng hiện tượng chủ dự án thấy. Được yêu cầu trực tiếp "kiểm tra và
+  fix", Claude Code tự sửa: đổi điều kiện sang kiểm tra đúng `ord.length === 5`, áp dụng ở cả 2 nơi
+  (nơi hiển thị tự chữa luôn cho phiên đã lỡ lưu hỏng từ trước, không cần người dùng xoá dữ liệu).
+  Xác nhận bằng Chrome headless (CDP): tiêm thẳng `aptis_active_v1` với `ord: []` vào localStorage,
+  tải lại trang — trước khi sửa sẽ trống, sau khi sửa hiện đủ 5 câu trong khu kéo thả (đếm DOM xác
+  nhận). `tsc`+`build`+`check_data.py` (8034 id)+`npm run test:regression` (4/4) đều PASS. Thêm hàng
+  42 vào `TASKS.md`, chờ `git push` để deploy.

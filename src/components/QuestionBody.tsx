@@ -824,7 +824,9 @@ export const QuestionBody: React.FC<{
 
   if (t === 'r2') {
     const d = it.d as ReadingP2Item;
-    const poolOrd = it.ord || [0, 1, 2, 3, 4];
+    // Cùng lý do với App.tsx: phải kiểm tra đúng 5 phần tử, không chỉ dựa vào truthy, vì
+    // mảng rỗng [] vẫn "có" với `||` và sẽ làm khu kéo thả trống hẳn nếu ord từng bị hỏng.
+    const poolOrd = it.ord?.length === 5 ? it.ord : [0, 1, 2, 3, 4];
     // Tương thích dữ liệu lịch sử cũ (chưa có placed): coi ord lúc đó là đã xếp đủ 5 vị trí.
     const placed = it.placed ?? (rev ? poolOrd : []);
     const pool = poolOrd.filter((v) => !placed.includes(v));

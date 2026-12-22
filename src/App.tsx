@@ -164,7 +164,10 @@ export const App: React.FC = () => {
       ...s,
       items: s.items.map((it) => {
         if (it.t === 'r2') {
-          return { ...it, ord: it.ord || shuf([0, 1, 2, 3, 4]), placed: it.placed || [] };
+          // `it.ord || shuf(...)` không thay thế được mảng rỗng `[]` (vẫn là giá trị "có" với
+          // JS `||`), khiến khu kéo thả trống hẳn nếu ord từng bị lưu sai thành []. Kiểm tra
+          // đúng 5 phần tử thay vì chỉ dựa vào truthy.
+          return { ...it, ord: it.ord?.length === 5 ? it.ord : shuf([0, 1, 2, 3, 4]), placed: it.placed || [] };
         }
         if ((it.t === 'g' || it.t === 'l1') && !it.ord) {
           const d = it.d as GrammarItem | ListeningP1Item;
