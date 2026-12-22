@@ -581,8 +581,6 @@ export const App: React.FC = () => {
       const meta = PART_META[cfg.t];
       const unit = cfg.t === 'g' || cfg.t === 'l1' ? 'câu' : 'bài';
       const opts = mixSizes(cfg.t, cfg.ownLen + cfg.realLen);
-      const bothSources = cfg.ownLen > 0 && cfg.realLen > 0;
-      const real = realItemCount(cfg.ownLen, cfg.realLen, cfg.n, state.ratio);
       return (
         <>
           <PageHeader title="Luyện trộn" onBack={returnToTopics} />
@@ -601,31 +599,6 @@ export const App: React.FC = () => {
                   {v}
                 </button>
               ))}
-          </div>
-          <h2>{bothSources ? 'Tỉ lệ mong muốn' : 'Nguồn đề'}</h2>
-          <div className="card">
-            {bothSources ? (
-              <>
-                <div className="row">
-                  <b className="grow">Thực tế {state.ratio}%</b>
-                  <b>Tự soạn {100 - state.ratio}%</b>
-                </div>
-                <input type="range" min={0} max={100} step={10} value={state.ratio}
-                  aria-label="Tỉ lệ đề thực tế"
-                  onChange={(e) => {
-                    const ratio = Number(e.target.value);
-                    updateState((p) => ({ ...p, ratio }));
-                  }}
-                />
-                <p className="m" role="status">
-                  Bộ đề gồm {real} {unit} thực tế và {cfg.n - real} {unit} tự soạn.
-                  {Math.round(cfg.n * state.ratio / 100) > cfg.realLen && ` Hiện chỉ có ${cfg.realLen} ${unit} thực tế.`}
-                  {cfg.n - Math.round(cfg.n * state.ratio / 100) > cfg.ownLen && ` Hiện chỉ có ${cfg.ownLen} ${unit} tự soạn.`}
-                </p>
-              </>
-            ) : (
-              <p className="m">{cfg.realLen ? 'Phần này chỉ có đề thực tế.' : 'Phần này chỉ có đề tự soạn.'}</p>
-            )}
           </div>
           <br />
           {errMsg && <p role="alert">{errMsg}</p>}
@@ -740,7 +713,9 @@ export const App: React.FC = () => {
           <div className="card col">
             <b>Ưu tiên đề thực tế {mockRatio}% · Tự soạn {100 - mockRatio}%</b>
             {mockMode === 'mixed' && <input type="range" aria-label="Tỷ lệ đề thực tế khi thi thử" min={0} max={100} step={10} value={mockRatio} onChange={e => updateState(p => ({ ...p, ratio: Number(e.target.value) }))} />}
-            <p className="m">{mockMix ? `Theo nguồn hiện có: ${mockMix.real} mục thực tế (${Math.round(100 * mockMix.real / Math.max(1, mockMix.real + mockMix.own))}%), ${mockMix.own} mục tự soạn${mockMix.missing ? `, thiếu ${mockMix.missing} mục` : ''}. ${mockMode === 'standard' && mockMix.own ? 'Kho đề thực tế chưa đủ; chế độ chuẩn phải bù đề tự soạn.' : 'Tự động bù từ nhóm còn lại khi thiếu.'}` : 'Đang kiểm tra nguồn đề…'}</p>
+            {mockMix && mockMix.missing > 0 ? (
+              <p className="m" role="alert">Kho đề hiện chưa đủ, thiếu {mockMix.missing} mục — chưa thể bắt đầu.</p>
+            ) : null}
           </div>
           {errMsg ? <div className="card m">{errMsg}</div> : null}
           <button type="button" className="btn" disabled={loading || !mockMix || mockMix.missing > 0} onClick={() => startMock(m)}>

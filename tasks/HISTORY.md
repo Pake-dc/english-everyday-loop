@@ -7,6 +7,17 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-22** — Đợt 45 (bổ sung, Claude Code trực tiếp theo yêu cầu "xóa giúp tôi"). Chủ dự án chỉ ra
+  2 chỗ hiển thị thông tin "nguồn đề" (thực tế/tự soạn) gây rối, kèm 2 ảnh chụp cụ thể. Hỏi lại phạm vi
+  qua `AskUserQuestion`, chủ dự án xác nhận: (1) thẻ chi tiết "Thi thử" — chỉ xóa câu giải thích kỹ thuật
+  "Theo nguồn hiện có: X mục thực tế (Y%)..." (giữ dòng tiêu đề tỷ lệ + thanh trượt ở "Thi thử trộn"; khi
+  thiếu dữ liệu vẫn hiện 1 câu cảnh báo đơn giản "Kho đề hiện chưa đủ, thiếu N mục"); (2) màn "Luyện trộn"
+  (luyện trộn theo chủ đề Kỹ năng) — xóa hẳn cả mục "Nguồn đề"/"Tỉ lệ mong muốn" (kể cả thanh trượt), chỉ
+  giữ "Số câu" + nút bắt đầu. Đã sửa `App.tsx`, bỏ luôn biến `real`/`bothSources` không dùng nữa. `tsc`+
+  `build`+`check_data`(8034 id)+`test:regression`(5/5) PASS. Dựng Chrome headless kiểm trực tiếp: thẻ
+  "Thi thử rút gọn" hết câu kỹ thuật, màn "Luyện trộn" (Ngữ pháp) chỉ còn Số câu + nút, bấm "Bắt đầu · 10
+  câu" chạy đúng 10 câu không lỗi console. Đã `git push` `main`, GitHub Actions deploy.
+
 - **2026-12-22** — Đợt 45 (QC xong, deploy). Codex triển khai FIX-A (nhãn "Core" xám thay ô trống ở
   dòng Ngữ pháp/Từ vựng, kèm câu giải thích) và FIX-B (panel "cách tính điểm" có thêm bảng mốc điểm
   4 kỹ năng × 5 bậc, dựng trực tiếp từ `CUT`/`LV`). Claude Code (BA/QC) rà lại độc lập: đọc diff xác
