@@ -711,3 +711,15 @@ thêm dòng mới ở trên cùng.
   từng lựa chọn. Không sai đáp án/ngữ pháp, chỉ là lỗi chất lượng văn bản (khó đọc, lặp máy móc). Mở
   `dot43-loi-lap-cau-giai-thich-ngu-phap.md`, thêm hàng 43 vào `TASKS.md`, đề nghị thêm assertion chặn
   tái diễn vào `check_data.py`. Chưa code, chờ Codex viết lại 1.673 câu bị lỗi.
+
+- **2026-12-22 · Đợt 43 (mở rộng phạm vi): xuống hàng theo 3 đoạn cho toàn bộ Ngữ pháp.** Chủ dự án
+  góp ý thêm: giải thích đang dồn hết thành 1 hàng rất dài, khó đọc — cần xuống hàng khi nội dung khác
+  nhau. Hỏi lại phạm vi/cấu trúc qua `AskUserQuestion`, chủ dự án chọn: áp dụng cho toàn bộ 3.822 câu
+  (không chỉ 1.673 câu đang sửa lỗi lặp), cấu trúc 3 đoạn (Giải thích đáp án đúng / Phân tích từng lựa
+  chọn / Dịch), không xuống hàng riêng cho từng lựa chọn. Claude Code cập nhật trước phần hạ tầng an
+  toàn (không đổi hành vi hiện tại): `QuestionBody.tsx` tách `e` theo `\n\n` thành các `<p>` trong
+  `.why.col` — kiểm bằng Chrome headless xác nhận dữ liệu cũ (1 đoạn) vẫn hiện y hệt như trước, dữ
+  liệu mẫu 3 đoạn hiện đúng 3 `<p>` tách bạch, không có `tsc`/`build`/`check_data` nào gãy vì data
+  chưa đổi. Cập nhật chuẩn `CLAUDE.md`/`AGENTS.md` và mở rộng AC `dot43` cho Codex: viết lại toàn bộ
+  3.822 câu theo cấu trúc 3 đoạn, gộp chung với yêu cầu hết lặp câu, kèm thay đổi tương ứng cho
+  `check_data.py` (đổi assertion cấm `\n` thành yêu cầu đúng 2 lần `\n\n`). Chưa đổi `grammar.json`.
