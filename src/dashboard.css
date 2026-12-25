@@ -22,17 +22,59 @@
   font-size: 1.35rem;
   font-weight: 800;
   letter-spacing: -.045em;
-  white-space: nowrap;
+  min-width: 0;
+  text-align: left;
   padding: 0;
-  gap: .22em;
+  gap: .35em;
 }
-.brand img { margin-right: .2em; }
-.brand span { color: var(--accent); }
+.brand img { flex: none; }
+.brand-label { line-height: 1.12; color: var(--accent); }
+.exam-switch {
+  display: inline-flex;
+  justify-self: start;
+  flex: none;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--bg);
+}
+.exam-switch > * {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding-inline: .9em;
+  border-radius: 14px;
+  font-size: .88rem;
+  font-weight: 800;
+  text-decoration: none;
+  color: var(--softink);
+}
+.exam-switch [aria-current] {
+  background: var(--brand);
+  color: #fff;
+}
+.exam-switch a:hover, .exam-switch a:focus-visible { background: var(--soft); }
+@media (max-width: 1140px) {
+  .site-header .shell {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 6px 12px;
+    padding-block: 9px;
+  }
+  .site-header .brand { grid-area: 1 / 1 / 2 / 3; justify-self: start; }
+  .site-header .headerUtils { grid-area: 1 / 3; }
+  .site-header .main-nav { grid-area: 2 / 2 / 3 / 4; justify-self: end; }
+  .site-header .exam-switch { grid-area: 2 / 1; }
+}
+@media (max-width: 899px) {
+  .site-header .main-nav { grid-area: auto; justify-self: stretch; }
+}
 .main-nav {
   display: flex;
   align-self: stretch;
   gap: clamp(12px, 2.4vw, 40px);
-  margin-right: 5%;
+  margin-right: 0;
 }
 .main-nav button {
   position: relative;

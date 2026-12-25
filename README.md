@@ -1,7 +1,6 @@
-# Aptis Mỗi Ngày
+# English Everyday
 
-Web app luyện thi Aptis ESOL General: Đọc, Nghe, Viết, Nói, Ngữ pháp. Thi thử có
-đếm giờ, chấm điểm, xếp bậc CEFR. Ưu tiên điện thoại (PWA, Add to Home Screen).
+Web app luyện thi Aptis ESOL General và VSTEP bậc 3–5. Mỗi chế độ có phần luyện kỹ năng và thi thử có đồng hồ. Ứng dụng hỗ trợ thêm vào màn hình chính (PWA).
 
 ## Chạy thử (dev)
 ```
@@ -24,6 +23,7 @@ và deploy lên GitHub Pages: https://pake-dc.github.io/english-everyday-loop/
 - `src/`: mã nguồn React + TypeScript (App, Runner, QuestionBody, scoring, storage…)
 - `public/data/*.json`: dữ liệu câu hỏi theo từng kỹ năng; `public/data/audio/`: file nghe
 - `public/data/images/`: ảnh đề Viết/Nói
+- `src/vstep/` và `public/data/vstep/`: giao diện và dữ liệu VSTEP
 - `tools/check_data.py`: kiểm tra dữ liệu (đủ trường, không trùng `id`)
 - `tools/gen_audio.py`: tạo giọng đọc cho Nghe P2/P3 bằng giọng hệ thống macOS (miễn phí)
 - `../HANDOFF.md`: hiện trạng dữ liệu, phần còn thiếu

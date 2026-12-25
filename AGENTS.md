@@ -1,4 +1,4 @@
-# Hướng dẫn cho AI
+# Hướng dẫn cho AI · English Everyday
 
 - Đọc `../AI_VIBE_CODE_STANDARD.md` (điều phối SA/BA-UX-QC/Dev) và `../HANDOFF.md`
   (hiện trạng dữ liệu, phần còn thiếu) trước khi sửa.
@@ -15,3 +15,6 @@
 - Giải thích Ngữ pháp (`e`): nêu nguyên văn đáp án `o[a]` và phân tích nguyên văn từng lựa chọn, kèm bản dịch đầy đủ. App xáo vị trí đáp án, vì vậy không ghi chữ cái A/B/C/D theo thứ tự gốc trong lời giải. Viết thành **3 đoạn cách nhau bằng dấu xuống hàng kép `\n\n`** (không xuống hàng cho từng lựa chọn riêng): (1) "Đáp án đúng: ... Giải thích: ..."; (2) "Phân tích từng lựa chọn: ..." — các lựa chọn viết liền trong cùng đoạn này, mỗi lựa chọn sai nêu lý do **riêng** của nó, không dán lại nguyên văn câu giải thích đáp án đúng, không lặp lại y hệt giữa các lựa chọn; (3) "Dịch: ...".
 - Audio luyện nghe: tạo bằng `tools/gen_audio.py` (giọng hệ thống, miễn phí);
   giọng người thật/TTS trả phí thì bỏ vào `../Voice luyen nghe/` chờ xử lý.
+
+- VSTEP (`src/vstep/`, `public/data/vstep/`) có khóa lưu phiên và lịch sử riêng.
+  Sửa câu hỏi ở `tools/vstep/content/`, rồi chạy `npm run build:vstep-data` và `npm run test:vstep`.

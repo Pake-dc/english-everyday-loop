@@ -10,7 +10,9 @@
     "check:data": "python3 tools/check_data.py && npm run check:counts",
     "gen:counts": "node tools/gen_part_counts.mjs",
     "check:counts": "node tools/gen_part_counts.mjs --check",
-    "test:regression": "esbuild tests/regression-39-41.test.ts --bundle --platform=node --format=esm --outfile=/tmp/aptis-regression-39-41.mjs && node --test /tmp/aptis-regression-39-41.mjs"
+    "test:regression": "esbuild tests/regression-39-41.test.ts --bundle --platform=node --format=esm --outfile=/tmp/aptis-regression-39-41.mjs && node --test /tmp/aptis-regression-39-41.mjs",
+    "test:vstep": "esbuild tests/vstep.test.ts --bundle --platform=node --format=esm --outfile=/tmp/vstep.test.mjs && node --test /tmp/vstep.test.mjs",
+    "build:vstep-data": "python3 tools/vstep/build_data.py"
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",

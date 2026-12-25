@@ -1,6 +1,6 @@
 {
-  "name": "Ôn Tiếng Anh Mỗi Ngày",
-  "short_name": "Ôn Tiếng Anh",
+  "name": "English Everyday",
+  "short_name": "English Everyday",
   "description": "Luyện tiếng Anh theo kỹ năng và thi thử có tính giờ",
   "start_url": "./",
   "display": "standalone",

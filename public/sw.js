@@ -1,4 +1,4 @@
-const CACHE = 'aptis-shell-v9';
+const CACHE = 'aptis-shell-v10';
 const HTML_TIMEOUT_MS = 1500;
 
 const save = async (request, response) => {
@@ -13,15 +13,20 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    const shell = await fetch('./');
-    if (!shell.ok) throw new Error('Cannot install app shell');
-    await cache.put('./', shell.clone());
-    await cache.put('./index.html', shell.clone());
-    const html = await shell.text();
-    const assets = [...html.matchAll(/(?:src|href)=["'](\.\/assets\/[^"']+\.(?:js|css))["']/g)]
-      .map((match) => match[1]);
-    // The cached HTML must always have its matching hashed JS/CSS available offline.
-    await cache.addAll(assets);
+    const assets = new Set();
+    for (const route of ['./', './vstep/']) {
+      const page = new URL(route, self.registration.scope);
+      const shell = await fetch(page);
+      if (!shell.ok) throw new Error(`Cannot install app shell at ${page.pathname}`);
+      await cache.put(page, shell.clone());
+      await cache.put(new URL('index.html', page), shell.clone());
+      const html = await shell.text();
+      for (const [, path] of html.matchAll(/(?:src|href)=["']((?:\.\.\/|\.\/)assets\/[^"']+\.(?:js|css))["']/g)) {
+        assets.add(new URL(path, page).href);
+      }
+    }
+    // Both cached pages need their entry bundles and shared chunks offline.
+    await cache.addAll([...assets]);
     await Promise.all(['./manifest.webmanifest', './icon-180.png', './book.svg']
       .map((url) => cache.add(url).catch(() => {})));
   })());
@@ -45,7 +50,7 @@ self.addEventListener('fetch', (event) => {
   if (request.headers.has('range') || /\.(?:m4a|mp3|wav|ogg)$/i.test(url.pathname)) return;
 
   const isAsset = /\/assets\/[^/]+-[\w-]{8}\.(?:js|css|woff2|webp)$/.test(url.pathname);
-  const isJson = /\/data\/[^/]+\.json$/.test(url.pathname);
+  const isJson = /\/data\/(?:[^/]+\/)*[^/]+\.json$/.test(url.pathname);
   const isHtml = request.mode === 'navigate' || /\/(?:index\.html)?$/.test(url.pathname);
 
   if (isAsset) {

@@ -34,16 +34,40 @@ export function Icon({ name, size = 20 }: { name: keyof typeof paths; size?: num
 const tabs = [['home', 'Kỹ năng'], ['mock', 'Thi thử'], ['res', 'CEFR Level']] as const;
 export type Tab = typeof tabs[number][0];
 
+type Exam = 'Aptis' | 'VSTEP';
+
+export function ExamSwitch({ exam }: { exam: Exam }) {
+  return (
+    <nav className="exam-switch" aria-label="Chế độ ôn luyện">
+      {(['Aptis', 'VSTEP'] as const).map((label) => label === exam ? (
+        <span key={label} aria-current="page">{label}</span>
+      ) : (
+        <a key={label} href={label === 'Aptis' ? '../' : './vstep/'} aria-label={`Chuyển sang ${label}`}>{label}</a>
+      ))}
+    </nav>
+  );
+}
+
+export function AppBrand({ exam, onHome }: { exam: Exam; onHome?: () => void }) {
+  const logo = (
+    <>
+      <img src={exam === 'Aptis' ? './book.svg' : '../book.svg'} width="42" height="42" alt="" />
+      <span className="brand-label">English Everyday</span>
+    </>
+  );
+  return onHome ? (
+    <button className="brand" type="button" onClick={onHome} aria-label="English Everyday · Trang chủ">
+      {logo}
+    </button>
+  ) : <div className="brand">{logo}</div>;
+}
+
 export function AppHeader({ tab, onNavigate }: { tab: Tab; onNavigate?: (id: Tab) => void }) {
-  const logo = <><img src="./book.svg" width="42" height="42" alt="" />Aptis<span>Mỗi Ngày</span></>;
   return (
     <header className="site-header">
       <div className="shell">
-        {onNavigate ? (
-          <button className="brand" type="button" onClick={() => onNavigate('home')} aria-label="Aptis Mỗi Ngày · Trang chủ">
-            {logo}
-          </button>
-        ) : <div className="brand">{logo}</div>}
+        <AppBrand exam="Aptis" onHome={onNavigate && (() => onNavigate('home'))} />
+        <ExamSwitch exam="Aptis" />
         {onNavigate && (
           <nav className="main-nav" aria-label="Điều hướng chính">
             {tabs.map(([id, label]) => (

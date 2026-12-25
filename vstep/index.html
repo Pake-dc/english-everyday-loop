@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>English Everyday · VSTEP</title>
+  <meta name="description" content="Luyện 4 kỹ năng và thi thử VSTEP bậc 3–5 có đồng hồ đếm giờ." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="English Everyday" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="../icon-180.png" />
+  <link rel="icon" type="image/svg+xml" href="../book.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('aptis_theme_v1');
+        var dark = saved === 'dark' || saved === 'light' ? saved === 'dark'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+        var px = Number(localStorage.getItem('aptis_fontsize'));
+        if ([14, 16, 18, 20].indexOf(px) >= 0) document.documentElement.style.fontSize = px + 'px';
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/vstep/main.tsx"></script>
+</body>
+</html>

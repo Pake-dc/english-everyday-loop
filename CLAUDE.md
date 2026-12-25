@@ -1,4 +1,4 @@
-# Hướng dẫn cho AI
+# Hướng dẫn cho AI · English Everyday
 
 - Đọc `../AI_VIBE_CODE_STANDARD.md` (điều phối SA/BA-UX-QC/Dev) và `../HANDOFF.md`
   (hiện trạng dữ liệu, phần còn thiếu) trước khi sửa.
@@ -25,3 +25,6 @@
   `../Voice luyen nghe/` chờ xử lý riêng.
 
 - Kiểm tra hồi quy Thi thử, chấm điểm, đồng hồ và khôi phục phiên: `npm run test:regression`.
+
+- VSTEP (`src/vstep/`, `public/data/vstep/`) có khóa lưu phiên và lịch sử riêng.
+  Sửa câu hỏi ở `tools/vstep/content/`, rồi chạy `npm run build:vstep-data` và `npm run test:vstep`.
