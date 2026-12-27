@@ -67,7 +67,7 @@ export const App: React.FC = () => {
   );
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
   const mockMode = state.mockMode ?? 'standard';
-  const mockRatio = mockMode === 'standard' ? 100 : Math.min(100, Math.max(0, state.ratio));
+  const mockRatio = mockMode === 'standard' ? 100 : 0;
   const [mockMix, setMockMix] = useState<{ real: number; own: number; missing: number } | null>(null);
   useEffect(() => {
     setMockMix(null);
@@ -732,7 +732,7 @@ export const App: React.FC = () => {
         <>
           <PageHeader title={m.id === 'full' ? 'Thi thử đầy đủ' : 'Thi thử ' + m.n.toLowerCase()}
             onBack={() => goTab('mock')} />
-          <p className="sub">{mockMode === 'standard' ? 'Thi thử chuẩn' : 'Thi thử trộn'} · {MOCK_DESC[m.id]}</p>
+          <p className="sub">{mockMode === 'standard' ? 'Bám sát đề thi thật' : 'Mở rộng · đề sưu tầm'} · {MOCK_DESC[m.id]}</p>
           <div className="row" style={{ gap: '0.625rem', marginBottom: '0.875rem' }}>
             <div className="statbox grow">
               <div className="m">Số mục làm bài</div>
@@ -744,8 +744,7 @@ export const App: React.FC = () => {
             </div>
           </div>
           <div className="card col">
-            <b>Ưu tiên đề thực tế {mockRatio}% · Tự soạn {100 - mockRatio}%</b>
-            {mockMode === 'mixed' && <input type="range" aria-label="Tỷ lệ đề thực tế khi thi thử" min={0} max={100} step={10} value={mockRatio} onChange={e => updateState(p => ({ ...p, ratio: Number(e.target.value) }))} />}
+            <b>{mockMode === 'standard' ? 'Bám sát đề thi thật' : 'Đề mở rộng · tự soạn và sưu tầm'}</b>
             {mockMix && mockMix.missing > 0 ? (
               <p className="m" role="alert">Kho đề hiện chưa đủ, thiếu {mockMix.missing} mục — chưa thể bắt đầu.</p>
             ) : null}
@@ -773,10 +772,10 @@ export const App: React.FC = () => {
         <h1>Thi thử Aptis</h1>
         <p className="sub">Chọn bài thi theo thời gian và kỹ năng bạn muốn kiểm tra.</p>
         <div className="seg" aria-label="Chế độ thi thử">
-          <button type="button" className={mockMode === 'standard' ? 'sel' : ''} aria-pressed={mockMode === 'standard'} onClick={() => updateState(p => ({ ...p, mockMode: 'standard' }))}>Thi thử chuẩn</button>
-          <button type="button" className={mockMode === 'mixed' ? 'sel' : ''} aria-pressed={mockMode === 'mixed'} onClick={() => updateState(p => ({ ...p, mockMode: 'mixed' }))}>Thi thử trộn</button>
+          <button type="button" className={mockMode === 'standard' ? 'sel' : ''} aria-pressed={mockMode === 'standard'} onClick={() => updateState(p => ({ ...p, mockMode: 'standard', ratio: 0 }))}>Bám sát</button>
+          <button type="button" className={mockMode === 'mixed' ? 'sel' : ''} aria-pressed={mockMode === 'mixed'} onClick={() => updateState(p => ({ ...p, mockMode: 'mixed', ratio: 0 }))}>Mở rộng</button>
         </div>
-        <p className="m">{mockMode === 'standard' ? 'Ưu tiên 100% nguồn thực tế. Khi thiếu, app báo số mục tự soạn được bù trước giờ thi.' : `Thực tế ${mockRatio}% · tự soạn ${100 - mockRatio}%. Điều chỉnh tỷ lệ trước khi bắt đầu.`}</p>
+        <p className="m">{mockMode === 'standard' ? 'Bám sát đề thi thật: ưu tiên 100% nguồn thực tế. Khi thiếu, app báo số mục tự soạn được bù trước giờ thi.' : 'Mở rộng: 100% đề do app tự soạn và sưu tầm thêm (ngoài đề thi thật).'}</p>
         {MOCK_CONFIGS.map((m) => (
           <button key={m.id} type="button" className={`card examRow ${m.id}`} onClick={() => {
             setMockDetail(m);
