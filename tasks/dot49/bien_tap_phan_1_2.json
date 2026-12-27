@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "gt_08",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Danh từ đếm được và không đếm được",
+  "desc": "Biết khi nào nói a, some và khi nào phải thêm bottle, piece.",
+  "level": "A1–A2",
+  "relatedTopic": "Danh từ không đếm được",
+  "usages": [
+   {
+    "code": "8.1",
+    "title": "Phân biệt danh từ đếm được và không đếm được",
+    "lead_example": {
+     "en": "I eat a banana every day. / I eat rice every day.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Đặc điểm",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Đếm được (countable)",
+       "có số ít/số nhiều, đếm được bằng số",
+       "a banana, bananas, one/two bananas"
+      ],
+      [
+       "Không đếm được (uncountable)",
+       "chỉ có một dạng, không đếm bằng số",
+       "rice (không nói \"one rice\", \"two rices\")"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "Danh từ đếm được: có số ít/số nhiều, đếm được. Danh từ không đếm được: chỉ một dạng, không đếm trực tiếp."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "8.2",
+    "title": "Nói về thứ không đếm từng đơn vị như đồ ăn, nước uống, thông tin hoặc lời khuyên",
+    "lead_example": {
+     "en": "We need water.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Danh từ thường gặp",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "water — nước",
+       "We need water."
+      ],
+      [
+       "milk — sữa",
+       "We have some milk."
+      ],
+      [
+       "rice — gạo, cơm",
+       "Do we have any rice?"
+      ],
+      [
+       "bread — bánh mì",
+       "I'll buy some bread."
+      ],
+      [
+       "paper — giấy",
+       "We need some paper for the printer."
+      ],
+      [
+       "time — thời gian",
+       "We don't have much time."
+      ],
+      [
+       "money — tiền",
+       "We have a little money left."
+      ],
+      [
+       "information — thông tin",
+       "I need some information about the airport bus."
+      ],
+      [
+       "advice — lời khuyên",
+       "Can you give me some advice about buying a laptop?"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Không dùng a/an ngay trước và không thêm -s: water, milk, rice, bread, paper, time, money. Khi làm chủ ngữ, danh từ không đếm được đi với is/has (The milk is cold.).",
+    "summary": [
+     "Không dùng a/an ngay trước và không thêm -s cho danh từ không đếm được.",
+     "Khi làm chủ ngữ, danh từ không đếm được đi với is/has."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "8.3",
+    "title": "Nêu lượng bằng đơn vị phù hợp",
+    "lead_example": {
+     "en": "Two bottles of water, please.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "a/an + đơn vị + of + danh từ không đếm được",
+       "a bottle of water · a bag of rice · a piece of paper"
+      ],
+      [
+       "Số lượng + đơn vị số nhiều + of + danh từ không đếm được",
+       "two bottles of water · three bags of rice · four pieces of paper"
+      ]
+     ]
+    },
+    "note": "So sánh cách đếm: một chai nước = one bottle of water, hai chai nước = two bottles of water, một tờ giấy = a piece of paper, hai tờ giấy = two pieces of paper, một ít bánh mì = some bread, hai lát bánh mì = two slices of bread. Số lượng đi với từ chỉ đơn vị (bottles, pieces, slices…), còn danh từ không đếm được (water, paper, bread…) giữ nguyên.",
+    "summary": [
+     "Muốn nói lượng cụ thể, thêm đơn vị: a/an + đơn vị + of + danh từ không đếm được.",
+     "Số lượng + đơn vị số nhiều + of + danh từ: số lượng đi với đơn vị, còn danh từ không đếm được giữ nguyên."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "8.4",
+    "title": "some/any/many/few với đếm được; some/any/much/little với không đếm được",
+    "lead_example": {
+     "en": "We didn't take many photographs. / We didn't do much shopping.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Dùng với"
+     ],
+     "rows": [
+      [
+       "Đếm được số nhiều",
+       "some, any, many, few (We sang some songs. / I have a few jobs to do.)"
+      ],
+      [
+       "Không đếm được",
+       "some, any, much, little (We listened to some music. / I have a little work to do.)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "many/few đi với danh từ đếm được số nhiều; much/little đi với danh từ không đếm được."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "8.5",
+    "title": "Một từ có thể vừa đếm được vừa không đếm được, với nghĩa khác nhau",
+    "lead_example": {
+     "en": "Did you hear a noise? (đếm được) / There's too much noise. (không đếm được)",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Đếm được",
+      "Không đếm được"
+     ],
+     "rows": [
+      [
+       "a paper (một tờ báo)",
+       "paper (giấy — chất liệu)"
+      ],
+      [
+       "a hair (một sợi tóc)",
+       "hair (tóc nói chung)"
+      ],
+      [
+       "a room (một căn phòng)",
+       "room (không gian, chỗ trống)"
+      ],
+      [
+       "an experience (một trải nghiệm)",
+       "experience (kinh nghiệm nói chung)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "Nhiều danh từ có cả dạng đếm được và không đếm được với nghĩa khác nhau tùy ngữ cảnh."
+    ],
+    "group": "Từ có hai nghĩa và ngoại lệ"
+   },
+   {
+    "code": "8.6",
+    "title": "Đồ uống (coffee/tea/beer...) thường không đếm được, nhưng đếm được khi chỉ một cốc/ly",
+    "lead_example": {
+     "en": "Two coffees and an orange juice, please.",
+     "vi": "Cho tôi hai cốc cà phê và một ly nước cam."
+    },
+    "rule_table": null,
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "Đồ uống thường không đếm được, nhưng khi gọi theo cốc/ly có thể dùng như danh từ đếm được."
+    ],
+    "group": "Từ có hai nghĩa và ngoại lệ"
+   },
+   {
+    "code": "8.7",
+    "title": "Một số danh từ luôn không đếm được trong tiếng Anh (khác với tiếng Việt)",
+    "lead_example": {
+     "en": "Where are you going to put all your furniture?",
+     "vi": "Bạn sẽ đặt tất cả đồ đạc ở đâu?"
+    },
+    "rule_table": {
+     "columns": [
+      "Luôn không đếm được"
+     ],
+     "rows": [
+      [
+       "accommodation, damage, behaviour, luck, permission, advice, traffic, bread, furniture, luggage/baggage, progress, weather, chaos, information, news, scenery, work"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I hope you have good weather. (không nói \"a good weather\")"
+      ],
+      [
+       "The news was very depressing. (không nói \"the news were\")"
+      ],
+      [
+       "We had a very good journey. (travel không đếm được, journey/trip mới đếm được)"
+      ]
+     ]
+    },
+    "note": "Không dùng a/an, không có dạng số nhiều với các danh từ này.",
+    "summary": [
+     "Một số danh từ luôn không đếm được trong tiếng Anh dù có vẻ đếm được trong tiếng Việt: advice, news, furniture, luggage, weather, information..."
+    ],
+    "group": "Từ có hai nghĩa và ngoại lệ"
+   },
+   {
+    "code": "68.2",
+    "title": "a/an chỉ dùng với danh từ đếm được số ít",
+    "lead_example": {
+     "en": "I want a banana. / There's been an accident.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I want a banana. (không nói \"I want banana\")"
+      ],
+      [
+       "Danh từ đếm được số nhiều có thể đứng một mình: I like bananas."
+      ]
+     ]
+    },
+    "note": "Danh từ không đếm được không dùng với a/an; thường dùng a... of: a bowl of rice, a piece of music, a drop of water. Có thể đứng một mình không kèm a/the/my: I eat rice every day.",
+    "summary": [
+     "Danh từ đếm được số ít luôn cần a/an/the/my... đi kèm.",
+     "Danh từ không đếm được không dùng với a/an, có thể đứng một mình hoặc với a... of."
+    ],
+    "group": "Bổ sung: a/an bắt buộc với số ít"
+   }
+  ]
+ },
+ {
+  "id": "gt_11",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Some, any, no, none",
+  "desc": "Nói có, hỏi có và báo hết.",
+  "level": "A1–A2",
+  "relatedTopic": "Some/any",
+  "usages": [
+   {
+    "code": "12.1",
+    "title": "Nói có một lượng hoặc một số thứ",
+    "lead_example": {
+     "en": "We have some eggs.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Với some"
+     ],
+     "rows": [
+      [
+       "Danh từ số nhiều",
+       "some eggs, some bananas"
+      ],
+      [
+       "Danh từ không đếm được",
+       "some milk, some rice"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Mẫu thường dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Nói có một số hoặc một lượng",
+       "have/has + some + danh từ",
+       "We have some eggs. · We have some rice."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nói có một số hoặc một lượng: some + danh từ số nhiều hoặc danh từ không đếm được."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "12.2",
+    "title": "Kiểm tra còn hay có thứ gì không",
+    "lead_example": {
+     "en": "Do we have any eggs?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Mẫu thường dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Kiểm tra có hay không",
+       "Do/Does...have + any + danh từ?",
+       "Do we have any eggs?"
+      ],
+      [
+       "Kiểm tra có gì ở một nơi",
+       "Is/Are there + any + danh từ?",
+       "Is there any milk in the fridge?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Kiểm tra có hay không: any trong câu hỏi."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "12.3",
+    "title": "Báo không có hoặc không còn",
+    "lead_example": {
+     "en": "We don't have any coffee.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Mẫu thường dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Báo không có hoặc hết",
+       "don't/doesn't have + any + danh từ",
+       "We don't have any coffee."
+      ],
+      [
+       "Báo một nơi không có hoặc hết",
+       "There isn't/aren't + any + danh từ",
+       "There aren't any free tables."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Báo không có hoặc hết: any trong câu phủ định."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "12.4",
+    "title": "Xin, mời hoặc hỏi khi mong câu trả lời \"có\": dùng some",
+    "lead_example": {
+     "en": "Can I have some water, please?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Mẫu thường dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Xin một lượng hoặc một số",
+       "Can I have + some + danh từ?",
+       "Can I have some water, please?"
+      ],
+      [
+       "Mời một lượng hoặc một số",
+       "Would you like + some + danh từ?",
+       "Would you like some tea?"
+      ],
+      [
+       "Hỏi khi mong câu trả lời \"có\"",
+       "Câu hỏi + some/something",
+       "Have you got something in your eyes?"
+      ]
+     ]
+    },
+    "note": "Đặt cạnh nhau để so sánh: Do we have any water? (kiểm tra) ↔ Can I have some water? (xin). Is there any tea? (kiểm tra) ↔ Would you like some tea? (mời). Any thường gặp trong câu hỏi kiểm tra và câu phủ định; some thường gặp trong câu khẳng định, lời xin và lời mời.",
+    "summary": [
+     "Xin hoặc mời: some."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "12.5",
+    "title": "some với danh từ đếm được số nhiều",
+    "lead_example": {
+     "en": "I've seen some good films recently.",
+     "vi": "Gần đây tôi đã xem được vài bộ phim hay."
+    },
+    "rule_table": {
+     "columns": [
+      "Nghĩa của some",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "một vài, một số lượng",
+       "Some friends of mine are coming to stay at the weekend."
+      ],
+      [
+       "một số, nhưng không phải tất cả",
+       "Some children learn very quickly (but not all children)."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Không dùng some khi nói về sự vật một cách tổng quát: I love bananas. (không nói \"some bananas\")",
+    "summary": [
+     "some + danh từ số nhiều: một số lượng nhất định, hoặc một phần (không phải tất cả) — không dùng khi nói chung chung."
+    ],
+    "group": "Some, any mở rộng"
+   },
+   {
+    "code": "12.6",
+    "title": "Some trong câu khẳng định, any trong câu phủ định",
+    "lead_example": {
+     "en": "We bought some flowers. / We didn't buy any flowers.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We bought some flowers. / We didn't buy any flowers."
+      ],
+      [
+       "He's got some work to do. / He never does any work."
+      ],
+      [
+       "There's somebody at the door. / There isn't anybody at the door."
+      ],
+      [
+       "I want something to eat. / I don't want anything to eat."
+      ],
+      [
+       "She went out without any money. (mang nghĩa phủ định)"
+      ],
+      [
+       "He refused to eat anything. / Hardly anybody passed the examination."
+      ]
+     ]
+    },
+    "note": "Any cũng dùng trong các câu mang nghĩa phủ định (without any, refused to eat anything, hardly anybody...).",
+    "summary": [
+     "Khẳng định: some/somebody/something. Phủ định (và câu mang nghĩa phủ định): any/anybody/anything."
+    ],
+    "group": "Some, any mở rộng"
+   },
+   {
+    "code": "12.7",
+    "title": "Any sau if, và any với nghĩa \"bất kỳ cái nào cũng được\"",
+    "lead_example": {
+     "en": "If there are any letters for me, can you send them on?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "If there are any letters for me, can you send them on to this address?"
+      ],
+      [
+       "If anyone has any questions, I'll be pleased to answer them."
+      ],
+      [
+       "Let me know if you need anything."
+      ],
+      [
+       "I'm sorry for any trouble I've caused. (= if I have caused any trouble)"
+      ],
+      [
+       "You can catch any bus. They all go to the centre. (= không quan trọng xe nào)"
+      ],
+      [
+       "Come and see me any time you want."
+      ],
+      [
+       "We left the door unlocked. Anybody could have come in."
+      ]
+     ]
+    },
+    "note": "Any thường dùng sau if. Any/anybody/anything/anywhere cũng mang nghĩa \"cái nào/ai/khi nào cũng được, không quan trọng là cái gì\" — dùng cả trong câu khẳng định, không cần not.",
+    "summary": [
+     "Any thường dùng sau if.",
+     "Any (không có not) = \"bất kỳ cái nào cũng được, không quan trọng là cái gì\"."
+    ],
+    "group": "Some, any mở rộng"
+   },
+   {
+    "code": "12.8",
+    "title": "Somebody/someone/anybody/anyone: từ số ít nhưng thường đi với they/them/their",
+    "lead_example": {
+     "en": "Someone has forgotten their umbrella.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Someone is here to see you."
+      ],
+      [
+       "Someone has forgotten their umbrella. (= his or her umbrella)"
+      ],
+      [
+       "If anybody wants to leave early, they can. (= he or she can)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Somebody/anybody... là từ số ít nhưng thường dùng they/them/their để nhắc lại (tránh phân biệt giới tính)."
+    ],
+    "group": "Some, any mở rộng"
+   },
+   {
+    "code": "12.9",
+    "title": "No, none, nothing, nobody/no one, nowhere ở đầu câu hoặc sau động từ (không kèm not)",
+    "lead_example": {
+     "en": "No cars are allowed in the city centre.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "No cars are allowed in the city centre."
+      ],
+      [
+       "None of this money is mine."
+      ],
+      [
+       "\"What did you say?\" \"Nothing.\""
+      ],
+      [
+       "Nobody (hay no one) came to visit me while I was in hospital."
+      ],
+      [
+       "\"Where are you going?\" \"Nowhere. I'm staying here.\""
+      ],
+      [
+       "The house is empty. There's nobody living there."
+      ],
+      [
+       "She had no difficulty finding a job."
+      ]
+     ]
+    },
+    "note": "No/nothing/nobody... = not + any/anything/anybody. Khi đã dùng no/nothing/nobody, không dùng thêm động từ ở dạng phủ định (không nói 'I didn't say nothing').",
+    "summary": [
+     "No/nothing/nobody/nowhere = not + any/anything/anybody/anywhere.",
+     "Không kết hợp no/nothing/nobody với động từ phủ định."
+    ],
+    "group": "No, none, nobody"
+   },
+   {
+    "code": "12.10",
+    "title": "No + danh từ, và none (đứng một mình hoặc none of...)",
+    "lead_example": {
+     "en": "We had to walk home because there was no bus.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We had to walk home because there was no bus. (= there wasn't a bus)"
+      ],
+      [
+       "I've got no time. (= I haven't got any time)"
+      ],
+      [
+       "\"How much money have you got?\" \"None.\" (= no money)"
+      ],
+      [
+       "All the tickets have been sold. There are none left."
+      ],
+      [
+       "None of these shops, none of my money, none of it/them/us/you"
+      ],
+      [
+       "None of the shops were (hoặc was) open."
+      ]
+     ]
+    },
+    "note": "No luôn đi kèm danh từ; none đứng một mình hoặc với of. Sau none of + danh từ số nhiều, động từ chia số nhiều hoặc số ít đều được (số nhiều thường dùng hơn).",
+    "summary": [
+     "No + danh từ. None: đứng một mình hoặc none of + danh từ/đại từ."
+    ],
+    "group": "No, none, nobody"
+   },
+   {
+    "code": "12.11",
+    "title": "So sánh no-/any- khi any- mang nghĩa \"cái nào cũng được\"",
+    "lead_example": {
+     "en": "The exam was very easy. Anybody could have passed.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The exam was extremely difficult. Nobody passed. (= mọi người đều trượt)"
+      ],
+      [
+       "The exam was very easy. Anybody could have passed. (= bất kỳ ai)"
+      ],
+      [
+       "I'm so hungry. I could eat anything."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "No-: không có/không ai. Any- (không có not): bất kỳ cái nào cũng được."
+    ],
+    "group": "No, none, nobody"
+   },
+   {
+    "code": "12.12",
+    "title": "Nobody/no one thường đi với they/them/their",
+    "lead_example": {
+     "en": "Nobody enjoyed themselves.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Nobody phoned, did they?"
+      ],
+      [
+       "Nobody enjoyed themselves. (= himself or herself)"
+      ],
+      [
+       "No one in the class did their homework."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nobody/no one thường đi kèm they/them/their."
+    ],
+    "group": "No, none, nobody"
+   }
+  ],
+  "moreTopics": [
+   "Lượng từ"
+  ]
+ },
+ {
+  "id": "gt_12",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Much, many, a lot of, (a) few, (a) little",
+  "desc": "Nói nhiều hay ít, theo danh từ đếm được và không đếm được.",
+  "level": "A1–A2",
+  "relatedTopic": "Much/many",
+  "moreTopics": [
+   "A lot of",
+   "A few/a little",
+   "Lượng từ"
+  ],
+  "usages": [
+   {
+    "code": "13.1",
+    "title": "Hỏi số lượng",
+    "lead_example": {
+     "en": "How many students are coming?",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ số nhiều đếm được",
+       "many",
+       "many students, many chairs, many tickets"
+      ],
+      [
+       "Danh từ không đếm được",
+       "much",
+       "much milk, much time, much money"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Mẫu",
+      "Ví dụ",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "How many + danh từ số nhiều + …?",
+       "How many students are coming?",
+       "Eight students."
+      ],
+      [
+       "How many + danh từ số nhiều + …?",
+       "How many chairs do we need?",
+       "Ten chairs."
+      ],
+      [
+       "How much + danh từ không đếm được + …?",
+       "How much milk do we need?",
+       "One bottle."
+      ],
+      [
+       "How much + danh từ không đếm được + …?",
+       "How much time do we have?",
+       "Twenty minutes."
+      ]
+     ]
+    },
+    "note": "Much/many thường dùng trong câu phủ định và câu hỏi. Câu khẳng định thường dùng a lot of, như We have a lot of milk.",
+    "summary": [
+     "Chọn theo danh từ đứng sau: many + danh từ số nhiều đếm được · much + danh từ không đếm được.",
+     "Hỏi số lượng: How many + danh từ số nhiều…? · How much + danh từ không đếm được…?"
+    ],
+    "group": "Much, many"
+   },
+   {
+    "code": "13.2",
+    "title": "Nói lượng ít hoặc không nhiều trong câu phủ định",
+    "lead_example": {
+     "en": "We don't have much milk.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Còn ít hoặc không nhiều",
+      "Không có"
+     ],
+     "rows": [
+      [
+       "We don't have much milk.",
+       "We don't have any milk."
+      ],
+      [
+       "We don't have many eggs.",
+       "We don't have any eggs."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "don't/doesn't have + many + danh từ số nhiều",
+       "We don't have many eggs."
+      ],
+      [
+       "don't/doesn't have + much + danh từ không đếm được",
+       "We don't have much milk."
+      ],
+      [
+       "There aren't + many + danh từ số nhiều",
+       "There aren't many places left."
+      ],
+      [
+       "There isn't + much + danh từ không đếm được",
+       "There isn't much time left."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nói không nhiều: dùng many/much trong câu phủ định.",
+     "Trong câu phủ định: còn ít hoặc không nhiều thì dùng much/many, không có thì dùng any."
+    ],
+    "group": "Much, many"
+   },
+   {
+    "code": "13.3",
+    "title": "Much/many trong câu phủ định và câu hỏi; a lot (of) thường dùng hơn trong câu khẳng định",
+    "lead_example": {
+     "en": "We spent a lot of money. (không dùng 'much money')",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We didn't spend much money. (hay a lot of money)"
+      ],
+      [
+       "Do you know many people? (hay a lot of people)"
+      ],
+      [
+       "We spent a lot of money. (không dùng 'We spent much money')"
+      ],
+      [
+       "He goes out a lot. (không dùng 'He goes out much')"
+      ],
+      [
+       "We spent too much money. (too much/too many vẫn dùng được trong câu khẳng định)"
+      ]
+     ]
+    },
+    "note": "Much/many hay dùng trong câu phủ định và câu hỏi. Trong câu khẳng định (nói chung, không phải too much/too many), a lot (of) thường được dùng hơn much, nhất là trong văn nói; many vẫn dùng được nhưng a lot (of) phổ biến hơn.",
+    "summary": [
+     "Much/many: phổ biến trong câu phủ định/câu hỏi.",
+     "Câu khẳng định: a lot (of) thường dùng hơn much. Many vẫn dùng được. too much/too many luôn dùng được."
+    ],
+    "group": "Much, many"
+   },
+   {
+    "code": "13.4",
+    "title": "Nói có nhiều người, vật hoặc một lượng lớn",
+    "lead_example": {
+     "en": "I have a lot of work today.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ số nhiều đếm được",
+       "a lot of + danh từ số nhiều",
+       "a lot of cafés · a lot of books"
+      ],
+      [
+       "Danh từ không đếm được",
+       "a lot of + danh từ không đếm được",
+       "a lot of work · a lot of water"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Chủ ngữ + have/has + a lot of + danh từ",
+       "I have a lot of work today."
+      ],
+      [
+       "There are + a lot of + danh từ số nhiều",
+       "There are a lot of cafés on this street."
+      ],
+      [
+       "There is + a lot of + danh từ không đếm được",
+       "There is a lot of water in the bottle."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nói có nhiều: a lot of + danh từ số nhiều hoặc danh từ không đếm được.",
+     "Trong câu: chủ ngữ + have/has + a lot of + danh từ.",
+     "Danh từ số nhiều đi với There are; danh từ không đếm được đi với There is."
+    ],
+    "group": "A lot of, plenty of"
+   },
+   {
+    "code": "13.5",
+    "title": "A lot of/lots of/plenty of: dùng được với cả hai loại danh từ",
+    "lead_example": {
+     "en": "We've got plenty of time.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "a lot of luck, lots of time (không đếm được)"
+      ],
+      [
+       "a lot of friends, lots of people (số nhiều)"
+      ],
+      [
+       "We've got plenty of time. (plenty = nhiều hơn mức cần)"
+      ],
+      [
+       "I've had plenty to eat. I don't want any more."
+      ]
+     ]
+    },
+    "note": "Plenty of nghĩa là \"nhiều hơn mức cần thiết\", dùng được với cả danh từ không đếm được và số nhiều.",
+    "summary": [
+     "a lot of/lots of/plenty of: dùng với cả danh từ không đếm được và số nhiều."
+    ],
+    "group": "A lot of, plenty of"
+   },
+   {
+    "code": "13.6",
+    "title": "Các cách khác để nói \"nhiều\" (dùng khi viết)",
+    "lead_example": {
+     "en": "There are many people here, but not much time.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Many",
+      "Much"
+     ],
+     "rows": [
+      [
+       "= a large number of/ a great many/ a majority of/ a wide variety of/ a wide range of. Dùng với danh từ đếm được.",
+       "= a great deal of/ a large amount of... Dùng với danh từ không đếm được."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "many + much = A lot of/ lots of/ plenty of/ a (large) quantity of (dùng với cả danh từ đếm được và không đếm được).",
+    "summary": [
+     "Many đi với danh từ đếm được, much đi với danh từ không đếm được."
+    ],
+    "group": "A lot of, plenty of"
+   },
+   {
+    "code": "13.7",
+    "title": "Nói có một ít đồ đếm được",
+    "lead_example": {
+     "en": "We have a few eggs.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ số nhiều đếm được",
+       "a few + danh từ số nhiều",
+       "a few eggs · a few seats · a few students"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Có một vài món",
+       "We have a few eggs."
+      ],
+      [
+       "Có một vài chỗ trống",
+       "There are a few seats by the window."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Có một ít đồ đếm được: a few + danh từ số nhiều."
+    ],
+    "group": "(A) few, (a) little"
+   },
+   {
+    "code": "13.8",
+    "title": "Nói có một ít chất, thời gian hoặc tiền",
+    "lead_example": {
+     "en": "We have a little time before the class.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại danh từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ không đếm được",
+       "a little + danh từ không đếm được",
+       "a little milk · a little time · a little money"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Có một ít thời gian",
+       "We have a little time before the class."
+      ],
+      [
+       "Xin một ít sữa",
+       "Can I have a little milk, please?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Có một ít chất, thời gian hoặc tiền: a little + danh từ không đếm được."
+    ],
+    "group": "(A) few, (a) little"
+   },
+   {
+    "code": "13.9",
+    "title": "Little/few (không a) mang nghĩa phủ định; a little/a few mang nghĩa khẳng định hơn",
+    "lead_example": {
+     "en": "He has few friends. (= not many) / He has a few friends. (= some)",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cụm từ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "little/few (không a)",
+       "ít, không đủ (= not much/not many) — mang nghĩa phủ định"
+      ],
+      [
+       "a little/a few",
+       "một ít, một số (= some) — mang nghĩa khẳng định hơn"
+      ],
+      [
+       "very little/very few",
+       "rất ít"
+      ],
+      [
+       "only a little/only a few",
+       "chỉ một ít (mang nghĩa phủ định)"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We must be quick. There is little time. (= not enough time)"
+      ],
+      [
+       "He isn't popular. He has few friends."
+      ],
+      [
+       "Let's go and have a drink. We've got a little time before the train leaves."
+      ],
+      [
+       "\"Do you speak English?\" \"A little.\""
+      ],
+      [
+       "I have a few friends and we meet quite often."
+      ],
+      [
+       "He spoke little English, so it was difficult to communicate. / He spoke a little English, so we were able to communicate."
+      ],
+      [
+       "She has few problems. (= may mắn, ít gặp rắc rối) / She has a few problems. (= gặp một số rắc rối)"
+      ],
+      [
+       "We've only got a little time. / There were only a few houses. (mang nghĩa phủ định)"
+      ]
+     ]
+    },
+    "note": "Little/few không có a mang hàm ý thiếu, không đủ; a little/a few mang hàm ý có một chút/một số, đủ dùng. Only a little/only a few lại quay về nghĩa phủ định (chỉ có một ít).",
+    "summary": [
+     "little/few: ít, không đủ (phủ định). a little/a few: có một ít/một số (khẳng định hơn).",
+     "only a little/only a few: trở lại nghĩa phủ định."
+    ],
+    "group": "(A) few, (a) little"
+   }
+  ]
+ },
+ {
+  "id": "egu_88",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Both, either, neither; each, every; other, another",
+  "desc": "Nói về hai hoặc nhiều đối tượng, và cái còn lại.",
+  "level": "B1",
+  "focus": true,
+  "relatedTopic": null,
+  "moreTopics": [
+   "Nâng cao · Lượng từ",
+   "Lượng từ"
+  ],
+  "usages": [
+   {
+    "code": "15.1",
+    "title": "Both/neither/either + danh từ: dùng cho hai vật/người",
+    "lead_example": {
+     "en": "Both restaurants are very good.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Both restaurants are very good. (không nói 'the both restaurants')"
+      ],
+      [
+       "Neither restaurant is expensive."
+      ],
+      [
+       "We can go to either restaurant. I don't mind. (either = cái nào cũng được)"
+      ]
+     ]
+    },
+    "note": "Both/neither/either luôn dùng cho đúng hai đối tượng. Both = cả hai; neither = không cái nào; either = một trong hai, cái nào cũng được.",
+    "summary": [
+     "Both (cả hai) / neither (không cái nào) / either (một trong hai, cũng được): dùng cho hai vật/người."
+    ],
+    "group": "Both, either, neither"
+   },
+   {
+    "code": "15.2",
+    "title": "Both of/neither of/either of + the/these/my/Tom's... (bắt buộc có of, trừ both)",
+    "lead_example": {
+     "en": "Both of these restaurants are very good.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Both of these restaurants are very good."
+      ],
+      [
+       "Neither of the restaurants we went to was (hoặc were) expensive."
+      ],
+      [
+       "I haven't been to either of those restaurants."
+      ],
+      [
+       "Both my parents are from London. hay Both of my parents... (both không bắt buộc of)"
+      ],
+      [
+       "Both of us were very tired. (không nói 'Both us were')"
+      ],
+      [
+       "Neither of the children wants (hoặc want) to go to bed."
+      ]
+     ]
+    },
+    "note": "Trước us/you/them, bắt buộc phải có of sau both. Sau neither of, động từ chia số ít hoặc số nhiều đều được.",
+    "summary": [
+     "both of/neither of/either of + the/these/my.../us/you/them: bắt buộc of (riêng both trước danh từ hạn định có thể bỏ of)."
+    ],
+    "group": "Both, either, neither"
+   },
+   {
+    "code": "15.3",
+    "title": "Both/neither/either đứng một mình",
+    "lead_example": {
+     "en": "\"Do you want tea or coffee?\" \"Either. I don't mind.\"",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I couldn't decide which shirt to buy. I like both. (hay I like both of them)"
+      ],
+      [
+       "\"Is your friend British or American?\" \"Neither. She's Australian.\""
+      ],
+      [
+       "\"Do you want tea or coffee?\" \"Either. I don't mind.\""
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Both/neither/either có thể đứng một mình trong câu."
+    ],
+    "group": "Both, either, neither"
+   },
+   {
+    "code": "15.4",
+    "title": "Cấu trúc both...and..., neither...nor..., either...or...",
+    "lead_example": {
+     "en": "Both Ann and Tom were late.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Both Ann and Tom were late."
+      ],
+      [
+       "Neither Liz nor Robin came to the party."
+      ],
+      [
+       "She neither wrote nor phoned."
+      ],
+      [
+       "He's either Spanish or Italian."
+      ],
+      [
+       "Either you apologise or I'll never speak to you again."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "both...and... / neither...nor... / either...or...: các cặp liên từ tương ứng."
+    ],
+    "group": "Both, either, neither"
+   },
+   {
+    "code": "15.5",
+    "title": "So sánh either/neither/both (hai đối tượng) với any/none/all (nhiều hơn hai)",
+    "lead_example": {
+     "en": "There are two good hotels. You can stay at either of them.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Hai đối tượng",
+      "Nhiều hơn hai"
+     ],
+     "rows": [
+      [
+       "either/neither/both",
+       "any/none/all"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "There are two good hotels in the town. You can stay at either of them."
+      ],
+      [
+       "We tried two hotels. Neither of them had any rooms. / Both of them were full."
+      ],
+      [
+       "There are many good hotels in the town. You can stay at any of them."
+      ],
+      [
+       "We tried a lot of hotels. None of them had any rooms. / All of them were full."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Hai đối tượng: either/neither/both. Nhiều hơn hai: any/none/all."
+    ],
+    "group": "Both, either, neither"
+   },
+   {
+    "code": "15.6",
+    "title": "Each: nghĩ đến từng cái riêng lẻ; every: nghĩ đến cả nhóm (gần nghĩa all)",
+    "lead_example": {
+     "en": "Study each sentence carefully. / Every sentence must have a verb.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Study each sentence carefully. (= từng câu một)"
+      ],
+      [
+       "There were four books on the table. Each book was a different colour."
+      ],
+      [
+       "(chơi bài) At the beginning of the game, each player has three cards."
+      ],
+      [
+       "Every sentence must have a verb. (= all sentences in general)"
+      ],
+      [
+       "Carol has read every book in the library."
+      ],
+      [
+       "I would like to visit every country in the world. (= all the countries)"
+      ]
+     ]
+    },
+    "note": "Each thường dùng cho số lượng nhỏ, nhấn mạnh từng phần tử riêng lẻ. Every thường dùng cho số lượng lớn, nhấn mạnh toàn bộ như một nhóm, gần nghĩa all.",
+    "summary": [
+     "Each: từng cái riêng lẻ, số lượng nhỏ. Every: cả nhóm nói chung (gần nghĩa all), số lượng lớn."
+    ],
+    "group": "Each, every"
+   },
+   {
+    "code": "15.7",
+    "title": "Each dùng được cho hai đối tượng; every chỉ dùng cho ba trở lên; every dùng để chỉ tần suất",
+    "lead_example": {
+     "en": "In a football match, each team has 11 players.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "In a football match, each team has 11 players. (không nói 'every team')"
+      ],
+      [
+       "\"How often do you go shopping?\" \"Every day.\" (không nói 'each day')"
+      ],
+      [
+       "There's a bus every ten minutes. (không nói 'each ten minutes')"
+      ]
+     ]
+    },
+    "note": "Each (không phải every) dùng được cho đúng hai đối tượng. Every (không phải each) dùng để nói mức độ thường xuyên.",
+    "summary": [
+     "Each dùng được cho hai đối tượng; every thì không.",
+     "Every (không phải each) dùng để nói tần suất (every day, every ten minutes)."
+    ],
+    "group": "Each, every"
+   },
+   {
+    "code": "15.8",
+    "title": "Each of/every one of + the/these/us... (khác nhau giữa each và every khi đứng một mình)",
+    "lead_example": {
+     "en": "Read each of these sentences carefully.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Each",
+      "Every"
+     ],
+     "rows": [
+      [
+       "each + danh từ (each book)",
+       "every + danh từ (every book)"
+      ],
+      [
+       "each đứng một mình, hoặc each one",
+       "every one (không dùng every đứng một mình)"
+      ],
+      [
+       "each of the.../each of us/them",
+       "every one of.../every one of them (không nói 'every of...')"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "None of the rooms was the same. Each was different. (= each room)"
+      ],
+      [
+       "Read each of these sentences carefully."
+      ],
+      [
+       "Each of them is a different colour."
+      ],
+      [
+       "\"Have you read all these books?\" \"Yes, every one.\""
+      ],
+      [
+       "I've read every one of those books. (không nói 'every of those books')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Each: dùng một mình hoặc each of + the/these/us/them.",
+     "Every: không đứng một mình (dùng every one); every one of + the/these/them (không nói 'every of')."
+    ],
+    "group": "Each, every"
+   },
+   {
+    "code": "15.9",
+    "title": "Each có thể đứng giữa/cuối câu (sau chủ ngữ, hoặc cuối câu để chỉ đơn giá)",
+    "lead_example": {
+     "en": "These oranges cost 25 pence each.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The students were each given a book. (= Each student was given a book)"
+      ],
+      [
+       "These oranges cost 25 pence each."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Each có thể đứng giữa câu (sau chủ ngữ/trợ động từ) hoặc cuối câu (chỉ đơn giá mỗi cái)."
+    ],
+    "group": "Each, every"
+   },
+   {
+    "code": "15.10",
+    "title": "Everyone (một từ, chỉ người) khác every one (hai từ, chỉ cả người và vật)",
+    "lead_example": {
+     "en": "Everyone enjoyed the party. / He goes to every one of the parties.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Everyone enjoyed the party. (= Everybody...)"
+      ],
+      [
+       "He is invited to lots of parties and he goes to every one. (= to every party)"
+      ]
+     ]
+    },
+    "note": "Tương tự, each one cũng dùng được cho cả người và vật.",
+    "summary": [
+     "Everyone (một từ): chỉ người, = everybody.",
+     "Every one (hai từ): chỉ cả người và vật."
+    ],
+    "group": "Each, every"
+   },
+   {
+    "code": "15.11",
+    "title": "Phân biệt other, others, another, the other, the others",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Từ",
+      "Đi với",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "another",
+       "danh từ số ít, one, hoặc số đếm + danh từ số nhiều; dùng được như đại từ",
+       "một cái/người khác, thêm nữa"
+      ],
+      [
+       "other",
+       "danh từ không đếm được, danh từ số nhiều hoặc ones",
+       "khác"
+      ],
+      [
+       "others",
+       "đứng một mình (là đại từ, không có danh từ theo sau)",
+       "những cái/người khác"
+      ],
+      [
+       "the other",
+       "danh từ hoặc đứng một mình",
+       "cái/người còn lại trong hai"
+      ],
+      [
+       "the others",
+       "đứng một mình",
+       "những cái/người còn lại trong nhóm nhiều hơn hai"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Sau other thường có danh từ; others tự nó là đại từ nên không có danh từ theo sau.",
+    "summary": [
+     "Every còn dùng với danh từ số nhiều khi có số lượng cụ thể: every three days."
+    ],
+    "group": "Other, another"
+   }
+  ]
+ },
+ {
+  "id": "db2_03",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Mạo từ a/an/the và lượng từ few/a few/little/a little",
+  "relatedTopic": "Mạo từ",
+  "usages": [
+   {
+    "code": "3.1",
+    "title": "Mạo từ a/an — giới thiệu lần đầu, chưa xác định",
+    "lead_example": {
+     "en": "We've got a new English teacher.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Trường hợp",
+      "Mạo từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ đếm được số ít, lần đầu nhắc đến",
+       "a / an",
+       "a new teacher, an honour"
+      ],
+      [
+       "Trước âm nguyên âm (theo cách phát âm, không theo chữ cái)",
+       "an",
+       "an honour (âm /ɒ/), nhưng a unique (âm /j/)"
+      ],
+      [
+       "Danh từ không đếm được hoặc số nhiều, nói chung",
+       "không có mạo từ",
+       "We're out of coffee. / at night"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "\"The\" dùng khi vật/sự việc đã xác định rõ, cả người nói và người nghe đều biết (thường đã nhắc đến trước đó, hoặc là duy nhất). Tên các vùng biển, đại dương, sông luôn có \"the\" (the Mediterranean); tên hành tinh thường không có mạo từ (Venus, Mars).",
+    "summary": [
+     "a/an: danh từ đếm được số ít, chưa xác định, lần đầu nhắc đến — chọn a/an theo âm đọc, không theo chữ cái.",
+     "the: vật/sự việc đã xác định rõ, cả hai bên đều biết.",
+     "Không dùng mạo từ với danh từ không đếm được/số nhiều nói chung, và trong một số cụm cố định như \"at night\"."
+    ]
+   },
+   {
+    "code": "3.2",
+    "title": "Lượng từ few/a few/little/a little",
+    "lead_example": {
+     "en": "We've only got a little milk left.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Lượng từ",
+      "Loại danh từ",
+      "Sắc thái",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "a few",
+       "đếm được, số nhiều",
+       "tích cực: có một vài",
+       "a few minutes, a few e-mails"
+      ],
+      [
+       "few",
+       "đếm được, số nhiều",
+       "tiêu cực: rất ít, hầu như không có",
+       "few people, few of the members"
+      ],
+      [
+       "a little",
+       "không đếm được",
+       "tích cực: có một chút",
+       "a little milk, a little time"
+      ],
+      [
+       "little",
+       "không đếm được",
+       "tiêu cực: hầu như không có",
+       "little hope, little point"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Phân biệt theo hai trục: (1) danh từ đếm được hay không đếm được, (2) sắc thái tích cực (có — dùng \"a\") hay tiêu cực (hầu như không — bỏ \"a\").",
+    "summary": [
+     "Đếm được số nhiều: a few (tích cực) / few (tiêu cực).",
+     "Không đếm được: a little (tích cực) / little (tiêu cực)."
+    ]
+   }
+  ],
+  "desc": "Chọn a/an/the trước danh từ và dùng few/a few, little/a little để nói về số lượng ít.",
+  "level": "A1–A2"
+ },
+ {
+  "id": "kt_15",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Cách dùng mạo từ A/AN, THE và trường hợp không dùng mạo từ",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "15.1",
+    "title": "Mạo từ A/AN",
+    "lead_example": {
+     "en": "She is a doctor. He bought an umbrella.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Trường hợp dùng A/AN"
+     ],
+     "rows": [
+      [
+       "Dùng trước danh từ số ít đếm được, khi được nhắc tới lần đầu tiên (a trước phụ âm, an trước nguyên âm)"
+      ],
+      [
+       "Dùng trước danh từ khi nó mang ý nghĩa là \"một\""
+      ],
+      [
+       "Dùng trước danh từ chỉ nghề nghiệp"
+      ],
+      [
+       "Dùng trong các cụm từ chỉ số lượng"
+      ],
+      [
+       "Ngoại lệ: a uniform, a university, an hour, an honest man, a one-eyed man, a one-way road, a useful way, an SOS, a union, a unit, a European, an M.A, an honorable man"
+      ]
+     ]
+    },
+    "summary": [
+     "Quy tắc a/an dựa trên ÂM đầu của từ theo sau (nguyên âm/phụ âm), không dựa trên chữ cái viết."
+    ]
+   },
+   {
+    "code": "15.2",
+    "title": "Mạo từ THE",
+    "lead_example": {
+     "en": "The sun rises in the east.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Trường hợp dùng THE"
+     ],
+     "rows": [
+      [
+       "Dùng trước danh từ khi được nhắc tới từ lần thứ hai trở đi"
+      ],
+      [
+       "Dùng trước danh từ khi được xác định bằng một mệnh đề/mệnh đề quan hệ ở phía sau"
+      ],
+      [
+       "Dùng trước danh từ là duy nhất, độc nhất"
+      ],
+      [
+       "Dùng trước số thứ tự"
+      ],
+      [
+       "Dùng trước tính từ để tạo thành danh từ chỉ người ở dạng số nhiều (the rich, the poor...)"
+      ],
+      [
+       "Dùng trước tên quốc gia tận cùng bằng -s và một số quốc gia số ít (the United States, the Philippines)"
+      ],
+      [
+       "Dùng trước tên loại nhạc cụ, nhưng phải đứng sau động từ \"play\""
+      ],
+      [
+       "Dùng trước tên các địa điểm công cộng"
+      ],
+      [
+       "Dùng trước danh từ chỉ tên riêng ở dạng số nhiều để chỉ cả gia đình nhà họ"
+      ],
+      [
+       "Dùng trước tính từ so sánh hơn nhất và so sánh kép"
+      ],
+      [
+       "Dùng trước tên sông, suối, biển, đại dương, sa mạc, dãy núi..."
+      ],
+      [
+       "Dùng trước danh từ mà cả người nói và người nghe đều biết rõ về nó"
+      ],
+      [
+       "Dùng trước các buổi trong ngày"
+      ],
+      [
+       "Dùng trước tên các tờ báo"
+      ],
+      [
+       "Dùng trước tên các tổ chức"
+      ],
+      [
+       "Dùng trước danh từ số ít tượng trưng cho một nhóm động vật, một loài hoặc đồ vật"
+      ],
+      [
+       "Dùng trước danh từ chỉ phương hướng"
+      ],
+      [
+       "Dùng trước cấu trúc: danh từ + of + danh từ"
+      ],
+      [
+       "Dùng trong một số cụm từ cố định"
+      ],
+      [
+       "Dùng trước hospital/church/school/prison khi nó mang ý nghĩa khác (chỉ tòa nhà, không phải mục đích sử dụng)"
+      ]
+     ]
+    },
+    "summary": [
+     "THE dùng cho cái đã được xác định/duy nhất, khác với A/AN dùng cho cái chưa xác định."
+    ]
+   },
+   {
+    "code": "15.3",
+    "title": "Không dùng mạo từ",
+    "lead_example": {
+     "en": "I like Mathematics. We go to school by bus.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Trường hợp không dùng mạo từ"
+     ],
+     "rows": [
+      [
+       "Trước tên các môn học"
+      ],
+      [
+       "Trước tên các môn thể thao"
+      ],
+      [
+       "Trước danh từ số nhiều không xác định"
+      ],
+      [
+       "Trước danh từ không đếm được"
+      ],
+      [
+       "Trước tên các phương tiện giao thông, nhưng phải đứng sau giới từ \"by\""
+      ],
+      [
+       "Trước danh từ chỉ màu sắc"
+      ],
+      [
+       "Sau tính từ sở hữu hoặc sau danh từ ở sở hữu cách"
+      ],
+      [
+       "Trước tên các bữa ăn"
+      ],
+      [
+       "Trước thứ, ngày, tháng, năm, mùa (nếu không xác định)"
+      ],
+      [
+       "Trước tên quốc gia (trừ các quốc gia đã liệt kê ở mục THE), tên châu lục, tên núi, tên hồ, tên đường"
+      ],
+      [
+       "Trước danh từ trừu tượng"
+      ]
+     ]
+    }
+   }
+  ],
+  "desc": "Tổng hợp quy tắc dùng a/an, the và các trường hợp không dùng mạo từ.",
+  "level": "B1"
+ },
+ {
+  "id": "ktB_08",
+  "part": "Phần 2: Danh từ, mạo từ và lượng từ",
+  "title": "Quantifiers — Từ chỉ số lượng",
+  "relatedTopic": "Lượng từ",
+  "usages": [
+   {
+    "code": "22.1",
+    "title": "Diễn đạt ý nghĩa \"nhiều\": Many/Much",
+    "lead_example": {
+     "en": "There are many people here, but not much time.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Many",
+      "Much"
+     ],
+     "rows": [
+      [
+       "= a large number of/ a great many/ a majority of/ a wide variety of/ a wide range of. Dùng với danh từ đếm được.",
+       "= a great deal of/ a large amount of... Dùng với danh từ không đếm được."
+      ]
+     ]
+    },
+    "note": "many + much = A lot of/ lots of/ plenty of/ a (large) quantity of (dùng với cả danh từ đếm được và không đếm được).",
+    "summary": [
+     "Many đi với danh từ đếm được, much đi với danh từ không đếm được."
+    ]
+   },
+   {
+    "code": "22.2",
+    "title": "Diễn đạt \"một ít\" và \"hầu như không/rất ít\": A few/A little, Few/Little",
+    "lead_example": {
+     "en": "I have a few friends here. He has little money left.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cách dùng",
+      "Đếm được",
+      "Không đếm được"
+     ],
+     "rows": [
+      [
+       "Một ít (nghĩa dương tính)",
+       "A few",
+       "A little"
+      ],
+      [
+       "Hầu như không/rất ít (nghĩa âm tính)",
+       "Few",
+       "Little"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "A few/a little mang nghĩa tích cực (có một ít); few/little mang nghĩa tiêu cực (hầu như không có)."
+    ]
+   },
+   {
+    "code": "22.3",
+    "title": "Some/Any, All/Both, None/Neither-Either",
+    "lead_example": {
+     "en": "Would you like some tea? I don't have any.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Ý nghĩa",
+      "Từ 1",
+      "Từ 2"
+     ],
+     "rows": [
+      [
+       "Một vài",
+       "Some: dùng trong câu khẳng định và câu nghi vấn khi mang ý mời/đề nghị",
+       "Any: dùng trong câu phủ định, nghi vấn, và câu khẳng định khi mang nghĩa \"bất cứ\""
+      ],
+      [
+       "Tất cả",
+       "All: chỉ từ ba người/vật (tất cả) trở lên",
+       "Both: chỉ cả hai người/vật (cả hai)"
+      ],
+      [
+       "Không",
+       "None: chỉ từ ba người/vật trở lên đều không",
+       "Neither (câu khẳng định)/Either (câu phủ định): chỉ cả hai người/vật đều không"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Some thường dùng câu khẳng định/mời, any dùng phủ định/nghi vấn. All/none dùng cho ≥3, both/neither-either dùng cho 2."
+    ]
+   },
+   {
+    "code": "22.4",
+    "title": "Most/Most of, Each/Every, Other/Another",
+    "lead_example": {
+     "en": "Most of the students passed. Each student has a book.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Mục",
+      "Nội dung"
+     ],
+     "rows": [
+      [
+       "Most/Most of",
+       "Most + N = most of + the/tính từ sở hữu + N. Lưu ý: mostly (chủ yếu là) dùng như trạng từ; almost (gần như) dùng như trạng từ bổ trợ cho động từ, tính từ, danh từ."
+      ],
+      [
+       "Each/Every",
+       "Each/every dùng với danh từ đếm được số ít. Every còn dùng với danh từ số nhiều khi có số lượng cụ thể (every three days)."
+      ],
+      [
+       "Other/Another",
+       "Other + danh từ không đếm được/số nhiều/ones; Others dùng như đại từ. Another + danh từ số ít/one/số đếm + N số nhiều; another dùng như đại từ."
+      ]
+     ]
+    },
+    "note": "Phân biệt other và others: theo sau other thường là danh từ/đại từ; others tự nó là đại từ, không có danh từ theo sau. The other: cái/người còn lại trong hai; the others: những cái/người còn lại trong một nhóm nhiều hơn hai.",
+    "summary": [
+     "Most of + the/tính từ sở hữu + N để chỉ \"hầu hết\".",
+     "Each/every dùng với danh từ số ít, every còn dùng với số nhiều khi có số lượng cụ thể.",
+     "Phân biệt other/others và the other/the others."
+    ]
+   }
+  ],
+  "desc": "Tổng hợp cách dùng các từ chỉ số lượng: many/much, (a) few/(a) little, some/any, all/both, none/neither/either, most, each/every, other/another.",
+  "level": "B1"
+ }
+]

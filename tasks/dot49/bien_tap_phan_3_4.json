@@ -1,0 +1,2203 @@
+[
+  {
+    "id": "gt_18",
+    "part": "Phần 3: Các thì",
+    "title": "Will và shall",
+    "desc": "Quyết định ngay lúc nói, hứa, đề nghị và dự đoán.",
+    "level": "A1–A2",
+    "relatedTopic": "Will",
+    "moreTopics": [
+      "Thì tương lai đơn",
+      "Nâng cao · Thì tương lai đơn"
+    ],
+    "usages": [
+      {
+        "code": "30.1",
+        "title": "Đưa ra quyết định ngay lúc nói",
+        "lead_example": {
+          "en": "I will have the chicken soup, please.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + will + động từ nguyên mẫu",
+              "I will send the exercises tonight."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + will not + động từ nguyên mẫu",
+              "I will not forget."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Will + chủ ngữ + động từ nguyên mẫu?",
+              "Will you be at home tonight?"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Thêm ví dụ"
+          ],
+          "rows": [
+            [
+              "\"What would you like to drink?\" \"I'll have an orange juice, please.\""
+            ],
+            [
+              "\"Did you phone Ruth?\" \"Oh no, I forgot. I'll phone her now.\""
+            ],
+            [
+              "I'll go and shut the door. (không nói \"I go and shut\")"
+            ]
+          ]
+        },
+        "note": "Dạng rút gọn: I will → I'll, We will → We'll, will not → won't. Trong hội thoại tự nhiên, will thường được nói và viết thành dạng rút gọn.",
+        "summary": [
+          "Khẳng định: mọi chủ ngữ dùng will + động từ nguyên mẫu.",
+          "Quyết định ngay lúc nói, khi vừa biết thông tin mới hoặc khi gọi món."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "30.2",
+        "title": "Đề nghị giúp hoặc hứa làm gì",
+        "lead_example": {
+          "en": "I'll carry that bag for you.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Ngữ cảnh"
+          ],
+          "rows": [
+            [
+              "Đề nghị giúp hoặc hứa",
+              "I'll carry that bag for you. · I'll send the exercises tonight.",
+              "Chủ động giúp hoặc cam kết làm việc gì."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Đề nghị giúp hoặc hứa làm gì: will + động từ nguyên mẫu."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "30.3",
+        "title": "Nêu dự đoán hoặc ý kiến về tương lai",
+        "lead_example": {
+          "en": "I think you will like this dish.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Ngữ cảnh"
+          ],
+          "rows": [
+            [
+              "Dự đoán theo ý kiến",
+              "I think you will like this dish.",
+              "Người nói dự đoán dựa vào hiểu biết của mình."
+            ],
+            [
+              "Dự đoán hệ quả",
+              "That plate is very hot. If you touch it, you'll burn yourself.",
+              "Người nói đoán điều sẽ xảy ra."
+            ],
+            [
+              "Dự đoán phủ định",
+              "Tom won't pass the examination. He hasn't worked hard enough.",
+              "Dự đoán, không phải quyết định của ai."
+            ]
+          ]
+        },
+        "note": "Cần be khi cần động từ to be, như will be ready, won't be late. Kế hoạch đã sắp xếp hoặc đã đặt lịch thì không mặc định dùng will.",
+        "summary": [
+          "Nêu dự đoán hoặc ý kiến về tương lai, thường kèm I think, I'm sure."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "30.4",
+        "title": "Will dùng để đề nghị giúp đỡ, đồng ý, hứa hẹn, nhờ vả",
+        "lead_example": {
+          "en": "Will you shut the door, please?",
+          "vi": "Bạn đóng cửa giúp tôi được không?"
+        },
+        "rule_table": {
+          "columns": [
+            "Mục đích",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Ngỏ ý giúp đỡ",
+              "That bag looks heavy. I'll help you with it."
+            ],
+            [
+              "Đồng ý làm việc gì",
+              "I'll give it to you this afternoon."
+            ],
+            [
+              "Hứa hẹn",
+              "I'll pay you back on Friday. / I won't tell anyone. I promise."
+            ],
+            [
+              "Đề nghị ai làm gì (Will you...?)",
+              "Will you please be quiet? / Will you shut the door, please?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "won't có thể diễn tả ai đó từ chối làm gì: She won't listen. / The car won't start.",
+        "summary": [
+          "will/won't: giúp đỡ, đồng ý, hứa hẹn, nhờ vả, hoặc từ chối làm gì."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "30.5",
+        "title": "Shall I...? / Shall we...? để hỏi ý kiến, đề nghị",
+        "lead_example": {
+          "en": "Shall I open the window?",
+          "vi": "Tôi mở cửa sổ nhé, bạn có muốn không?"
+        },
+        "rule_table": {
+          "columns": [
+            "Mẫu câu",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Shall I...?",
+              "hỏi ý kiến/đề nghị làm gì cho người nghe"
+            ],
+            [
+              "Shall we...?",
+              "rủ cùng làm, hỏi ý kiến chung"
+            ],
+            [
+              "Will you...?",
+              "muốn người nghe làm gì cho mình (khác Shall I...?)"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I've got no money. What shall I do?"
+            ],
+            [
+              "Shall I shut the door? (= bạn có muốn tôi đóng cửa không?)"
+            ],
+            [
+              "Will you shut the door? (= tôi muốn bạn đóng cửa)"
+            ]
+          ]
+        },
+        "note": "Shall chỉ dùng với I/we trong tiếng Anh thông thường.",
+        "summary": [
+          "Shall I/we...? dùng để hỏi ý kiến, đề nghị; Will you...? dùng để nhờ người khác làm."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "30.6",
+        "title": "will thường đi kèm probably, I expect, I'm sure, I think, I wonder",
+        "lead_example": {
+          "en": "I'll probably be home late this evening.",
+          "vi": "Chiều nay có lẽ tôi sẽ về nhà trễ."
+        },
+        "rule_table": {
+          "columns": [
+            "Từ đi kèm",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "probably",
+              "I'll probably be home late this evening."
+            ],
+            [
+              "I expect",
+              "I expect she'll phone this evening."
+            ],
+            [
+              "I'm sure",
+              "I'm sure you'll pass."
+            ],
+            [
+              "I think / I don't think",
+              "Do you think Sarah will like the present? / I don't think the exam will be difficult."
+            ],
+            [
+              "I wonder",
+              "I wonder what will happen."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Sau I hope, thường dùng thì hiện tại thay vì will: I hope Carol phones this evening.",
+        "summary": [
+          "probably/I expect/I'm sure/I think/I wonder + will: diễn tả dự đoán, suy đoán về tương lai."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "30.7",
+        "title": "will cũng có thể nói về hiện tại (dự đoán điều đang chắc chắn)",
+        "lead_example": {
+          "en": "Don't phone Ann now. She'll be busy.",
+          "vi": "Đừng gọi cho Ann bây giờ. Chắc là cô ấy đang bận đấy."
+        },
+        "rule_table": null,
+        "pattern_table": null,
+        "note": null,
+        "summary": [
+          "will đôi khi dùng để suy đoán về một điều đang đúng ở hiện tại."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "30.8",
+        "title": "I shall / we shall",
+        "lead_example": {
+          "en": "I shall be tired this evening. (= I will be...)",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Quy tắc",
+            "Ghi chú"
+          ],
+          "rows": [
+            [
+              "shall chỉ dùng với I/we",
+              "có thể thay bằng will/'ll, dùng cách nào cũng được"
+            ],
+            [
+              "phủ định: shall not / shan't",
+              "I shan't be here tomorrow. (= I won't be...)"
+            ],
+            [
+              "không dùng shall với he/she/it/you/they",
+              "She will be very angry. (không nói \"she shall be\")"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": null,
+        "summary": [
+          "shall chỉ đi với I/we, có thể thay bằng will; không dùng shall với các ngôi khác."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "21.2",
+        "title": "Không dùng will cho việc đã sắp xếp/quyết định từ trước",
+        "lead_example": {
+          "en": "I'm going on holiday next Saturday. (not 'I'll go')",
+          "vi": "Tôi sẽ đi nghỉ vào thứ Bảy tới (đã sắp xếp từ trước)."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Are you working tomorrow? (không nói 'will you work')"
+            ]
+          ]
+        },
+        "note": "Việc đã sắp xếp/quyết định trước dùng present continuous hoặc going to (Unit 19, 20), không dùng will.",
+        "summary": [
+          "will chỉ dùng cho quyết định tức thời, không dùng cho việc đã lên kế hoạch từ trước."
+        ],
+        "group": "Mở rộng"
+      }
+    ]
+  },
+  {
+    "id": "gt_21",
+    "part": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+    "title": "Can, could, be able to",
+    "desc": "Nói khả năng, xin phép và nhờ việc.",
+    "level": "A1–A2",
+    "relatedTopic": "Can/can't",
+    "usages": [
+      {
+        "code": "40.1",
+        "title": "Nói khả năng làm được hoặc chưa làm được một việc",
+        "lead_example": {
+          "en": "Tram can speak English.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + can + động từ nguyên mẫu",
+              "Tram can speak English."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + can't + động từ nguyên mẫu",
+              "Kevin can't swim yet."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Can + chủ ngữ + động từ nguyên mẫu?",
+              "Can Kylie swim?"
+            ]
+          ]
+        },
+        "note": "Không thêm -s, -ing hoặc to vào động từ ngay sau can/can't. Dạng đầy đủ của can't là cannot. Trả lời ngắn bằng can/can't.",
+        "summary": [
+          "Khả năng: can/can't + động từ nguyên mẫu, mọi chủ ngữ dùng cùng một dạng."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "40.2",
+        "title": "Xin phép, cho phép hoặc nói điều không được phép",
+        "lead_example": {
+          "en": "Can I use your pen?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Xin phép làm gì",
+              "Can I/we + động từ?",
+              "Can I use your pen? · Can we sit here?"
+            ],
+            [
+              "Cho phép làm gì",
+              "You can + động từ",
+              "You can park behind the building."
+            ],
+            [
+              "Nói điều không được phép",
+              "You can't + động từ",
+              "You can't park here."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Xin phép: Can I/we + động từ? Cho phép hoặc không được phép: You can/can't + động từ."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "40.3",
+        "title": "Nhờ người khác làm một việc",
+        "lead_example": {
+          "en": "Can you send me the address?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nhờ người khác làm gì",
+              "Can you + động từ?",
+              "Can you send me the address?"
+            ]
+          ]
+        },
+        "note": "Phân biệt theo ngữ cảnh: Can you swim? hỏi khả năng; Can I swim here? xin phép; Can you open the door? nhờ việc.",
+        "summary": [
+          "Nhờ ai làm gì: Can you + động từ?"
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "40.4",
+        "title": "could: khả năng chung trong quá khứ; was/were able to: làm được trong một tình huống cụ thể",
+        "lead_example": {
+          "en": "My grandfather could speak five languages.",
+          "vi": "Ông tôi có thể nói được năm ngoại ngữ."
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khả năng chung trong quá khứ",
+              "could",
+              "Jack was an excellent player. He could beat anybody."
+            ],
+            [
+              "Làm được trong một tình huống cụ thể",
+              "was/were able to hoặc managed to (không dùng could)",
+              "Everybody was able to escape / managed to escape."
+            ],
+            [
+              "see/hear/smell/taste/feel/remember/understand",
+              "could",
+              "I could smell burning. I could understand what she said."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dạng phủ định couldn't dùng được cho mọi trường hợp: My grandfather couldn't swim. / We couldn't persuade them.",
+        "summary": [
+          "could: khả năng nói chung ở quá khứ, hoặc với động từ giác quan/nhận thức.",
+          "was/were able to / managed to: làm được một việc cụ thể trong một tình huống cụ thể (thể khẳng định).",
+          "couldn't: dùng được cho cả hai trường hợp ở thể phủ định."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "40.5",
+        "title": "(be) able to thay thế can khi cần dạng khác (thì hoàn thành, nguyên mẫu...)",
+        "lead_example": {
+          "en": "I haven't been able to sleep recently.",
+          "vi": "Gần đây tôi không ngủ được."
+        },
+        "rule_table": {
+          "columns": [
+            "can chỉ có",
+            "dùng (be) able to khi cần"
+          ],
+          "rows": [
+            [
+              "can (hiện tại), could (quá khứ)",
+              "thì hoàn thành: haven't been able to..."
+            ],
+            [
+              "không có dạng nguyên mẫu/to-V",
+              "Tom might be able to come tomorrow."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": null,
+        "summary": [
+          "(be) able to thay thế cho can ở những dạng mà can không có (thì hoàn thành, nguyên mẫu, sau động từ khuyết thiếu)."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "40.6",
+        "title": "could cho đề nghị, khả năng ở hiện tại/tương lai",
+        "lead_example": {
+          "en": "We could go to the cinema.",
+          "vi": "Chúng ta có thể đi xem phim (đề nghị)."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "It's a nice day. We could go for a walk."
+            ],
+            [
+              "When you go to New York next month, you could stay with Barbara."
+            ],
+            [
+              "I'm so angry with him. I could kill him! (could mang tính ít chắc chắn hơn can)"
+            ]
+          ]
+        },
+        "note": "can cũng dùng được cho đề nghị nhưng could ít chắc chắn/mạnh hơn.",
+        "summary": [
+          "could: đưa ra đề nghị, khả năng có thể làm (ít chắc chắn hơn can)."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "40.7",
+        "title": "could cho việc có thể xảy ra ở hiện tại/tương lai (giống might)",
+        "lead_example": {
+          "en": "The phone is ringing. It could be Tim.",
+          "vi": "Điện thoại đang reo. Có thể là Tim gọi đấy."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "They could arrive at any time."
+            ]
+          ]
+        },
+        "note": "Không dùng can trong trường hợp này. Ý nghĩa gần giống might.",
+        "summary": [
+          "could ≈ might: việc có thể xảy ra, không chắc chắn."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "40.8",
+        "title": "Xin phép với can/could/may và được phép với be allowed to",
+        "lead_example": {
+          "en": "We were allowed to go home early yesterday because our teacher was ill.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "can/could/may + V (xin phép trực tiếp)",
+              "Could I open the window?"
+            ],
+            [
+              "be allowed to + V (được phép, theo quy định/quyết định của người khác)",
+              "We were allowed to go home early."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Could\" dùng xin phép lịch sự hoặc nói về việc được phép làm gì đó mang tính chung chung trong quá khứ; khi nhấn mạnh việc được phép theo một quyết định/quy định cụ thể, nên dùng \"be allowed to\".",
+        "summary": [
+          "can/could/may: xin phép; be allowed to: được phép theo quy định/quyết định cụ thể."
+        ],
+        "group": "Mở rộng"
+      }
+    ],
+    "moreTopics": [
+      "Động từ khuyết thiếu"
+    ]
+  },
+  {
+    "id": "gt_22",
+    "part": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+    "title": "Must, have to, mustn't, needn't",
+    "desc": "Phân biệt phải làm, cấm làm và không cần làm.",
+    "level": "A1–A2",
+    "relatedTopic": "Must/have to · Mustn't — Don't have to",
+    "usages": [
+      {
+        "code": "41.1",
+        "title": "Nói việc cần hoặc bắt buộc phải làm",
+        "lead_example": {
+          "en": "You must show your passport.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Khẳng định",
+            "Không bắt buộc"
+          ],
+          "rows": [
+            [
+              "I/you/we/they và chủ ngữ số nhiều",
+              "have to + động từ (I have to leave at four.)",
+              "don't have to + động từ (I don't have to leave now.)"
+            ],
+            [
+              "He/she/it và chủ ngữ số ít",
+              "has to + động từ (Tram has to leave at four.)",
+              "doesn't have to + động từ (Tram doesn't have to leave now.)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Must giữ nguyên với mọi chủ ngữ. Câu hỏi: Do/Does + chủ ngữ + have to + động từ? Khi phân biệt must và have to, cần dựa vào ngữ cảnh vì cả hai đều có thể diễn đạt sự bắt buộc.",
+        "summary": [
+          "Bắt buộc: must + động từ, hoặc have to/has to + động từ."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "41.2",
+        "title": "Nói điều bị cấm",
+        "lead_example": {
+          "en": "You mustn't take photos here.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói điều bị cấm",
+              "Chủ ngữ + mustn't + động từ nguyên mẫu",
+              "We mustn't run by the pool."
+            ]
+          ]
+        },
+        "note": "Must giữ nguyên với mọi chủ ngữ. Mustn't là dạng rút gọn của must not.",
+        "summary": [
+          "Bị cấm: mustn't + động từ."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "41.3",
+        "title": "Nói việc không bắt buộc, người nghe có thể tự chọn",
+        "lead_example": {
+          "en": "You don't have to print the ticket.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Không bắt buộc làm",
+              "don't/doesn't have to + động từ",
+              "You don't have to print the ticket."
+            ]
+          ]
+        },
+        "note": "Đừng nhầm: mustn't là không được làm, don't have to là không cần làm. You mustn't take photos here. ↔ You don't have to print the ticket. Sau does/doesn't dùng have to.",
+        "summary": [
+          "Không bắt buộc: don't/doesn't have to + động từ."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "41.4",
+        "title": "must (cảm nhận cá nhân) và have to (quy định/thực tế khách quan)",
+        "lead_example": {
+          "en": "You can't turn right here. You have to turn left.",
+          "vi": "Bạn không thể rẽ phải ở đây. Bạn phải rẽ trái (theo luật)."
+        },
+        "rule_table": {
+          "columns": [
+            "Modal",
+            "Dùng khi"
+          ],
+          "rows": [
+            [
+              "must",
+              "người nói thấy việc đó cần thiết (ý kiến cá nhân): She's a nice person. You must meet her."
+            ],
+            [
+              "have to",
+              "quy định, luật lệ, hoàn cảnh khách quan bắt buộc: My eyesight isn't good. I have to wear glasses."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nếu không chắc nên dùng từ nào, dùng have to cho an toàn.",
+        "summary": [
+          "must: cảm nhận/ý kiến cá nhân về sự cần thiết.",
+          "have to: quy định, luật lệ, hoàn cảnh khách quan."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "41.5",
+        "title": "must không có dạng quá khứ; have to chia được mọi thì",
+        "lead_example": {
+          "en": "I had to go to the hospital.",
+          "vi": "Tôi đã phải đến bệnh viện."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "We must go now. / We must go tomorrow. (không nói \"must go yesterday\")"
+            ],
+            [
+              "Have you ever had to go to hospital? (hiện tại hoàn thành)"
+            ],
+            [
+              "I might have to go to hospital. (nguyên mẫu sau might)"
+            ],
+            [
+              "What do I have to do...? / Why did you have to...? / Karen doesn't have to work on Saturdays."
+            ]
+          ]
+        },
+        "note": "Câu hỏi/phủ định của have to dùng do/does/did. Có thể dùng have got to thay cho have to: I've got to work tomorrow.",
+        "summary": [
+          "must chỉ dùng cho hiện tại/tương lai; have to dùng được cho mọi thì."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "41.6",
+        "title": "needn't do something = không cần thiết phải làm",
+        "lead_example": {
+          "en": "You needn't come if you don't want to.",
+          "vi": "Bạn không cần phải đến nếu không muốn."
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "must / needn't",
+              "cần phải làm / không cần phải làm"
+            ],
+            [
+              "mustn't",
+              "không được làm"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "We haven't got much time. We must hurry."
+            ],
+            [
+              "We've got plenty of time. We needn't hurry. (= We don't need to hurry)"
+            ]
+          ]
+        },
+        "note": "needn't do... (không to) nhưng don't need to do... (có to). needn't/don't need to tương đương don't have to.",
+        "summary": [
+          "needn't do something ≈ don't need to do something ≈ don't have to do something."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "31.3",
+        "title": "mustn't ≠ don't have to",
+        "lead_example": {
+          "en": "You mustn't tell anyone. / You don't have to tell me.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "mustn't do something",
+              "cần thiết là KHÔNG làm (cấm/không được làm)"
+            ],
+            [
+              "don't have to do something",
+              "không cần thiết phải làm (nhưng làm cũng được nếu muốn)"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "You must keep it a secret. You mustn't tell anyone."
+            ],
+            [
+              "You can tell me if you want but you don't have to tell me."
+            ]
+          ]
+        },
+        "note": "Có thể dùng have got to thay cho have to: I've got to work tomorrow.",
+        "summary": [
+          "mustn't: cấm, không được làm.",
+          "don't have to: không bắt buộc, có thể làm hoặc không."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "32.2",
+        "title": "needn't have (done): đã làm nhưng hóa ra không cần thiết",
+        "lead_example": {
+          "en": "He needn't have taken the umbrella.",
+          "vi": "Anh ấy đã mang theo dù nhưng hóa ra không cần thiết (trời không mưa)."
+        },
+        "rule_table": {
+          "columns": [
+            "Hiện tại",
+            "Quá khứ (đã làm rồi mới biết không cần)"
+          ],
+          "rows": [
+            [
+              "That shirt isn't dirty. You needn't wash it.",
+              "Why did you wash it? You needn't have washed it."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "needn't have (done) = đã làm việc đó, nhưng xét lại thì không cần thiết.",
+        "summary": [
+          "needn't have + V3: việc đã làm nhưng hóa ra là thừa, không cần thiết."
+        ],
+        "group": "Needn't have (done)"
+      },
+      {
+        "code": "32.3",
+        "title": "didn't need to (do) khác needn't have (done)",
+        "lead_example": {
+          "en": "I didn't need to get up early, so I didn't.",
+          "vi": "Tôi đã không cần phải dậy sớm, nên tôi đã không dậy."
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "didn't need to do",
+              "biết trước là không cần thiết (có thể đã làm hoặc không làm)"
+            ],
+            [
+              "needn't have done",
+              "đã làm, sau đó mới biết là không cần thiết"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I got up very early... but it didn't take me long. I needn't have got up so early."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "didn't need to: biết từ đầu không cần làm.",
+          "needn't have done: làm rồi mới biết là thừa."
+        ],
+        "group": "Needn't have (done)"
+      }
+    ],
+    "moreTopics": [
+      "Động từ khuyết thiếu"
+    ]
+  },
+  {
+    "id": "gt_23",
+    "part": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+    "title": "Should, ought to, had better",
+    "desc": "Xin và đưa lời khuyên từ nhẹ đến mạnh.",
+    "level": "A1–A2",
+    "relatedTopic": "Should/shouldn't",
+    "usages": [
+      {
+        "code": "42.1",
+        "title": "Xin lời khuyên",
+        "lead_example": {
+          "en": "What should I do?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn hỏi",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nên làm gì",
+              "What should...?",
+              "What should I do to improve my listening?"
+            ],
+            [
+              "Nên đi đâu",
+              "Where should...?",
+              "Where should we meet?"
+            ],
+            [
+              "Nên làm lúc nào",
+              "When should...?",
+              "When should we book the tickets?"
+            ],
+            [
+              "Nên đi lúc mấy giờ",
+              "What time should...?",
+              "What time should we leave?"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Xin lời khuyên: Should + chủ ngữ + động từ? hoặc từ hỏi + should + chủ ngữ + động từ?"
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "42.2",
+        "title": "Khuyên nên làm một việc",
+        "lead_example": {
+          "en": "We should book the tickets early.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đây là việc nên làm",
+              "You should arrive early."
+            ],
+            [
+              "Đây là việc bắt buộc",
+              "You must show your ID."
+            ]
+          ]
+        },
+        "note": "Ought to + V cũng nghĩa là nên, có thể thay should: She really ought to apologize. Hay dùng với I think/I don't think/Do you think...?",
+        "summary": [
+          "Khuyên nên làm: should + động từ nguyên mẫu, mọi chủ ngữ dùng cùng một dạng.",
+          "Lời khuyên dùng should; việc bắt buộc dùng must."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "42.3",
+        "title": "Khuyên tránh làm một việc",
+        "lead_example": {
+          "en": "You shouldn't wait until the last minute.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khuyên tránh làm",
+              "Chủ ngữ + shouldn't + động từ nguyên mẫu",
+              "You shouldn't wait until the last minute."
+            ]
+          ]
+        },
+        "note": "Shouldn't là dạng rút gọn của should not. Động từ ngay sau should/shouldn't giữ nguyên mẫu.",
+        "summary": [
+          "Khuyên tránh làm: shouldn't + động từ nguyên mẫu."
+        ],
+        "group": "Cơ bản"
+      },
+      {
+        "code": "42.4",
+        "title": "had better (I'd better): nên làm, nếu không sẽ gặp rắc rối",
+        "lead_example": {
+          "en": "I'd better go now or I'll be late.",
+          "vi": "Tốt hơn là tôi nên đi ngay, nếu không tôi sẽ trễ."
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "We'd better stop for petrol soon."
+            ],
+            [
+              "Phủ định: had better not",
+              "I'd better not. I've got a lot of work to do."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "had better + V (không to). had mang dạng quá khứ nhưng nghĩa hiện tại/tương lai, không phải quá khứ.",
+        "summary": [
+          "had better + V: nên làm ngay, nếu không sẽ có hậu quả xấu — mạnh và cụ thể hơn should."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "42.5",
+        "title": "Had better và should: khác biệt về mức độ và tình huống",
+        "lead_example": {
+          "en": "The film starts at 8.30. You'd better go now or you'll be late.",
+          "vi": "Phim bắt đầu lúc 8 giờ 30. Tốt hơn bạn nên đi ngay, nếu không sẽ trễ."
+        },
+        "rule_table": {
+          "columns": [
+            "Tiêu chí",
+            "had better",
+            "should"
+          ],
+          "rows": [
+            [
+              "Phạm vi dùng",
+              "tình huống cụ thể",
+              "mọi trường hợp, ý kiến/lời khuyên chung"
+            ],
+            [
+              "Mức độ",
+              "có hậu quả/nguy hiểm nếu không làm",
+              "chỉ là 'nên làm', không có gì xấu nếu không làm"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "I think all drivers should wear seat belts. (chung chung — không nói \"had better wear\")",
+        "summary": [
+          "had better: tình huống cụ thể, có hậu quả nếu không làm.",
+          "should: ý kiến/lời khuyên chung, không ngụ ý hậu quả."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "42.6",
+        "title": "should diễn tả điều không bình thường, hoặc dự đoán/kỳ vọng",
+        "lead_example": {
+          "en": "She should be here by now.",
+          "vi": "Lẽ ra giờ này cô ấy đã có mặt ở đây rồi."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "The price should be £1.20, not £1.50."
+            ],
+            [
+              "She's been studying hard, so she should pass. (= I expect her to pass)"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "should cũng dùng để nói điều lẽ ra phải đúng/phải xảy ra, hoặc kỳ vọng một kết quả."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "42.7",
+        "title": "I should.../I shouldn't... để đưa lời khuyên (= nếu tôi là bạn)",
+        "lead_example": {
+          "en": "I should wait a bit longer. (if I were you)",
+          "vi": "Tôi sẽ đợi thêm một chút nữa (nếu tôi là bạn)."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I should wear a coat when you go out."
+            ],
+            [
+              "I shouldn't stay up too late. You'll be tired tomorrow."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "I should/shouldn't...: cách đưa lời khuyên, ngụ ý 'nếu tôi là bạn, tôi sẽ...'."
+        ],
+        "group": "Mở rộng"
+      },
+      {
+        "code": "33.3",
+        "title": "should have (done): lẽ ra nên làm nhưng đã không làm",
+        "lead_example": {
+          "en": "You should have come. Why didn't you?",
+          "vi": "Lẽ ra bạn nên đến. Sao bạn không đến?"
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I shouldn't have eaten so much chocolate."
+            ],
+            [
+              "They should have been here an hour ago."
+            ]
+          ]
+        },
+        "note": "ought to có thể thay should trong các ví dụ trên: Jack ought not to go to bed so late. / You ought to have come.",
+        "summary": [
+          "should have + V3: lẽ ra nên làm (nhưng đã không làm) — tiếc nuối/phê phán việc đã qua."
+        ],
+        "group": "Nâng cao"
+      },
+      {
+        "code": "34.1",
+        "title": "should sau suggest/propose/recommend/insist/demand",
+        "lead_example": {
+          "en": "They insisted that we should have dinner with them.",
+          "vi": "Họ nài nỉ chúng tôi dùng bữa tối với họ."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I demanded that we should apologise."
+            ],
+            [
+              "What do you suggest I should do?"
+            ],
+            [
+              "It's essential that you should be here on time."
+            ]
+          ]
+        },
+        "note": "Có thể bỏ should: It's essential that you be here on time. (subjunctive) hoặc dùng thì hiện tại thường: It's essential that you are here on time.",
+        "summary": [
+          "should dùng sau các động từ/cụm từ chỉ đề nghị, yêu cầu, cần thiết — có thể bỏ should, dùng dạng giả định hoặc thì thường."
+        ],
+        "group": "Nâng cao"
+      },
+      {
+        "code": "34.2",
+        "title": "should sau các tính từ cảm xúc/đánh giá (strange, surprised...)",
+        "lead_example": {
+          "en": "It's strange that he should be late.",
+          "vi": "Thật lạ là anh ấy lại đến trễ."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I was surprised that she should say such a thing."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "should dùng sau các tính từ như strange, odd, funny, surprised... để diễn tả phản ứng, đánh giá."
+        ],
+        "group": "Nâng cao"
+      },
+      {
+        "code": "34.3",
+        "title": "If... should...: điều kiện ít chắc chắn hơn",
+        "lead_example": {
+          "en": "If Tom should phone while I'm out, tell him I'll phone him back.",
+          "vi": "Nếu Tom có gọi điện lúc tôi ra ngoài, nói với anh ấy là tôi sẽ gọi lại sau."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I've left the washing outside. If it should rain, can you bring it in?"
+            ],
+            [
+              "Should Tom phone, can you tell him I'll phone him back later? (đảo should lên đầu câu)"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "If... should...: điều kiện mà người nói cho là ít khả năng xảy ra hơn if thường."
+        ],
+        "group": "Nâng cao"
+      },
+      {
+        "code": "35.3",
+        "title": "It's time... : đã đến lúc nên làm gì",
+        "lead_example": {
+          "en": "It's time we went home.",
+          "vi": "Đã đến lúc chúng ta nên về nhà."
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "It's time (for somebody) to do something",
+              "It's time to go home. / It's time for us to go home."
+            ],
+            [
+              "It's time + S + quá khứ (nghĩa hiện tại/tương lai)",
+              "It's time he got up. (không nói \"it's time he gets up\")"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "It's time the children were in bed."
+            ],
+            [
+              "I think it's time we cleaned the windows."
+            ],
+            [
+              "It's about time / It's high time... (nhấn mạnh tính phê phán)"
+            ]
+          ]
+        },
+        "note": "It's time + quá khứ đơn thường dùng để phê phán/phàn nàn rằng việc đó lẽ ra phải được làm từ trước.",
+        "summary": [
+          "It's time (for sb) to do: đã đến lúc làm gì.",
+          "It's time + S + quá khứ đơn: ngụ ý phê phán, lẽ ra nên làm từ trước."
+        ],
+        "group": "Nâng cao"
+      }
+    ],
+    "moreTopics": [
+      "Động từ khuyết thiếu"
+    ]
+  },
+  {
+    "id": "egu_29",
+    "part": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+    "title": "Suy đoán: must, may, might, can't",
+    "desc": "Nói chắc chắn, có thể hoặc không thể.",
+    "level": "B1",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "43.1",
+        "title": "Mức độ chắc chắn: nhìn nhanh",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mức độ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must + V",
+              "gần như chắc chắn đúng",
+              "You've been travelling all day. You must be tired."
+            ],
+            [
+              "may/might/could + V",
+              "có thể đúng, không chắc chắn",
+              "He might come, but I'm not sure."
+            ],
+            [
+              "can't/couldn't + V",
+              "gần như chắc chắn sai",
+              "You've just had lunch. You can't be hungry already."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Suy đoán về quá khứ thì thêm have + V3: xem bài \"Động từ khuyết thiếu + have + V3\".",
+        "summary": [
+          "must: chắc là đúng · may/might/could: có thể · can't: chắc là không."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.2",
+        "title": "must: suy luận chắc chắn điều gì đúng; can't: suy luận chắc chắn điều gì không đúng",
+        "lead_example": {
+          "en": "My house is very near the motorway. — It must be very noisy.",
+          "vi": "Nhà tôi rất gần đường cao tốc. — Chắc hẳn ở đó rất ồn."
+        },
+        "rule_table": {
+          "columns": [
+            "Modal",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must",
+              "chắc chắn điều đó đúng (suy luận logic)",
+              "You've been travelling all day. You must be tired."
+            ],
+            [
+              "can't",
+              "chắc chắn điều đó không đúng/không thể xảy ra",
+              "You've just had lunch. You can't be hungry already."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "\"Jim is a hard worker.\" \"Jim? You must be joking. He's very lazy.\""
+            ],
+            [
+              "Brian said he'd be here before 9.30. It's 10 now. He can't be coming."
+            ],
+            [
+              "They haven't lived here for very long. They can't know many people."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "must + V: chắc chắn đúng (suy luận). can't + V: chắc chắn sai/không thể (suy luận)."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.3",
+        "title": "may/might + V: điều có khả năng xảy ra (ở hiện tại)",
+        "lead_example": {
+          "en": "He might be having lunch.",
+          "vi": "Có lẽ anh ấy đang dùng bữa trưa."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "It may be true. / It might be true. (= perhaps it is true)"
+            ],
+            [
+              "She might know / she may know."
+            ],
+            [
+              "It might not be true. (phủ định: may not / might not / mightn't)"
+            ]
+          ]
+        },
+        "note": "Dùng may hay might đều được, ý nghĩa gần như nhau, chỉ khả năng xảy ra (không chắc chắn bằng must).",
+        "summary": [
+          "may/might + V: điều có thể đúng/có thể xảy ra ở hiện tại, không chắc chắn."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.4",
+        "title": "may/might cho việc có thể xảy ra ở tương lai",
+        "lead_example": {
+          "en": "I may go to Ireland. (= perhaps I will go to Ireland)",
+          "vi": "Có thể tôi sẽ đi Ireland."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Take an umbrella with you. It might rain later."
+            ],
+            [
+              "We might have to wait a few minutes."
+            ],
+            [
+              "Ann may not come to the party tonight. (phủ định)"
+            ]
+          ]
+        },
+        "note": "Chỉ dùng might (không dùng may) khi nói về tình huống không có thật: If I knew them better, I might invite them to dinner.",
+        "summary": [
+          "may/might + V: dự đoán việc có thể xảy ra ở tương lai.",
+          "Tình huống giả định không có thật: chỉ dùng might."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.5",
+        "title": "could cũng mang nghĩa như may/might; nhưng couldn't khác may not/might not",
+        "lead_example": {
+          "en": "The phone's ringing. It could be Tim.",
+          "vi": "Điện thoại đang reo. Có thể là Tim gọi đấy."
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "could / may / might (khẳng định)",
+              "cùng nghĩa: có thể"
+            ],
+            [
+              "couldn't",
+              "chắc chắn không thể (khác hẳn may not/might not)"
+            ],
+            [
+              "may not / might not",
+              "có thể là không (vẫn còn khả năng đúng)"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "She was too far away, so she couldn't have seen you. (chắc chắn không thể thấy)"
+            ],
+            [
+              "She might not have seen you. (có thể đã không thấy, cũng có thể đã thấy)"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "could ≈ may/might ở thể khẳng định, nhưng couldn't nghĩa mạnh hơn (chắc chắn không thể), khác may not/might not (có thể là không)."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.6",
+        "title": "may/might be + V-ing (dạng tiếp diễn)",
+        "lead_example": {
+          "en": "Don't phone at 8.30. I might be watching the football.",
+          "vi": "Đừng gọi điện lúc 8 giờ 30. Có thể lúc đó tôi đang xem bóng đá."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I may be going (hay I might be going) to Ireland in July. (chưa chắc đi)"
+            ],
+            [
+              "I'm going to Ireland in July. (chắc chắn đi)"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "may/might be + V-ing: điều có thể đang/sẽ diễn ra, kém chắc chắn hơn will be + V-ing."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "43.7",
+        "title": "might as well / may as well: nên làm vì không có lý do để không làm",
+        "lead_example": {
+          "en": "We might as well walk. It's a nice day.",
+          "vi": "Chúng ta cứ đi bộ vậy thôi. Hôm nay trời đẹp mà."
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I'm ready, so I might as well go now."
+            ],
+            [
+              "The buses are so expensive, you might as well get a taxi."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "might/may as well do something: nên làm vì không có giải pháp nào tốt hơn hay lý do gì để không làm."
+        ],
+        "group": "Hiện tại"
+      },
+      {
+        "code": "28.2",
+        "title": "must have / can't have (done) khi suy luận về quá khứ",
+        "lead_example": {
+          "en": "They must have gone out.",
+          "vi": "Chắc hẳn họ đã đi ra ngoài rồi."
+        },
+        "rule_table": {
+          "columns": [
+            "Modal",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must have + V3",
+              "The phone rang but I didn't hear it. I must have been asleep."
+            ],
+            [
+              "can't have / couldn't have + V3",
+              "Jane walked past without speaking. She can't have seen me."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I've lost one of my gloves. I must have dropped it somewhere."
+            ],
+            [
+              "Tom walked straight into a wall. He can't have been looking where he was going."
+            ]
+          ]
+        },
+        "note": "couldn't have (done) có thể dùng thay thế cho can't have (done).",
+        "summary": [
+          "must have + V3: chắc hẳn đã xảy ra. can't/couldn't have + V3: chắc hẳn đã không xảy ra."
+        ],
+        "group": "Quá khứ"
+      }
+    ]
+  },
+  {
+    "id": "db2_01",
+    "part": "Phần 3: Các thì",
+    "title": "Các thì hiện tại (so sánh): hiện tại đơn, hiện tại tiếp diễn, hiện tại hoàn thành, hiện tại hoàn thành tiếp diễn",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "1.1",
+        "title": "Hiện tại đơn — thói quen, sự thật chung",
+        "lead_example": {
+          "en": "Angela doesn't visit us very often.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "I/you/we/they + V · He/she/it + Vs/es",
+              "I/you/we/they travel ... He/she/it travels ..."
+            ],
+            [
+              "Phủ định",
+              "don't/doesn't + V",
+              "I/you/we/they don't travel ... He/she/it doesn't travel ..."
+            ],
+            [
+              "Câu hỏi",
+              "Do/Does + chủ ngữ + V...?",
+              "Do I/you/we/they travel ...? Does he/she/it travel ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho thói quen lặp lại, sự thật/chân lý chung. Có thể dùng do/does trong câu khẳng định để nhấn mạnh: \"The bus does stop right outside the factory.\"",
+        "summary": [
+          "Diễn tả thói quen lặp lại (often, usually, every day...) và sự thật chung.",
+          "Ngôi thứ ba số ít thêm -s/-es; phủ định/nghi vấn dùng don't/doesn't, do/does."
+        ]
+      },
+      {
+        "code": "1.2",
+        "title": "Hiện tại tiếp diễn — đang xảy ra, tạm thời, đang thay đổi",
+        "lead_example": {
+          "en": "Mike is driving to work at the moment.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "am/is/are + V-ing",
+              "I am driving ... You/we/they are driving ... He/she/it is driving ..."
+            ],
+            [
+              "Phủ định",
+              "am/is/are + not + V-ing",
+              "I'm not driving ... He isn't driving ..."
+            ],
+            [
+              "Câu hỏi",
+              "Am/Is/Are + chủ ngữ + V-ing...?",
+              "Is he driving ...? Are you driving ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động đang xảy ra ngay lúc nói, tình huống tạm thời, xu hướng đang thay đổi, và thói quen gây khó chịu (thường có \"always\"): \"Dad is always cleaning the car when I want to use it!\"",
+        "summary": [
+          "Hành động đang diễn ra ngay lúc nói (at the moment, now, right now).",
+          "Tình huống tạm thời, xu hướng đang thay đổi, thói quen gây khó chịu với always."
+        ]
+      },
+      {
+        "code": "1.3",
+        "title": "Hiện tại hoàn thành — trải nghiệm, trạng thái kéo dài tới hiện tại, kết quả hiện tại",
+        "lead_example": {
+          "en": "Have you ever flown in a helicopter?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "have/has + quá khứ phân từ",
+              "I/you/we/they have flown ... He/she/it has flown ..."
+            ],
+            [
+              "Phủ định",
+              "haven't/hasn't + quá khứ phân từ",
+              "I haven't flown ... He hasn't flown ..."
+            ],
+            [
+              "Câu hỏi",
+              "Have/Has + chủ ngữ + quá khứ phân từ...?",
+              "Have you flown ...? Has he flown ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho trạng thái bắt đầu trong quá khứ và vẫn đúng ở hiện tại, trải nghiệm chưa xác định thời điểm cụ thể, và hành động có kết quả quan trọng ở hiện tại. Cấu trúc \"It's the first/second time...\" luôn theo sau là hiện tại hoàn thành.",
+        "summary": [
+          "Trải nghiệm tính đến hiện tại (ever, never, before), kết quả hiện tại (already, just, yet).",
+          "Trạng thái/sự việc bắt đầu trong quá khứ, còn đúng ở hiện tại (for, since)."
+        ]
+      },
+      {
+        "code": "1.4",
+        "title": "Hiện tại hoàn thành tiếp diễn — nhấn mạnh quá trình kéo dài",
+        "lead_example": {
+          "en": "We've been walking for hours and I need a rest.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "have/has been + V-ing",
+              "I have been travelling ... He has been travelling ..."
+            ],
+            [
+              "Phủ định",
+              "haven't/hasn't been + V-ing",
+              "I haven't been travelling ..."
+            ],
+            [
+              "Câu hỏi",
+              "Have/Has + chủ ngữ + been + V-ing...?",
+              "Have you been travelling ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nhấn mạnh khoảng thời gian kéo dài liên tục tới hiện tại (thường đi với for/since/all day), hoặc hành động vừa dừng ngay trước hiện tại (giải thích lý do của một trạng thái hiện tại). Không dùng với ever/never. Động từ trạng thái (stative verbs: be, have, know, belong, own, see, think...) không chia ở dạng tiếp diễn.",
+        "summary": [
+          "Nhấn mạnh quá trình, khoảng thời gian kéo dài tới hiện tại (for, since, all day).",
+          "Không dùng cho động từ trạng thái (stative verbs)."
+        ]
+      }
+    ],
+    "desc": "So sánh nhanh cách dùng của bốn thì hiện tại để chọn đúng thì khi làm bài.",
+    "level": "B1"
+  },
+  {
+    "id": "db2_02",
+    "part": "Phần 3: Các thì",
+    "title": "Các thì quá khứ (so sánh): quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành, quá khứ hoàn thành tiếp diễn",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "2.1",
+        "title": "Quá khứ đơn — hành động/thói quen đã kết thúc trong quá khứ",
+        "lead_example": {
+          "en": "My brother and I went swimming almost every day last summer.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "V-ed / động từ bất quy tắc",
+              "They talked... They went..."
+            ],
+            [
+              "Phủ định",
+              "didn't + V nguyên mẫu",
+              "They didn't talk..."
+            ],
+            [
+              "Câu hỏi",
+              "Did + chủ ngữ + V nguyên mẫu...?",
+              "Did they talk...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động/thói quen đã xảy ra và kết thúc hẳn trong quá khứ, thường có mốc thời gian cụ thể (last summer, yesterday, in 2010...).",
+        "summary": [
+          "Hành động, chuỗi hành động hoặc thói quen đã kết thúc trong quá khứ, có mốc thời gian xác định."
+        ]
+      },
+      {
+        "code": "2.2",
+        "title": "Quá khứ tiếp diễn — đang xảy ra tại một thời điểm/khi có việc khác xen vào",
+        "lead_example": {
+          "en": "We were talking when someone knocked at the door.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "was/were + V-ing",
+              "I/he/she/it was talking... You/we/they were talking..."
+            ],
+            [
+              "Phủ định",
+              "wasn't/weren't + V-ing",
+              "I wasn't talking..."
+            ],
+            [
+              "Câu hỏi",
+              "Was/Were + chủ ngữ + V-ing...?",
+              "Were you talking...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động đang diễn ra tại một thời điểm xác định trong quá khứ, hoặc hành động đang diễn ra thì bị một hành động khác (ở quá khứ đơn) xen vào/làm gián đoạn.",
+        "summary": [
+          "Hành động đang diễn ra tại một thời điểm trong quá khứ, thường bị một hành động khác (quá khứ đơn) xen vào."
+        ]
+      },
+      {
+        "code": "2.3",
+        "title": "Quá khứ hoàn thành — việc xảy ra trước một mốc khác trong quá khứ",
+        "lead_example": {
+          "en": "Jack hadn't played chess before so I showed him what to do.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "had + quá khứ phân từ",
+              "I/he/she/it/you/we/they had played..."
+            ],
+            [
+              "Phủ định",
+              "hadn't + quá khứ phân từ",
+              "I hadn't played..."
+            ],
+            [
+              "Câu hỏi",
+              "Had + chủ ngữ + quá khứ phân từ...?",
+              "Had you played...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng để nói một việc đã xảy ra/hoàn tất trước một mốc khác trong quá khứ (thường đi kèm quá khứ đơn nói về mốc đó), ví dụ: \"I realised I had left my passport at home.\"",
+        "summary": [
+          "Việc xảy ra/hoàn tất trước một thời điểm hoặc hành động khác trong quá khứ (before, already, by the time...)."
+        ]
+      },
+      {
+        "code": "2.4",
+        "title": "Quá khứ hoàn thành tiếp diễn — nhấn mạnh quá trình kéo dài trước một mốc khác trong quá khứ",
+        "lead_example": {
+          "en": "Ian hadn't been working at the factory long when he was made a manager.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "had been + V-ing",
+              "I had been working..."
+            ],
+            [
+              "Phủ định",
+              "hadn't been + V-ing",
+              "I hadn't been working..."
+            ],
+            [
+              "Câu hỏi",
+              "Had + chủ ngữ + been + V-ing...?",
+              "Had you been working...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nhấn mạnh khoảng thời gian/quá trình kéo dài tính đến một mốc khác trong quá khứ, thường đi với \"long\", \"for\", \"since\".",
+        "summary": [
+          "Nhấn mạnh quá trình kéo dài trước một mốc khác trong quá khứ."
+        ]
+      }
+    ],
+    "desc": "So sánh nhanh cách dùng của bốn thì quá khứ để chọn đúng thì khi làm bài.",
+    "level": "B1"
+  },
+  {
+    "id": "egu_17",
+    "part": "Phần 3: Các thì",
+    "title": "Have và Have got",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "17.1",
+        "title": "Have/Have got khi nói về sở hữu",
+        "lead_example": {
+          "en": "We've got a new car. / We have a new car.",
+          "vi": "Chúng tôi có một chiếc xe hơi mới."
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Have got",
+            "Have (không got)"
+          ],
+          "rows": [
+            [
+              "Hỏi",
+              "Have you got any money?",
+              "Do you have any money?"
+            ],
+            [
+              "Phủ định",
+              "I haven't got any money.",
+              "I don't have any money."
+            ],
+            [
+              "Quá khứ",
+              "—",
+              "Did they have a car? / I didn't have a watch."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "have got thường dùng ở Anh-Anh, phổ biến hơn have. Ở thì quá khứ chỉ dùng had (thường không đi với got): Ann had long fair hair, không nói \"Ann had got\". Have mang nghĩa sở hữu không dùng ở continuous: I have/I've got a headache, không nói \"I'm having\".",
+        "summary": [
+          "have/have got mang nghĩa sở hữu, bệnh tật... có 2 cách hỏi/phủ định song song.",
+          "Thì quá khứ: had (không đi với got). Không dùng continuous khi have mang nghĩa sở hữu."
+        ]
+      },
+      {
+        "code": "17.2",
+        "title": "Have (không có got) trong các cụm hành động cố định",
+        "lead_example": {
+          "en": "The phone rang while we were having dinner.",
+          "vi": "Điện thoại reo trong lúc chúng tôi đang ăn tối."
+        },
+        "rule_table": {
+          "columns": [
+            "Cụm",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "have breakfast/dinner/a cup of coffee",
+              "I usually have a sandwich for lunch."
+            ],
+            [
+              "have a bath/shower/swim/rest/party/holiday",
+              "I hope you have a nice time."
+            ],
+            [
+              "have an accident/a dream/a look/a chat",
+              "Mary had a baby recently."
+            ],
+            [
+              "have difficulty/trouble/fun",
+              "Did you have any difficulty finding it?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Trong các cụm này, have mang nghĩa như một động từ hành động bình thường (ăn, tắm, trải qua...), có thể dùng continuous (is having, are having) và không dùng have got để thay thế.",
+        "summary": [
+          "have + bữa ăn/hoạt động = động từ hành động, có thể chia continuous.",
+          "Không dùng have got trong các cụm cố định này."
+        ]
+      }
+    ],
+    "desc": "Dùng have/have got để nói sở hữu, và have trong các cụm hành động cố định (have breakfast, have a shower...).",
+    "level": "A1–A2"
+  },
+  {
+    "id": "db2_11",
+    "part": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+    "title": "Động từ khuyết thiếu: khả năng, xin phép, lời khuyên/chỉ trích, nghĩa vụ/sự cần thiết, mức độ chắc chắn",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "11.1",
+        "title": "Khả năng — can, could, be able to",
+        "lead_example": {
+          "en": "Could I speak to Mrs Johnson, please?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cách dùng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khả năng chung ở hiện tại/tương lai",
+              "can/can't + V",
+              "We'd love to be able to afford a cruise."
+            ],
+            [
+              "Khả năng cụ thể trong quá khứ (làm được 1 việc cụ thể)",
+              "was/were able to + V (không dùng could ở câu khẳng định)",
+              "She was able to pass the exam."
+            ],
+            [
+              "Khả năng chung trong quá khứ",
+              "could/couldn't + V",
+              "He could swim when he was five."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Could\" diễn tả khả năng chung trong quá khứ; với một hành động cụ thể đã thực hiện thành công, phải dùng \"was/were able to\" (hoặc managed to), không dùng \"could\".",
+        "summary": [
+          "can/could: khả năng chung; was/were able to: làm được một việc cụ thể trong quá khứ."
+        ]
+      },
+      {
+        "code": "11.2",
+        "title": "Xin phép và cho phép — can, could, may, be allowed to",
+        "lead_example": {
+          "en": "We were allowed to go home early yesterday because our teacher was ill.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "can/could/may + V (xin phép trực tiếp)",
+              "Could I open the window?"
+            ],
+            [
+              "be allowed to + V (được phép, theo quy định/quyết định của người khác)",
+              "We were allowed to go home early."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Could\" dùng xin phép lịch sự hoặc nói về việc được phép làm gì đó mang tính chung chung trong quá khứ; khi nhấn mạnh việc được phép theo một quyết định/quy định cụ thể, nên dùng \"be allowed to\".",
+        "summary": [
+          "can/could/may: xin phép; be allowed to: được phép theo quy định/quyết định cụ thể."
+        ]
+      },
+      {
+        "code": "11.3",
+        "title": "Lời khuyên và chỉ trích — should, ought to, had better, should have",
+        "lead_example": {
+          "en": "You ought to have done your homework then!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "should/ought to + V",
+              "lời khuyên ở hiện tại/tương lai",
+              "You should enter that talent contest!"
+            ],
+            [
+              "had better + V",
+              "lời khuyên mạnh, có cảnh báo hậu quả",
+              "You'd better see a doctor."
+            ],
+            [
+              "should have/ought to have + V3",
+              "chỉ trích việc đã làm/không làm trong quá khứ",
+              "Alan should have written two essays, not one!"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "should have + quá khứ phân từ dùng để chỉ trích hoặc tiếc nuối về một việc đã/chưa làm trong quá khứ (việc thực tế ngược lại với lời khuyên).",
+        "summary": [
+          "should/ought to: lời khuyên; should have + V3: phê bình việc đã xảy ra/không xảy ra trong quá khứ."
+        ]
+      },
+      {
+        "code": "11.4",
+        "title": "Nghĩa vụ và sự cần thiết — must, have to, need to, needn't, don't have to",
+        "lead_example": {
+          "en": "Do professional musicians need to practise every day?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must/have to + V",
+              "bắt buộc phải làm",
+              "You must tell the police."
+            ],
+            [
+              "needn't/don't have to + V",
+              "không cần thiết (được phép không làm)",
+              "You don't have to pay for the tickets."
+            ],
+            [
+              "mustn't + V",
+              "bị cấm, không được phép làm",
+              "You mustn't be put off by the hard sell."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Phân biệt kỹ \"mustn't\" (cấm, không được làm) với \"don't have to/needn't\" (không bắt buộc nhưng vẫn được phép làm) — đây là lỗi sai phổ biến nhất của loại động từ này.",
+        "summary": [
+          "must/have to: bắt buộc; mustn't: bị cấm; don't have to/needn't: không bắt buộc (vẫn được phép)."
+        ]
+      },
+      {
+        "code": "11.5",
+        "title": "Mức độ chắc chắn (suy đoán) — must, might, could, can't + V/have V3",
+        "lead_example": {
+          "en": "Fiona can't have forgotten about the meeting — I reminded her this morning!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mức độ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must + V / must have + V3",
+              "gần như chắc chắn đúng",
+              "She must have been working in the garage."
+            ],
+            [
+              "might/could/may (have) + V",
+              "có thể đúng, không chắc chắn",
+              "I hope we can find the cinema easily."
+            ],
+            [
+              "can't/couldn't (have) + V3",
+              "gần như chắc chắn sai",
+              "Fiona can't have forgotten."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng \"have + quá khứ phân từ\" sau các modal này khi suy đoán về một việc đã xảy ra trong quá khứ; không thêm \"have\" khi suy đoán về hiện tại/thói quen.",
+        "summary": [
+          "must/can't (have) + V3: suy đoán gần như chắc chắn đúng/sai về việc đã xảy ra.",
+          "might/could/may (have) + V3: suy đoán có khả năng, không chắc chắn."
+        ]
+      }
+    ],
+    "desc": "Tổng hợp nhanh các động từ khuyết thiếu theo từng nhóm nghĩa: khả năng, xin phép, lời khuyên, nghĩa vụ và mức độ chắc chắn.",
+    "level": "B2"
+  }
+]

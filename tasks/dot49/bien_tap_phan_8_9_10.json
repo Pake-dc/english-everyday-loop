@@ -1,0 +1,260 @@
+[
+ {
+  "id": "egu_25",
+  "part": "Phần 8: Nối ý, câu điều kiện và câu ước",
+  "title": "When I do/When I've done. When và If",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "25.1",
+    "title": "Mệnh đề when/while/before/after/as soon as/until chỉ tương lai dùng thì hiện tại, không dùng will",
+    "lead_example": {
+     "en": "I'll phone you when I get home from work.",
+     "vi": "Tôi sẽ gọi cho bạn khi tôi về đến nhà."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We'll go out when it stops raining. (không nói \"when it will stop\")"
+      ],
+      [
+       "When you are in London again, you must come and see us. (không nói \"when you will be\")"
+      ],
+      [
+       "I'm going to read a lot while I'm on holiday. (không nói \"while I will be\")"
+      ],
+      [
+       "Wait here until (or till) I come back."
+      ]
+     ]
+    },
+    "note": "Áp dụng cho các liên từ chỉ thời gian: when, while, before, after, as soon as, until/till.",
+    "summary": [
+     "Mệnh đề chỉ thời gian nói về tương lai: dùng thì hiện tại đơn, không dùng will."
+    ]
+   },
+   {
+    "code": "25.2",
+    "title": "Có thể dùng present perfect sau when/after/until/as soon as nếu việc phải xong trước",
+    "lead_example": {
+     "en": "Can I borrow that book when you've finished it?",
+     "vi": "Tôi có thể mượn cuốn sách đó sau khi bạn đọc xong được không?"
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Don't say anything while Ian is here. Wait until he has gone."
+      ],
+      [
+       "I'll come as soon as I finish / as soon as I've finished."
+      ],
+      [
+       "When I've phoned Kate, we can have dinner. (gọi xong rồi mới ăn — 2 việc nối tiếp)"
+      ],
+      [
+       "When I phone Kate this evening, I'll invite her to the party. (2 việc xảy ra đồng thời — không dùng present perfect)"
+      ]
+     ]
+    },
+    "note": "Không dùng present perfect nếu hai việc xảy ra đồng thời, vì present perfect hàm ý việc này xong trước việc kia.",
+    "summary": [
+     "Việc phải hoàn tất trước việc khác → có thể dùng present perfect sau when/after/until/as soon as.",
+     "Hai việc xảy ra đồng thời → chỉ dùng hiện tại đơn."
+    ]
+   },
+   {
+    "code": "25.3",
+    "title": "If + hiện tại đơn cho việc có thể xảy ra ở tương lai; phân biệt when và if",
+    "lead_example": {
+     "en": "We'll get wet if we go out.",
+     "vi": "Chúng ta sẽ bị ướt nếu đi ra ngoài."
+    },
+    "rule_table": {
+     "columns": [
+      "Liên từ",
+      "Dùng khi"
+     ],
+     "rows": [
+      [
+       "when",
+       "việc chắc chắn sẽ xảy ra: When I go shopping, I'll buy some food."
+      ],
+      [
+       "if",
+       "việc chỉ có thể xảy ra, không chắc: If I go shopping, I'll buy some food."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Hurry up! If we don't hurry, we'll be late."
+      ],
+      [
+       "If it is raining this evening, I won't go out. (không nói \"when it is raining\")"
+      ],
+      [
+       "Don't worry if I'm late tonight. (không nói \"when I'm late\")"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "if + hiện tại đơn: điều kiện có thể xảy ra ở tương lai (chưa chắc).",
+     "when + hiện tại đơn: việc được coi là chắc chắn sẽ xảy ra."
+    ]
+   }
+  ],
+  "desc": "Dùng đúng thì trong mệnh đề thời gian khi nói về tương lai (when, while, before, after, as soon as, until) và phân biệt when với if.",
+  "level": "B1"
+ },
+ {
+  "id": "egu_111",
+  "part": "Phần 8: Nối ý, câu điều kiện và câu ước",
+  "title": "Even — Even (ngay cả, thậm chí)",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "111.1",
+    "title": "Even: nhấn mạnh điều gì đó bất thường, đáng ngạc nhiên",
+    "lead_example": {
+     "en": "She has a TV in every room — even the bathroom.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "She has a TV set in every room of the house — even the bathroom."
+      ],
+      [
+       "Even I could take better photographs than these."
+      ],
+      [
+       "He always wears a coat — even in hot weather."
+      ],
+      [
+       "Nobody would lend her the money — not even her best friend."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Even dùng để nhấn mạnh điều bất thường hoặc đáng ngạc nhiên nhất trong số các khả năng được nhắc tới."
+    ]
+   },
+   {
+    "code": "111.2",
+    "title": "Vị trí even ở giữa câu; not even",
+    "lead_example": {
+     "en": "She has even been to the Antarctic.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Sue has travelled all over the world. She has even been to the Antarctic."
+      ],
+      [
+       "They are very rich. They even have their own private jet."
+      ],
+      [
+       "I can't cook. I can't even boil an egg."
+      ],
+      [
+       "They didn't even say hello."
+      ],
+      [
+       "She's not even out of breath."
+      ]
+     ]
+    },
+    "note": "Even thường dùng với động từ ở giữa câu (xem Unit 109).",
+    "summary": [
+     "Even đứng giữa câu, cùng vị trí với trạng từ; not even = thậm chí/ngay cả...cũng không."
+    ]
+   },
+   {
+    "code": "111.3",
+    "title": "Even + dạng so sánh hơn",
+    "lead_example": {
+     "en": "John got up even earlier.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I got up early but John got up even earlier."
+      ],
+      [
+       "I've got even less money than I thought."
+      ],
+      [
+       "We were even more surprised when she came to see us a few days later."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Even + dạng so sánh hơn = còn ... hơn nữa."
+    ]
+   },
+   {
+    "code": "111.4",
+    "title": "Even though, even when, even if (không dùng even một mình để nối mệnh đề)",
+    "lead_example": {
+     "en": "Even though she can't drive, she has bought a car.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Even though she can't drive, she has bought a car. (không nói 'Even she can't drive...')"
+      ],
+      [
+       "He never shouts, even when he's angry."
+      ],
+      [
+       "But even if I don't see you tomorrow, we're sure to see each other before the weekend."
+      ],
+      [
+       "We're going to the beach even if it's raining. (so sánh với: We won't go if it's raining.)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Dùng even though/even when/even if để nối mệnh đề; không dùng 'even' một mình thay cho liên từ."
+    ]
+   }
+  ],
+  "desc": "Dùng even để nhấn mạnh điều bất ngờ nhất trong câu, và phân biệt với even though/even if/even when khi nối mệnh đề.",
+  "level": "B1"
+ }
+]

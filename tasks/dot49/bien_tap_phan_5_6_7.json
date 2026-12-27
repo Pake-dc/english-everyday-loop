@@ -1,0 +1,7442 @@
+[
+ {
+  "id": "gt_32",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "Too và enough",
+  "desc": "Nói quá mức, đủ hoặc chưa đủ để làm gì.",
+  "level": "A1–A2",
+  "relatedTopic": "Too",
+  "moreTopics": [
+   "Enough/not enough",
+   "Nâng cao · So, such, enough, too"
+  ],
+  "usages": [
+   {
+    "code": "54.1",
+    "title": "Nói mức độ vượt quá mức phù hợp hoặc mong muốn",
+    "lead_example": {
+     "en": "The music is too loud.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Mẫu",
+      "Ý nghĩa",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "very + tính từ",
+       "Mức độ cao",
+       "The bag is very heavy, but I can carry it."
+      ],
+      [
+       "too + tính từ",
+       "Vượt mức phù hợp với tình huống",
+       "The bag is too heavy for me to carry."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Quá mức về một đặc điểm",
+       "too + tính từ",
+       "The music is too loud."
+      ],
+      [
+       "Quá mức về cách thực hiện",
+       "Động từ + too + trạng từ",
+       "You're speaking too quickly."
+      ],
+      [
+       "Quá mức đối với một người/nhóm",
+       "too + tính từ + for + người/nhóm",
+       "This room is too small for us."
+      ]
+     ]
+    },
+    "note": "Too cho thấy mức độ đang gây trở ngại hoặc không phù hợp với nhu cầu, khác với very chỉ nói mức độ cao.",
+    "summary": [
+     "Quá mức: too + tính từ, hoặc động từ + too + trạng từ.",
+     "Quá mức đối với ai: too + tính từ + for + người/nhóm."
+    ],
+    "group": "Too: quá"
+   },
+   {
+    "code": "54.2",
+    "title": "Giải thích trở ngại hoặc việc không làm được",
+    "lead_example": {
+     "en": "The soup is too hot to eat.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Quá mức để làm một việc",
+       "too + tính từ + to + động từ nguyên mẫu",
+       "The soup is too hot to eat."
+      ],
+      [
+       "Quá mức để một người làm việc gì",
+       "too + tính từ + for + người + to + động từ nguyên mẫu",
+       "The bag is too heavy for me to carry."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Đánh giá mức độ",
+      "Giải thích việc không làm được"
+     ],
+     "rows": [
+      [
+       "The bag is too heavy.",
+       "The bag is too heavy for me to carry."
+      ],
+      [
+       "The soup is too hot.",
+       "The soup is too hot to eat."
+      ],
+      [
+       "The room is too small.",
+       "The room is too small for our family."
+      ]
+     ]
+    },
+    "note": "very là mức độ cao; too là vượt mức phù hợp với tình huống, thường dẫn đến việc không làm được một việc cụ thể.",
+    "summary": [
+     "Quá mức để làm một việc: too + tính từ (+ for + người) + to + động từ."
+    ],
+    "group": "Too: quá"
+   },
+   {
+    "code": "54.3",
+    "title": "Too much, too many + danh từ (so với enough + danh từ)",
+    "lead_example": {
+     "en": "I haven't got enough money. / There are too many people.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He didn't have enough experience. (không nói 'experience enough')"
+      ],
+      [
+       "I haven't got enough money."
+      ],
+      [
+       "There weren't enough chairs."
+      ],
+      [
+       "I'll lend you some money if you haven't got enough. (enough dùng một mình)"
+      ],
+      [
+       "We can't go away on holiday. It costs too much (money)."
+      ],
+      [
+       "There are too many people and not enough chairs."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Enough + danh từ: đứng trước danh từ (hoặc dùng một mình); đối lập too much + danh từ không đếm được, too many + danh từ đếm được."
+    ],
+    "group": "Too: quá"
+   },
+   {
+    "code": "54.4",
+    "title": "Too...to (không lặp lại tân ngữ bằng đại từ)",
+    "lead_example": {
+     "en": "The food was too hot to eat.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The food was so hot that we couldn't eat it."
+      ],
+      [
+       "The food was too hot to eat. (không có 'it')"
+      ],
+      [
+       "The wallet was too big to put in my pocket. (không nói 'too big to put it')"
+      ],
+      [
+       "These boxes are too heavy to carry. (không nói 'too heavy to carry them')"
+      ],
+      [
+       "The water wasn't clean enough to swim in."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Trong cấu trúc too...to/enough...to, không lặp lại tân ngữ bằng đại từ (it/them) sau động từ."
+    ],
+    "group": "Too: quá"
+   },
+   {
+    "code": "54.5",
+    "title": "Nói đủ hoặc chưa đủ mức độ để làm một việc",
+    "lead_example": {
+     "en": "The soup is cool enough to eat.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Đi cùng loại từ nào?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tính từ",
+       "Tính từ + enough",
+       "The bag is big enough."
+      ],
+      [
+       "Trạng từ",
+       "Trạng từ + enough",
+       "Please speak loudly enough for everyone to hear."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Câu hỏi",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Is the room big enough?",
+       "Yes, it is."
+      ],
+      [
+       "Is the photo clear enough to read?",
+       "No, it isn't."
+      ]
+     ]
+    },
+    "note": "Đối chiếu too và not enough: cùng một tình huống có thể nói theo hướng quá mức (The bag is too heavy for Kevin to carry.) hoặc theo hướng chưa đủ (The bag isn't light enough for Kevin to carry.).",
+    "summary": [
+     "Mức độ: tính từ/trạng từ + enough.",
+     "Chưa đủ: be + not + tính từ + enough.",
+     "Đủ để làm gì: tính từ + enough (+ for + người) + to + động từ nguyên mẫu."
+    ],
+    "group": "Enough: đủ"
+   },
+   {
+    "code": "54.6",
+    "title": "Nói đủ hoặc thiếu số lượng",
+    "lead_example": {
+     "en": "We have enough chairs.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Đi cùng loại từ nào?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Danh từ số nhiều",
+       "enough + danh từ số nhiều",
+       "We have enough chairs."
+      ],
+      [
+       "Danh từ không đếm được",
+       "enough + danh từ không đếm được",
+       "We have enough water."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ý muốn nói",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Có đủ",
+       "Chủ ngữ + have/has + enough + danh từ",
+       "We have enough chairs."
+      ],
+      [
+       "Không có đủ",
+       "Chủ ngữ + don't/doesn't have + enough + danh từ",
+       "We don't have enough time."
+      ],
+      [
+       "Có đủ ở một nơi",
+       "There is/are + enough + danh từ",
+       "There are enough seats for everyone."
+      ],
+      [
+       "Không có đủ ở một nơi",
+       "There isn't/aren't + enough + danh từ",
+       "There isn't enough water for everyone."
+      ]
+     ]
+    },
+    "note": "Enough đứng sau tính từ/trạng từ nhưng đứng trước danh từ. Hỏi đã đủ chưa: Do we have enough + danh từ? · Is/Are there enough + danh từ?",
+    "summary": [
+     "Số lượng: enough + danh từ.",
+     "Có đủ hoặc không đủ ở một nơi: There is/are (not) + enough + danh từ."
+    ],
+    "group": "Enough: đủ"
+   },
+   {
+    "code": "54.7",
+    "title": "Enough/too + for somebody/something, và enough/too + to do something",
+    "lead_example": {
+     "en": "I haven't got enough money to go on holiday.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I haven't got enough money for a holiday."
+      ],
+      [
+       "This shirt is too big for me. I need a smaller size."
+      ],
+      [
+       "I haven't got enough money to go on holiday. (không nói 'for going')"
+      ],
+      [
+       "He wasn't experienced enough to do the job."
+      ],
+      [
+       "She's not old enough to get married. / She's too young to get married."
+      ],
+      [
+       "Let's get a taxi. It's too far to walk home from here."
+      ],
+      [
+       "There weren't enough chairs for everyone to sit down."
+      ],
+      [
+       "They spoke too quickly for us to understand."
+      ]
+     ]
+    },
+    "note": "Thường dùng enough/too... to do something (không dùng 'for doing').",
+    "summary": [
+     "Enough/too + for + người/vật; enough/too + to do something (không dùng for doing)."
+    ],
+    "group": "Enough: đủ"
+   },
+   {
+    "code": "54.8",
+    "title": "Enough đứng sau tính từ/trạng từ; too đứng trước tính từ/trạng từ",
+    "lead_example": {
+     "en": "She's not old enough. / You work too hard.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He wasn't experienced enough for the job. (không nói 'enough experienced')"
+      ],
+      [
+       "You won't pass the exam if you don't work hard enough."
+      ],
+      [
+       "She's not old enough."
+      ],
+      [
+       "You work too hard."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Enough luôn đứng SAU tính từ/trạng từ; too luôn đứng TRƯỚC tính từ/trạng từ."
+    ],
+    "group": "Tổng hợp: vị trí enough và too"
+   },
+   {
+    "code": "54.9",
+    "title": "Enough + danh từ (đứng trước danh từ); too much/too many + danh từ",
+    "lead_example": {
+     "en": "I haven't got enough money. / There are too many people.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He didn't have enough experience. (không nói 'experience enough')"
+      ],
+      [
+       "I haven't got enough money."
+      ],
+      [
+       "There weren't enough chairs."
+      ],
+      [
+       "I'll lend you some money if you haven't got enough. (enough dùng một mình)"
+      ],
+      [
+       "We can't go away on holiday. It costs too much (money)."
+      ],
+      [
+       "There are too many people and not enough chairs."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Enough + danh từ: đứng trước danh từ (hoặc dùng một mình); đối lập too much + danh từ không đếm được, too many + danh từ đếm được."
+    ],
+    "group": "Tổng hợp: vị trí enough và too"
+   }
+  ]
+ },
+ {
+  "id": "egu_101",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "So và such",
+  "desc": "Nói rất, đến mức mà.",
+  "level": "B1",
+  "relatedTopic": "Nâng cao · Cấu trúc so...that / such...that",
+  "usages": [
+   {
+    "code": "55.1",
+    "title": "So + tính từ/trạng từ; such + (a/an) + (tính từ) + danh từ",
+    "lead_example": {
+     "en": "The story was so stupid. / It was such a stupid story.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "so + tính từ/trạng từ",
+       "so stupid, so quick, so nice, so quickly"
+      ],
+      [
+       "such + danh từ",
+       "such a story, such people"
+      ],
+      [
+       "such + (a/an) + tính từ + danh từ",
+       "such a stupid story, such nice people"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Chú ý nói 'such a...' chứ không nói 'a such...'.",
+    "summary": [
+     "So đi với tính từ/trạng từ (không có danh từ); such đi với cụm có danh từ."
+    ]
+   },
+   {
+    "code": "55.2",
+    "title": "So...that / such...that — diễn tả kết quả",
+    "lead_example": {
+     "en": "It was so windy that I couldn't stand up!",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "so + tính từ/trạng từ + that",
+       "so + tính từ/trạng từ + that + mệnh đề kết quả",
+       "The earthquake was so powerful that the town was destroyed."
+      ],
+      [
+       "such + (a/an) + (tính từ) + danh từ + that",
+       "such + (a/an) + (tính từ) + danh từ + that + mệnh đề kết quả",
+       "They were such beautiful shoes that I decided I had to get them."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "\"So\" đứng trực tiếp trước tính từ/trạng từ (không có danh từ theo sau ngay). \"Such\" đứng trước cụm có danh từ (có thể có mạo từ a/an và tính từ ở giữa).",
+    "summary": [
+     "so + tính từ/trạng từ + that...",
+     "such + (a/an) + (tính từ) + danh từ + that..."
+    ]
+   },
+   {
+    "code": "55.3",
+    "title": "Ví dụ: so/such để nhấn mạnh và so/such … that",
+    "lead_example": {
+     "en": "The book was so good that I couldn't put it down.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "It's so warm today. (= really warm)"
+      ],
+      [
+       "We had such a good time. (= a really good time)"
+      ],
+      [
+       "He speaks so quickly. I like Tom and Ann. They are so nice."
+      ],
+      [
+       "They are such nice people. (không nói 'so nice people')"
+      ],
+      [
+       "The book was so good that I couldn't put it down."
+      ],
+      [
+       "It was such a good book that I couldn't put it down."
+      ],
+      [
+       "I was so tired that I fell asleep in the armchair."
+      ],
+      [
+       "It was such lovely weather that we spent the whole day on the beach."
+      ],
+      [
+       "I was so tired (that) I fell asleep. (có thể bỏ 'that')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "So/such làm tăng mức độ của tính từ/danh từ; có thể thêm 'that' để nêu kết quả, và có thể lược bỏ 'that'."
+    ]
+   },
+   {
+    "code": "55.4",
+    "title": "So/such với nghĩa 'like this, như vậy'; no such...",
+    "lead_example": {
+     "en": "I didn't realise it was so old.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I didn't realise it was so old. (= as old as it is)"
+      ],
+      [
+       "I didn't expect it to be so warm."
+      ],
+      [
+       "I don't usually get up so early."
+      ],
+      [
+       "I didn't realise it was such an old house."
+      ],
+      [
+       "The house was so untidy. I've never seen such a mess. (= a mess like this)"
+      ],
+      [
+       "There is no such word. (= this word does not exist)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "So/such còn mang nghĩa 'như thế này/như vậy'; 'no such...' = không có ... như vậy, không tồn tại."
+    ]
+   },
+   {
+    "code": "55.5",
+    "title": "Các cách dùng cố định: so long/such a long time, so far/such a long way, so much,many/such a lot (of)",
+    "lead_example": {
+     "en": "I haven't seen her for such a long time.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I haven't seen her for so long I've forgotten what she looks like."
+      ],
+      [
+       "I haven't seen her for such a long time. (không nói 'a so long time')"
+      ],
+      [
+       "I didn't know it was so far. / I didn't know it was such a long way."
+      ],
+      [
+       "Why did you buy so much food? / Why did you buy such a lot of food?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nói so long nhưng such a long time; so far nhưng such a long way; so much/many nhưng such a lot (of)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ktB_05",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "Các loại so sánh (Degrees of comparison)",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "19.1",
+    "title": "So sánh bằng và không bằng",
+    "lead_example": {
+     "en": "This bag is as heavy as that one.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại so sánh",
+      "Cấu trúc"
+     ],
+     "rows": [
+      [
+       "So sánh bằng",
+       "S1 + V + as + adj/adv + as + S2 + (trợ từ)"
+      ],
+      [
+       "So sánh không bằng",
+       "S1 + V + not + as/so + adj/adv + as + S2 + (trợ từ)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "So sánh bằng dùng as...as; phủ định dùng not as/so...as."
+    ]
+   },
+   {
+    "code": "19.2",
+    "title": "So sánh hơn và so sánh nhất",
+    "lead_example": {
+     "en": "She is more intelligent than her brother.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại",
+      "Tính từ/trạng từ ngắn",
+      "Tính từ/trạng từ dài"
+     ],
+     "rows": [
+      [
+       "So sánh hơn",
+       "S1 + V + adj/adv(-er) + than + S2",
+       "S1 + V + more + adj/adv + than + S2"
+      ],
+      [
+       "So sánh nhất",
+       "S + V + the + adj/adv(-est) + …",
+       "S + V + the + most + adj/adv + …"
+      ]
+     ]
+    },
+    "note": "Đây là nội dung mở rộng/bổ sung so với 2 chủ đề \"So sánh hơn\" và \"So sánh nhất\" đã có sẵn trong app — nêu đầy đủ công thức cho cả tính từ ngắn và dài trong cùng 1 bảng.",
+    "summary": [
+     "Tính từ/trạng từ ngắn thêm -er/-est; tính từ/trạng từ dài dùng more/most."
+    ]
+   },
+   {
+    "code": "19.3",
+    "title": "So sánh kép và so sánh gấp bội",
+    "lead_example": {
+     "en": "The more you practice, the better you become.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại",
+      "Cấu trúc"
+     ],
+     "rows": [
+      [
+       "So sánh lũy tiến (tính từ ngắn)",
+       "adj(-er) + and + adj(-er)"
+      ],
+      [
+       "So sánh lũy tiến (tính từ dài)",
+       "more and more + adj"
+      ],
+      [
+       "So sánh đồng tiến",
+       "the + adj (so sánh hơn) + S + V, the + adj (so sánh hơn) + S + V"
+      ],
+      [
+       "So sánh gấp bội",
+       "S + V + multiple numbers (half/twice/3,4,5...times) + as + much/many/adj/adv + (N) + as + N/pronoun"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "So sánh lũy tiến diễn tả mức độ tăng dần (càng ngày càng).",
+     "So sánh đồng tiến (the...the...) diễn tả hai sự việc thay đổi cùng lúc.",
+     "So sánh gấp bội dùng để nói gấp bao nhiêu lần."
+    ]
+   }
+  ],
+  "desc": "Tổng hợp các kiểu so sánh: bằng, hơn, nhất, so sánh kép (lũy tiến/đồng tiến) và so sánh gấp bội trong một bảng công thức duy nhất.",
+  "level": "B1"
+ },
+ {
+  "id": "gt_26",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "Tính từ: vị trí và trật tự",
+  "desc": "Đặt tính từ đúng chỗ và xếp đúng thứ tự khi có nhiều tính từ.",
+  "level": "A1–A2",
+  "relatedTopic": "Tính từ",
+  "moreTopics": [
+   "Nâng cao · Trật tự tính từ"
+  ],
+  "usages": [
+   {
+    "code": "46.1",
+    "title": "Mô tả để chỉ đúng người hoặc vật",
+    "lead_example": {
+     "en": "I need two small boxes.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Mô tả để chỉ đúng người hoặc vật",
+       "Tính từ + danh từ",
+       "the blue bag · two small boxes"
+      ]
+     ]
+    },
+    "note": "Tính từ giữ nguyên khi số lượng thay đổi: a small box · two small boxes.",
+    "summary": [
+     "Chỉ đúng người hoặc vật: tính từ đứng trước danh từ."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "46.2",
+    "title": "Nói đặc điểm của người hoặc vật",
+    "lead_example": {
+     "en": "The room is bright.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Tính từ đứng trước danh từ",
+      "Tính từ đứng sau be"
+     ],
+     "rows": [
+      [
+       "It's a quiet room.",
+       "The room is quiet."
+      ],
+      [
+       "These are comfortable shoes.",
+       "These shoes are comfortable."
+      ]
+     ]
+    },
+    "note": "Phủ định và câu hỏi với be: The room isn't quiet. · Is the room quiet?",
+    "summary": [
+     "Nói đặc điểm: chủ ngữ + am/is/are + tính từ.",
+     "Hai vị trí: tính từ đứng trước danh từ, hoặc đứng sau be."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "46.3",
+    "title": "Nói cảm xúc hoặc tình trạng",
+    "lead_example": {
+     "en": "I am tired.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Muốn nói điều gì?",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Nói cảm xúc hoặc tình trạng",
+       "Chủ ngữ + am/is/are + tính từ",
+       "I am tired. · The children are ready."
+      ]
+     ]
+    },
+    "note": "Hỏi cảm xúc hoặc tình trạng: How + am/is/are + chủ ngữ? (How are you? — I'm tired.)",
+    "summary": [
+     "Nói cảm xúc hoặc tình trạng: chủ ngữ + am/is/are + tính từ."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "46.4",
+    "title": "Tính từ sau be/get/become/seem và sau look/feel/sound/taste/smell",
+    "lead_example": {
+     "en": "Be careful!",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Be careful!"
+      ],
+      [
+       "I'm tired and I'm getting hungry."
+      ],
+      [
+       "As the film went on, it became more and more boring."
+      ],
+      [
+       "Your friend seems very nice."
+      ],
+      [
+       "You look tired. / I feel tired. / She sounds tired."
+      ],
+      [
+       "The dinner smells good."
+      ],
+      [
+       "This tea tastes a bit strange."
+      ]
+     ]
+    },
+    "note": "Nói cách một người làm việc gì thì phải dùng trạng từ: Drive carefully! (không nói 'drive careful'); Susan plays the piano very well.",
+    "summary": [
+     "Sau be/get/become/seem và sau look/feel/sound/taste/smell dùng tính từ, không dùng trạng từ."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "46.5",
+    "title": "Thứ tự các loại tính từ đứng trước danh từ (OSASCOMP)",
+    "lead_example": {
+     "en": "A beautiful small old round black Vietnamese silk sitting cushion.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Thứ tự (OSASCOMP)",
+      "Loại",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "O",
+       "Opinion (quan điểm)",
+       "useful (hữu ích), beautiful (đẹp), interesting (thú vị), lovely (đáng yêu), delicious (ngon miệng), handsome (đẹp trai), glorious (lộng lẫy), luxurious (sang trọng)"
+      ],
+      [
+       "S",
+       "Size (kích thước)",
+       "big (to), small (nhỏ), large (lớn), huge (khổng lồ), tiny (bé xíu), long (dài), short (ngắn), tall (cao)..."
+      ],
+      [
+       "A",
+       "Age (tuổi/độ mới)",
+       "old (già, cũ), young (trẻ), new (mới), brand-new (mới toanh), ancient (cổ đại), modern (hiện đại)..."
+      ],
+      [
+       "S",
+       "Shape (hình dáng)",
+       "round (tròn), triangle (tam giác), cubic (hình hộp), heart-shaped (hình trái tim), flat (bằng phẳng), square (hình vuông)..."
+      ],
+      [
+       "C",
+       "Color (màu sắc)",
+       "black (đen), red (đỏ), white (trắng), blue (xanh), yellow (vàng), cream (màu kem), violet (tím), purple (đỏ tía), navy blue (xanh hải quân), magenta (đỏ thẫm), brick red (đỏ gạch)..."
+      ],
+      [
+       "O",
+       "Origin (nguồn gốc)",
+       "Vietnamese, English, Indian, Japanese, German, American..."
+      ],
+      [
+       "M",
+       "Material (chất liệu)",
+       "Silk (lụa), gold (vàng), silver (bạc), wooden (gỗ), metal (kim loại), plastic (nhựa), leather (da), glass (thuỷ tinh), concrete (bê tông), ivory (ngà)..."
+      ],
+      [
+       "P",
+       "Purpose (mục đích)",
+       "sitting, sleeping, wedding, waiting..."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "OSASCOMP = Opinion, Size, Age, Shape, Color, Origin, Material, Purpose — đây là trật tự chuẩn khi nhiều tính từ cùng đứng trước 1 danh từ.",
+    "summary": [
+     "Thứ tự: Ý kiến → Kích thước → Tuổi/độ mới → Hình dáng → Màu sắc → Nguồn gốc → Chất liệu → Mục đích + Danh từ."
+    ],
+    "group": "Trật tự khi có nhiều tính từ"
+   },
+   {
+    "code": "46.6",
+    "title": "Tính từ nêu ý kiến (opinion) đứng trước tính từ nêu sự kiện (fact)",
+    "lead_example": {
+     "en": "My brother lives in a nice new house.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Ý kiến (opinion)",
+      "Sự kiện (fact)",
+      "Danh từ"
+     ],
+     "rows": [
+      [
+       "nice",
+       "long",
+       "summer holiday"
+      ],
+      [
+       "interesting",
+       "young",
+       "man"
+      ],
+      [
+       "delicious",
+       "hot",
+       "vegetable soup"
+      ],
+      [
+       "beautiful",
+       "large round wooden",
+       "table"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "My brother lives in a nice new house."
+      ],
+      [
+       "In the kitchen there was a beautiful large round wooden table."
+      ]
+     ]
+    },
+    "note": "New/large/round/wooden là tính từ nêu sự kiện khách quan (tuổi tác, kích thước, màu sắc...). Nice/beautiful là tính từ nêu ý kiến chủ quan của người nói.",
+    "summary": [
+     "Trật tự chung: tính từ ý kiến (chủ quan) đứng trước tính từ sự kiện (khách quan)."
+    ],
+    "group": "Trật tự khi có nhiều tính từ"
+   },
+   {
+    "code": "46.7",
+    "title": "Trật tự giữa các tính từ sự kiện với nhau",
+    "lead_example": {
+     "en": "a tall young man",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "a tall young man"
+      ],
+      [
+       "big blue eyes"
+      ],
+      [
+       "a small black plastic bag"
+      ],
+      [
+       "a large wooden table"
+      ],
+      [
+       "an old Russian painting"
+      ],
+      [
+       "an old white cotton shirt"
+      ],
+      [
+       "a large round table"
+      ],
+      [
+       "a tall thin girl"
+      ],
+      [
+       "a long narrow street"
+      ]
+     ]
+    },
+    "note": "Thứ tự phổ biến (không tuyệt đối): kích thước/độ dài → tuổi → hình dạng → màu sắc → nguồn gốc → chất liệu → danh từ. Khi hai tính từ chỉ màu sắc đi cùng nhau, dùng 'and' để nối: a black and white dress, a red, white and green flag. Nhưng khi một tính từ không chỉ màu đi cùng tính từ màu, không dùng 'and': a long black dress (không nói 'a long and black dress').",
+    "summary": [
+     "Tính từ kích thước/độ dài thường đứng trước; màu sắc đi với màu sắc thì nối bằng 'and', còn lại không dùng 'and'."
+    ],
+    "group": "Trật tự khi có nhiều tính từ"
+   },
+   {
+    "code": "46.8",
+    "title": "Trật tự với số thứ tự: the first two days, the next few weeks, the last ten minutes",
+    "lead_example": {
+     "en": "I didn't enjoy the first two days of the course.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I didn't enjoy the first two days of the course. (không nói 'the two first days')"
+      ],
+      [
+       "They'll be away for the next few weeks. (không nói 'the few next weeks')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Từ chỉ thứ tự (first/next/last) luôn đứng trước số đếm: the first two, the next few, the last ten."
+    ],
+    "group": "Trật tự khi có nhiều tính từ"
+   }
+  ]
+ },
+ {
+  "id": "gt_27",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "Trạng từ",
+  "desc": "Tả cách làm một việc; tránh nhầm với tính từ.",
+  "level": "A1–A2",
+  "relatedTopic": "Trạng từ chỉ cách làm",
+  "moreTopics": [
+   "Trạng từ",
+   "Nâng cao · Trạng từ"
+  ],
+  "usages": [
+   {
+    "code": "48.1",
+    "title": "Nói một việc được làm như thế nào",
+    "lead_example": {
+     "en": "Kylie speaks clearly.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Cấu trúc thường gặp",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Chủ ngữ + động từ + trạng từ",
+       "Kylie speaks clearly."
+      ],
+      [
+       "Chủ ngữ + động từ + người/vật + trạng từ",
+       "Duc carries the box carefully."
+      ]
+     ]
+    },
+    "note": "Cách tạo trạng từ: thường thêm -ly (slow→slowly); phụ âm+y đổi y→ily (easy→easily); dạng riêng good→well; giữ nguyên fast→fast, hard→hard. Tính từ tả người hoặc vật, trạng từ tả cách làm: Duc is a careful driver. · Duc drives carefully.",
+    "summary": [
+     "Nói việc được làm thế nào: chủ ngữ + động từ + trạng từ.",
+     "Trạng từ đứng sau động từ; nếu có người/vật nhận hành động thì đứng sau cụm đó."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "48.2",
+    "title": "Hướng dẫn hoặc nhờ ai làm theo một cách",
+    "lead_example": {
+     "en": "Please speak slowly.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Cấu trúc thường gặp",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Please + động từ + trạng từ",
+       "Please speak slowly."
+      ],
+      [
+       "Please + động từ + người/vật + trạng từ",
+       "Please carry this box carefully."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Hướng dẫn hoặc nhờ: Please + động từ (+ người/vật) + trạng từ."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "48.3",
+    "title": "Nhận xét một kỹ năng hoặc cách làm",
+    "lead_example": {
+     "en": "You cook well.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Mô tả người hoặc vật bằng tính từ",
+      "Mô tả cách làm bằng trạng từ"
+     ],
+     "rows": [
+      [
+       "Duc is a careful driver.",
+       "Duc drives carefully."
+      ],
+      [
+       "Duc is a good cook.",
+       "Duc cooks well."
+      ]
+     ]
+    },
+    "note": "Khi có người/vật nhận hành động, đặt trạng từ sau cụm đó: read the question carefully · carry the box carefully.",
+    "summary": [
+     "Nhận xét kỹ năng hoặc cách làm: chủ ngữ + động từ + trạng từ."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "48.4",
+    "title": "Thành lập trạng từ từ tính từ bằng cách thêm -ly",
+    "lead_example": {
+     "en": "The driver of the car was seriously injured in the accident.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Tính từ",
+      "Trạng từ"
+     ],
+     "rows": [
+      [
+       "quick",
+       "quickly"
+      ],
+      [
+       "serious",
+       "seriously"
+      ],
+      [
+       "careful",
+       "carefully"
+      ],
+      [
+       "quiet",
+       "quietly"
+      ],
+      [
+       "heavy",
+       "heavily"
+      ],
+      [
+       "bad",
+       "badly"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Không phải mọi từ đuôi -ly đều là trạng từ; một số từ đuôi -ly là tính từ: friendly, lonely, lively, silly, elderly, lovely.",
+    "summary": [
+     "Đa số trạng từ được tạo bằng tính từ + đuôi -ly, nhưng một số từ đuôi -ly lại là tính từ."
+    ],
+    "group": "Tính từ hay trạng từ?"
+   },
+   {
+    "code": "48.5",
+    "title": "Tính từ đi với danh từ; trạng từ đi với động từ (chỉ cách thức)",
+    "lead_example": {
+     "en": "Tom is a careful driver. Tom drove carefully along the narrow road.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tom is a careful driver. (tính từ + danh từ)"
+      ],
+      [
+       "Tom drove carefully along the narrow road. (không nói 'drove careful')"
+      ],
+      [
+       "We didn't go out because of the heavy rain."
+      ],
+      [
+       "We didn't go out because it was raining heavily. (không nói 'raining heavy')"
+      ],
+      [
+       "Please be quiet! / Please speak quietly! (không nói 'speak quiet')"
+      ],
+      [
+       "I was disappointed that my exam results were so bad."
+      ],
+      [
+       "I was disappointed that I did so badly in the exam. (không nói 'did so bad')"
+      ]
+     ]
+    },
+    "note": "Tính từ đặt trước danh từ hoặc sau một số động từ (nhất là be). Trạng từ cho biết cách thức ai đó làm việc gì hay một điều gì đó xảy ra như thế nào.",
+    "summary": [
+     "Tính từ bổ nghĩa cho danh từ; trạng từ bổ nghĩa cho động từ, trả lời câu hỏi 'làm như thế nào'."
+    ],
+    "group": "Tính từ hay trạng từ?"
+   },
+   {
+    "code": "48.6",
+    "title": "Look sad (tính từ) khác look sadly at… (trạng từ)",
+    "lead_example": {
+     "en": "Tom looked sad when I saw him. / Tom looked at me sadly.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Tom looked sad when I saw him.",
+       "(= he seemed sad, his expression was sad)"
+      ],
+      [
+       "Tom looked at me sadly.",
+       "(= he looked at me in a sad way)"
+      ],
+      [
+       "Why do you always look so serious?",
+       "trạng thái của Tom (tính từ)"
+      ],
+      [
+       "Why do you never take me seriously?",
+       "cách thức hành động (trạng từ)"
+      ],
+      [
+       "She speaks perfect English. (tính từ + danh từ)",
+       ""
+      ],
+      [
+       "She speaks English perfectly. (động từ + túc từ + trạng từ)",
+       ""
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "look/feel/sound + tính từ: mô tả trạng thái, vẻ ngoài; look at + trạng từ: mô tả cách thức hành động."
+    ],
+    "group": "Tính từ hay trạng từ?"
+   },
+   {
+    "code": "48.7",
+    "title": "Trạng từ đứng trước tính từ, trạng từ khác, và trước quá khứ phân từ",
+    "lead_example": {
+     "en": "It's a reasonably cheap restaurant and the food is extremely good.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "reasonably cheap (trạng từ + tính từ)"
+      ],
+      [
+       "terribly sorry (trạng từ + tính từ)"
+      ],
+      [
+       "incredibly quickly (trạng từ + trạng từ)"
+      ],
+      [
+       "The examination was surprisingly easy."
+      ],
+      [
+       "Two people were seriously injured in the accident. (không nói 'serious injured')"
+      ],
+      [
+       "The meeting was very badly organised."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Trạng từ có thể đứng trước tính từ, trước trạng từ khác, hoặc trước quá khứ phân từ để bổ nghĩa cho nó."
+    ],
+    "group": "Tính từ hay trạng từ?"
+   },
+   {
+    "code": "48.8",
+    "title": "Good (tính từ) — well (trạng từ)",
+    "lead_example": {
+     "en": "Your English is good, but you speak English well.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Your English is good. / You speak English well."
+      ],
+      [
+       "Susan is a good pianist. / Susan plays piano well."
+      ],
+      [
+       "well-dressed, well-known, well-educated, well-paid (well + quá khứ phân từ)"
+      ],
+      [
+       "\"How are you today?\" \"I'm very well, thanks.\" (không nói 'I'm very good')"
+      ]
+     ]
+    },
+    "note": "Good là tính từ, well là trạng từ của nó. Dùng well (không dùng good) trước quá khứ phân từ như dressed/known/paid. Well còn là tính từ riêng mang nghĩa 'khỏe mạnh'.",
+    "summary": [
+     "Good = tính từ; well = trạng từ tương ứng, và well còn là tính từ nghĩa 'khỏe'."
+    ],
+    "group": "Good/well, hard/hardly"
+   },
+   {
+    "code": "48.9",
+    "title": "Fast/hard/late: vừa là tính từ vừa là trạng từ (cùng một dạng)",
+    "lead_example": {
+     "en": "Jack is a very fast runner. Jack can run very fast.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Từ",
+      "Tính từ",
+      "Trạng từ"
+     ],
+     "rows": [
+      [
+       "fast",
+       "Jack is a very fast runner.",
+       "Jack can run very fast."
+      ],
+      [
+       "hard",
+       "Ann is a hard worker.",
+       "Ann works hard. (không nói 'works hardly')"
+      ],
+      [
+       "late",
+       "The train was late.",
+       "I got up late this morning."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Lately (khác hardly/hard) = recently: Have you seen Tom lately?",
+    "summary": [
+     "Fast, hard, late có cùng một dạng cho cả tính từ và trạng từ; lately = gần đây (recently)."
+    ],
+    "group": "Good/well, hard/hardly"
+   },
+   {
+    "code": "48.10",
+    "title": "Hardly = rất ít, hầu như không; phân biệt hard và hardly; hardly any/ever",
+    "lead_example": {
+     "en": "She hardly spoke to me. She hardly ate anything.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Sarah was rather unfriendly to me at the party. She hardly spoke to me.",
+       "(= she spoke very little, almost not at all)"
+      ],
+      [
+       "They've only known each other for a few days. They hardly know each other.",
+       "(= they know each other very little)"
+      ],
+      [
+       "He tried hard to find a job but had no luck.",
+       "(= he tried a lot, with a lot of effort)"
+      ],
+      [
+       "I'm not surprised he didn't find a job. He hardly tried to find one.",
+       "(= he tried very little)"
+      ],
+      [
+       "A: How much money have you got? B: Hardly any.",
+       "(= very little, almost none)"
+      ],
+      [
+       "We've got hardly any food. / We've hardly got any food.",
+       "hai cách đặt hardly đều được"
+      ],
+      [
+       "Hardly anybody in our class passed the exam.",
+       "(= very few students passed)"
+      ],
+      [
+       "She ate hardly anything. / She hardly ate anything.",
+       "hai cách đặt đều được"
+      ],
+      [
+       "Your writing is terrible. I can hardly read it.",
+       "(= almost impossible for me to read it)"
+      ],
+      [
+       "My leg was hurting me. I could hardly walk.",
+       ""
+      ],
+      [
+       "I'm nearly always at home in the evenings. I hardly ever go out.",
+       "hardly ever = almost never"
+      ]
+     ]
+    },
+    "note": "Hard và hardly là hai từ hoàn toàn khác nghĩa, không phải hardly là trạng từ của hard. Hardly thường đi với any/anybody/anyone/anything/anywhere, và thường dùng với can/could (can hardly = hầu như không thể).",
+    "summary": [
+     "Hardly = hầu như không/rất ít, khác hẳn hard (= chăm chỉ, cố gắng nhiều).",
+     "Hardly any/anybody/anything/ever: diễn tả gần như không có gì/không ai/không bao giờ."
+    ],
+    "group": "Good/well, hard/hardly"
+   }
+  ]
+ },
+ {
+  "id": "gt_28",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "So sánh hơn",
+  "desc": "So hai người, vật, cách làm; càng ngày càng; càng… càng…",
+  "level": "A1–A2",
+  "focus": true,
+  "relatedTopic": "So sánh hơn",
+  "moreTopics": [
+   "Nâng cao · So sánh hơn"
+  ],
+  "usages": [
+   {
+    "code": "52.1",
+    "title": "So hai người, vật hoặc phương án theo một đặc điểm",
+    "lead_example": {
+     "en": "This hotel is cheaper than the other one.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại tính từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tính từ ngắn, thường có một âm tiết",
+       "A + be + tính từ-er + than + B",
+       "The blue bag is bigger than the black one."
+      ],
+      [
+       "Tính từ dài, thường có từ hai âm tiết trở lên (trừ tính từ hai âm tiết kết thúc bằng phụ âm + y)",
+       "A + be + more + tính từ + than + B",
+       "A taxi is more convenient than the bus."
+      ],
+      [
+       "Tính từ hai âm tiết kết thúc bằng phụ âm + y",
+       "A + be + tính từ đổi y thành -ier + than + B",
+       "This chair is heavier than that one."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Câu hỏi",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Which hotel is cheaper?",
+       "This hotel is cheaper than the other one."
+      ],
+      [
+       "Is the blue bag bigger than the black one?",
+       "Yes, it is."
+      ]
+     ]
+    },
+    "note": "Chọn -er hoặc more theo từ, ví dụ cheaper, more expensive. Khi nêu đối tượng được so sánh, dùng than, không phải then.",
+    "summary": [
+     "Tính từ ngắn: tính từ thêm -er + than. · Tính từ dài: more + tính từ + than.",
+     "Biến đổi: thêm -er (cheap → cheaper), đổi y → ier (heavy → heavier); dạng riêng: good → better, bad → worse.",
+     "So hai đối tượng theo một đặc điểm: A + be + dạng so sánh hơn + than + B."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "52.2",
+    "title": "Cách tạo dạng so sánh hơn",
+    "lead_example": {
+     "en": "It's cheaper to go by car than by train.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại từ",
+      "Quy tắc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Từ một âm tiết",
+       "+ er",
+       "cheap→cheaper, fast→faster, large→larger, thin→thinner"
+      ],
+      [
+       "Từ hai âm tiết tận cùng -y",
+       "-y → -ier",
+       "lucky→luckier, early→earlier, easy→easier, pretty→prettier"
+      ],
+      [
+       "Từ hai âm tiết trở lên",
+       "more + từ",
+       "more modern, more serious, more expensive, more comfortable"
+      ],
+      [
+       "Trạng từ đuôi -ly",
+       "more + trạng từ",
+       "more slowly, more quietly, more seriously, more carefully"
+      ],
+      [
+       "Đã kết thúc bằng -e",
+       "thêm -r",
+       "nice→nicer"
+      ],
+      [
+       "Từ ngắn kết thúc bằng một phụ âm",
+       "gấp đôi phụ âm cuối + er",
+       "big→bigger"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "You're older than me. / You're more patient than me."
+      ],
+      [
+       "The exam was easier than we expected. / more difficult than we expected."
+      ],
+      [
+       "Can you walk a bit faster? / Can you walk a bit more slowly?"
+      ],
+      [
+       "I'd like to have a bigger car. / a more reliable car."
+      ],
+      [
+       "Một số tính từ 2 âm tiết (quiet, clever, narrow, shallow, simple) dùng được cả -er và more: quieter/more quiet."
+      ]
+     ]
+    },
+    "note": "Dạng so sánh hơn thường đi với than.",
+    "summary": [
+     "Từ ngắn (1 âm tiết, hoặc 2 âm tiết tận -y): thêm -er/-ier; từ dài (≥2 âm tiết) và trạng từ -ly: dùng more."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "52.3",
+    "title": "Các dạng so sánh hơn bất quy tắc",
+    "lead_example": {
+     "en": "The garden looks better since you tidied it up.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Nguyên thể",
+      "So sánh hơn"
+     ],
+     "rows": [
+      [
+       "good/well",
+       "better"
+      ],
+      [
+       "bad/badly",
+       "worse"
+      ],
+      [
+       "far",
+       "further (hoặc farther)"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "\"Is your headache better?\" \"No, it's worse.\""
+      ],
+      [
+       "He did very badly in the exam — worse than expected."
+      ],
+      [
+       "It's a long walk from here to the station — further than I thought."
+      ],
+      [
+       "Let me know if you hear any further news. (further = thêm nữa, không dùng farther với nghĩa này)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "good/well→better, bad/badly→worse, far→further/farther; further còn có nghĩa 'thêm nữa'."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "52.4",
+    "title": "So cách thực hiện hành động",
+    "lead_example": {
+     "en": "The train gets there faster than the bus.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại trạng từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Trạng từ có dạng -ly",
+       "Động từ + more + trạng từ + than…",
+       "Tram speaks more clearly than before."
+      ],
+      [
+       "Một số trạng từ ngắn",
+       "Động từ + trạng từ-er + than…",
+       "The train gets there faster than the bus."
+      ],
+      [
+       "Well",
+       "Động từ + better + than…",
+       "This printer works better than the old one."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Câu hỏi",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Which gets there faster, the train or the bus?",
+       "The train gets there faster."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "So cách làm: more + trạng từ + than, hoặc trạng từ ngắn thêm -er + than.",
+     "Dạng riêng: well → better.",
+     "Nêu rõ hai đối tượng đang so sánh; dùng than, không phải then."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "52.5",
+    "title": "Much/a lot/far (= nhiều hơn nhiều); a bit/a little/slightly (= hơn một chút) trước dạng so sánh",
+    "lead_example": {
+     "en": "It's much cheaper. / This bag is slightly heavier.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Let's go by car. It's much cheaper. (hoặc a lot cheaper)"
+      ],
+      [
+       "Don't go by train. It's a lot more expensive. (hoặc much more expensive)"
+      ],
+      [
+       "Could you speak a bit more slowly? (hoặc a little more slowly)"
+      ],
+      [
+       "This bag is slightly heavier than the other one."
+      ],
+      [
+       "Her illness was far more serious than we thought."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Much/a lot/far: hơn nhiều; a bit/a little/slightly: hơn một chút — đứng trước dạng so sánh hơn."
+    ],
+    "group": "Nhấn mạnh: much, a bit, any, no"
+   },
+   {
+    "code": "52.6",
+    "title": "Any và no + dạng so sánh (any longer/no bigger...)",
+    "lead_example": {
+     "en": "I'm not waiting any longer. It's no bigger than ours.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I've waited long enough. I'm not waiting any longer. (= not even a little longer)"
+      ],
+      [
+       "Their house is no bigger than ours. (hoặc isn't any bigger than ours)"
+      ],
+      [
+       "Do you feel any better today?"
+      ],
+      [
+       "This hotel is better than the other one and it's no more expensive."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "'Any' đi với câu phủ định/câu hỏi trước dạng so sánh; 'no' + so sánh = 'không hơn chút nào'."
+    ],
+    "group": "Nhấn mạnh: much, a bit, any, no"
+   },
+   {
+    "code": "52.7",
+    "title": "Older và elder",
+    "lead_example": {
+     "en": "My elder brother is a pilot. (hoặc My older brother...)",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tom looks older than he really is."
+      ],
+      [
+       "My elder brother is a pilot. (hoặc My older brother...)"
+      ],
+      [
+       "My brother is older than me. (không nói 'elder than me')"
+      ]
+     ]
+    },
+    "note": "Elder chỉ dùng trước danh từ (my elder brother/sister/son/daughter), không dùng sau động từ (không nói 'somebody is elder than...').",
+    "summary": [
+     "Older dùng chung cho mọi trường hợp; elder chỉ dùng trước danh từ chỉ người thân trong gia đình."
+    ],
+    "group": "Nhấn mạnh: much, a bit, any, no"
+   },
+   {
+    "code": "52.8",
+    "title": "Công thức so sánh kép",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Loại",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Càng ngày càng (từ ngắn)",
+       "tính từ-er + and + tính từ-er",
+       "It's becoming harder and harder to find a job."
+      ],
+      [
+       "Càng ngày càng (từ dài)",
+       "more and more + tính từ",
+       "It's becoming more and more difficult to find a job."
+      ],
+      [
+       "Càng… càng…",
+       "the + so sánh hơn + S + V, the + so sánh hơn + S + V",
+       "The sooner we leave, the sooner we will arrive."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Càng ngày càng; càng… càng…"
+   },
+   {
+    "code": "52.9",
+    "title": "Lặp dạng so sánh để diễn tả sự thay đổi liên tục: harder and harder, more and more...",
+    "lead_example": {
+     "en": "It's becoming harder and harder to find a job.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "It's becoming harder and harder to find a job."
+      ],
+      [
+       "It's becoming more and more difficult to find a job."
+      ],
+      [
+       "Your English is improving. It's getting better and better."
+      ],
+      [
+       "These days more and more people are learning English."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Lặp hai lần dạng so sánh hơn (nối bằng 'and') diễn tả một sự việc đang tiếp tục thay đổi."
+    ],
+    "group": "Càng ngày càng; càng… càng…"
+   },
+   {
+    "code": "52.10",
+    "title": "The + so sánh hơn..., the + so sánh hơn... (càng... càng...)",
+    "lead_example": {
+     "en": "The sooner we leave, the sooner we will arrive.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "\"What time shall we leave?\" \"The sooner the better.\" (= as soon as possible)"
+      ],
+      [
+       "\"A big one?\" \"Yes, the bigger the better.\""
+      ],
+      [
+       "The warmer the weather, the better I feel."
+      ],
+      [
+       "The sooner we leave, the sooner we will arrive."
+      ],
+      [
+       "The more expensive the hotel, the better the service."
+      ],
+      [
+       "The more electricity you use, the higher your bill will be."
+      ],
+      [
+       "The more I thought about the plan, the less I liked it."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Cấu trúc the + so sánh hơn, the + so sánh hơn: diễn tả hai việc thay đổi phụ thuộc lẫn nhau (càng... càng...)."
+    ],
+    "group": "Càng ngày càng; càng… càng…"
+   }
+  ]
+ },
+ {
+  "id": "gt_29",
+  "part": "Phần 5: Tính từ, trạng từ và so sánh",
+  "title": "So sánh nhất",
+  "desc": "Nói người, vật, cách làm đứng đầu một nhóm.",
+  "level": "A1–A2",
+  "relatedTopic": "So sánh nhất",
+  "moreTopics": [
+   "Nâng cao · So sánh nhất"
+  ],
+  "usages": [
+   {
+    "code": "53.1",
+    "title": "Chỉ người, vật hoặc phương án có mức cao nhất hoặc thấp nhất trong một nhóm",
+    "lead_example": {
+     "en": "This hotel is the cheapest.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại tính từ",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tính từ ngắn",
+       "Chủ ngữ + be + the + tính từ-est",
+       "This hotel is the cheapest."
+      ],
+      [
+       "Tính từ dài, thường có từ hai âm tiết trở lên (trừ tính từ hai âm tiết kết thúc bằng phụ âm + y)",
+       "Chủ ngữ + be + the most + tính từ",
+       "This chair is the most comfortable."
+      ],
+      [
+       "Tính từ hai âm tiết kết thúc bằng phụ âm + y",
+       "Chủ ngữ + be + the + tính từ đổi y thành -iest",
+       "This bag is the heaviest."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Dạng gốc/so sánh hơn/so sánh nhất thường gặp: cheap-cheaper-the cheapest, nice-nicer-the nicest, big-bigger-the biggest, heavy-heavier-the heaviest, careful-more careful-the most careful, famous-more famous-the most famous, quiet-quieter-the quietest, expensive-more expensive-the most expensive, comfortable-more comfortable-the most comfortable, good-better-the best, bad-worse-the worst. Thêm: far-further-the furthest.",
+    "summary": [
+     "Tính từ ngắn: the + tính từ thêm -est. · Tính từ dài: the most + tính từ.",
+     "Biến đổi: đổi y thành -iest (heavy → the heaviest); dạng riêng: good → the best, bad → the worst.",
+     "Nói rõ nhóm đang so sánh: in + nơi/nhóm, hoặc of the three."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "53.2",
+    "title": "Chỉ ai hoặc cách nào thực hiện một việc ở mức nổi bật nhất trong nhóm",
+    "lead_example": {
+     "en": "The train gets there fastest.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Động từ + trạng từ-est",
+       "Of the three options, the train gets there fastest."
+      ],
+      [
+       "Động từ + most + trạng từ",
+       "In the third recording, you speak most clearly."
+      ],
+      [
+       "Động từ + best",
+       "Of these three printers, this one works best."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Câu hỏi",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Which gets there fastest?",
+       "The train gets there fastest."
+      ]
+     ]
+    },
+    "note": "Nói rõ nhóm đang so sánh: …the + so sánh nhất + in + nơi/nhóm (This is the biggest room in the hotel.), …of the three (This bag is the lightest of the three.), hoặc …the + so sánh nhất + danh từ (This is the shortest route.).",
+    "summary": [
+     "So cách làm trong nhóm: trạng từ thêm -est, most + trạng từ, hoặc best.",
+     "Với tính từ so sánh nhất dùng the; trạng từ so sánh nhất (runs fastest, works best) thường dùng trực tiếp, không ép thêm the."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "53.3",
+    "title": "The + dạng so sánh nhất; so sánh nhất vs so sánh hơn",
+    "lead_example": {
+     "en": "This hotel is the cheapest in town.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Yesterday was the hottest day of the year."
+      ],
+      [
+       "It was the most boring film I've ever seen."
+      ],
+      [
+       "She is one of the nicest people I know."
+      ],
+      [
+       "This hotel is the cheapest in town. (so sánh nhất)"
+      ],
+      [
+       "This hotel is cheaper than all the others in town. (so sánh hơn, nghĩa tương đương)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Dạng so sánh nhất luôn có 'the' đứng trước."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "53.4",
+    "title": "Giới từ sau dạng so sánh nhất: in (nơi chốn/nhóm người), of (khoảng thời gian)",
+    "lead_example": {
+     "en": "What is the longest river in the world?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "What is the longest river in the world? (không nói 'of the world')"
+      ],
+      [
+       "It was one of the nicest in the hotel. (không nói 'of the hotel')"
+      ],
+      [
+       "Who is the best student in the class? (không nói 'of the class')"
+      ],
+      [
+       "What was the happiest day of your life?"
+      ],
+      [
+       "Yesterday was the hottest day of the year."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Dùng 'in' với nơi chốn/tổ chức/nhóm người; dùng 'of' với khoảng thời gian."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "53.5",
+    "title": "Thì hiện tại hoàn thành sau dạng so sánh nhất",
+    "lead_example": {
+     "en": "What's the best film you've ever seen?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "What's the best film you've ever seen?"
+      ],
+      [
+       "That was the most delicious meal I've had for a long time."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Thường dùng hiện tại hoàn thành (have done) sau dạng so sánh nhất để nói về kinh nghiệm 'từ trước đến nay'."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "53.6",
+    "title": "Oldest và eldest",
+    "lead_example": {
+     "en": "My eldest son is 13 years old. (hoặc My oldest son...)",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "That church is the oldest building in the town. (không nói 'the eldest')"
+      ],
+      [
+       "My eldest son is 13 years old. (hoặc My oldest son...)"
+      ],
+      [
+       "Are you the eldest in your family? (hoặc the oldest)"
+      ]
+     ]
+    },
+    "note": "Oldest dùng cho mọi trường hợp; eldest chỉ dùng cho người thân trong gia đình.",
+    "summary": [
+     "Eldest (hoặc oldest) dùng riêng để nói về thành viên lớn tuổi nhất trong gia đình."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "53.7",
+    "title": "Most + tính từ với nghĩa 'very' (rất)",
+    "lead_example": {
+     "en": "The book you lent me was most interesting.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The book you lent me was most interesting. (= very interesting)"
+      ],
+      [
+       "Thank you for the money. It was most generous of you. (= very generous)"
+      ]
+     ]
+    },
+    "note": "Đây không phải dạng so sánh nhất thực sự (không có 'the'), mà most chỉ mang nghĩa nhấn mạnh 'rất'.",
+    "summary": [
+     "Most + tính từ (không có 'the') có thể mang nghĩa 'rất', không phải so sánh nhất."
+    ],
+    "group": "Mở rộng"
+   }
+  ]
+ },
+ {
+  "id": "kt_16",
+  "part": "Phần 6: Giới từ",
+  "title": "Giới từ chỉ thời gian, vị trí, sự chuyển động, thể cách và cụm giới từ thông dụng",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "16.1",
+    "title": "Giới từ chỉ thời gian",
+    "lead_example": {
+     "en": "I was born on Monday, in June, at 7 a.m.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "On",
+       "thứ trong tuần; ngày trong tháng/năm; on holiday (đi nghỉ), on vacation (nghỉ việc), on business (đi công tác), on duty (đang làm nhiệm vụ), on an excursion (trong một chuyến du ngoạn), on purpose (có chủ định), on time (đúng giờ)"
+      ],
+      [
+       "In",
+       "tháng/năm/mùa; buổi trong ngày; in the future (trong tương lai), in the past (trong quá khứ), in (good) time for (kịp giờ), in good/bad mood (tâm trạng tốt/tệ), in the end (cuối cùng), in the beginning (lúc đầu)"
+      ],
+      [
+       "At",
+       "trước các ngày lễ; cho cuối tuần; trước giờ; at night, at noon, at lunch time, at midday, at the moment/at present, at times (thỉnh thoảng), at dawn, at dusk, at the same time"
+      ],
+      [
+       "Since",
+       "từ khoảng thời gian nhất định trong quá khứ đến hiện tại"
+      ],
+      [
+       "For",
+       "một khoảng thời gian nhất định tính từ quá khứ đến hiện tại"
+      ],
+      [
+       "Before",
+       "trước khoảng thời gian"
+      ],
+      [
+       "After",
+       "sau khoảng thời gian"
+      ],
+      [
+       "From... to",
+       "từ... đến"
+      ],
+      [
+       "Till/Until",
+       "đến, cho đến"
+      ],
+      [
+       "By",
+       "vào, tính tới"
+      ],
+      [
+       "Between...and",
+       "giữa... và"
+      ],
+      [
+       "During",
+       "trong suốt"
+      ]
+     ]
+    }
+   },
+   {
+    "code": "16.2",
+    "title": "Giới từ chỉ vị trí",
+    "lead_example": {
+     "en": "The cat is under the table.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "In",
+       "trong một khu vực/khoảng không (nghĩa \"trong\"); trước địa danh (thị trấn, thành phố, quốc gia); trước danh từ chỉ phương hướng; in the middle, in the back, in the front"
+      ],
+      [
+       "At",
+       "trước các địa điểm cụ thể (ở/tại); at home, at work, at school"
+      ],
+      [
+       "On",
+       "vị trí trên một bề mặt; vị trí trên các tầng nhà; on the left/right (of)"
+      ],
+      [
+       "By/next to/beside",
+       "gần/bên cạnh"
+      ],
+      [
+       "Under",
+       "bên dưới"
+      ],
+      [
+       "Below",
+       "thấp hơn cái khác nhưng cao hơn mặt đất"
+      ],
+      [
+       "Over",
+       "bị bao phủ bởi cái khác; nhiều hơn"
+      ],
+      [
+       "Above",
+       "vị trí cao hơn một cái gì đó"
+      ],
+      [
+       "Among",
+       "ở giữa (hơn 2 người/2 vật)"
+      ],
+      [
+       "Between",
+       "ở giữa (2 người/2 vật)"
+      ],
+      [
+       "Behind",
+       "ở phía sau"
+      ],
+      [
+       "Opposite",
+       "đối diện"
+      ]
+     ]
+    }
+   },
+   {
+    "code": "16.3",
+    "title": "Giới từ chỉ sự chuyển động và thể cách",
+    "lead_example": {
+     "en": "She walked across the street.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "Across",
+       "vượt qua, băng qua về phía bên kia"
+      ],
+      [
+       "Into",
+       "vào trong"
+      ],
+      [
+       "Towards",
+       "di chuyển về hướng"
+      ],
+      [
+       "Along",
+       "dọc theo"
+      ],
+      [
+       "By",
+       "ngang qua"
+      ],
+      [
+       "Over",
+       "vượt qua một cái gì đó"
+      ],
+      [
+       "From... to",
+       "từ... đến"
+      ],
+      [
+       "Round/Around",
+       "quanh"
+      ],
+      [
+       "Through",
+       "xuyên qua"
+      ],
+      [
+       "Out of",
+       "ra khỏi"
+      ],
+      [
+       "Up >< down",
+       "lên >< xuống"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Giới từ chỉ thể cách",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "With",
+       "với"
+      ],
+      [
+       "Without",
+       "không, không có"
+      ],
+      [
+       "According to",
+       "theo như"
+      ],
+      [
+       "In spite of",
+       "mặc dù"
+      ],
+      [
+       "Instead of",
+       "thay vì"
+      ],
+      [
+       "Like",
+       "giống như"
+      ]
+     ]
+    }
+   },
+   {
+    "code": "16.4",
+    "title": "Cụm tính từ/động từ đi với giới từ thông dụng (About, At, For, From, In, Of — phần đầu)",
+    "lead_example": {
+     "en": "I'm interested in learning English.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Các cụm thông dụng đi kèm"
+     ],
+     "rows": [
+      [
+       "About",
+       "be sorry/curious/careful/careless/confused/doubtful/excited/enthusiastic/sad/serious/reluctant/uneasy/worried + about st"
+      ],
+      [
+       "At",
+       "be amazed/amused/angry/annoyed/bad/brilliant/good/clever/efficient/expert/mad/present/skillful/surprised/quick + at st/sb"
+      ],
+      [
+       "For",
+       "be available/bad/good/convenient/difficult/dangerous/eager/eligible/late/liable/famous/well-known/fit/greedy/grateful/helpful/useful/necessary/perfect/qualified/ready/responsible/suitable + for st; leave for, prepare for"
+      ],
+      [
+       "For (tiếp)",
+       "be sorry for, apologize for st/doing st, thank sb for st/doing st, be useful for"
+      ],
+      [
+       "From",
+       "borrow st from sb/st, demand st from sb, draw st from st, emerge from st, escape from, be free from, prevent st from, protect sb/st from, prohibit sb from doing st, separate st/sb from st/sb, suffer from, be away from, be different from, be far from, be safe from, save sb/st from, result from st"
+      ],
+      [
+       "In",
+       "be absorbed/delight/engaged/experienced/interested/fortunate/rich/successful + in st; believe in st/sb, include st in st, indulge in st, invest st in st, be involved in st, persist in st, be deficient in st, succeed in"
+      ],
+      [
+       "Of",
+       "be ashamed/afraid/aware/capable/confident/certain/doubtful/fond + of st (danh sách còn tiếp ở các ảnh tiếp theo, chưa đọc hết trong lô ảnh này)"
+      ]
+     ]
+    },
+    "note": "Nội dung cụm giới từ (Chuyên đề 15) còn tiếp tục ở các ảnh sau — phần ảnh được giao cho agent này dừng lại ở đây (ảnh cuối bị cắt ở mục \"Of\"); phần tiếp theo do agent xử lý 36 ảnh còn lại phụ trách, cần ghép nối lại khi tổng hợp.",
+    "summary": [
+     "Đây là danh sách rất dài các cụm cố định adj/verb + giới từ — học theo cụm, không học giới từ đơn lẻ."
+    ]
+   },
+   {
+    "code": "16.5",
+    "title": "Bảng collocation tính từ/động từ đi với giới từ (ảnh nối tiếp từ phần trước, không có đầu bảng)",
+    "lead_example": {
+     "en": "He is afraid of spiders.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cụm từ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "To be ashamed of",
+       "xấu hổ về..."
+      ],
+      [
+       "To be afraid of",
+       "sợ, e ngại..."
+      ],
+      [
+       "To be ahead of",
+       "trước"
+      ],
+      [
+       "To be aware of",
+       "nhận thức"
+      ],
+      [
+       "To be capable of",
+       "có khả năng"
+      ],
+      [
+       "To be confident of",
+       "tự tin"
+      ],
+      [
+       "To be certain of",
+       "chắc chắn về"
+      ],
+      [
+       "To be doubtful of",
+       "nghi ngờ"
+      ],
+      [
+       "To be fond of",
+       "thích"
+      ],
+      [
+       "To be full of",
+       "đầy"
+      ],
+      [
+       "To be hopeful of",
+       "hy vọng"
+      ],
+      [
+       "To be independent of",
+       "độc lập"
+      ],
+      [
+       "To be proud of",
+       "tự hào"
+      ],
+      [
+       "To be jealous of",
+       "ganh tỵ với"
+      ],
+      [
+       "To be guilty of",
+       "phạm tội về, có tội"
+      ],
+      [
+       "To be innocent of",
+       "vô tội"
+      ],
+      [
+       "To remind sb of",
+       "gợi cho ai nhớ tới"
+      ],
+      [
+       "To be sick of",
+       "chán nản về"
+      ],
+      [
+       "To be scared of",
+       "sợ hãi"
+      ],
+      [
+       "To be short of",
+       "thiếu"
+      ],
+      [
+       "To be suspicious of",
+       "nghi ngờ về"
+      ],
+      [
+       "To be joyful of",
+       "vui mừng về"
+      ],
+      [
+       "To be typical of",
+       "tiêu biểu, điển hình"
+      ],
+      [
+       "To be tired of",
+       "mệt mỏi"
+      ],
+      [
+       "To be terrified of",
+       "khiếp sợ về"
+      ],
+      [
+       "To be dependent/depend on st/sb",
+       "lệ thuộc vào cái gì /vào ai"
+      ],
+      [
+       "To be keen on st",
+       "mê cái gì"
+      ],
+      [
+       "To be based on st",
+       "dựa trên, dựa vào"
+      ],
+      [
+       "To be able to",
+       "có thể"
+      ],
+      [
+       "To be acceptable to",
+       "có thể chấp nhận"
+      ],
+      [
+       "To be accessible to",
+       "có thể kết nối, tiếp cận"
+      ],
+      [
+       "To be accustomed to",
+       "quen với"
+      ],
+      [
+       "To be agreeable to",
+       "có thể đồng ý"
+      ],
+      [
+       "To be addicted to",
+       "đam mê"
+      ],
+      [
+       "To be available to sb",
+       "sẵn cho ai"
+      ],
+      [
+       "To be clear to",
+       "rõ ràng"
+      ],
+      [
+       "To be contrary to",
+       "trái lại, đối lập"
+      ],
+      [
+       "To be delightful to sb",
+       "thú vị đối với ai"
+      ],
+      [
+       "To be equal to",
+       "tương đương với"
+      ],
+      [
+       "To be exposed to",
+       "phơi bày, để lộ"
+      ],
+      [
+       "To be familiar to sb",
+       "quen thuộc đối với ai"
+      ],
+      [
+       "To be favorable to",
+       "tán thành, ủng hộ"
+      ],
+      [
+       "To be grateful to sb",
+       "biết ơn ai"
+      ],
+      [
+       "To be harmful to sb/st",
+       "có hại cho ai (cho cái gì)"
+      ],
+      [
+       "To be important to",
+       "quan trọng"
+      ],
+      [
+       "To be indifferent to",
+       "bàng quan, thờ ơ"
+      ],
+      [
+       "To be identical to",
+       "giống hệt"
+      ],
+      [
+       "To be kind to sb",
+       "tốt với ai"
+      ],
+      [
+       "To be kind of sb",
+       "lòng tốt của ai"
+      ],
+      [
+       "To be likely to",
+       "có thể"
+      ],
+      [
+       "To be lucky to",
+       "may mắn"
+      ],
+      [
+       "To be loyal to",
+       "chung thủy với"
+      ],
+      [
+       "To be necessary to sth/sb",
+       "cần thiết cho việc gì / cho ai"
+      ],
+      [
+       "To be next to",
+       "kế bên"
+      ],
+      [
+       "To be open to",
+       "cởi mở"
+      ],
+      [
+       "To be opposed to",
+       "phản đối"
+      ],
+      [
+       "To be pleasant to",
+       "hài lòng"
+      ],
+      [
+       "To be preferable to",
+       "đáng thích hơn"
+      ],
+      [
+       "To be profitable to",
+       "có lợi"
+      ],
+      [
+       "To be responsible to sb",
+       "có trách nhiệm với ai"
+      ],
+      [
+       "To be rude to",
+       "thô lỗ, cộc cằn"
+      ],
+      [
+       "To be similar to",
+       "giống, tương tự"
+      ],
+      [
+       "To be useful to sb",
+       "có ích cho ai"
+      ],
+      [
+       "To be willing to",
+       "sẵn lòng"
+      ],
+      [
+       "To be acquainted with",
+       "quen biết, quen thân"
+      ],
+      [
+       "To be angry with sb",
+       "tức giận với ai"
+      ],
+      [
+       "To be busy with st",
+       "bận với cái gì"
+      ],
+      [
+       "To be bored with",
+       "chán ngán, chán ngấy"
+      ],
+      [
+       "To be fed up with",
+       "kiên trì chung thủy với cái gì"
+      ],
+      [
+       "To be consistent with st",
+       "hài lòng với"
+      ],
+      [
+       "To be content with st",
+       "đầy, đông đúc"
+      ],
+      [
+       "To be satisfied with",
+       "bao phủ với"
+      ],
+      [
+       "To be crowded with",
+       "đương đầu với"
+      ],
+      [
+       "To be covered with",
+       "xử lí, giải quyết với"
+      ],
+      [
+       "To cope with",
+       "thất vọng với"
+      ],
+      [
+       "To deal with",
+       "thân thiện với"
+      ],
+      [
+       "To be disappointed with",
+       "kiên trì với cái gì"
+      ],
+      [
+       "To be friendly to",
+       "có ấn tượng /xúc động với"
+      ],
+      [
+       "To be patient with st",
+       "phổ biến quen thuộc"
+      ],
+      [
+       "To be impressed with/by",
+       "có vấn đề"
+      ],
+      [
+       "To be popular with",
+       ""
+      ],
+      [
+       "To be wrong with",
+       ""
+      ]
+     ]
+    },
+    "note": "Đây là phần tiếp nối của một bảng cụm tính từ/động từ đi với giới từ (of, on, to, with) đã bắt đầu từ ảnh trước (do agent khác xử lý) — không có tiêu đề CHUYÊN ĐỀ riêng trong ảnh này. Một vài dòng cuối bảng (to be popular with, to be wrong with) không có nghĩa đi kèm rõ trong ảnh gốc nên để trống.",
+    "summary": [
+     "Ghi nhớ các cụm tính từ/động từ cố định với giới từ of, on, to, with theo từng nhóm.",
+     "Đây là phần nối tiếp — cần ghép với phần đầu (do agent xử lý 36 ảnh đầu) để có bảng đầy đủ."
+    ]
+   }
+  ],
+  "desc": "Tổng hợp giới từ chỉ thời gian, vị trí, sự chuyển động, cách thức và các cụm tính từ/động từ đi với giới từ thông dụng.",
+  "level": "B1"
+ },
+ {
+  "id": "egu_118",
+  "part": "Phần 6: Giới từ",
+  "title": "For, during, while, by, until",
+  "desc": "Nói trong bao lâu, trong lúc nào, trước hạn nào.",
+  "level": "B1",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "58.1",
+    "title": "For + khoảng thời gian (bao lâu); during + danh từ (thời điểm xảy ra, không trả lời 'bao lâu')",
+    "lead_example": {
+     "en": "We watched television for two hours. / I fell asleep during the film.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We watched television for two hours last night."
+      ],
+      [
+       "Victoria is going away for a week in September."
+      ],
+      [
+       "I've been waiting for ages."
+      ],
+      [
+       "I fell asleep during the film."
+      ],
+      [
+       "We met a lot of people during our holiday."
+      ],
+      [
+       "The ground is wet. It must have rained during the night."
+      ],
+      [
+       "It rained for three days without stopping. (không nói 'during three days')"
+      ]
+     ]
+    },
+    "note": "Với các từ chỉ thời gian trong ngày (the morning/afternoon/summer...) có thể dùng 'in' thay cho during: It must have rained in the night (hay during the night).",
+    "summary": [
+     "For + khoảng thời gian, trả lời 'bao lâu'; during + danh từ, chỉ thời điểm xảy ra (không trả lời 'bao lâu')."
+    ],
+    "group": "For, during, while"
+   },
+   {
+    "code": "58.2",
+    "title": "During + danh từ, while + chủ ngữ + động từ",
+    "lead_example": {
+     "en": "I fell asleep during the film. / I fell asleep while I was watching television.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We met a lot of interesting people during our holiday."
+      ],
+      [
+       "We met a lot of interesting people while we were on holiday."
+      ],
+      [
+       "Robert suddenly began to feel ill during the examination."
+      ],
+      [
+       "Robert suddenly began to feel ill while he was doing the examination."
+      ],
+      [
+       "We saw Amanda while we were waiting for the bus."
+      ],
+      [
+       "While you were out, there was a phone call for you."
+      ],
+      [
+       "I hope to see Tom while I'm there. (không nói 'while I will be there')"
+      ]
+     ]
+    },
+    "note": "Khi nói về tương lai, dùng thì hiện tại (không dùng will) sau while.",
+    "summary": [
+     "During đi với danh từ; while đi với mệnh đề đầy đủ (chủ ngữ + động từ); không dùng will sau while khi chỉ tương lai."
+    ],
+    "group": "For, during, while"
+   },
+   {
+    "code": "58.3",
+    "title": "By + thời gian = not later than (không muộn hơn)",
+    "lead_example": {
+     "en": "They should receive it by Monday.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I posted the letter today, so they should receive it by Monday."
+      ],
+      [
+       "We have to be at home by 5 o'clock."
+      ],
+      [
+       "Where's Sue? She should be here by now."
+      ],
+      [
+       "Tell me by Friday whether or not you can come. (không nói 'Tell me until Friday')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "By + thời gian = không muộn hơn thời điểm đó (có thể xảy ra trước hoặc đúng lúc đó)."
+    ],
+    "group": "By, until, by the time"
+   },
+   {
+    "code": "58.4",
+    "title": "Until (till): một tình huống tiếp diễn cho đến một thời điểm; so sánh until và by",
+    "lead_example": {
+     "en": "Fred will be away until Monday. / Fred will be back by Monday.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Until",
+      "By"
+     ],
+     "rows": [
+      [
+       "Tình huống tiếp diễn ĐẾN một thời điểm trong tương lai",
+       "Sự việc xảy ra KHÔNG MUỘN HƠN một thời điểm trong tương lai"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Let's wait until (hoặc till) it stops raining."
+      ],
+      [
+       "I stayed in bed until half past ten."
+      ],
+      [
+       "Fred will be away until Monday. (anh ấy sẽ về vào thứ Hai)"
+      ],
+      [
+       "Fred will be back by Monday. (anh ấy sẽ về không muộn hơn thứ Hai)"
+      ],
+      [
+       "I'll be working until 11.30. / I'll have finished my work by 11.30."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Until = tiếp diễn cho đến khi; by = xảy ra không muộn hơn (một lần, tại hoặc trước thời điểm đó)."
+    ],
+    "group": "By, until, by the time"
+   },
+   {
+    "code": "58.5",
+    "title": "By the time something happens/happened",
+    "lead_example": {
+     "en": "By the time we get to the shops, they will be closed.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "By the time we get to the shops, they will be closed."
+      ],
+      [
+       "By the time you receive this letter, I'll be in New York."
+      ],
+      [
+       "By the time we get to the cinema, the film will already have started."
+      ],
+      [
+       "By the time she arrived, most of the other guests had gone. (quá khứ)"
+      ],
+      [
+       "I was very tired by the time I finished."
+      ],
+      [
+       "By then (hoặc by that time), most of the guests had gone."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "By the time + mệnh đề: một việc đã/sẽ xảy ra trước hoặc trong khoảng thời gian dẫn đến lúc việc khác xảy ra; cũng có thể nói by then/by that time."
+    ],
+    "group": "By, until, by the time"
+   },
+   {
+    "code": "58.6",
+    "title": "Bảng tra giới từ chỉ thời gian",
+    "lead_example": {
+     "en": "I was born on Monday, in June, at 7 a.m.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "On",
+       "thứ trong tuần; ngày trong tháng/năm; on holiday (đi nghỉ), on vacation (đi nghỉ, nghỉ phép), on business (đi công tác), on duty (đang làm nhiệm vụ), on an excursion (trong một chuyến du ngoạn), on purpose (có chủ định), on time (đúng giờ)"
+      ],
+      [
+       "In",
+       "tháng/năm/mùa; buổi trong ngày; in the future (trong tương lai), in the past (trong quá khứ), in (good) time for (kịp giờ), in good/bad mood (tâm trạng tốt/tệ), in the end (cuối cùng), in the beginning (lúc đầu)"
+      ],
+      [
+       "At",
+       "trước các ngày lễ; cho cuối tuần; trước giờ; at night, at noon, at lunch time, at midday, at the moment/at present, at times (thỉnh thoảng), at dawn, at dusk, at the same time"
+      ],
+      [
+       "Since",
+       "từ khoảng thời gian nhất định trong quá khứ đến hiện tại"
+      ],
+      [
+       "For",
+       "một khoảng thời gian nhất định tính từ quá khứ đến hiện tại"
+      ],
+      [
+       "Before",
+       "trước khoảng thời gian"
+      ],
+      [
+       "After",
+       "sau khoảng thời gian"
+      ],
+      [
+       "From... to",
+       "từ... đến"
+      ],
+      [
+       "Till/Until",
+       "đến, cho đến"
+      ],
+      [
+       "By",
+       "vào, tính tới"
+      ],
+      [
+       "Between...and",
+       "giữa... và"
+      ],
+      [
+       "During",
+       "trong suốt"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Bảng tra"
+   }
+  ],
+  "moreTopics": [
+   "Giới từ"
+  ]
+ },
+ {
+  "id": "gt_33",
+  "part": "Phần 6: Giới từ",
+  "title": "Giới từ chỉ thời gian: at, on, in",
+  "desc": "Nói giờ, ngày, tháng, buổi.",
+  "level": "A1–A2",
+  "relatedTopic": "Giới từ",
+  "usages": [
+   {
+    "code": "57.1",
+    "title": "Nói một việc diễn ra lúc mấy giờ hoặc tại một mốc giờ",
+    "lead_example": {
+     "en": "The class starts at six.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại thời gian",
+      "Dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Giờ cụ thể",
+       "at",
+       "at six, at 8:30"
+      ],
+      [
+       "Một số mốc trong ngày",
+       "at",
+       "at noon, at midnight"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn hỏi",
+      "Mẫu câu",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Lúc mấy giờ",
+       "What time…?",
+       "At six."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "at + giờ cụ thể, mốc trong ngày, ban đêm nói chung: at six, at noon, at night."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "57.2",
+    "title": "Nói một việc diễn ra vào thứ, ngày hoặc một buổi thuộc ngày cụ thể",
+    "lead_example": {
+     "en": "Our next class is on Monday.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại thời gian",
+      "Dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Thứ trong tuần",
+       "on",
+       "on Monday, on Friday"
+      ],
+      [
+       "Ngày cụ thể",
+       "on",
+       "on 15 June"
+      ],
+      [
+       "Một buổi thuộc ngày cụ thể",
+       "on",
+       "on Friday morning, on Monday evening"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Nói cả giờ và ngày: at + giờ + on + thứ hoặc ngày (Let's meet at nine on Friday.). Với next, last, this, every: không thêm at/on/in (See you next Monday.).",
+    "summary": [
+     "on + thứ, ngày cụ thể, buổi thuộc ngày cụ thể: on Monday, on 15 June, on Friday morning."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "57.3",
+    "title": "Nói một việc diễn ra trong tháng, năm hoặc một buổi trong ngày",
+    "lead_example": {
+     "en": "We're going away in July.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Loại thời gian",
+      "Dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tháng",
+       "in",
+       "in July"
+      ],
+      [
+       "Năm",
+       "in",
+       "in 2024"
+      ],
+      [
+       "Mùa",
+       "in",
+       "in summer"
+      ],
+      [
+       "Buổi trong ngày nói chung",
+       "in",
+       "in the morning, in the afternoon, in the evening"
+      ],
+      [
+       "Ban đêm nói chung",
+       "at",
+       "at night"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn hỏi",
+      "Mẫu câu",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Khi nào, nói chung",
+       "When…?",
+       "In July. / On Friday."
+      ]
+     ]
+    },
+    "note": "Buổi nói chung dùng in the morning/afternoon/evening; buổi của một ngày cụ thể dùng on (I prepare my lessons in the morning. · We're meeting on Friday morning.). Với next, last, this, every: không thêm at/on/in.",
+    "summary": [
+     "in + tháng, năm, mùa, buổi trong ngày nói chung: in July, in 2024, in summer, in the morning.",
+     "Ban đêm nói chung dùng at night."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "57.4",
+    "title": "Bảng tóm tắt at, on, in",
+    "lead_example": {
+     "en": "They arrived at 5 o'clock / on Friday / in October.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Dùng với",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "at",
+       "giờ trong ngày",
+       "at 5 o'clock, at 11.45, at midnight, at lunchtime, at sunset"
+      ],
+      [
+       "on",
+       "ngày tháng, ngày đặc biệt, thứ trong tuần",
+       "on Friday, on 12 March 1994, on Christmas Day, on my birthday"
+      ],
+      [
+       "in",
+       "khoảng thời gian lớn hơn: tháng/năm/mùa/thế kỷ",
+       "in October, in 1968, in the 18th century, in (the) winter, in the past, in the 1970s, in the Middle Ages"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "At cho giờ; on cho ngày/thứ; in cho khoảng thời gian lớn hơn (tháng, năm, mùa, thế kỷ)."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "57.5",
+    "title": "Các cụm thành ngữ cố định với at",
+    "lead_example": {
+     "en": "Will you be here at the weekend?",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cụm từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "at night",
+       "I don't like going out at night."
+      ],
+      [
+       "at the weekend/at weekends",
+       "Will you be here at the weekend?"
+      ],
+      [
+       "at Easter/at Christmas (nhưng on Christmas Day)",
+       "Do you give each other presents at Christmas?"
+      ],
+      [
+       "at the moment/at present",
+       "Mr Benn is busy at the moment."
+      ],
+      [
+       "at the same time",
+       "Liz and I arrived at the same time."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Ta thường hỏi 'What time...?' (ít dùng 'At what time...?').",
+    "summary": [
+     "Một số cụm cố định luôn dùng at: at night, at the weekend, at Christmas/Easter, at the moment/present, at the same time."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "57.6",
+    "title": "Không dùng at/on/in trước last/this/every; in + khoảng thời gian = tính từ bây giờ",
+    "lead_example": {
+     "en": "I'll see you next Friday. / The train will be leaving in a few minutes.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I'll see you next Friday. (không nói 'on next Friday')"
+      ],
+      [
+       "They got married last March."
+      ],
+      [
+       "The train will be leaving in a few minutes. (= a few minutes from now)"
+      ],
+      [
+       "Jack has gone away. He'll be back in a week."
+      ],
+      [
+       "They're getting married in six months' time. (hoặc in six months)"
+      ],
+      [
+       "I learnt to drive in four weeks. (= it took me four weeks)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Không dùng at/on/in trước last/this/next/every; 'in + khoảng thời gian' = tính từ bây giờ, hoặc 'mất bao lâu để làm gì'."
+    ],
+    "group": "Mở rộng"
+   },
+   {
+    "code": "57.7",
+    "title": "On time = punctual (đúng giờ), đối lập với late",
+    "lead_example": {
+     "en": "The 11.45 train left on time.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The 11.45 train left on time. (= it left at 11.45)"
+      ],
+      [
+       "Please be on time. (= don't be late)"
+      ],
+      [
+       "Everything began and finished on time."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "On time = đúng giờ như dự tính; đối lập với late."
+    ],
+    "group": "On time, in time; at the end, in the end"
+   },
+   {
+    "code": "57.8",
+    "title": "In time (for something/to do something) = vừa kịp lúc; đối lập too late; just in time",
+    "lead_example": {
+     "en": "Will you be home in time for dinner?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Will you be home in time for dinner?"
+      ],
+      [
+       "I hope it arrives in time (for her birthday)."
+      ],
+      [
+       "I want to get home in time to see the football match on TV."
+      ],
+      [
+       "I got home too late to see the match. (đối lập in time)"
+      ],
+      [
+       "We got to the station just in time to catch the train."
+      ],
+      [
+       "A child ran across the road, but I managed to stop just in time."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In time (for/to do something) = kịp lúc để làm gì; just in time = vừa kịp (suýt trễ)."
+    ],
+    "group": "On time, in time; at the end, in the end"
+   },
+   {
+    "code": "57.9",
+    "title": "At the end (of something) = thời điểm kết thúc; đối lập at the beginning",
+    "lead_example": {
+     "en": "At the end of the concert, there was great applause.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I'm going away at the end of January / at the end of the month."
+      ],
+      [
+       "At the end of the concert, there was great applause."
+      ],
+      [
+       "All the players shook hands at the end of the match."
+      ],
+      [
+       "at the beginning of January (đối lập)"
+      ]
+     ]
+    },
+    "note": "Không thể nói 'in the end of something'.",
+    "summary": [
+     "At the end of + danh từ = tại thời điểm kết thúc của sự việc/khoảng thời gian cụ thể đó."
+    ],
+    "group": "On time, in time; at the end, in the end"
+   },
+   {
+    "code": "57.10",
+    "title": "In the end = cuối cùng, sau cùng (kết quả cuối cùng); đối lập at first",
+    "lead_example": {
+     "en": "In the end we sold the car and bought another one.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We had a lot of problems with our car. In the end we sold it."
+      ],
+      [
+       "He got more and more angry. In the end he just walked out."
+      ],
+      [
+       "Jim didn't go anywhere in the end."
+      ],
+      [
+       "At first we didn't like each other, but in the end we became good friends."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In the end = cuối cùng (sau một quá trình), nói về kết quả sau cùng; đối lập with at first."
+    ],
+    "group": "On time, in time; at the end, in the end"
+   }
+  ]
+ },
+ {
+  "id": "gt_34",
+  "part": "Phần 6: Giới từ",
+  "title": "Giới từ chỉ nơi chốn: in, on, at, next to",
+  "desc": "Nói người, vật ở đâu.",
+  "level": "A1–A2",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "59.1",
+    "title": "Nói người hoặc đồ vật ở bên trong, trên bề mặt hoặc phía dưới một nơi khác",
+    "lead_example": {
+     "en": "The keys are in the bag.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Vị trí muốn nói",
+      "Giới từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Bên trong",
+       "in",
+       "The keys are in the bag."
+      ],
+      [
+       "Trên bề mặt",
+       "on",
+       "The worksheets are on the desk."
+      ],
+      [
+       "Phía dưới",
+       "under",
+       "The ball is under the chair."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Dạng câu",
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Nói vị trí",
+       "Chủ ngữ + am/is/are + cụm chỉ vị trí",
+       "The phone is on the desk."
+      ],
+      [
+       "Hỏi vị trí",
+       "Where + am/is/are + chủ ngữ?",
+       "Where are the children?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Bên trong: in · trên bề mặt: on · phía dưới: under."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "59.2",
+    "title": "Nói người, vật hoặc địa điểm nằm cạnh, giữa, trước hoặc sau một mốc khác",
+    "lead_example": {
+     "en": "The pharmacy is next to the bank.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Vị trí muốn nói",
+      "Giới từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Bên cạnh",
+       "next to",
+       "The pharmacy is next to the bank."
+      ],
+      [
+       "Ở giữa hai người hoặc vật",
+       "between … and …",
+       "Kevin is between Kylie and Duc."
+      ],
+      [
+       "Phía trước",
+       "in front of",
+       "The car is in front of the house."
+      ],
+      [
+       "Phía sau",
+       "behind",
+       "The parking area is behind the hotel."
+      ],
+      [
+       "Đối diện",
+       "opposite",
+       "The café is opposite the station."
+      ],
+      [
+       "Gần",
+       "near",
+       "We live near the station."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Với between, dùng and để nối hai mốc trong mẫu between the bank and the café.",
+    "summary": [
+     "So với một mốc: next to, between … and …, in front of, behind, opposite, near."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "59.3",
+    "title": "Nói vị trí tại một điểm hẹn hoặc địa điểm hoạt động",
+    "lead_example": {
+     "en": "I'm at the entrance.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Vị trí muốn nói",
+      "Giới từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tại một điểm hoặc địa điểm hoạt động",
+       "at",
+       "Tram is at the entrance. · Tram is at the language school."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ý muốn nói",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Có mặt tại một địa điểm",
+       "Tram is at the language school."
+      ],
+      [
+       "Ở bên trong một không gian",
+       "Tram is in the classroom."
+      ],
+      [
+       "Ở trên một bề mặt",
+       "The book is on the desk."
+      ]
+     ]
+    },
+    "note": "Các cụm thông dụng như at home, at work, at school không thêm to hay một giới từ khác.",
+    "summary": [
+     "Tại một điểm hoặc địa điểm hoạt động: at.",
+     "Phân biệt: at là có mặt tại một điểm; in là ở bên trong một không gian."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "59.4",
+    "title": "Bảng tra giới từ chỉ vị trí",
+    "lead_example": {
+     "en": "The cat is under the table.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "In",
+       "trong một khu vực/khoảng không (nghĩa \"trong\"); trước địa danh (thị trấn, thành phố, quốc gia); trước danh từ chỉ phương hướng; in the middle, in the back, in the front"
+      ],
+      [
+       "At",
+       "trước các địa điểm cụ thể (ở/tại); at home, at work, at school"
+      ],
+      [
+       "On",
+       "vị trí trên một bề mặt; vị trí trên các tầng nhà; on the left/right (of)"
+      ],
+      [
+       "By/next to/beside",
+       "gần/bên cạnh"
+      ],
+      [
+       "Under",
+       "bên dưới"
+      ],
+      [
+       "Below",
+       "thấp hơn cái khác nhưng cao hơn mặt đất"
+      ],
+      [
+       "Over",
+       "bị bao phủ bởi cái khác; nhiều hơn"
+      ],
+      [
+       "Above",
+       "vị trí cao hơn một cái gì đó"
+      ],
+      [
+       "Among",
+       "ở giữa (hơn 2 người/2 vật)"
+      ],
+      [
+       "Between",
+       "ở giữa (2 người/2 vật)"
+      ],
+      [
+       "Behind",
+       "ở phía sau"
+      ],
+      [
+       "Opposite",
+       "đối diện"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "59.5",
+    "title": "In: trong không gian khép kín/khu vực (phòng, tòa nhà, hộp, thành phố, đất nước...)",
+    "lead_example": {
+     "en": "There's no one in the room.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "There's no one in the room/in the building/in the garden."
+      ],
+      [
+       "What have you got in your hand/in your mouth?"
+      ],
+      [
+       "When we were in Italy, we spent a few days in Venice. (không nói 'at Venice')"
+      ],
+      [
+       "I have a friend who lives in a small village in the mountains."
+      ],
+      [
+       "Look at those people swimming in the pool/in the sea/in the river."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In dùng cho không gian khép kín hoặc khu vực: phòng, tòa nhà, hộp, thị trấn/thành phố, nước, biển, hồ bơi..."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.6",
+    "title": "At: một điểm/vị trí cụ thể",
+    "lead_example": {
+     "en": "Who is that man standing at the bus stop?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Who is that man standing at the bus stop/at the door/at the window?"
+      ],
+      [
+       "Turn left at the traffic lights/at the church/at the roundabout."
+      ],
+      [
+       "Write your name at the top/at the bottom of the page."
+      ],
+      [
+       "Angela's house is the white one at the end of the street."
+      ],
+      [
+       "Please leave your key at reception."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "At dùng cho một điểm/vị trí cụ thể (trạm xe buýt, cửa, cửa sổ, đèn giao thông, cuối đường...)."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.7",
+    "title": "On: bề mặt (sàn, tường, bãi cỏ, trang giấy...)",
+    "lead_example": {
+     "en": "I sat on the floor/on the grass/on the beach.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I sat on the floor/on the ground/on the grass/on a chair/on the beach."
+      ],
+      [
+       "There's a dirty mark on the wall/on the ceiling/on your nose/on your shirt."
+      ],
+      [
+       "Have you seen the notice on the notice board/on the door?"
+      ],
+      [
+       "You'll find details on page seven."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "On dùng cho bề mặt tiếp xúc: sàn, tường, trần nhà, bãi cỏ, trang giấy, bảng thông báo..."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.8",
+    "title": "So sánh in/at và in/on trong cùng một bối cảnh",
+    "lead_example": {
+     "en": "There were a lot of people in the shop. / Turn left at the shop.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "There were a lot of people in the shop. (bên trong cửa hàng)"
+      ],
+      [
+       "Go along this road, then turn left at the shop. (cửa hàng như một điểm mốc)"
+      ],
+      [
+       "There is somebody at the door. (ai đó đang ở ngoài cửa)"
+      ],
+      [
+       "There is a notice on the door. (tấm biển gắn trên bề mặt cửa)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Cùng một địa điểm có thể dùng in (bên trong), at (như một điểm mốc) hoặc on (bề mặt) tùy ngữ cảnh."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.9",
+    "title": "The corner: in the corner (trong phòng) nhưng at/on the corner (góc phố)",
+    "lead_example": {
+     "en": "The television is in the corner of the room.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The television is in the corner of the room."
+      ],
+      [
+       "There is a public telephone at/on the corner of the street."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In the corner of a room; at/on the corner of a street — hai giới từ khác nhau cho 'góc' tùy ngữ cảnh."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.10",
+    "title": "The front/the back: in the front/back của xe hơi, nhưng at the front/back của tòa nhà/nhóm người",
+    "lead_example": {
+     "en": "I was sitting in the back of the car. / The garden is at the back of the house.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I was sitting in the back (of the car) when we crashed."
+      ],
+      [
+       "The garden is at the back of the house."
+      ],
+      [
+       "Let's sit at the front (of the cinema). (nhưng in the front row)"
+      ],
+      [
+       "I was standing at the back, so I couldn't see very well."
+      ],
+      [
+       "Write your name on the back of this envelope."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In the front/back của xe hơi; at the front/back của tòa nhà/nhóm người; on the front/back của thư/giấy."
+    ],
+    "group": "In, at hay on?"
+   },
+   {
+    "code": "59.11",
+    "title": "In: hàng/dãy, ảnh, bầu trời, sách báo (nhưng on a page)",
+    "lead_example": {
+     "en": "Who is the woman in that photograph?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "in a line/in a row/in a queue/in a street"
+      ],
+      [
+       "in a photograph/in a picture/in a mirror"
+      ],
+      [
+       "in the sky/in the world"
+      ],
+      [
+       "in a book/in a newspaper/in a magazine/in a letter (nhưng on a page)"
+      ],
+      [
+       "I live in King Street."
+      ],
+      [
+       "Who is the woman in that photograph? (không nói 'on that photograph')"
+      ],
+      [
+       "There wasn't a cloud in the sky."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In dùng cho hàng/dãy, ảnh, gương, bầu trời, và sách/báo/tạp chí/thư (nhưng trang giấy thì dùng on a page)."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.12",
+    "title": "On: trái/phải, tầng nhà, bản đồ/thực đơn/danh sách, nông trại, sông/bờ biển, trên đường đi",
+    "lead_example": {
+     "en": "Our flat is on the second floor.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "on the left/on the right"
+      ],
+      [
+       "on the ground floor/on the first floor"
+      ],
+      [
+       "on a map/on the menu/on a list"
+      ],
+      [
+       "on a farm"
+      ],
+      [
+       "London is on the river Thames."
+      ],
+      [
+       "Portsmouth is on the south coast of England."
+      ],
+      [
+       "We stopped at a small village on the way to London."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "On dùng cho: trái/phải, tầng nhà, bản đồ/thực đơn/danh sách, nông trại, vị trí ven sông/bờ biển, và 'on the way to'."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.13",
+    "title": "In bed/in hospital/in prison; at home/at work/at school",
+    "lead_example": {
+     "en": "He's still in bed. / I'll be at home all evening.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Mark isn't up. He's still in bed."
+      ],
+      [
+       "Kay's mother is in hospital."
+      ],
+      [
+       "I'll be at work until 5.30 but I'll be at home all evening."
+      ],
+      [
+       "Julia is studying chemistry at university."
+      ],
+      [
+       "We were at sea for 30 days. (so với: I love swimming in the sea.)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "In bed/in hospital/in prison; at home/at work/at school/at university; at sea (đi biển dài ngày) khác in the sea (bơi ở biển)."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.14",
+    "title": "At + sự kiện (a party/a concert/a meeting...)",
+    "lead_example": {
+     "en": "Were there many people at the party?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Were there many people at the party/at the meeting?"
+      ],
+      [
+       "I saw Jack at a football match/at a concert last Saturday."
+      ],
+      [
+       "We went to a concert at the Royal Festival Hall."
+      ],
+      [
+       "The meeting took place at the company's headquarters."
+      ],
+      [
+       "The film is showing at the Odeon (cinema)."
+      ],
+      [
+       "Don't meet me at the station. I can get a taxi."
+      ]
+     ]
+    },
+    "note": "Có thể dùng in hoặc at với một số tòa nhà (in/at a restaurant), nhưng thường dùng at khi nhấn mạnh sự kiện hơn là bản thân vị trí.",
+    "summary": [
+     "At dùng cho sự kiện (party, concert, meeting, match...) và các địa điểm như ga, sân bay."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.15",
+    "title": "At nhà của ai đó/at the doctor's; in khi nói về chính địa điểm (công trình/kiến trúc)",
+    "lead_example": {
+     "en": "I was at Judy's house last night. / The rooms in Judy's house are very small.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I was at Judy's house last night. (hoặc at Judy's)"
+      ],
+      [
+       "at the doctor's, at the hairdresser's"
+      ],
+      [
+       "The rooms in Judy's house are very small. (không nói 'at Judy's house')"
+      ],
+      [
+       "It was very cold in the cinema. (không nói 'at the cinema')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "At + nhà của ai đó/at the doctor's: nói đến sự kiện/việc ghé thăm; in: nói đến chính không gian bên trong."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.16",
+    "title": "In với thành phố/thị trấn/làng mạc; at/in khi là điểm dừng trên hành trình",
+    "lead_example": {
+     "en": "Tom's parents live in Nottingham.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tom's parents live in Nottingham. (không nói 'at Nottingham')"
+      ],
+      [
+       "The Louvre is a famous art museum in Paris."
+      ],
+      [
+       "Does this train stop at (hoặc in) Nottingham?"
+      ],
+      [
+       "We stopped at (hoặc in) a small village on the way to London."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Thành phố/thị trấn/làng: dùng in; nhưng khi coi nơi đó là một điểm dừng/chặng trên hành trình, có thể dùng at."
+    ],
+    "group": "Cụm hay gặp"
+   },
+   {
+    "code": "59.17",
+    "title": "On a bus/train/plane/ship/bicycle nhưng in a car/taxi",
+    "lead_example": {
+     "en": "There were too many people on the bus. / George arrived in a taxi.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "There were too many people on it. (on the bus)"
+      ],
+      [
+       "George arrived in a taxi."
+      ],
+      [
+       "Mary passed me on her bicycle."
+      ]
+     ]
+    },
+    "note": "Nói phương tiện chung chung thì dùng by: by bus, by car, by bicycle.",
+    "summary": [
+     "On + phương tiện công cộng/xe đạp/xe máy; in + xe hơi/taxi."
+    ],
+    "group": "Cụm hay gặp"
+   }
+  ],
+  "moreTopics": [
+   "Giới từ"
+  ]
+ },
+ {
+  "id": "gt_35",
+  "part": "Phần 6: Giới từ",
+  "title": "Giới từ chỉ chuyển động: to, into, across",
+  "desc": "Chỉ đường và nói đi đâu, vào đâu, qua đâu.",
+  "level": "A1–A2",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "60.1",
+    "title": "Nói nơi đến hoặc nơi xuất phát của việc di chuyển",
+    "lead_example": {
+     "en": "We walk from the hotel to the station.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Hướng di chuyển",
+      "Giới từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Đến một nơi",
+       "to",
+       "We're going to the station."
+      ],
+      [
+       "Từ một nơi",
+       "from",
+       "We're walking from the hotel."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn hướng dẫn",
+      "Mẫu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Đi đến một mốc",
+       "Go/Walk + to + nơi chốn",
+       "Walk to the traffic lights."
+      ],
+      [
+       "Rẽ",
+       "Turn left/right",
+       "Turn left at the bank."
+      ]
+     ]
+    },
+    "note": "Với home, dùng trực tiếp go home, get home, leave home (không thêm to); đang ở nhà là be at home.",
+    "summary": [
+     "Nơi đến: to; nơi xuất phát: from."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "60.2",
+    "title": "Nói di chuyển vào trong hoặc ra khỏi một nơi",
+    "lead_example": {
+     "en": "The students are walking into the classroom.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Đang ở đâu",
+      "Di chuyển theo hướng nào"
+     ],
+     "rows": [
+      [
+       "The students are in the classroom.",
+       "The students are walking into the classroom."
+      ],
+      [
+       "The children are in the house.",
+       "The children are running out of the house."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Đang ở bên trong dùng in; di chuyển vào trong dùng into.",
+    "summary": [
+     "Vào trong: into; ra khỏi: out of."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "60.3",
+    "title": "Nói di chuyển qua một khu vực hoặc dọc theo một tuyến đường",
+    "lead_example": {
+     "en": "Walk along this street.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Hướng di chuyển",
+      "Giới từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Từ bên này sang bên kia",
+       "across",
+       "Walk across the road at the traffic lights."
+      ],
+      [
+       "Dọc theo",
+       "along",
+       "Walk along this street."
+      ],
+      [
+       "Đi qua bên trong một khu vực",
+       "through",
+       "We walk through the park."
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Muốn hỏi",
+      "Câu hỏi",
+      "Câu trả lời mẫu"
+     ],
+     "rows": [
+      [
+       "Cách đến một nơi",
+       "How do I get to + nơi chốn?",
+       "Walk along this street, then turn right."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Sang bên kia: across; dọc theo: along; đi xuyên qua: through."
+    ],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "60.4",
+    "title": "Bảng tra giới từ chỉ chuyển động",
+    "lead_example": {
+     "en": "She walked across the street.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Cách sử dụng"
+     ],
+     "rows": [
+      [
+       "Across",
+       "vượt qua, băng qua về phía bên kia"
+      ],
+      [
+       "Into",
+       "vào trong"
+      ],
+      [
+       "Towards",
+       "di chuyển về hướng"
+      ],
+      [
+       "Along",
+       "dọc theo"
+      ],
+      [
+       "By",
+       "ngang qua"
+      ],
+      [
+       "Over",
+       "vượt qua một cái gì đó"
+      ],
+      [
+       "From... to",
+       "từ... đến"
+      ],
+      [
+       "Round/Around",
+       "quanh"
+      ],
+      [
+       "Through",
+       "xuyên qua"
+      ],
+      [
+       "Out of",
+       "ra khỏi"
+      ],
+      [
+       "Up >< down",
+       "lên >< xuống"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Cơ bản"
+   },
+   {
+    "code": "60.5",
+    "title": "Go/come/travel... + to (chỉ sự di chuyển); so sánh to (di chuyển) với in/at (vị trí)",
+    "lead_example": {
+     "en": "They are going to France. / They live in France.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "go to America, go to bed, go to the bank, drive to the airport"
+      ],
+      [
+       "When are your friends returning to Italy? (không nói 'returning in Italy')"
+      ],
+      [
+       "Three people were taken to hospital."
+      ],
+      [
+       "Welcome to our country! (không nói 'welcome in')"
+      ],
+      [
+       "They are going to France. / They live in France."
+      ],
+      [
+       "Can you come to the party? / I'll see you at the party."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "To dùng cho sự chuyển động/hướng đến; in/at dùng cho vị trí tĩnh (ở đâu)."
+    ],
+    "group": "To, at, in, into"
+   },
+   {
+    "code": "60.6",
+    "title": "Been to: nói về việc đã từng đến một nơi",
+    "lead_example": {
+     "en": "I've been to Italy four times but I've never been to Rome.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I've been to Italy four times but I've never been to Rome."
+      ],
+      [
+       "Ann has never been to a football match in her life."
+      ],
+      [
+       "Jack has just been to the bank."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Been to + nơi chốn: diễn tả đã từng đi đến/ghé qua nơi đó."
+    ],
+    "group": "To, at, in, into"
+   },
+   {
+    "code": "60.7",
+    "title": "Get to + nơi; arrive in (thành phố/quốc gia) hoặc arrive at (nơi khác) — không nói 'arrive to'",
+    "lead_example": {
+     "en": "What time did they get to London? / When did they arrive in Britain?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "What time did they get to London/get to work/get to the party?"
+      ],
+      [
+       "When did they arrive in Britain/arrive in London?"
+      ],
+      [
+       "What time did they arrive at the hotel/at the party/at work?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Get to + nơi (mọi trường hợp); arrive in + nước/thành phố; arrive at + nơi khác — không bao giờ nói 'arrive to'."
+    ],
+    "group": "To, at, in, into"
+   },
+   {
+    "code": "60.8",
+    "title": "Home: không dùng giới từ với to home (go home/come home/get home/arrive home)",
+    "lead_example": {
+     "en": "Let's go home. (không nói 'go to home')",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I'm tired. Let's go home. (không nói 'go to home')"
+      ],
+      [
+       "I met Caroline on my way home."
+      ],
+      [
+       "be at home, do something at home (có giới từ)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Go/come/get/arrive + home: KHÔNG có giới từ trước home; nhưng 'be at home' thì có giới từ 'at'."
+    ],
+    "group": "To, at, in, into"
+   },
+   {
+    "code": "60.9",
+    "title": "Into (và đôi khi in) = enter; đối lập out of",
+    "lead_example": {
+     "en": "She got into the car and drove away.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "She got into the car and drove away."
+      ],
+      [
+       "A bird flew into the kitchen through the window."
+      ],
+      [
+       "Come in the house. (hoặc come into the house)"
+      ],
+      [
+       "enter a building/enter a room (không nói 'enter into')"
+      ],
+      [
+       "She got out of the car and went into a shop."
+      ],
+      [
+       "She got on the bus and I never saw her again."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Go/get into = đi vào (enter); đối lập out of = đi ra; chú ý 'enter' không đi với 'into'."
+    ],
+    "group": "To, at, in, into"
+   }
+  ],
+  "moreTopics": [
+   "Giới từ"
+  ]
+ },
+ {
+  "id": "egu_126",
+  "part": "Phần 6: Giới từ",
+  "title": "Cụm cố định với on, in, at, by",
+  "desc": "On holiday, in love, at the age of, by car.",
+  "level": "B1",
+  "focus": true,
+  "relatedTopic": null,
+  "moreTopics": [
+   "Nâng cao · Giới từ",
+   "Giới từ"
+  ],
+  "usages": [
+   {
+    "code": "61.1",
+    "title": "On holiday/on business/on a trip (không nói 'in holiday')",
+    "lead_example": {
+     "en": "He's on holiday in France.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Tom's on holiday in France. (không nói 'in holiday')"
+      ],
+      [
+       "Did you go to Germany on business or on holiday?"
+      ],
+      [
+       "I'd like to go on a world tour."
+      ],
+      [
+       "Tom has gone to France for a holiday. (không nói 'for holiday')"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "(Be/go) on holiday/on business/on a trip/on a cruise; nhưng 'go...for a holiday'."
+    ],
+    "group": "On, in, at"
+   },
+   {
+    "code": "61.2",
+    "title": "Các thành ngữ cố định với on: on television/on the radio/on the phone, on strike/on a diet, on fire, on the whole, on purpose",
+    "lead_example": {
+     "en": "I'm not on the phone. / That car is on fire!",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I watched the news on television / heard it on the radio."
+      ],
+      [
+       "I've spoken to her on the phone."
+      ],
+      [
+       "The railway workers are on strike."
+      ],
+      [
+       "I'll have to go on a diet."
+      ],
+      [
+       "That car is on fire!"
+      ],
+      [
+       "On the whole I enjoy my job. (= in general)"
+      ],
+      [
+       "I didn't do it on purpose. (= intentionally — so với by mistake/by chance/by accident)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nhiều thành ngữ cố định dùng 'on': on television/radio/phone, on strike, on a diet, on fire, on the whole, on purpose."
+    ],
+    "group": "On, in, at"
+   },
+   {
+    "code": "61.3",
+    "title": "Các thành ngữ cố định với in: in the rain/sun/shade/dark, in ink/pencil, in cash, in love, in my opinion",
+    "lead_example": {
+     "en": "We sat in the shade. / I paid the bill in cash.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We sat in the shade. It was too hot to sit in the sun."
+      ],
+      [
+       "Don't go out in the rain."
+      ],
+      [
+       "You're not allowed to write in pencil."
+      ],
+      [
+       "Please fill in the form in block letters."
+      ],
+      [
+       "I paid the bill in cash. (nhưng pay by cheque/by credit card)"
+      ],
+      [
+       "Have you ever been in love with anybody?"
+      ],
+      [
+       "In my opinion, the film wasn't very good."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Nhiều thành ngữ cố định dùng 'in': in the rain/sun/shade/dark, in ink/pencil/block letters, in cash, in love, in my opinion."
+    ],
+    "group": "On, in, at"
+   },
+   {
+    "code": "61.4",
+    "title": "At the age of.../at a speed of.../at a temperature of...",
+    "lead_example": {
+     "en": "Jill left school at 16, hay at the age of 16.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Jill left school at 16. (hoặc at the age of 16)"
+      ],
+      [
+       "The train was travelling at 120 miles an hour. (hoặc at a speed of 120 miles an hour)"
+      ],
+      [
+       "Water boils at 100 degrees Celsius."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "At the age of/at a speed of/at a temperature of... : dùng at trước các chỉ số tuổi, tốc độ, nhiệt độ."
+    ],
+    "group": "On, in, at"
+   },
+   {
+    "code": "61.5",
+    "title": "By + danh từ (không mạo từ): cách thức làm việc gì",
+    "lead_example": {
+     "en": "Send something by post. Pay by cheque. (nhưng pay in cash)",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "send something by post, do something by hand"
+      ],
+      [
+       "pay by cheque/by credit card (nhưng pay in cash)"
+      ],
+      [
+       "by mistake/by chance/by accident (nhưng do something on purpose)"
+      ],
+      [
+       "We met by chance. (không nói 'by a chance')"
+      ]
+     ]
+    },
+    "note": "Trong các thành ngữ này dùng by + danh từ, KHÔNG có a/the đi kèm.",
+    "summary": [
+     "By + danh từ (không mạo từ): cách thức làm việc, hoặc cách một điều gì đó xảy ra (by mistake/chance/accident)."
+    ],
+    "group": "By"
+   },
+   {
+    "code": "61.6",
+    "title": "By + phương tiện di chuyển (by car/by train/by plane...), nhưng on foot",
+    "lead_example": {
+     "en": "Liz usually goes to work by bus. / Did you come by car or on foot?",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "by car/by train/by plane/by boat/by ship/by bus/by bicycle"
+      ],
+      [
+       "by road/by rail/by air/by sea/by underground"
+      ],
+      [
+       "Liz usually goes to work by bus."
+      ],
+      [
+       "Did you come here by car or on foot?"
+      ],
+      [
+       "by car nhưng in my car (không nói 'by my car')"
+      ],
+      [
+       "by train nhưng on the train (không nói 'by the train')"
+      ],
+      [
+       "We travelled on the 6.45 train."
+      ]
+     ]
+    },
+    "note": "Không dùng by với sở hữu cách/mạo từ xác định (my car/the train); đi bộ dùng 'on foot' (không phải 'by foot').",
+    "summary": [
+     "By + phương tiện (không mạo từ/sở hữu từ) = cách thức di chuyển; on foot = đi bộ."
+    ],
+    "group": "By"
+   },
+   {
+    "code": "61.7",
+    "title": "By + tác nhân trong câu bị động; so sánh by và with; a book/painting by...",
+    "lead_example": {
+     "en": "The programme was watched by millions of people.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Have you ever been bitten by a dog?"
+      ],
+      [
+       "The programme was watched by millions of people."
+      ],
+      [
+       "The door must have been opened with a key. (= công cụ, không phải 'by a key')"
+      ],
+      [
+       "The door must have been opened by somebody with a key. (by = người làm; with = công cụ)"
+      ],
+      [
+       "a play by Shakespeare, a novel by Tolstoy"
+      ],
+      [
+       "Have you read any books by Agatha Christie?"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "By + tác nhân thực hiện hành động bị động (ai làm); with + công cụ dùng để làm việc đó. By + tên tác giả = của ai sáng tác."
+    ],
+    "group": "By"
+   },
+   {
+    "code": "61.8",
+    "title": "By = next to/beside (bên cạnh)",
+    "lead_example": {
+     "en": "Come and sit by me.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Come and sit by me. (= beside me)"
+      ],
+      [
+       "\"Where's the light switch?\" \"By the door.\""
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "By còn mang nghĩa 'bên cạnh, kế bên' (= next to/beside)."
+    ],
+    "group": "By"
+   },
+   {
+    "code": "61.9",
+    "title": "By + con số: diễn tả mức độ tăng/giảm/chênh lệch",
+    "lead_example": {
+     "en": "It has increased by £100/by ten per cent.",
+     "vi": null
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Clare's salary has increased by £100/by ten per cent."
+      ],
+      [
+       "Roger won by about five metres."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "By + con số: chỉ mức độ chênh lệch của một sự thay đổi hoặc kết quả hơn kém."
+    ],
+    "group": "By"
+   },
+   {
+    "code": "61.10",
+    "title": "Giới từ chỉ cách thức và quan hệ",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "With",
+       "với"
+      ],
+      [
+       "Without",
+       "không, không có"
+      ],
+      [
+       "According to",
+       "theo như"
+      ],
+      [
+       "In spite of",
+       "mặc dù"
+      ],
+      [
+       "Instead of",
+       "thay vì"
+      ],
+      [
+       "Like",
+       "giống như"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "With, without, instead of"
+   }
+  ]
+ },
+ {
+  "id": "db2_12",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Danh động từ (-ing) hay động từ nguyên mẫu (to-V); prefer/would rather/had better; nguyên mẫu chỉ mục đích",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "12.1",
+    "title": "Động từ + danh động từ (-ing)",
+    "lead_example": {
+     "en": "Others dislike making mistakes and try to avoid doing anything which they might do badly.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ đi với -ing",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "dislike, avoid, mind, enjoy, can't help, finish, be capable of, be afraid of",
+       "They don't mind being corrected. They try to avoid doing anything risky."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Sau giới từ (of, at, about...) luôn dùng -ing, không dùng to-V.",
+    "summary": [
+     "Một nhóm động từ/cụm từ cố định luôn theo sau bởi -ing: dislike, avoid, mind, enjoy, finish, be capable of..."
+    ]
+   },
+   {
+    "code": "12.2",
+    "title": "Động từ + động từ nguyên mẫu có to (to-V)",
+    "lead_example": {
+     "en": "Some people expect to make mistakes in their studies.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ đi với to-V",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "expect, seem, appear, manage, afford, decide, offer, pretend, refuse, want",
+       "People appear to learn in different ways. Both ways of learning seem to be equally valid."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Một số động từ chỉ nhận to-V, không nhận -ing, dù nghĩa gần giống các động từ ở mục 12.1 — cần học thuộc theo từng động từ cụ thể.",
+    "summary": [
+     "Một nhóm động từ cố định luôn theo sau bởi to-V: expect, seem, appear, manage, afford, decide, pretend, refuse..."
+    ]
+   },
+   {
+    "code": "12.3",
+    "title": "Động từ đổi nghĩa theo -ing hay to-V (remember, regret, stop, try, mean...)",
+    "lead_example": {
+     "en": "I'll never forgive June for lying to me like that.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ",
+      "+ -ing (đã làm, trước đó)",
+      "+ to-V (chưa làm, mục đích)"
+     ],
+     "rows": [
+      [
+       "remember",
+       "nhớ (đã làm) một việc trong quá khứ",
+       "nhớ (phải làm) một việc sắp tới"
+      ],
+      [
+       "try",
+       "thử làm (có hành động cụ thể)",
+       "cố gắng, nỗ lực để làm được việc gì"
+      ],
+      [
+       "mean",
+       "có nghĩa là, dẫn đến (meant doing something)",
+       "có ý định làm gì (mean to do)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Ví dụ: \"I must remember to hang the washing out\" (nhớ phải làm — chưa làm) khác \"I remember hanging the washing out\" (nhớ là đã làm). Cần dựa vào nghĩa của câu để chọn đúng dạng.",
+    "summary": [
+     "Một số động từ đổi nghĩa rõ rệt tuỳ theo đi với -ing hay to-V — phải suy luận theo ngữ cảnh câu, không học máy móc 1 dạng duy nhất."
+    ]
+   },
+   {
+    "code": "12.4",
+    "title": "prefer / would rather / had better; động từ nguyên mẫu chỉ mục đích (infinitive of purpose)",
+    "lead_example": {
+     "en": "They would rather perfect something in small steps than attempt a whole task at once.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "prefer + -ing/to-V + to/rather than",
+       "I prefer pop music to rock."
+      ],
+      [
+       "would rather + V nguyên mẫu (không to) + than",
+       "They would rather perfect something ... than attempt ..."
+      ],
+      [
+       "had better + V nguyên mẫu (không to)",
+       "You'd better get tickets soon."
+      ],
+      [
+       "to-V / in order to-V / so as to-V chỉ mục đích",
+       "In order to learn effectively, students have to remember to take risks. I called to find out what time it started."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "\"would rather\" và \"had better\" theo sau là động từ nguyên mẫu không \"to\". Phủ định mục đích dùng \"so as not to\"/\"in order not to\", không dùng \"not to\" đơn thuần ở đầu cụm trang trọng.",
+    "summary": [
+     "would rather/had better + V nguyên mẫu (không to).",
+     "to-V/in order to/so as to chỉ mục đích; phủ định: so as not to/in order not to."
+    ]
+   }
+  ],
+  "desc": "Tổng hợp động từ theo sau bởi V-ing hay to V, prefer/would rather/had better, và động từ nguyên mẫu chỉ mục đích.",
+  "level": "B1"
+ },
+ {
+  "id": "egu_52",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Động từ + V-ing",
+  "desc": "Enjoy doing, avoid doing, suggest doing.",
+  "level": "B1",
+  "relatedTopic": "Nâng cao · Danh động từ",
+  "usages": [
+   {
+    "code": "65.1",
+    "title": "Một số động từ theo sau bởi V-ing (không dùng to)",
+    "lead_example": {
+     "en": "I enjoy dancing.",
+     "vi": "Tôi thích khiêu vũ."
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ thường gặp"
+     ],
+     "rows": [
+      [
+       "enjoy, mind, suggest, stop, delay, fancy, consider, admit, miss, involve, finish, postpone, imagine, avoid, deny, risk, practise"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Would you mind closing the door? (không nói \"mind to close\")"
+      ],
+      [
+       "He tried to avoid answering my question."
+      ],
+      [
+       "Have you ever considered going to live in another country?"
+      ]
+     ]
+    },
+    "note": "Phủ định: not + V-ing: I enjoy not having to get up early.",
+    "summary": [
+     "enjoy/mind/suggest/stop/finish/avoid/consider... + V-ing (không dùng to)."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "65.2",
+    "title": "like/love/hate/enjoy/dislike/mind... + V-ing (sở thích chung)",
+    "lead_example": {
+     "en": "Ann hates flying.",
+     "vi": "Ann không thích đi máy bay."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Why do you dislike living here?"
+      ],
+      [
+       "Tom doesn't mind working at night. (không nói \"mind to work\")"
+      ],
+      [
+       "I enjoy being alone. (không nói \"enjoy to be\")"
+      ]
+     ]
+    },
+    "note": "love/hate/can't bear có thể dùng cả to...: I love meeting people. / I love to meet people. Nhưng enjoy/dislike/mind/can't stand chỉ dùng V-ing.",
+    "summary": [
+     "like/love/hate/enjoy/dislike/mind/can't bear/can't stand: thường + V-ing để nói sở thích chung."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "65.3",
+    "title": "give up, put off, carry on/go on, keep (on) + V-ing",
+    "lead_example": {
+     "en": "Paula has given up smoking.",
+     "vi": "Paula đã bỏ hút thuốc."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We can't go on living like this! (hoặc carry on living)"
+      ],
+      [
+       "Don't keep interrupting me while I'm speaking."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "give up (= stop), put off (= postpone), carry on/go on (= continue), keep (on) (= continue) + V-ing."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "65.4",
+    "title": "động từ + somebody + V-ing; dạng bị động being done",
+    "lead_example": {
+     "en": "I can't imagine George riding a motorbike.",
+     "vi": "Tôi không thể tưởng tượng được George đi xe máy."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "You can't stop me doing what I want."
+      ],
+      [
+       "I don't mind being kept waiting."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "động từ + tân ngữ + V-ing: ai đó đang làm gì. Dạng bị động: being + V3."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "65.5",
+    "title": "having done (hoàn thành): hành động đã xong trước",
+    "lead_example": {
+     "en": "She admitted having stolen the money.",
+     "vi": "Cô ấy thừa nhận đã lấy cắp tiền."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I now regret saying (hoặc having said) what I said."
+      ]
+     ]
+    },
+    "note": "Sau admit/deny/suggest cũng có thể dùng that + mệnh đề: She denied that she had stolen the money.",
+    "summary": [
+     "having + V3: hành động đã hoàn tất trước hành động của động từ chính."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "65.6",
+    "title": "Động từ theo sau bởi V-ing",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Admit doing st",
+       "thú nhận làm gì"
+      ],
+      [
+       "Appreciate doing st",
+       "cảm kích làm gì"
+      ],
+      [
+       "Avoid doing st",
+       "tránh làm gì"
+      ],
+      [
+       "Can't help/stand/bear doing st",
+       "không thể chịu/nhịn được"
+      ],
+      [
+       "Consider doing st",
+       "xem xét, cân nhắc làm gì"
+      ],
+      [
+       "Delay/postpone/put off doing st",
+       "hoãn lại làm gì"
+      ],
+      [
+       "Deny doing st",
+       "phủ nhận làm gì"
+      ],
+      [
+       "Enjoy/fancy doing st",
+       "thích làm gì"
+      ],
+      [
+       "Finish doing st",
+       "hoàn thành làm gì"
+      ],
+      [
+       "Hate/detest/resent doing st",
+       "ghét làm gì"
+      ],
+      [
+       "Imagine doing st",
+       "tưởng tượng làm gì"
+      ],
+      [
+       "Involve doing st",
+       "có liên quan làm gì"
+      ],
+      [
+       "Keep doing st",
+       "cứ làm gì"
+      ],
+      [
+       "Mention doing st",
+       "đề cập làm gì"
+      ],
+      [
+       "Mind doing st",
+       "phiền/ngại làm gì"
+      ],
+      [
+       "Miss doing st",
+       "bỏ lỡ, nhớ (tiếc) việc gì"
+      ],
+      [
+       "Practice doing st",
+       "thực hành làm gì"
+      ],
+      [
+       "Recall doing st",
+       "nhớ lại làm gì"
+      ],
+      [
+       "Recommend doing st",
+       "đề xuất làm gì"
+      ],
+      [
+       "Resist doing st",
+       "kiềm chế, cưỡng lại việc gì"
+      ],
+      [
+       "Risk doing st",
+       "liều lĩnh làm gì"
+      ],
+      [
+       "Suggest doing st",
+       "gợi ý làm gì"
+      ],
+      [
+       "Tolerate doing st",
+       "chịu đựng làm gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "St = something. Học theo cụm: avoid doing, finish doing, suggest doing.",
+    "summary": [],
+    "group": "Bảng động từ + V-ing"
+   },
+   {
+    "code": "65.7",
+    "title": "Chức năng của danh động từ (V-ing) và phân từ hiện tại",
+    "lead_example": {
+     "en": "Swimming is good for your health.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "V-ing là danh động từ",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Làm chủ ngữ",
+       "Swimming is good for your health."
+      ],
+      [
+       "Làm tân ngữ hoặc bổ ngữ",
+       "I enjoy being alone."
+      ],
+      [
+       "Đứng sau giới từ",
+       "I'm not very good at repairing things."
+      ],
+      [
+       "Tạo danh từ ghép",
+       "a swimming pool, a waiting room"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "V-ing là phân từ hiện tại, dùng khi"
+     ],
+     "rows": [
+      [
+       "Chia các thì tiếp diễn"
+      ],
+      [
+       "Thay cho một mệnh đề (rút gọn mệnh đề phụ chỉ thời gian, lý do)"
+      ],
+      [
+       "Dùng như tính từ"
+      ],
+      [
+       "There + be + danh từ + V-ing"
+      ],
+      [
+       "S + sit/stand/lie/come/run (+ nơi chốn) + V-ing"
+      ],
+      [
+       "Sau động từ tri giác (see, hear, smell, feel...) và catch, find, spend, waste"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "V-ing vừa có thể là danh động từ (chức năng như danh từ) vừa có thể là phân từ hiện tại (chức năng như tính từ/rút gọn mệnh đề).",
+     "Phân từ hiện tại thường rút gọn cho mệnh đề có chủ ngữ trùng với mệnh đề chính và động từ ở dạng chủ động."
+    ],
+    "group": "Vai trò của V-ing"
+   }
+  ]
+ },
+ {
+  "id": "egu_53",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Động từ + to V và động từ + V",
+  "desc": "Decide to do, want somebody to do, make somebody do.",
+  "level": "B1",
+  "focus": true,
+  "relatedTopic": "Nâng cao · Động từ nguyên mẫu",
+  "usages": [
+   {
+    "code": "66.1",
+    "title": "Nhiều động từ theo sau bởi to + V (nguyên mẫu)",
+    "lead_example": {
+     "en": "We decided to take a taxi home.",
+     "vi": "Chúng tôi quyết định đi taxi về nhà."
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ thường gặp"
+     ],
+     "rows": [
+      [
+       "offer, decide, hope, deserve, attempt, promise, agree, plan, aim, manage, afford, threaten, refuse, arrange, learn, forget, fail"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Simon was in trouble, so I agreed to lend him some money."
+      ],
+      [
+       "We decided not to go out because of the weather. (phủ định: not to...)"
+      ]
+     ]
+    },
+    "note": "Một số động từ (enjoy/think/suggest) không đi với to + V như bình thường: I enjoy dancing. (không nói \"enjoy to dance\")",
+    "summary": [
+     "decide/hope/promise/agree/plan/manage/refuse/arrange/learn/forget/fail... + to + V."
+    ],
+    "group": "Động từ + to V"
+   },
+   {
+    "code": "66.2",
+    "title": "seem, appear, tend, pretend, claim + to...",
+    "lead_example": {
+     "en": "They seem to have plenty of money.",
+     "vi": "Dường như họ có khá nhiều tiền."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He tends to talk too much."
+      ],
+      [
+       "I pretended to be reading the newspaper. (to be + V-ing)"
+      ],
+      [
+       "You seem to have lost weight. (to have + V3)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "seem/appear/tend/pretend/claim + to + V, có thể kết hợp to be + V-ing hoặc to have + V3."
+    ],
+    "group": "Động từ + to V"
+   },
+   {
+    "code": "66.3",
+    "title": "Từ để hỏi (what/how/whether...) + to...",
+    "lead_example": {
+     "en": "We asked how to get to the station.",
+     "vi": "Chúng tôi đã hỏi đường đến nhà ga."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Have you decided where to go for your holiday?"
+      ],
+      [
+       "I don't know whether to apply for the job or not."
+      ],
+      [
+       "Can somebody show me how to change the film in this camera?"
+      ]
+     ]
+    },
+    "note": "Dùng sau: ask, know, decide, remember, forget, explain, learn, understand, wonder và với show/tell/ask/advise/teach somebody.",
+    "summary": [
+     "Từ để hỏi + to + V: dùng sau các động từ hỏi/quyết định/biết/giải thích."
+    ],
+    "group": "Động từ + to V"
+   },
+   {
+    "code": "66.4",
+    "title": "Bảng tra: động từ + to V",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Afford to do st",
+       "có đủ khả năng làm gì"
+      ],
+      [
+       "Agree to do st",
+       "đồng ý làm gì"
+      ],
+      [
+       "Arrange to do st",
+       "sắp xếp làm gì"
+      ],
+      [
+       "Appear to do st",
+       "có vẻ như, dường như làm gì"
+      ],
+      [
+       "Ask to do st",
+       "yêu cầu làm gì"
+      ],
+      [
+       "Attempt to do st",
+       "nỗ lực làm gì"
+      ],
+      [
+       "Care to do st",
+       "quan tâm làm gì"
+      ],
+      [
+       "Choose to do st",
+       "chọn làm gì"
+      ],
+      [
+       "Claim to do st",
+       "khẳng định, cho rằng mình làm gì"
+      ],
+      [
+       "Decide to do st",
+       "quyết định làm gì"
+      ],
+      [
+       "Demand to do st",
+       "yêu cầu làm gì"
+      ],
+      [
+       "Deserve to do st",
+       "xứng đáng làm gì"
+      ],
+      [
+       "Expect to do st",
+       "mong muốn làm gì"
+      ],
+      [
+       "Fail to do st",
+       "thất bại làm gì"
+      ],
+      [
+       "Happen to do st",
+       "tình cờ làm gì"
+      ],
+      [
+       "Hesitate to do st",
+       "ngập ngừng làm gì"
+      ],
+      [
+       "Hope to do st",
+       "hy vọng làm gì"
+      ],
+      [
+       "Intend to do st",
+       "dự định làm gì"
+      ],
+      [
+       "Learn to do st",
+       "học làm gì"
+      ],
+      [
+       "Manage to do st",
+       "xoay xở làm gì"
+      ],
+      [
+       "Neglect to do st",
+       "sao nhãng làm gì"
+      ],
+      [
+       "Offer to do st",
+       "đề nghị làm gì"
+      ],
+      [
+       "Plan to do st",
+       "có kế hoạch làm gì"
+      ],
+      [
+       "Prepare to do st",
+       "chuẩn bị làm gì"
+      ],
+      [
+       "Pretend to do st",
+       "giả vờ làm gì"
+      ],
+      [
+       "Promise to do st",
+       "hứa làm gì"
+      ],
+      [
+       "Propose to do st",
+       "đề xuất làm gì"
+      ],
+      [
+       "Refuse to do st",
+       "từ chối làm gì"
+      ],
+      [
+       "Seem to do st",
+       "dường như làm gì"
+      ],
+      [
+       "Swear to do st",
+       "thề làm gì"
+      ],
+      [
+       "Tend to do st",
+       "có khuynh hướng làm gì"
+      ],
+      [
+       "Threaten to do st",
+       "dọa làm gì"
+      ],
+      [
+       "Vow to do st",
+       "thề làm gì"
+      ],
+      [
+       "Wait to do st",
+       "chờ làm gì"
+      ],
+      [
+       "Want to do st",
+       "muốn làm gì"
+      ],
+      [
+       "Wish to do st",
+       "ước mơ làm gì"
+      ],
+      [
+       "Would like to do st",
+       "muốn, thích làm gì"
+      ],
+      [
+       "Yearn/desire to do st",
+       "khát khao làm gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Động từ + to V"
+   },
+   {
+    "code": "66.5",
+    "title": "want/would like/ask/expect... + (tân ngữ) + to...",
+    "lead_example": {
+     "en": "We expected Tom to be late.",
+     "vi": "Chúng tôi nghĩ là Tom sẽ đến trễ."
+    },
+    "rule_table": {
+     "columns": [
+      "Không có tân ngữ",
+      "Có tân ngữ"
+     ],
+     "rows": [
+      [
+       "We expected to be late.",
+       "We expected Tom to be late."
+      ],
+      [
+       "Would you like to go now?",
+       "Would you like me to go now?"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Do you want me to come with you? (không nói \"Do you want that I come\")"
+      ],
+      [
+       "Can you help me to move this table? (hoặc help me move — help dùng được cả 2 dạng)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "want/would like/ask/expect/help + (O) + to + V."
+    ],
+    "group": "Động từ + người + to V"
+   },
+   {
+    "code": "66.6",
+    "title": "tell/remind/force/teach/order/warn/invite/persuade + tân ngữ + to...",
+    "lead_example": {
+     "en": "Can you remind me to phone Ann tomorrow?",
+     "vi": "Bạn có thể nhắc tôi gọi điện cho Ann vào ngày mai không?"
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Who taught you to drive?"
+      ],
+      [
+       "Jim warned me not to touch it."
+      ],
+      [
+       "I was warned not to touch the switch. (bị động)"
+      ]
+     ]
+    },
+    "note": "suggest không dùng với cấu trúc động từ + tân ngữ + to: Jane suggested that I should buy a car. (không nói \"Jane suggested me to buy\")",
+    "summary": [
+     "tell/remind/force/teach/order/warn/invite/persuade + tân ngữ + to + V (luôn cần tân ngữ, trừ suggest)."
+    ],
+    "group": "Động từ + người + to V"
+   },
+   {
+    "code": "66.7",
+    "title": "advise/encourage/recommend/allow/permit/forbid: 2 cấu trúc",
+    "lead_example": {
+     "en": "She doesn't allow us to smoke in the house.",
+     "vi": "Cô ấy không cho phép chúng tôi hút thuốc trong nhà."
+    },
+    "rule_table": {
+     "columns": [
+      "Không có tân ngữ: động từ + V-ing",
+      "Có tân ngữ: động từ + tân ngữ + to..."
+     ],
+     "rows": [
+      [
+       "I wouldn't recommend staying in that hotel.",
+       "I wouldn't recommend anybody to stay in that hotel."
+      ],
+      [
+       "She doesn't allow smoking in the house.",
+       "She doesn't allow us to smoke in the house."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Dạng bị động: Smoking isn't allowed. / We aren't allowed to smoke.",
+    "summary": [
+     "advise/encourage/recommend/allow/permit/forbid: không tân ngữ → V-ing; có tân ngữ → to + V."
+    ],
+    "group": "Động từ + người + to V"
+   },
+   {
+    "code": "66.8",
+    "title": "Bảng tra: động từ + người + to V",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Ask/tell sb to do st",
+       "bảo ai đó làm gì"
+      ],
+      [
+       "Assume sb to do st",
+       "cho rằng ai đó làm gì"
+      ],
+      [
+       "Beg sb to do st",
+       "cầu xin ai làm gì"
+      ],
+      [
+       "Believe sb to do st",
+       "tin tưởng ai làm gì"
+      ],
+      [
+       "Cause sb to do st",
+       "khiến cho ai làm gì"
+      ],
+      [
+       "Challenge sb to do st",
+       "mời ai đó tham gia vào"
+      ],
+      [
+       "Command sb to do st",
+       "yêu cầu ai làm gì"
+      ],
+      [
+       "Compel sb to do st",
+       "bắt buộc ai làm gì"
+      ],
+      [
+       "Consider sb to do st",
+       "xem xét ai làm gì"
+      ],
+      [
+       "Enable sb to do st",
+       "làm cho ai có thể làm gì"
+      ],
+      [
+       "Encourage sb to do st",
+       "khuyến khích ai làm gì"
+      ],
+      [
+       "Expect sb to do st",
+       "mong đợi ai làm gì"
+      ],
+      [
+       "Forbid sb to do st",
+       "cấm ai làm gì"
+      ],
+      [
+       "Force sb to do st",
+       "ép ai đó làm gì"
+      ],
+      [
+       "Get sb to do st",
+       "bảo ai đó làm gì"
+      ],
+      [
+       "Instruct sb to do st",
+       "chỉ dẫn ai làm gì"
+      ],
+      [
+       "Invite sb to do st",
+       "mời ai đó làm gì"
+      ],
+      [
+       "Order sb to do st",
+       "ra lệnh cho ai làm gì"
+      ],
+      [
+       "Prefer sb to do st",
+       "muốn ai đó làm gì hơn"
+      ],
+      [
+       "Persuade sb to do st",
+       "thuyết phục ai làm gì"
+      ],
+      [
+       "Remind sb to do st",
+       "nhắc nhở ai làm gì"
+      ],
+      [
+       "Request sb to do st",
+       "đòi hỏi ai làm gì"
+      ],
+      [
+       "Warn sb not to do st",
+       "cảnh báo ai không làm gì"
+      ],
+      [
+       "Teach sb to do st",
+       "dạy ai làm gì"
+      ],
+      [
+       "Urge sb to do st",
+       "hối thúc ai làm gì"
+      ],
+      [
+       "Tempt sb to do st",
+       "xúi giục ai làm gì"
+      ],
+      [
+       "Want sb to do st",
+       "muốn ai đó làm gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Sb = somebody (ai), st = something (cái gì).",
+    "summary": [],
+    "group": "Động từ + người + to V"
+   },
+   {
+    "code": "66.9",
+    "title": "make và let + tân ngữ + V (nguyên mẫu, không to)",
+    "lead_example": {
+     "en": "Her parents wouldn't let her go out alone.",
+     "vi": "Bố mẹ cô ấy không cho phép cô ấy ra ngoài một mình."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "The customs officer made Sally open her case. (không nói \"to open\")"
+      ],
+      [
+       "Hot weather makes me feel tired."
+      ],
+      [
+       "Let me carry your bag for you."
+      ]
+     ]
+    },
+    "note": "Dạng bị động của make: (be) made to do... (có to): Sally was made to open her case.",
+    "summary": [
+     "make/let + tân ngữ + V nguyên mẫu (không to); bị động của make dùng to do."
+    ],
+    "group": "Make, let, see, hear + V"
+   },
+   {
+    "code": "66.10",
+    "title": "see/hear + tân ngữ + V (nguyên mẫu): chứng kiến toàn bộ sự việc",
+    "lead_example": {
+     "en": "I saw Tom get into his car and drive away.",
+     "vi": "Tôi thấy Tom lên xe và lái đi."
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "see somebody do something",
+       "chứng kiến toàn bộ sự việc từ đầu đến cuối"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We saw them go out. (không nói \"to go\")"
+      ],
+      [
+       "They were seen to go out. (dạng bị động dùng to)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "see/hear + O + V nguyên mẫu (không to): chứng kiến trọn vẹn sự việc xảy ra."
+    ],
+    "group": "Make, let, see, hear + V"
+   },
+   {
+    "code": "66.11",
+    "title": "see/hear + tân ngữ + V-ing: chứng kiến một phần, hành động đang diễn ra",
+    "lead_example": {
+     "en": "I saw Ann waiting for a bus.",
+     "vi": "Tôi thấy Ann đang chờ xe buýt."
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "see somebody doing something",
+       "chứng kiến hành động đang diễn ra, không nhất thiết từ đầu đến cuối"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I saw him walking along the street."
+      ],
+      [
+       "I've never seen her dance / dancing. (đôi khi khác biệt không quan trọng)"
+      ]
+     ]
+    },
+    "note": "Cấu trúc này cũng dùng với feel, hear, notice, listen to, smell, find.",
+    "summary": [
+     "see/hear + O + V-ing: chứng kiến hành động đang diễn ra dở dang, không nhất thiết trọn vẹn."
+    ],
+    "group": "Make, let, see, hear + V"
+   },
+   {
+    "code": "66.12",
+    "title": "Khi nào dùng to V, khi nào dùng V không to",
+    "lead_example": {
+     "en": "To learn English well takes time.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "V không to dùng sau",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Động từ khuyết thiếu (can, must, should...)",
+       "We can go now."
+      ],
+      [
+       "let, make, help, see, hear, feel, watch, notice + tân ngữ",
+       "Let me carry your bag for you."
+      ],
+      [
+       "had better, would rather, had sooner",
+       "You'd better see a doctor."
+      ],
+      [
+       "why, why not",
+       "Why not look up the new word in a dictionary if you don't know it?"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "To V có thể làm"
+     ],
+     "rows": [
+      [
+       "Chủ ngữ: To learn English well takes time."
+      ],
+      [
+       "Tân ngữ: I decided to study abroad."
+      ],
+      [
+       "Bổ ngữ: Their aim is to set up a new political party."
+      ],
+      [
+       "Thành phần trong các cấu trúc cố định (thẻ \"Cấu trúc với to V\")"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "Phân biệt rõ ngữ cảnh bắt buộc to-V và bắt buộc V không to để không mắc lỗi thêm/bớt \"to\"."
+    ],
+    "group": "Make, let, see, hear + V"
+   },
+   {
+    "code": "66.13",
+    "title": "Các cấu trúc cố định với to V",
+    "lead_example": {
+     "en": "It takes her two hours to do homework.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "To/in order to/so as to + V",
+       "để làm gì (chỉ mục đích)"
+      ],
+      [
+       "It takes sb + time + to V",
+       "ai đó tốn bao nhiêu thời gian để làm gì"
+      ],
+      [
+       "Be about to V (= be going to V)",
+       "chuẩn bị làm gì"
+      ],
+      [
+       "How/when/where/what/who/whether + to V",
+       "cấu trúc nghi vấn từ + to V"
+      ],
+      [
+       "Find it + adj + to V",
+       "thấy cái gì như thế nào để làm gì"
+      ],
+      [
+       "The first/second/third/.../last/only + to V",
+       "đầu tiên/thứ hai/thứ ba.../cuối cùng/duy nhất làm gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Cấu trúc với to V"
+   }
+  ]
+ },
+ {
+  "id": "egu_55",
+  "part": "Phần 7: V-ing và to V",
+  "title": "V-ing hay to V? Động từ đổi nghĩa",
+  "desc": "Remember doing khác remember to do; stop, try, regret, need.",
+  "level": "B1",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "67.1",
+    "title": "V-ing: hành động xảy ra trước/cùng lúc; to...: hành động xảy ra sau",
+    "lead_example": {
+     "en": "They denied stealing the money. / They decided to steal the money.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa thời gian"
+     ],
+     "rows": [
+      [
+       "động từ + V-ing",
+       "hành động xảy ra trước hoặc cùng lúc với động từ chính"
+      ],
+      [
+       "động từ + to...",
+       "hành động xảy ra sau động từ chính"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "V-ing thường chỉ hành động đã/đang xảy ra; to + V thường chỉ hành động sẽ xảy ra sau."
+    ],
+    "group": "Remember, regret, go on"
+   },
+   {
+    "code": "67.2",
+    "title": "remember doing ≠ remember to do",
+    "lead_example": {
+     "en": "I remember locking the door. / I remembered to lock the door.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "remember doing something",
+       "đã làm việc đó rồi, giờ nhớ lại"
+      ],
+      [
+       "remember to do something",
+       "nhớ ra phải làm, rồi làm việc đó"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He could remember driving along the road just before the accident."
+      ],
+      [
+       "Please remember to post the letter."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "remember doing: nhớ lại việc đã làm. remember to do: nhớ để làm việc chưa làm."
+    ],
+    "group": "Remember, regret, go on"
+   },
+   {
+    "code": "67.3",
+    "title": "regret doing ≠ regret to say/tell/inform",
+    "lead_example": {
+     "en": "I now regret saying what I said. / We regret to inform you...",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "regret doing something",
+       "đã làm và giờ hối tiếc về việc đó"
+      ],
+      [
+       "regret to say/tell/inform",
+       "tiếc là phải thông báo điều gì (dùng trong thông báo trang trọng)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "regret doing: hối tiếc việc đã làm. regret to say/inform: tiếc phải nói/báo tin (formal)."
+    ],
+    "group": "Remember, regret, go on"
+   },
+   {
+    "code": "67.4",
+    "title": "go on doing ≠ go on to do; begin/start/intend/continue có thể dùng cả hai",
+    "lead_example": {
+     "en": "The minister went on talking for two hours. / The minister went on to talk about foreign policy.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "go on doing something",
+       "tiếp tục làm cùng một việc"
+      ],
+      [
+       "go on to do something",
+       "chuyển sang làm/nói việc khác"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "It has started raining. / It has started to rain. (không khác biệt đáng kể)"
+      ],
+      [
+       "It's starting to rain. (không nói \"it's starting raining\" — tránh -ing liền -ing)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "go on doing: tiếp tục cùng việc. go on to do: chuyển việc khác.",
+     "begin/start/intend/continue/bother: V-ing hay to đều được, trừ khi chính nó đã ở dạng -ing."
+    ],
+    "group": "Remember, regret, go on"
+   },
+   {
+    "code": "67.5",
+    "title": "try to do ≠ try doing",
+    "lead_example": {
+     "en": "I tried to move the table but it was too heavy. / Try pressing the green button.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "try to do something",
+       "cố gắng làm (có thể không thành công)"
+      ],
+      [
+       "try doing something",
+       "thử làm như một cách để xem có giải quyết được vấn đề không"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Please try to be quiet when you come home."
+      ],
+      [
+       "We tried every hotel in town but they were all full."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "try to do: cố gắng làm. try doing: thử một cách làm để xem có hiệu quả không."
+    ],
+    "group": "Try, need, help, like"
+   },
+   {
+    "code": "67.6",
+    "title": "need to do (chủ động) ≠ need doing (bị động)",
+    "lead_example": {
+     "en": "I need to take more exercise. / The batteries need changing.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "I need to do something",
+       "tôi cần làm việc đó"
+      ],
+      [
+       "Something needs doing",
+       "việc đó cần được làm (= needs to be done)"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Do you think my jacket needs cleaning? (= needs to be cleaned)"
+      ],
+      [
+       "It needs thinking about very carefully."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "need to do: chủ ngữ cần làm gì. need + V-ing: chủ ngữ (vật) cần được làm gì (nghĩa bị động)."
+    ],
+    "group": "Try, need, help, like"
+   },
+   {
+    "code": "67.7",
+    "title": "help (to) do; can't help doing",
+    "lead_example": {
+     "en": "She couldn't help laughing.",
+     "vi": "Cô ấy không thể nhịn được cười."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Everybody helped to clean up after the party. (hoặc help clean up)"
+      ],
+      [
+       "I can't help feeling sorry for him. (= I can't stop myself from feeling)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "help (to) do: giúp làm (to có hay không đều được).",
+     "can't help doing: không nhịn được/không thể ngăn mình làm gì."
+    ],
+    "group": "Try, need, help, like"
+   },
+   {
+    "code": "67.8",
+    "title": "I like doing (= enjoy) ≠ I like to do (= nghĩ là nên làm)",
+    "lead_example": {
+     "en": "I like living here. (= I enjoy it) / I like to clean the kitchen often. (= I think it's good to do)",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa (tiếng Anh Anh)"
+     ],
+     "rows": [
+      [
+       "I like doing something",
+       "tôi thích làm (tôi tận hưởng việc đó)"
+      ],
+      [
+       "I like to do something",
+       "tôi nghĩ đó là việc tốt/nên làm (không nhất thiết thích)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "like doing: tận hưởng việc đó. like to do: cho rằng nên/đúng khi làm việc đó."
+    ],
+    "group": "Try, need, help, like"
+   },
+   {
+    "code": "67.9",
+    "title": "Động từ đi được với cả to V và V-ing",
+    "lead_example": {
+     "en": "I remember locking the door, but I don't remember turning off the lights.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Try to do st / Try doing st",
+       "cố gắng làm gì / thử làm gì"
+      ],
+      [
+       "Remember to do st / Remember doing st",
+       "nhớ phải làm gì / nhớ đã làm gì"
+      ],
+      [
+       "Forget to do st / Forget doing st",
+       "quên phải làm gì / quên đã làm gì"
+      ],
+      [
+       "Advise sb to do st / Advise doing st",
+       "khuyên ai đó làm gì / khuyên làm gì"
+      ],
+      [
+       "Allow/permit sb to do st / Allow/permit doing st",
+       "cho phép ai đó làm gì / cho phép làm gì"
+      ],
+      [
+       "Recommend sb to do st / Recommend doing st",
+       "khuyên bảo/dặn/đề nghị ai đó làm gì / khuyên bảo/dặn/đề nghị làm gì"
+      ],
+      [
+       "Encourage sb to do st / Encourage doing st",
+       "khuyến khích ai đó làm gì / khuyến khích làm gì"
+      ],
+      [
+       "Mean to do st / Mean doing st",
+       "dự định làm gì / có nghĩa là"
+      ],
+      [
+       "Regret to do st / Regret doing st",
+       "rất lấy làm tiếc khi phải làm gì / hối tiếc vì đã làm gì"
+      ],
+      [
+       "Go on to do st / Go on doing st",
+       "tiếp tục làm điều gì sau khi hoàn tất một công việc / chỉ sự liên tục của hành động"
+      ],
+      [
+       "V(tri giác) + O + V nguyên mẫu / V-ing",
+       "khi chứng kiến toàn bộ sự việc / khi chứng kiến một phần sự việc"
+      ],
+      [
+       "Stop to do st / Stop doing st",
+       "dừng lại để làm gì / dừng hẳn làm gì"
+      ],
+      [
+       "Need to do st / Need doing st",
+       "cần phải làm gì / cần phải được làm"
+      ],
+      [
+       "Help sb do/to do st",
+       "giúp ai đó làm gì"
+      ],
+      [
+       "Have sb do st (= get sb to do st) / Have/get st done",
+       "nhờ ai đó làm gì / có cái gì được làm bởi ai"
+      ],
+      [
+       "Used to do st / Be/get used to doing st",
+       "thường làm gì trong quá khứ / quen làm gì ở hiện tại"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Đây là nhóm động từ dễ gây nhầm lẫn nhất vì nghĩa thay đổi hoàn toàn tuỳ theo dạng V đi kèm (to V hay V-ing).",
+    "summary": [
+     "Remember/forget + to V: việc chưa làm (nhớ/quên PHẢI làm); + V-ing: việc đã làm (nhớ/quên ĐÃ làm).",
+     "Stop + to V: dừng lại ĐỂ làm việc khác; + V-ing: dừng HẲN việc đang làm.",
+     "Try + to V: cố gắng làm; + V-ing: thử làm (một cách khác)."
+    ],
+    "group": "Bảng tổng hợp"
+   }
+  ]
+ },
+ {
+  "id": "egu_58",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Prefer, would rather, would like to",
+  "desc": "Nói thích hơn, muốn hơn và muốn người khác làm gì.",
+  "level": "B1",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "68.1",
+    "title": "prefer to do / prefer doing (sở thích chung)",
+    "lead_example": {
+     "en": "I prefer to live in the country. / I prefer living in the country.",
+     "vi": "Tôi thích sống ở nông thôn hơn."
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "prefer A to B",
+       "I prefer this coat to the coat you wore yesterday."
+      ],
+      [
+       "prefer doing A to doing B",
+       "I prefer driving to travelling by train."
+      ],
+      [
+       "prefer to do A rather than (do) B",
+       "I prefer to drive rather than travel by train."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "prefer A to B / prefer doing A to doing B / prefer to do A rather than (do) B: diễn tả sở thích chung."
+    ]
+   },
+   {
+    "code": "68.2",
+    "title": "would prefer to do (tình huống cụ thể)",
+    "lead_example": {
+     "en": "I'd prefer to go by car.",
+     "vi": "Tôi thích đi xe hơi hơn (trong tình huống này)."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "\"Would you prefer tea or coffee?\" \"Coffee, please.\""
+      ],
+      [
+       "I'd prefer to stay at home tonight rather than go to the cinema."
+      ]
+     ]
+    },
+    "note": "would prefer luôn theo sau bởi to + V (không phải doing).",
+    "summary": [
+     "would prefer to do: mong muốn cụ thể ngay lúc nói, không phải sở thích chung chung."
+    ]
+   },
+   {
+    "code": "68.3",
+    "title": "would rather + V nguyên mẫu (không to)",
+    "lead_example": {
+     "en": "I'd rather go by car.",
+     "vi": "Tôi thích đi xe hơi hơn."
+    },
+    "rule_table": {
+     "columns": [
+      "Mẫu câu",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "would rather do A than (do) B",
+       "I'd rather stay at home tonight than go to the cinema."
+      ],
+      [
+       "Phủ định: would rather not",
+       "\"Do you want to go out?\" \"I'd rather not.\""
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "would rather = would prefer, nhưng would rather + V nguyên mẫu không to.",
+    "summary": [
+     "would rather + V (không to): tương đương would prefer to do."
+    ]
+   },
+   {
+    "code": "68.4",
+    "title": "I'd rather you did something (muốn người khác làm gì)",
+    "lead_example": {
+     "en": "I'd rather you came with us.",
+     "vi": "Tôi muốn bạn đi cùng với chúng tôi hơn."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I'd rather you didn't tell anyone what I said. (phủ định)"
+      ],
+      [
+       "\"Do you mind if I smoke?\" \"I'd rather you didn't.\""
+      ]
+     ]
+    },
+    "note": "Dùng thì quá khứ đơn (came, did...) nhưng mang nghĩa hiện tại/tương lai, không phải quá khứ.",
+    "summary": [
+     "I'd rather + S + quá khứ đơn: diễn tả mong muốn người khác làm (hoặc không làm) gì."
+    ]
+   },
+   {
+    "code": "68.5",
+    "title": "would like/would love/would hate/would prefer + to...",
+    "lead_example": {
+     "en": "Would you like to come to dinner on Friday?",
+     "vi": "Bạn có muốn đến dùng bữa tối vào thứ Sáu không?"
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I would like to be rich."
+      ],
+      [
+       "I'd love to be able to travel round the world."
+      ],
+      [
+       "Would you mind closing the door? (would mind + V-ing, không phải to)"
+      ]
+     ]
+    },
+    "note": "So sánh: I like playing tennis. (thích nói chung) vs I would like to play tennis today. (muốn chơi hôm nay).",
+    "summary": [
+     "would like/love/hate/prefer + to + V: diễn tả mong muốn cụ thể."
+    ]
+   },
+   {
+    "code": "68.6",
+    "title": "would like/love/hate/prefer to have done: tiếc vì đã không làm được điều gì",
+    "lead_example": {
+     "en": "I would like to have seen her again.",
+     "vi": "Tôi ước gì được gặp lại cô ấy lần nữa (nhưng đã không gặp được)."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "We'd like to have gone on holiday but we didn't have enough money."
+      ],
+      [
+       "I would hate to have been in his position."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "would like/love/hate/prefer + to have + V3: tiếc vì không làm/không thể làm được điều gì ở quá khứ."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "egu_60",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Be/get used to something (I'm used to...)",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "60.1",
+    "title": "be/get used to + V-ing: quen/trở nên quen với điều gì",
+    "lead_example": {
+     "en": "She is used to driving on the left.",
+     "vi": "Cô ấy đã quen với việc lái xe bên trái."
+    },
+    "rule_table": {
+     "columns": [
+      "Giai đoạn",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Chưa quen",
+       "She wasn't used to driving on the left."
+      ],
+      [
+       "Đang dần quen",
+       "She got used to driving on the left."
+      ],
+      [
+       "Đã quen",
+       "She is used to driving on the left."
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "to ở đây là giới từ (không phải nguyên mẫu), nên theo sau là V-ing: She is used to living alone. (không nói \"used to live alone\")",
+    "summary": [
+     "be used to + V-ing: không còn lạ lẫm với việc đó.",
+     "get used to + V-ing: dần trở nên quen với việc đó."
+    ]
+   },
+   {
+    "code": "60.2",
+    "title": "Phân biệt be used to doing và used to do",
+    "lead_example": {
+     "en": "I used to drive to work every day, but these days I usually go by bike.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "I am used to doing something",
+       "việc đó không còn mới lạ với tôi (hiện tại)"
+      ],
+      [
+       "I used to do something",
+       "trước đây tôi thường làm (nhưng nay không còn làm nữa)"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Xem thêm Unit 18 về used to do.",
+    "summary": [
+     "be used to doing: quen thuộc (hiện tại). used to do: thói quen quá khứ đã chấm dứt — hai cấu trúc hoàn toàn khác nhau."
+    ]
+   }
+  ],
+  "desc": "Nói đã quen hoặc đang trở nên quen với điều gì (be/get used to + V-ing), phân biệt với used to do (thói quen trong quá khứ).",
+  "level": "B1"
+ },
+ {
+  "id": "egu_59",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Giới từ và cụm từ + V-ing",
+  "desc": "Instead of doing, look forward to doing, worth doing.",
+  "level": "B1",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "69.1",
+    "title": "Giới từ + động từ: động từ phải ở dạng -ing",
+    "lead_example": {
+     "en": "Are you interested in working for us?",
+     "vi": "Bạn có hứng thú làm việc cho chúng tôi không?"
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "What are the advantages of having a car?"
+      ],
+      [
+       "I bought a new bicycle instead of going away on holiday."
+      ],
+      [
+       "Carol went to work in spite of feeling ill."
+      ]
+     ]
+    },
+    "note": "Cũng có thể nói \"interested in somebody doing...\": I'm fed up with you telling me what to do.",
+    "summary": [
+     "Sau một giới từ, động từ theo sau phải ở dạng -ing."
+    ],
+    "group": "Giới từ + V-ing"
+   },
+   {
+    "code": "69.2",
+    "title": "before/after/by/without + -ing",
+    "lead_example": {
+     "en": "You can improve your English by reading more.",
+     "vi": "Bạn có thể trau dồi tiếng Anh bằng cách đọc nhiều hơn."
+    },
+    "rule_table": {
+     "columns": [
+      "Giới từ",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "before/after -ing",
+       "trước/sau khi làm gì"
+      ],
+      [
+       "by -ing",
+       "cách thức làm việc gì đó"
+      ],
+      [
+       "without -ing",
+       "mà không làm gì"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Before going out, I phoned Sarah."
+      ],
+      [
+       "I ran ten kilometres without stopping."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "before/after -ing: trình tự thời gian. by -ing: cách thức. without -ing: thiếu/không có hành động đó."
+    ],
+    "group": "Giới từ + V-ing"
+   },
+   {
+    "code": "69.3",
+    "title": "to là giới từ trong một số cụm (look forward to, prefer A to B...)",
+    "lead_example": {
+     "en": "Are you looking forward to seeing Ann again?",
+     "vi": "Bạn có đang mong gặp lại Ann không?"
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I prefer driving to travelling by train. (không nói \"to travel\")"
+      ]
+     ]
+    },
+    "note": "Khi to là giới từ (không phải một phần của to V), động từ theo sau phải ở dạng -ing.",
+    "summary": [
+     "to là giới từ trong look forward to, prefer...to, be used to → theo sau là V-ing."
+    ],
+    "group": "Giới từ + V-ing"
+   },
+   {
+    "code": "69.4",
+    "title": "Động từ + giới từ + V-ing",
+    "lead_example": {
+     "en": "They insisted on paying for the meal.",
+     "vi": "Họ nhất định đòi trả tiền bữa ăn."
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ + giới từ"
+     ],
+     "rows": [
+      [
+       "succeed in, insist on, think of, dream of, approve of, decide against, feel like, look forward to"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Have you succeeded in finding a job yet?"
+      ],
+      [
+       "I'm thinking of buying a house."
+      ],
+      [
+       "Do you feel like going out tonight?"
+      ]
+     ]
+    },
+    "note": "apologise to somebody for...: She apologised to me for not telling the truth. (không nói \"apologised me\")",
+    "summary": [
+     "Nhiều động từ cố định đi với giới từ + V-ing: succeed in, insist on, think of, dream of, approve of, feel like, look forward to..."
+    ],
+    "group": "Giới từ + V-ing"
+   },
+   {
+    "code": "69.5",
+    "title": "Động từ + tân ngữ + giới từ + V-ing",
+    "lead_example": {
+     "en": "I congratulated Ann on passing the exam.",
+     "vi": "Tôi chúc mừng Ann đã thi đậu."
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ + giới từ"
+     ],
+     "rows": [
+      [
+       "congratulate...on, accuse...of, suspect...of, prevent/stop...from, thank...for, forgive...for, warn...against"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "They accuse me of telling lies."
+      ],
+      [
+       "What prevented him from coming to see us? (hoặc stop...from)"
+      ],
+      [
+       "I was accused of telling lies. (dạng bị động)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "congratulate/accuse/suspect/prevent/stop/thank/forgive/warn + tân ngữ + giới từ + V-ing."
+    ],
+    "group": "Giới từ + V-ing"
+   },
+   {
+    "code": "69.6",
+    "title": "It's no use/no good... + V-ing; there's no point in...; (not) worth + V-ing",
+    "lead_example": {
+     "en": "It's no use worrying about it.",
+     "vi": "Lo lắng về điều đó cũng chẳng ích gì."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "It's no good trying to persuade me."
+      ],
+      [
+       "There's no point in having a car if you never use it."
+      ],
+      [
+       "It's not worth taking a taxi. / A film is worth seeing."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "It's no use/no good + V-ing, there's no point in + V-ing, (not) worth + V-ing: diễn tả vô ích/có đáng hay không."
+    ],
+    "group": "Cụm từ + V-ing"
+   },
+   {
+    "code": "69.7",
+    "title": "have difficulty + V-ing; spend/waste time + V-ing; be busy + V-ing",
+    "lead_example": {
+     "en": "I have difficulty finding a place to live.",
+     "vi": "Tôi gặp khó khăn khi tìm một chỗ để ở."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "He spent hours trying to repair the clock."
+      ],
+      [
+       "I waste a lot of time daydreaming."
+      ],
+      [
+       "She was too busy doing other things."
+      ]
+     ]
+    },
+    "note": "Nói \"have difficulty\" (không có s), không nói \"have difficulties doing\".",
+    "summary": [
+     "have difficulty/spend/waste time/be busy + V-ing."
+    ],
+    "group": "Cụm từ + V-ing"
+   },
+   {
+    "code": "69.8",
+    "title": "go + V-ing (hoạt động, nhất là thể thao)",
+    "lead_example": {
+     "en": "I'd like to go skiing.",
+     "vi": "Tôi muốn đi trượt tuyết."
+    },
+    "rule_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "go swimming, go sailing, go skiing, go jogging, go shopping, go sightseeing"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": "Cũng có thể dùng come swimming/come skiing...",
+    "summary": [
+     "go + V-ing: dùng cho các hoạt động, đặc biệt thể thao và mua sắm."
+    ],
+    "group": "Cụm từ + V-ing"
+   },
+   {
+    "code": "69.9",
+    "title": "Bảng tra: cụm từ + V-ing",
+    "lead_example": null,
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "Be busy doing st",
+       "bận làm gì"
+      ],
+      [
+       "Be worth doing st",
+       "đáng làm gì"
+      ],
+      [
+       "Feel like doing st",
+       "thích/muốn làm gì"
+      ],
+      [
+       "Get/be accustomed/used to doing st",
+       "quen làm gì"
+      ],
+      [
+       "Have difficulty (in) doing st",
+       "gặp khó khăn trong việc làm gì"
+      ],
+      [
+       "Look forward to doing st",
+       "mong đợi làm gì"
+      ],
+      [
+       "Spend time doing st",
+       "dành thời gian làm gì"
+      ],
+      [
+       "There is no point in doing st = It's no use/good doing st",
+       "không đáng làm gì"
+      ],
+      [
+       "Waste time doing st",
+       "lãng phí thời gian làm gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [],
+    "group": "Cụm từ + V-ing"
+   },
+   {
+    "code": "69.10",
+    "title": "Động từ + object + giới từ + V-ing",
+    "lead_example": {
+     "en": "I congratulated Ann on passing the exam.",
+     "vi": "Tôi chúc mừng Ann đã thi đậu."
+    },
+    "rule_table": {
+     "columns": [
+      "Động từ + giới từ"
+     ],
+     "rows": [
+      [
+       "congratulate...on, accuse...of, suspect...of, prevent/stop...from, thank...for, forgive...for, warn...against"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "They accuse me of telling lies."
+      ],
+      [
+       "What prevented him from coming to see us? (hoặc stop...from)"
+      ],
+      [
+       "I was accused of telling lies. (dạng bị động)"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "congratulate/accuse/suspect/prevent/stop/thank/forgive/warn + object + giới từ + V-ing."
+    ],
+    "group": "Giới từ + V-ing"
+   }
+  ]
+ },
+ {
+  "id": "egu_64",
+  "part": "Phần 7: V-ing và to V",
+  "title": "Tính từ + to V",
+  "desc": "Easy to do, kind of you to do, sure to do.",
+  "level": "B1",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "70.1",
+    "title": "difficult/easy/dangerous/safe... + to...",
+    "lead_example": {
+     "en": "He is difficult to understand.",
+     "vi": "Anh ấy thật khó hiểu."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Do you think this water is safe to drink? (không nói \"to drink it\")"
+      ],
+      [
+       "Your writing is impossible to read."
+      ],
+      [
+       "Jill is very interesting to talk to."
+      ]
+     ]
+    },
+    "note": "Không lặp lại tân ngữ sau động từ: He is difficult to understand. (không nói \"to understand him\")",
+    "summary": [
+     "difficult/easy/dangerous/safe/expensive/cheap/interesting + to + V: tính chất của sự vật/người làm chủ ngữ."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "70.2",
+    "title": "It's + tính từ + (of somebody) + to...: nhận xét về hành động của ai đó",
+    "lead_example": {
+     "en": "It was nice of you to take me to the station.",
+     "vi": "Bạn thật tốt bụng khi đưa tôi đến nhà ga."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "It's silly of Mary to give up her job when she needs the money."
+      ],
+      [
+       "I think it was very unfair of him to criticise me."
+      ]
+     ]
+    },
+    "note": "Dùng với: kind, clever, sensible, mean, silly, stupid, careless, unfair, considerate...",
+    "summary": [
+     "It's + tính từ + of + người + to + V: nhận xét về hành động của người đó."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "70.3",
+    "title": "sorry/happy/surprised... + to...: phản ứng với sự việc",
+    "lead_example": {
+     "en": "I was sorry to hear that your father is ill.",
+     "vi": "Tôi rất tiếc khi nghe tin cha bạn bị ốm."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Was Tom surprised to see you?"
+      ],
+      [
+       "We were delighted to get your letter last week."
+      ]
+     ]
+    },
+    "note": "Dùng với: happy, glad, pleased, sad, disappointed, surprised, amazed, astonished, relieved, delighted...",
+    "summary": [
+     "sorry/happy/surprised/delighted... + to + V: diễn tả cảm xúc/phản ứng trước một sự việc."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "70.4",
+    "title": "the first/next/only + to...; sure/certain/bound/likely + to...",
+    "lead_example": {
+     "en": "I was the only one to arrive on time.",
+     "vi": "Tôi là người duy nhất đến đúng giờ."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "If I have any more news, you will be the first (person) to know."
+      ],
+      [
+       "She's sure/certain/bound to pass the exam."
+      ],
+      [
+       "I'm likely to be late home this evening."
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "the first/next/last/only + to + V; sure/certain/bound/likely + to + V."
+    ],
+    "group": "Cách dùng"
+   },
+   {
+    "code": "70.5",
+    "title": "afraid to do ≠ afraid of something happening",
+    "lead_example": {
+     "en": "He was afraid to tell his parents. / We were afraid of falling.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "afraid to do something",
+       "ngại/không muốn làm một việc có chủ tâm vì nguy hiểm/kết quả xấu"
+      ],
+      [
+       "afraid of something happening",
+       "lo sợ điều gì đó (ngoài ý muốn) sẽ xảy ra"
+      ]
+     ]
+    },
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "A lot of people are afraid to go out at night."
+      ],
+      [
+       "I'm always afraid of being bitten. (không nói \"afraid to be bitten\")"
+      ]
+     ]
+    },
+    "note": null,
+    "summary": [
+     "afraid to do: ngại chủ động làm gì. afraid of + V-ing: lo sợ điều ngoài ý muốn xảy ra."
+    ],
+    "group": "To V hay giới từ + V-ing?"
+   },
+   {
+    "code": "70.6",
+    "title": "interested in doing ≠ interested to do",
+    "lead_example": {
+     "en": "Nobody is interested in buying it. / I was interested to hear that Diane has got a new job.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "interested in doing something",
+       "thích làm, đang cân nhắc làm việc đó"
+      ],
+      [
+       "interested to (hear/see/know/read/learn)",
+       "phản ứng quan tâm khi nghe/biết được điều gì"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "interested in + V-ing: muốn làm. interested to + hear/know/see...: phản ứng khi biết tin gì đó."
+    ],
+    "group": "To V hay giới từ + V-ing?"
+   },
+   {
+    "code": "70.7",
+    "title": "sorry to do ≠ sorry for doing",
+    "lead_example": {
+     "en": "I'm sorry to bother you. / (I'm) sorry for shouting at you yesterday.",
+     "vi": null
+    },
+    "rule_table": {
+     "columns": [
+      "Cấu trúc",
+      "Ý nghĩa"
+     ],
+     "rows": [
+      [
+       "sorry to do something",
+       "xin lỗi khi/ngay trước khi làm gì"
+      ],
+      [
+       "sorry for doing something",
+       "xin lỗi vì đã làm gì đó trước đây"
+      ]
+     ]
+    },
+    "pattern_table": null,
+    "note": null,
+    "summary": [
+     "sorry to do: xin lỗi tại thời điểm làm. sorry for doing: xin lỗi về việc đã làm trong quá khứ."
+    ],
+    "group": "To V hay giới từ + V-ing?"
+   }
+  ]
+ },
+ {
+  "id": "egu_67",
+  "part": "Phần 7: V-ing và to V",
+  "title": "-ing clauses (Mệnh đề -ing)",
+  "relatedTopic": null,
+  "usages": [
+   {
+    "code": "67.1",
+    "title": "V-ing cho hai hành động xảy ra đồng thời",
+    "lead_example": {
+     "en": "A man ran out of the house shouting.",
+     "vi": "Một người đàn ông chạy ra khỏi nhà vừa la hét."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "I've just seen Carol. She's in the bar having a drink."
+      ],
+      [
+       "Jim hurt his arm playing tennis. (= trong khi đang chơi tennis)"
+      ]
+     ]
+    },
+    "note": "Có thể dùng while/when trước mệnh đề -ing: Be careful when crossing the road.",
+    "summary": [
+     "V-ing diễn tả hành động xảy ra cùng lúc với hành động chính (thường là hành động dài hơn)."
+    ]
+   },
+   {
+    "code": "67.2",
+    "title": "having done... cho hành động xảy ra trước hành động khác",
+    "lead_example": {
+     "en": "Having found a hotel, we looked for somewhere to have dinner.",
+     "vi": "Sau khi tìm được khách sạn, chúng tôi tìm chỗ để ăn tối."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Having finished her work, she went home. (hoặc After finishing her work...)"
+      ],
+      [
+       "Taking a key out of his pocket, he opened the door. (hành động ngắn có thể dùng -ing đơn giản)"
+      ]
+     ]
+    },
+    "note": "Cấu trúc này dùng nhiều trong văn viết hơn văn nói.",
+    "summary": [
+     "having + V3: hành động xảy ra trước, rồi mới đến hành động chính."
+    ]
+   },
+   {
+    "code": "67.3",
+    "title": "Mệnh đề -ing giải thích lý do",
+    "lead_example": {
+     "en": "Feeling tired, I went to bed early.",
+     "vi": "Vì cảm thấy mệt, tôi đã đi ngủ sớm."
+    },
+    "rule_table": null,
+    "pattern_table": {
+     "columns": [
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "Being unemployed, he hasn't got much money."
+      ],
+      [
+       "Not having a car, she finds it difficult to get around."
+      ],
+      [
+       "Having already seen the film twice, I didn't want to go to the cinema."
+      ]
+     ]
+    },
+    "note": "Cấu trúc này dùng nhiều trong văn viết hơn văn nói.",
+    "summary": [
+     "Mệnh đề -ing đứng đầu câu có thể giải thích lý do cho mệnh đề chính (= vì...)."
+    ]
+   }
+  ],
+  "desc": "Dùng mệnh đề -ing để rút gọn câu khi hai hành động xảy ra cùng lúc, hành động này xảy ra trước hành động kia, hoặc nêu lý do.",
+  "level": "B2"
+ }
+]
