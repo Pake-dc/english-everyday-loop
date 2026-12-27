@@ -4,6 +4,7 @@ import { ConfirmDialog, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
 import { DailyBanner, SkillGrid } from './components/Dashboard';
+import { GrammarTheory } from './components/GrammarTheory';
 import { AppHeader, Icon, PageHeader, type Tab } from './components/Navigation';
 import { TopicList, defaultSize, mixSizes, searchKey } from './components/TopicList';
 import { VocabLearn } from './components/VocabLearn';
@@ -88,6 +89,7 @@ export const App: React.FC = () => {
   const [showScoreInfo, setShowScoreInfo] = useState(false);
   const [confirmClearHist, setConfirmClearHist] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
+  const [pendingTheoryTopic, setPendingTheoryTopic] = useState<string | null>(null);
   const [pendingTab, setPendingTab] = useState<Tab | null>(null);
   const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -98,14 +100,25 @@ export const App: React.FC = () => {
   useEffect(() => {
     const id = ++requestId.current;
     restoreActiveSession().then((restored) => {
-      if (requestId.current === id && restored) {
+      if (requestId.current !== id) return;
+      const url = new URL(window.location.href);
+      const topic = url.searchParams.get('grammarTopic');
+      if (topic) {
+        url.searchParams.delete('grammarTopic');
+        window.history.replaceState(window.history.state, '', url);
+      }
+      if (restored) {
         setRun(restored);
         if (restored.mock) setTab('mock');
-        if (!restored.mock) {
+        else {
           const t = restored.nav?.t ?? restored.secs[0].items[0].t;
           setSk(PART_META[t].k);
           setPart(t === 's5' ? 's2' : t.startsWith('wc') ? `w${t[2]}` as PartCode : t);
         }
+        if (topic) setPendingTheoryTopic(topic);
+      } else if (topic) {
+        setTab('knowledge');
+        void openTheoryPractice(topic, setErrMsg);
       }
     });
   }, []);
@@ -538,6 +551,26 @@ export const App: React.FC = () => {
     );
   };
 
+  const openTheoryPractice = async (topic: string, onError?: (message: string) => void) => {
+    const id = ++requestId.current;
+    try {
+      const groups = await getTopics('g').catch(() => {
+        throw new Error('Không tải được bộ đề ngữ pháp. Vui lòng thử lại.');
+      });
+      if (id !== requestId.current) return;
+      const group = groups.find((item) => item.n === topic);
+      if (!group) throw new Error('Chủ đề này chưa có bài luyện tập.');
+      goTab('home');
+      setSk('g');
+      setPart('g');
+      startTopicSession(group);
+    } catch (error) {
+      if (id !== requestId.current) return;
+      if (!onError) throw error;
+      onError(error instanceof Error ? error.message : 'Không mở được bài luyện tập.');
+    }
+  };
+
   const fmtMin = (mins: number) => {
     if (mins >= 60) {
       const h = Math.floor(mins / 60);
@@ -941,7 +974,7 @@ export const App: React.FC = () => {
     );
   };
 
-  const hasFooter = !run || (!run.mock && !run.done && tab === 'home');
+  const showNavigation = !run || (!run.mock && !run.done && tab === 'home');
   const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen;
   const navigate = (id: Tab) => {
     if (run && !run.done) setPendingTab(id);
@@ -950,8 +983,9 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <AppHeader tab={tab} onNavigate={hasFooter ? navigate : undefined} />
-      <main id="app" className={`${hasFooter ? 'with-footer' : ''} ${dashboard ? 'dashboard' : ''}`}>
+      <AppHeader exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
+      <main id="app" className={dashboard ? 'dashboard' : undefined}>
+        {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
         {vocabLearnOpen ? (
           <VocabLearn onClose={() => goTab('home')} />
         ) : run ? (
@@ -983,6 +1017,11 @@ export const App: React.FC = () => {
               }}
             />
           )
+        ) : tab === 'knowledge' ? (
+          <>
+            {errMsg && <p role="alert">{errMsg}</p>}
+            <GrammarTheory exam="Aptis" onPractice={openTheoryPractice} />
+          </>
         ) : tab === 'home' ? (
           renderHome()
         ) : tab === 'mock' ? (
@@ -992,6 +1031,18 @@ export const App: React.FC = () => {
         )}
       </main>
 
+      <ConfirmDialog
+        message={pendingTheoryTopic ? 'Thoát bài đang làm để mở bài luyện ngữ pháp?' : null}
+        danger
+        onCancel={() => setPendingTheoryTopic(null)}
+        onConfirm={() => {
+          if (!pendingTheoryTopic) return;
+          const topic = pendingTheoryTopic;
+          setPendingTheoryTopic(null);
+          setErrMsg(null);
+          void openTheoryPractice(topic, setErrMsg);
+        }}
+      />
       <ConfirmDialog
         message={pendingTab ? 'Thoát bài? Bài đang làm sẽ không được lưu.' : null}
         danger

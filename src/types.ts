@@ -34,7 +34,8 @@ export interface BaseMeta {
   status: 'ready' | 'provisional' | 'draft';
 }
 
-export interface GrammarItem extends BaseMeta {
+export interface GrammarItem extends Omit<BaseMeta, 'source'> {
+  source: BaseMeta['source'] | 'ngpgt' | 'egu' | 'destination_b2';
   t: string;
   q: string;
   o: [string, string, string, string] | [string, string, string];

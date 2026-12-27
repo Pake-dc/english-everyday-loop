@@ -65,7 +65,6 @@ export async function loadCatalog(): Promise<Catalog> {
 
 export const MINUTES = { L: 40, R: 60, W: 60, S: 12 } as const;
 export const SKILL_NAME = { L: 'Nghe', R: 'Đọc', W: 'Viết', S: 'Nói' } as const;
-export const SKILL_EN = { L: 'Listening', R: 'Reading', W: 'Writing', S: 'Speaking' } as const;
 
 export const examSections = (t: TestInfo, skills: Array<keyof typeof MINUTES>): Section[] =>
   skills.map((skill) => ({ skill, minutes: MINUTES[skill], units: t[skill] }));

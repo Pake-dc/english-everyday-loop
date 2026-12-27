@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react';
-import { FontSizeControl, ThemeToggle } from '../components/Icons';
-import { AppBrand, ExamSwitch, Icon, PageHeader } from '../components/Navigation';
-import { examSections, loadCatalog, SKILL_EN, SKILL_NAME } from './data';
+import { DailyBanner, SkillTile } from '../components/Dashboard';
+import { GrammarTheory } from '../components/GrammarTheory';
+import { VocabLearn } from '../components/VocabLearn';
+import { AppHeader, Icon, PageHeader, type Tab } from '../components/Navigation';
+import { examSections, loadCatalog, SKILL_NAME } from './data';
 import { Guide } from './Guide';
 import { fmtDate, fmtScore, Result } from './Results';
 import { Runner } from './Runner';
@@ -10,10 +12,6 @@ import { clearRecordings, loadSession, loadStore, saveSession, saveStore } from 
 import type { Attempt, Catalog, Session, Skill, Store, Unit } from './types';
 import { Confirm } from './ui';
 
-type Tab = 'home' | 'mock' | 'res' | 'guide';
-const TABS: Array<[Tab, string, Parameters<typeof Icon>[0]['name']]> = [
-  ['home', 'Kỹ năng', 'home'], ['mock', 'Thi thử', 'mock'], ['res', 'Kết quả', 'res'], ['guide', 'Cấu trúc', 'info'],
-];
 const SKILLS: Skill[] = ['L', 'R', 'W', 'S'];
 const SKILL_DESC: Record<Skill, string> = {
   L: '3 phần · 35 câu', R: '4 bài · 40 câu', W: 'Thư và bài luận', S: '3 phần · ghi âm',
@@ -72,6 +70,7 @@ export function App() {
   const [testId, setTestId] = useState('t1');
   const [clearAsk, setClearAsk] = useState(false);
   const [leaveTo, setLeaveTo] = useState<Tab | null>(null);
+  const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
 
   const load = () => {
     setError('');
@@ -163,20 +162,12 @@ export function App() {
     }
     return (
       <>
-        <div className="vhero">
-          <p className="m">VSTEP bậc 3–5 · B1 – B2 – C1</p>
-          <h1>Ôn VSTEP mỗi ngày</h1>
-          <p>{cat.tests.length} đề đầy đủ bốn kỹ năng và ngân hàng đề Viết, Nói luyện thêm.</p>
-          <button type="button" className="btn" onClick={() => goTab('mock')}>Thi thử ngay <Icon name="arrow" /></button>
-        </div>
-        <h2>Luyện theo kỹ năng</h2>
-        <div className="vgrid">
+        <DailyBanner onStart={() => setVocabLearnOpen(true)} />
+        <div className="section-heading row"><h2>Luyện theo kỹ năng</h2></div>
+        <div className="skillGrid vstep-skills">
           {SKILLS.map((k) => (
-            <button key={k} type="button" className={`vtile ${k}`} onClick={() => { setSkill(k); window.scrollTo(0, 0); }}>
-              <strong>{SKILL_NAME[k]}</strong>
-              <span lang="en">{SKILL_EN[k]}</span>
-              <small>{SKILL_DESC[k]}</small>
-            </button>
+            <SkillTile key={k} skill={k.toLowerCase() as Lowercase<Skill>} label={SKILL_NAME[k]} detail={SKILL_DESC[k]}
+              onChoose={() => { setSkill(k); window.scrollTo(0, 0); }} />
           ))}
         </div>
       </>
@@ -196,8 +187,8 @@ export function App() {
             <button key={t.id} type="button" className={t.id === test.id ? 'sel' : ''} aria-pressed={t.id === test.id} onClick={() => setTestId(t.id)}>Đề {i + 1}</button>
           ))}
         </div>
-        <button type="button" className="card" onClick={() => start(SKILLS, 'Đầy đủ')}>
-          <Icon name="full" size={28} />
+        <button type="button" className="card examRow" onClick={() => start(SKILLS, 'Đầy đủ')}>
+          <span className="exam-icon"><Icon name="full" size={28} /></span>
           <span className="grow"><b>Thi đầy đủ 4 kỹ năng</b><span className="m block">Nghe 40′ · Đọc 60′ · Viết 60′ · Nói 12′ — tổng 172 phút</span></span>
           <Icon name="chevron" />
         </button>
@@ -222,14 +213,20 @@ export function App() {
     }
     return (
       <>
-        <h1>Kết quả thi thử</h1>
+        <h1>Bậc VSTEP</h1>
         {!store.hist.length && (
           <div className="empty">
-            <h2>Chưa có kết quả</h2>
+            <span className="exam-icon"><Icon name="full" size={34} /></span>
+            <h2>Chưa có kết quả thi thử</h2>
             <p className="m">Làm một bài thi thử để theo dõi tiến bộ.</p>
             <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn đề</button>
           </div>
         )}
+        <details className="reveal vstep-guide">
+          <summary>Cấu trúc và cách tính điểm</summary>
+          <div><Guide /></div>
+        </details>
+        {store.hist.length > 0 && <h2>Lịch sử thi thử</h2>}
         {store.hist.map((a) => {
           const res = scoreAttempt(a, cat.units);
           const total = res.length === 4 ? overall(res.filter((r) => r.score !== null).map((r) => r.score!)) : null;
@@ -249,27 +246,17 @@ export function App() {
     );
   };
 
+  const dashboard = tab === 'home' && !skill && !session && !vocabLearnOpen;
+
   return (
     <>
-      <header className="site-header">
-        <div className="shell">
-          <AppBrand exam="VSTEP" onHome={() => navigate('home')} />
-          <ExamSwitch exam="VSTEP" />
-          <nav className="main-nav" aria-label="Điều hướng chính">
-            {TABS.map(([id, label, icon]) => (
-              <button key={id} type="button" aria-current={tab === id ? 'page' : undefined} onClick={() => navigate(id)}>
-                <Icon name={icon} size={21} /> {label}
-              </button>
-            ))}
-          </nav>
-          <div className="headerUtils">
-            <FontSizeControl />
-            <ThemeToggle />
-          </div>
-        </div>
-      </header>
-      <main id="app" className="with-footer">
-        {error ? (
+      <AppHeader exam="VSTEP" tab={tab} onNavigate={navigate} />
+      <main id="app" className={dashboard ? 'dashboard' : undefined}>
+        {vocabLearnOpen ? (
+          <VocabLearn exam="VSTEP" onClose={() => setVocabLearnOpen(false)} />
+        ) : tab === 'knowledge' && !session ? (
+          <GrammarTheory exam="VSTEP" />
+        ) : error ? (
           <div className="card"><p role="alert">{error}</p><button type="button" className="btn" onClick={load}>Thử lại</button></div>
         ) : !catalog ? (
           <p className="m">Đang tải đề…</p>
@@ -277,8 +264,7 @@ export function App() {
           <Runner key={`${session.id}-${session.si}`} session={session} catalog={catalog} onChange={change} onFinish={finish} onExit={leave} />
         ) : tab === 'home' ? renderHome(catalog)
           : tab === 'mock' ? renderMock(catalog)
-          : tab === 'res' ? renderResults(catalog)
-          : <Guide />}
+          : renderResults(catalog)}
       </main>
       <Confirm message={clearAsk ? 'Xoá toàn bộ kết quả thi thử VSTEP và bản ghi âm? Không thể hoàn tác.' : null}
         onCancel={() => setClearAsk(false)}

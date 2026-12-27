@@ -3,9 +3,8 @@ import { Reveal } from './ui';
 export function Guide() {
   return (
     <>
-      <h1>Cấu trúc và cách tính điểm</h1>
       <p className="sub">VSTEP bậc 3–5 (B1–C1) theo Quyết định 729/QĐ-BGDĐT ngày 11/3/2015. Một đề dùng chung cho cả ba bậc.</p>
-      <div className="card tableWrap">
+      <div className="card tableWrap" role="region" aria-label="Cấu trúc đề VSTEP" tabIndex={0}>
         <table className="guide">
           <thead><tr><th>Kỹ năng</th><th>Thời gian</th><th>Nội dung</th></tr></thead>
           <tbody>

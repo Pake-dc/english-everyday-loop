@@ -20,7 +20,6 @@
   --sh: 0 3px 6px #26458004, 0 6px 20px #26458005;
   --sb: env(safe-area-inset-bottom, 0px);
   --gutter: max(clamp(14px, 4vw, 40px), env(safe-area-inset-left), env(safe-area-inset-right));
-  --nav-height: 66px;
   --ease: cubic-bezier(.22, .9, .3, 1);
   --brand-l: #5586fa;
   --brand-d: #2042bd;
@@ -985,9 +984,6 @@ details.ts p {
 .play svg { fill: currentColor; }
 .track { margin: 0; }
 .track input { opacity: 1; }
-@media(max-width:899px) {
-  .with-footer .dock { bottom: calc(var(--nav-height) + var(--sb) + 8px); }
-}
 @media(max-width:600px) {
   .top h1 { font-size: 1.14rem; }
   .card { padding: .9rem; }

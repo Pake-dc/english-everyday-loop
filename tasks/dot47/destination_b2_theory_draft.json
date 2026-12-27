@@ -1,0 +1,1257 @@
+[
+  {
+    "id": "db2_01",
+    "part": "Destination B2 · Unit 1",
+    "title": "Các thì hiện tại (so sánh): hiện tại đơn, hiện tại tiếp diễn, hiện tại hoàn thành, hiện tại hoàn thành tiếp diễn",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "1.1",
+        "title": "Hiện tại đơn — thói quen, sự thật chung",
+        "lead_example": {
+          "en": "Angela doesn't visit us very often.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "I/you/we/they + V · He/she/it + Vs/es",
+              "I/you/we/they travel ... He/she/it travels ..."
+            ],
+            [
+              "Phủ định",
+              "don't/doesn't + V",
+              "I/you/we/they don't travel ... He/she/it doesn't travel ..."
+            ],
+            [
+              "Câu hỏi",
+              "Do/Does + chủ ngữ + V...?",
+              "Do I/you/we/they travel ...? Does he/she/it travel ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho thói quen lặp lại, sự thật/chân lý chung. Có thể dùng do/does trong câu khẳng định để nhấn mạnh: \"The bus does stop right outside the factory.\"",
+        "summary": [
+          "Diễn tả thói quen lặp lại (often, usually, every day...) và sự thật chung.",
+          "Ngôi thứ ba số ít thêm -s/-es; phủ định/nghi vấn dùng don't/doesn't, do/does."
+        ]
+      },
+      {
+        "code": "1.2",
+        "title": "Hiện tại tiếp diễn — đang xảy ra, tạm thời, đang thay đổi",
+        "lead_example": {
+          "en": "Mike is driving to work at the moment.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "am/is/are + V-ing",
+              "I am driving ... You/we/they are driving ... He/she/it is driving ..."
+            ],
+            [
+              "Phủ định",
+              "am/is/are + not + V-ing",
+              "I'm not driving ... He isn't driving ..."
+            ],
+            [
+              "Câu hỏi",
+              "Am/Is/Are + chủ ngữ + V-ing...?",
+              "Is he driving ...? Are you driving ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động đang xảy ra ngay lúc nói, tình huống tạm thời, xu hướng đang thay đổi, và thói quen gây khó chịu (thường có \"always\"): \"Dad is always cleaning the car when I want to use it!\"",
+        "summary": [
+          "Hành động đang diễn ra ngay lúc nói (at the moment, now, right now).",
+          "Tình huống tạm thời, xu hướng đang thay đổi, thói quen gây khó chịu với always."
+        ]
+      },
+      {
+        "code": "1.3",
+        "title": "Hiện tại hoàn thành — trải nghiệm, trạng thái kéo dài tới hiện tại, kết quả hiện tại",
+        "lead_example": {
+          "en": "Have you ever flown in a helicopter?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "have/has + quá khứ phân từ",
+              "I/you/we/they have flown ... He/she/it has flown ..."
+            ],
+            [
+              "Phủ định",
+              "haven't/hasn't + quá khứ phân từ",
+              "I haven't flown ... He hasn't flown ..."
+            ],
+            [
+              "Câu hỏi",
+              "Have/Has + chủ ngữ + quá khứ phân từ...?",
+              "Have you flown ...? Has he flown ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho trạng thái bắt đầu trong quá khứ và vẫn đúng ở hiện tại, trải nghiệm chưa xác định thời điểm cụ thể, và hành động có kết quả quan trọng ở hiện tại. Cấu trúc \"It's the first/second time...\" luôn theo sau là hiện tại hoàn thành.",
+        "summary": [
+          "Trải nghiệm tính đến hiện tại (ever, never, before), kết quả hiện tại (already, just, yet).",
+          "Trạng thái/sự việc bắt đầu trong quá khứ, còn đúng ở hiện tại (for, since)."
+        ]
+      },
+      {
+        "code": "1.4",
+        "title": "Hiện tại hoàn thành tiếp diễn — nhấn mạnh quá trình kéo dài",
+        "lead_example": {
+          "en": "We've been walking for hours and I need a rest.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "have/has been + V-ing",
+              "I have been travelling ... He has been travelling ..."
+            ],
+            [
+              "Phủ định",
+              "haven't/hasn't been + V-ing",
+              "I haven't been travelling ..."
+            ],
+            [
+              "Câu hỏi",
+              "Have/Has + chủ ngữ + been + V-ing...?",
+              "Have you been travelling ...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nhấn mạnh khoảng thời gian kéo dài liên tục tới hiện tại (thường đi với for/since/all day), hoặc hành động vừa dừng ngay trước hiện tại (giải thích lý do của một trạng thái hiện tại). Không dùng với ever/never. Động từ trạng thái (stative verbs: be, have, know, belong, own, see, think...) không chia ở dạng tiếp diễn.",
+        "summary": [
+          "Nhấn mạnh quá trình, khoảng thời gian kéo dài tới hiện tại (for, since, all day).",
+          "Không dùng cho động từ trạng thái (stative verbs)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_02",
+    "part": "Destination B2 · Unit 3",
+    "title": "Các thì quá khứ (so sánh): quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành, quá khứ hoàn thành tiếp diễn",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "2.1",
+        "title": "Quá khứ đơn — hành động/thói quen đã kết thúc trong quá khứ",
+        "lead_example": {
+          "en": "My brother and I went swimming almost every day last summer.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "V-ed / động từ bất quy tắc",
+              "They talked... They went..."
+            ],
+            [
+              "Phủ định",
+              "didn't + V nguyên mẫu",
+              "They didn't talk..."
+            ],
+            [
+              "Câu hỏi",
+              "Did + chủ ngữ + V nguyên mẫu...?",
+              "Did they talk...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động/thói quen đã xảy ra và kết thúc hẳn trong quá khứ, thường có mốc thời gian cụ thể (last summer, yesterday, in 2010...).",
+        "summary": [
+          "Hành động, chuỗi hành động hoặc thói quen đã kết thúc trong quá khứ, có mốc thời gian xác định."
+        ]
+      },
+      {
+        "code": "2.2",
+        "title": "Quá khứ tiếp diễn — đang xảy ra tại một thời điểm/khi có việc khác xen vào",
+        "lead_example": {
+          "en": "We were talking when someone knocked at the door.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "was/were + V-ing",
+              "I/he/she/it was talking... You/we/they were talking..."
+            ],
+            [
+              "Phủ định",
+              "wasn't/weren't + V-ing",
+              "I wasn't talking..."
+            ],
+            [
+              "Câu hỏi",
+              "Was/Were + chủ ngữ + V-ing...?",
+              "Were you talking...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng cho hành động đang diễn ra tại một thời điểm xác định trong quá khứ, hoặc hành động đang diễn ra thì bị một hành động khác (ở quá khứ đơn) xen vào/làm gián đoạn.",
+        "summary": [
+          "Hành động đang diễn ra tại một thời điểm trong quá khứ, thường bị một hành động khác (quá khứ đơn) xen vào."
+        ]
+      },
+      {
+        "code": "2.3",
+        "title": "Quá khứ hoàn thành — việc xảy ra trước một mốc khác trong quá khứ",
+        "lead_example": {
+          "en": "Jack hadn't played chess before so I showed him what to do.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "had + quá khứ phân từ",
+              "I/he/she/it/you/we/they had played..."
+            ],
+            [
+              "Phủ định",
+              "hadn't + quá khứ phân từ",
+              "I hadn't played..."
+            ],
+            [
+              "Câu hỏi",
+              "Had + chủ ngữ + quá khứ phân từ...?",
+              "Had you played...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng để nói một việc đã xảy ra/hoàn tất trước một mốc khác trong quá khứ (thường đi kèm quá khứ đơn nói về mốc đó), ví dụ: \"I realised I had left my passport at home.\"",
+        "summary": [
+          "Việc xảy ra/hoàn tất trước một thời điểm hoặc hành động khác trong quá khứ (before, already, by the time...)."
+        ]
+      },
+      {
+        "code": "2.4",
+        "title": "Quá khứ hoàn thành tiếp diễn — nhấn mạnh quá trình kéo dài trước một mốc khác trong quá khứ",
+        "lead_example": {
+          "en": "Ian hadn't been working at the factory long when he was made a manager.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "had been + V-ing",
+              "I had been working..."
+            ],
+            [
+              "Phủ định",
+              "hadn't been + V-ing",
+              "I hadn't been working..."
+            ],
+            [
+              "Câu hỏi",
+              "Had + chủ ngữ + been + V-ing...?",
+              "Had you been working...?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nhấn mạnh khoảng thời gian/quá trình kéo dài tính đến một mốc khác trong quá khứ, thường đi với \"long\", \"for\", \"since\".",
+        "summary": [
+          "Nhấn mạnh quá trình kéo dài trước một mốc khác trong quá khứ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_03",
+    "part": "Destination B2 · Unit 7",
+    "title": "Mạo từ a/an/the và lượng từ few/a few/little/a little",
+    "relatedTopic": "Mạo từ",
+    "usages": [
+      {
+        "code": "3.1",
+        "title": "Mạo từ a/an — giới thiệu lần đầu, chưa xác định",
+        "lead_example": {
+          "en": "We've got a new English teacher.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp",
+            "Mạo từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ đếm được số ít, lần đầu nhắc đến",
+              "a / an",
+              "a new teacher, an honour"
+            ],
+            [
+              "Trước âm nguyên âm (theo cách phát âm, không theo chữ cái)",
+              "an",
+              "an honour (âm /ɒ/), nhưng a unique (âm /j/)"
+            ],
+            [
+              "Danh từ không đếm được hoặc số nhiều, nói chung",
+              "không có mạo từ",
+              "We're out of coffee. / at night"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"The\" dùng khi vật/sự việc đã xác định rõ, cả người nói và người nghe đều biết (thường đã nhắc đến trước đó, hoặc là duy nhất). Tên các vùng biển, đại dương, sông luôn có \"the\" (the Mediterranean); tên hành tinh thường không có mạo từ (Venus, Mars).",
+        "summary": [
+          "a/an: danh từ đếm được số ít, chưa xác định, lần đầu nhắc đến — chọn a/an theo âm đọc, không theo chữ cái.",
+          "the: vật/sự việc đã xác định rõ, cả hai bên đều biết.",
+          "Không dùng mạo từ với danh từ không đếm được/số nhiều nói chung, và trong một số cụm cố định như \"at night\"."
+        ]
+      },
+      {
+        "code": "3.2",
+        "title": "Lượng từ few/a few/little/a little",
+        "lead_example": {
+          "en": "We've only got a little milk left.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Lượng từ",
+            "Loại danh từ",
+            "Sắc thái",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "a few",
+              "đếm được, số nhiều",
+              "tích cực: có một vài",
+              "a few minutes, a few e-mails"
+            ],
+            [
+              "few",
+              "đếm được, số nhiều",
+              "tiêu cực: rất ít, hầu như không có",
+              "few people, few of the members"
+            ],
+            [
+              "a little",
+              "không đếm được",
+              "tích cực: có một chút",
+              "a little milk, a little time"
+            ],
+            [
+              "little",
+              "không đếm được",
+              "tiêu cực: hầu như không có",
+              "little hope, little point"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Phân biệt theo hai trục: (1) danh từ đếm được hay không đếm được, (2) sắc thái tích cực (có — dùng \"a\") hay tiêu cực (hầu như không — bỏ \"a\").",
+        "summary": [
+          "Đếm được số nhiều: a few (tích cực) / few (tiêu cực).",
+          "Không đếm được: a little (tích cực) / little (tiêu cực)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_04",
+    "part": "Destination B2 · Unit 11",
+    "title": "So, such, enough, too",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "4.1",
+        "title": "So...that / such...that — diễn tả kết quả",
+        "lead_example": {
+          "en": "It was so windy that I couldn't stand up!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "so + tính từ/trạng từ + that",
+              "so + adj/adv + that + mệnh đề kết quả",
+              "The earthquake was so powerful that the town was destroyed."
+            ],
+            [
+              "such + (a/an) + (tính từ) + danh từ + that",
+              "such + (a/an) + (adj) + noun + that + mệnh đề kết quả",
+              "They were such beautiful shoes that I decided I had to get them."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"So\" đứng trực tiếp trước tính từ/trạng từ (không có danh từ theo sau ngay). \"Such\" đứng trước cụm có danh từ (có thể có mạo từ a/an và tính từ ở giữa).",
+        "summary": [
+          "so + tính từ/trạng từ + that...",
+          "such + (a/an) + (tính từ) + danh từ + that..."
+        ]
+      },
+      {
+        "code": "4.2",
+        "title": "Enough và too",
+        "lead_example": {
+          "en": "I hope I've got enough money to pay for this meal!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Từ",
+            "Vị trí",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "enough",
+              "trước danh từ / sau tính từ-trạng từ",
+              "đủ mức cần thiết",
+              "enough money / old enough"
+            ],
+            [
+              "too",
+              "trước tính từ/trạng từ",
+              "quá mức, không thể/không nên",
+              "too much work, too quick for the goalkeeper"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Too\" thường kéo theo hệ quả tiêu cực (quá mức khiến điều gì đó không xảy ra được), thường đi kèm \"for someone/something\" hoặc \"to do something\".",
+        "summary": [
+          "enough: đứng trước danh từ hoặc sau tính từ/trạng từ, nghĩa \"đủ\".",
+          "too: đứng trước tính từ/trạng từ, nghĩa \"quá mức\", thường kéo theo hệ quả tiêu cực."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_05",
+    "part": "Destination B2 · Unit 15",
+    "title": "Thể sai khiến: have/get something done",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "5.1",
+        "title": "Have/get something done — nhờ người khác làm gì cho mình",
+        "lead_example": {
+          "en": "I had my teeth cleaned by the dentist.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "have + tân ngữ + quá khứ phân từ",
+              "have + something + done (by...)",
+              "I had them cleaned by the dentist. We had our house burgled."
+            ],
+            [
+              "get + tân ngữ + quá khứ phân từ",
+              "get + something + done",
+              "We got a pizza delivered. Can we have air-conditioning installed?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Tân ngữ (vật được tác động) luôn đứng trước quá khứ phân từ, không đứng sau. Thì của câu được thể hiện qua \"have/get\" (am/is/are having, had, will have...). Cấu trúc này cũng dùng để nói về việc không mong muốn xảy ra với tài sản của mình (we had our house burgled = nhà chúng tôi bị trộm).",
+        "summary": [
+          "have/get + tân ngữ + quá khứ phân từ: nhờ/thuê người khác làm gì, hoặc nói về việc (thường xấu) xảy ra với tài sản của mình."
+        ]
+      },
+      {
+        "code": "5.2",
+        "title": "Have/get someone do/to do something — nhờ ai làm gì",
+        "lead_example": {
+          "en": "You should get a professional to check your house.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "have + người + V nguyên mẫu (không to)",
+              "have + someone + V",
+              "Kelly wanted to have a live band play at her wedding."
+            ],
+            [
+              "get + người + to V",
+              "get + someone + to V",
+              "Why don't you get a doctor to look at your arm?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Khác với \"have/get something done\" (vật bị tác động), cấu trúc này nói về việc nhờ một người thực hiện hành động (người đó là người thực hiện, không phải bị tác động).",
+        "summary": [
+          "have + người + V nguyên mẫu / get + người + to V: nhờ ai đó (người thực hiện hành động) làm việc gì."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_06",
+    "part": "Destination B2 · Unit 19",
+    "title": "Cấu trúc câu hỏi (đảo ngữ với các thì và động từ khuyết thiếu)",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "6.1",
+        "title": "Đảo trợ động từ lên trước chủ ngữ",
+        "lead_example": {
+          "en": "Have you ever been to Ipswich before?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thì/cấu trúc",
+            "Trợ động từ cần đảo",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hiện tại đơn",
+              "do/does",
+              "Did Dorothy tell you about the meeting?"
+            ],
+            [
+              "Hiện tại tiếp diễn / be",
+              "am/is/are",
+              "Am I disturbing you?"
+            ],
+            [
+              "Hiện tại hoàn thành",
+              "have/has",
+              "Have you ever seen...?"
+            ],
+            [
+              "Quá khứ đơn",
+              "did",
+              "Was it hot when you were in Spain?"
+            ],
+            [
+              "Quá khứ hoàn thành",
+              "had",
+              "had you finished the report?"
+            ],
+            [
+              "Động từ khuyết thiếu (will, could...)",
+              "will/could/should...",
+              "Could you pass me the salt, please?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nguyên tắc chung: xác định trợ động từ phù hợp với thì/cấu trúc của câu khẳng định tương ứng, rồi đảo trợ động từ đó lên trước chủ ngữ; động từ chính giữ nguyên dạng (nguyên mẫu, V-ing, hay quá khứ phân từ tuỳ thì).",
+        "summary": [
+          "Câu hỏi luôn cần đúng trợ động từ của đúng thì, đảo lên trước chủ ngữ; không trộn hai trợ động từ khác nhau."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_07",
+    "part": "Destination B2 · Unit 23",
+    "title": "Mệnh đề quan hệ nâng cao: giới từ + whom/which, whose, why, that/which thay thế",
+    "relatedTopic": "Mệnh đề quan hệ",
+    "usages": [
+      {
+        "code": "7.1",
+        "title": "Đại từ quan hệ theo đối tượng và chức năng",
+        "lead_example": {
+          "en": "She's one of the few people to whom I can really talk.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đại từ quan hệ",
+            "Dùng cho",
+            "Vai trò",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "who",
+              "người",
+              "chủ ngữ",
+              "our new teacher, who just started work today"
+            ],
+            [
+              "which",
+              "vật",
+              "chủ ngữ/tân ngữ",
+              "the new restaurant which has just opened"
+            ],
+            [
+              "whose",
+              "người/vật (sở hữu)",
+              "bổ nghĩa sở hữu",
+              "someone whose name begins with 'B'"
+            ],
+            [
+              "whom",
+              "người",
+              "tân ngữ (trang trọng, đặc biệt sau giới từ)",
+              "people to whom I can really talk"
+            ],
+            [
+              "why",
+              "lý do",
+              "bổ nghĩa cho \"reason\"",
+              "one good reason why I should"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Khi giới từ đứng ngay trước đại từ quan hệ chỉ người, bắt buộc dùng \"whom\" (không dùng \"who\"/\"that\"): \"to whom\", không phải \"to who\". Không lặp lại chủ ngữ/tân ngữ bằng đại từ nhân xưng sau đại từ quan hệ (tránh lỗi \"which he\", \"who her\").",
+        "summary": [
+          "who/that: chủ ngữ chỉ người; which/that: chủ ngữ/tân ngữ chỉ vật; whose: sở hữu; why: lý do.",
+          "Giới từ + whom (người) hoặc giới từ + which (vật) trong văn phong trang trọng.",
+          "Không thêm đại từ nhân xưng thừa sau đại từ quan hệ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_08",
+    "part": "Destination B2 · Unit 25",
+    "title": "Quá khứ không có thật và câu ước: wish, if only, it's time, would rather, suppose",
+    "relatedTopic": "Câu ước",
+    "usages": [
+      {
+        "code": "8.1",
+        "title": "Wish + quá khứ đơn / would / could — ước điều không có thật ở hiện tại",
+        "lead_example": {
+          "en": "Don't you sometimes wish you could be invisible?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "wish + quá khứ đơn/tiếp diễn",
+              "ước một trạng thái/sắp xếp hiện tại khác đi",
+              "Don't you wish we were taking the exam on Monday?"
+            ],
+            [
+              "wish + would",
+              "phàn nàn, mong người/vật khác thay đổi hành vi",
+              "I wish Karen would understand that..."
+            ],
+            [
+              "wish + could",
+              "ước có khả năng làm gì (hiện tại)",
+              "Don't you wish you could be invisible?"
+            ],
+            [
+              "wish + had + quá khứ phân từ",
+              "ước một điều khác đã xảy ra trong quá khứ",
+              "I wish I had got to the airport in time."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"If only\" dùng tương tự \"wish\" nhưng mang sắc thái cảm xúc mạnh hơn. \"It's (high/about) time + chủ ngữ + quá khứ đơn\" diễn tả điều lẽ ra nên làm rồi. \"I'd rather + chủ ngữ khác + quá khứ đơn\" diễn tả mong muốn về hành vi của người khác ở hiện tại/tương lai.",
+        "summary": [
+          "wish + quá khứ đơn/tiếp diễn: ước khác đi ở hiện tại; wish + would: phàn nàn về hành vi người khác.",
+          "wish + had + V3: ước khác đi trong quá khứ (tương đương điều kiện loại 3).",
+          "it's time + quá khứ đơn; I'd rather + chủ ngữ khác + quá khứ đơn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_09",
+    "part": "Destination B2 · Unit 27",
+    "title": "Đảo ngữ với trạng từ phủ định/giới hạn: never, little, not until, only when, rarely, seldom...",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "9.1",
+        "title": "Đảo trợ động từ lên trước chủ ngữ sau trạng từ phủ định/giới hạn đứng đầu câu",
+        "lead_example": {
+          "en": "No sooner had I sat down than the phone rang.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trạng từ/cụm đứng đầu câu",
+            "Ví dụ đảo ngữ"
+          ],
+          "rows": [
+            [
+              "No sooner... than",
+              "No sooner had I sat down than the phone rang."
+            ],
+            [
+              "Never",
+              "Never was there a greater day in the history of mankind."
+            ],
+            [
+              "At no time",
+              "At no time did I suspect that he was the killer."
+            ],
+            [
+              "Little",
+              "Little did John know that I knew his secret."
+            ],
+            [
+              "Not only... (but also)",
+              "Not only have I lost my keys, I've lost my wallet, too."
+            ],
+            [
+              "Rarely / Seldom",
+              "Rarely do people care about the environment enough to give up their car."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Cấu trúc 2 mệnh đề",
+            "Mệnh đề có \"until/when\" (giữ trật tự thường)",
+            "Mệnh đề chính (đảo ngữ)"
+          ],
+          "rows": [
+            [
+              "Not until...",
+              "Not until I saw her",
+              "did I realise how beautiful she was."
+            ],
+            [
+              "Only when...",
+              "Only when the green light is on",
+              "may vehicles cross the train tracks."
+            ],
+            [
+              "Only after...",
+              "Only after doing his chores",
+              "was Jason allowed to go out and play."
+            ]
+          ]
+        },
+        "note": "Khi một trạng từ/cụm mang nghĩa phủ định hoặc giới hạn (never, rarely, seldom, little, not only, no sooner, at no time...) đứng đầu câu để nhấn mạnh, mệnh đề chính phải đảo trợ động từ lên trước chủ ngữ, giống như câu hỏi. Với cấu trúc hai mệnh đề (not until/only when/only after...), mệnh đề phụ giữ trật tự thường, còn mệnh đề chính phía sau mới đảo ngữ.",
+        "summary": [
+          "Trạng từ phủ định/giới hạn đứng đầu câu → đảo trợ động từ lên trước chủ ngữ ở mệnh đề chứa nó.",
+          "Với not until/only when/only after + mệnh đề phụ, đảo ngữ nằm ở mệnh đề chính theo sau, mệnh đề phụ giữ trật tự thường."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_10",
+    "part": "Destination B2 · Unit 9",
+    "title": "Câu điều kiện (so sánh và kết hợp): zero, loại 1, loại 2, loại 3, hỗn hợp, đảo ngữ",
+    "relatedTopic": "Câu điều kiện",
+    "usages": [
+      {
+        "code": "10.1",
+        "title": "Câu điều kiện loại 0 và loại 1 — sự thật chung, điều kiện có thật ở hiện tại/tương lai",
+        "lead_example": {
+          "en": "If this theory is correct, it means that we're living in more than one universe at the same time.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Loại 0 (sự thật chung)",
+              "If + hiện tại đơn, hiện tại đơn",
+              "If this theory is correct, it means that ..."
+            ],
+            [
+              "Loại 1 (có thể xảy ra ở tương lai)",
+              "If + hiện tại đơn, will/can/may + V nguyên mẫu",
+              "If I do something, it will have consequences."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Loại 0 dùng cho quy luật/sự thật luôn đúng; loại 1 dùng cho điều kiện có khả năng thật sự xảy ra ở hiện tại/tương lai, mệnh đề kết quả dùng will/can/may + V nguyên mẫu.",
+        "summary": [
+          "Loại 0: if + hiện tại đơn, hiện tại đơn — sự thật/quy luật chung.",
+          "Loại 1: if + hiện tại đơn, will/can/may + V — điều kiện có thật ở tương lai."
+        ]
+      },
+      {
+        "code": "10.2",
+        "title": "Câu điều kiện loại 2 — giả định không có thật ở hiện tại",
+        "lead_example": {
+          "en": "If that were true, I'd know about it.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "If + quá khứ đơn (were cho mọi ngôi trong văn phong trang trọng), would/could/might + V nguyên mẫu",
+              "If that were true, I'd know about it."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Diễn tả tình huống giả định, trái với thực tế ở hiện tại hoặc khó xảy ra ở tương lai. Mệnh đề chính dùng would/could/might + V nguyên mẫu, không dùng would ở mệnh đề if.",
+        "summary": [
+          "If + quá khứ đơn, would/could/might + V — giả định không có thật ở hiện tại."
+        ]
+      },
+      {
+        "code": "10.3",
+        "title": "Câu điều kiện loại 3 — giả định không có thật trong quá khứ",
+        "lead_example": {
+          "en": "If I had won the lottery last year, I would have bought a car.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "If + quá khứ hoàn thành, would have + quá khứ phân từ",
+              "If I had won the lottery last year, ..."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Diễn tả việc không xảy ra trong quá khứ và kết quả giả định của nó cũng ở quá khứ. Nếu kết quả giả định lại ảnh hưởng tới hiện tại (mixed), mệnh đề chính có thể chuyển sang would + V nguyên mẫu.",
+        "summary": [
+          "If + quá khứ hoàn thành, would have + V3/ed — giả định không có thật trong quá khứ."
+        ]
+      },
+      {
+        "code": "10.4",
+        "title": "Câu điều kiện hỗn hợp — điều kiện ở một thời điểm, kết quả ở thời điểm khác",
+        "lead_example": {
+          "en": "If I had won the lottery last year in a parallel universe, how is that me?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Kết hợp",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Điều kiện quá khứ — kết quả hiện tại",
+              "If + quá khứ hoàn thành, would + V nguyên mẫu (hiện tại)",
+              "If I had won the lottery last year, I would be rich now."
+            ],
+            [
+              "Điều kiện hiện tại — kết quả quá khứ",
+              "If + quá khứ đơn, would have + V3/ed",
+              "If I weren't so busy, I would have come to the party."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Câu điều kiện hỗn hợp kết hợp 2 thời điểm khác nhau giữa mệnh đề if và mệnh đề chính, thường gặp khi bài đọc có nhiều câu điều kiện liên tiếp cùng chủ đề — cần xác định đúng thời điểm của từng mệnh đề dựa vào các mốc thời gian (last year, now, at the moment...).",
+        "summary": [
+          "Mệnh đề if và mệnh đề chính có thể lệch thời điểm (quá khứ ↔ hiện tại).",
+          "Xác định loại câu điều kiện dựa vào mốc thời gian và động từ trong từng mệnh đề cụ thể."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_11",
+    "part": "Destination B2 · Unit 13",
+    "title": "Động từ khuyết thiếu: khả năng, xin phép, lời khuyên/chỉ trích, nghĩa vụ/sự cần thiết, mức độ chắc chắn",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "11.1",
+        "title": "Khả năng — can, could, be able to",
+        "lead_example": {
+          "en": "Could I speak to Mrs Johnson, please?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cách dùng",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khả năng chung ở hiện tại/tương lai",
+              "can/can't + V",
+              "We'd love to be able to afford a cruise."
+            ],
+            [
+              "Khả năng cụ thể trong quá khứ (làm được 1 việc cụ thể)",
+              "was/were able to + V (không dùng could ở câu khẳng định)",
+              "She was able to pass the exam."
+            ],
+            [
+              "Khả năng chung trong quá khứ",
+              "could/couldn't + V",
+              "He could swim when he was five."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Could\" diễn tả khả năng chung trong quá khứ; với một hành động cụ thể đã thực hiện thành công, phải dùng \"was/were able to\" (hoặc managed to), không dùng \"could\".",
+        "summary": [
+          "can/could: khả năng chung; was/were able to: làm được một việc cụ thể trong quá khứ."
+        ]
+      },
+      {
+        "code": "11.2",
+        "title": "Xin phép và cho phép — can, could, may, be allowed to",
+        "lead_example": {
+          "en": "We were allowed to go home early yesterday because our teacher was ill.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "can/could/may + V (xin phép trực tiếp)",
+              "Could I open the window?"
+            ],
+            [
+              "be allowed to + V (được phép, theo quy định/quyết định của người khác)",
+              "We were allowed to go home early."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"Could\" dùng xin phép lịch sự hoặc nói về việc được phép làm gì đó mang tính chung chung trong quá khứ; khi nhấn mạnh việc được phép theo một quyết định/quy định cụ thể, nên dùng \"be allowed to\".",
+        "summary": [
+          "can/could/may: xin phép; be allowed to: được phép theo quy định/quyết định cụ thể."
+        ]
+      },
+      {
+        "code": "11.3",
+        "title": "Lời khuyên và chỉ trích — should, ought to, had better, should have",
+        "lead_example": {
+          "en": "You ought to have done your homework then!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "should/ought to + V",
+              "lời khuyên ở hiện tại/tương lai",
+              "You should enter that talent contest!"
+            ],
+            [
+              "had better + V",
+              "lời khuyên mạnh, có cảnh báo hậu quả",
+              "You'd better see a doctor."
+            ],
+            [
+              "should have/ought to have + V3",
+              "chỉ trích việc đã làm/không làm trong quá khứ",
+              "Alan should have written two essays, not one!"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "should have + quá khứ phân từ dùng để chỉ trích hoặc tiếc nuối về một việc đã/chưa làm trong quá khứ (việc thực tế ngược lại với lời khuyên).",
+        "summary": [
+          "should/ought to: lời khuyên; should have + V3: phê bình việc đã xảy ra/không xảy ra trong quá khứ."
+        ]
+      },
+      {
+        "code": "11.4",
+        "title": "Nghĩa vụ và sự cần thiết — must, have to, need to, needn't, don't have to",
+        "lead_example": {
+          "en": "Do professional musicians need to practise every day?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must/have to + V",
+              "bắt buộc phải làm",
+              "You must tell the police."
+            ],
+            [
+              "needn't/don't have to + V",
+              "không cần thiết (được phép không làm)",
+              "You don't have to pay for the tickets."
+            ],
+            [
+              "mustn't + V",
+              "bị cấm, không được phép làm",
+              "You mustn't be put off by the hard sell."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Phân biệt kỹ \"mustn't\" (cấm, không được làm) với \"don't have to/needn't\" (không bắt buộc nhưng vẫn được phép làm) — đây là lỗi sai phổ biến nhất của loại động từ này.",
+        "summary": [
+          "must/have to: bắt buộc; mustn't: bị cấm; don't have to/needn't: không bắt buộc (vẫn được phép)."
+        ]
+      },
+      {
+        "code": "11.5",
+        "title": "Mức độ chắc chắn (suy đoán) — must, might, could, can't + V/have V3",
+        "lead_example": {
+          "en": "Fiona can't have forgotten about the meeting — I reminded her this morning!",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Mức độ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "must + V / must have + V3",
+              "gần như chắc chắn đúng",
+              "She must have been working in the garage."
+            ],
+            [
+              "might/could/may (have) + V",
+              "có thể đúng, không chắc chắn",
+              "I hope we can find the cinema easily."
+            ],
+            [
+              "can't/couldn't (have) + V3",
+              "gần như chắc chắn sai",
+              "Fiona can't have forgotten."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dùng \"have + quá khứ phân từ\" sau các modal này khi suy đoán về một việc đã xảy ra trong quá khứ; không thêm \"have\" khi suy đoán về hiện tại/thói quen.",
+        "summary": [
+          "must/can't (have) + V3: suy đoán gần như chắc chắn đúng/sai về việc đã xảy ra.",
+          "might/could/may (have) + V3: suy đoán có khả năng, không chắc chắn."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db2_12",
+    "part": "Destination B2 · Unit 17",
+    "title": "Danh động từ (-ing) hay động từ nguyên mẫu (to-V); prefer/would rather/had better; nguyên mẫu chỉ mục đích",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "12.1",
+        "title": "Động từ + danh động từ (-ing)",
+        "lead_example": {
+          "en": "Others dislike making mistakes and try to avoid doing anything which they might do badly.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Động từ đi với -ing",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "dislike, avoid, mind, enjoy, can't help, finish, be capable of, be afraid of",
+              "They don't mind being corrected. They try to avoid doing anything risky."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Sau giới từ (of, at, about...) luôn dùng -ing, không dùng to-V.",
+        "summary": [
+          "Một nhóm động từ/cụm từ cố định luôn theo sau bởi -ing: dislike, avoid, mind, enjoy, finish, be capable of..."
+        ]
+      },
+      {
+        "code": "12.2",
+        "title": "Động từ + động từ nguyên mẫu có to (to-V)",
+        "lead_example": {
+          "en": "Some people expect to make mistakes in their studies.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Động từ đi với to-V",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "expect, seem, appear, manage, afford, decide, offer, pretend, refuse, want",
+              "People appear to learn in different ways. Both ways of learning seem to be equally valid."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Một số động từ chỉ nhận to-V, không nhận -ing, dù nghĩa gần giống các động từ ở mục 12.1 — cần học thuộc theo từng động từ cụ thể.",
+        "summary": [
+          "Một nhóm động từ cố định luôn theo sau bởi to-V: expect, seem, appear, manage, afford, decide, pretend, refuse..."
+        ]
+      },
+      {
+        "code": "12.3",
+        "title": "Động từ đổi nghĩa theo -ing hay to-V (remember, regret, stop, try, mean...)",
+        "lead_example": {
+          "en": "I'll never forgive June for lying to me like that.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Động từ",
+            "+ -ing (đã làm, trước đó)",
+            "+ to-V (chưa làm, mục đích)"
+          ],
+          "rows": [
+            [
+              "remember",
+              "nhớ (đã làm) một việc trong quá khứ",
+              "nhớ (phải làm) một việc sắp tới"
+            ],
+            [
+              "try",
+              "thử làm (có hành động cụ thể)",
+              "cố gắng, nỗ lực để làm được việc gì"
+            ],
+            [
+              "mean",
+              "có nghĩa là, dẫn đến (meant doing something)",
+              "có ý định làm gì (mean to do)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Ví dụ: \"I must remember to hang the washing out\" (nhớ phải làm — chưa làm) khác \"I remember hanging the washing out\" (nhớ là đã làm). Cần dựa vào nghĩa của câu để chọn đúng dạng.",
+        "summary": [
+          "Một số động từ đổi nghĩa rõ rệt tuỳ theo đi với -ing hay to-V — phải suy luận theo ngữ cảnh câu, không học máy móc 1 dạng duy nhất."
+        ]
+      },
+      {
+        "code": "12.4",
+        "title": "prefer / would rather / had better; động từ nguyên mẫu chỉ mục đích (infinitive of purpose)",
+        "lead_example": {
+          "en": "They would rather perfect something in small steps than attempt a whole task at once.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "prefer + -ing/to-V + to/rather than",
+              "I prefer pop music to rock."
+            ],
+            [
+              "would rather + V nguyên mẫu (không to) + than",
+              "They would rather perfect something ... than attempt ..."
+            ],
+            [
+              "had better + V nguyên mẫu (không to)",
+              "You'd better get tickets soon."
+            ],
+            [
+              "to-V / in order to-V / so as to-V chỉ mục đích",
+              "In order to learn effectively, students have to remember to take risks. I called to find out what time it started."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "\"would rather\" và \"had better\" theo sau là động từ nguyên mẫu không \"to\". Phủ định mục đích dùng \"so as not to\"/\"in order not to\", không dùng \"not to\" đơn thuần ở đầu cụm trang trọng.",
+        "summary": [
+          "would rather/had better + V nguyên mẫu (không to).",
+          "to-V/in order to/so as to chỉ mục đích; phủ định: so as not to/in order not to."
+        ]
+      }
+    ]
+  }
+]

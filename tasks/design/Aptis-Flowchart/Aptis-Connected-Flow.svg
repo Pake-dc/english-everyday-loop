@@ -1,0 +1,448 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4160" height="3500" viewBox="0 0 4160 3500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="60" y="58" font-family="Arial" font-size="42" font-weight="bold" fill="#16314D">APTIS MỖI NGÀY — LƯU ĐỒ WEB APP</text>
+<text x="60" y="92" font-family="Arial" font-size="20" fill="#50667C">Mũi tên liền: đi tiếp · Nét đứt: quay lại / hủy · Hình thoi: điều kiện · Hình chữ nhật: màn hình / xử lý</text>
+<g id="start-to-restore"><path d="M 2080 198 L 2080 270" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 256 L 2080 270 L 2087 256" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="restore-to-nav"><path d="M 2080 390 L 2080 480" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 466 L 2080 480 L 2087 466" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="restore-to-runner"><path d="M 1950 330 L 1920 330 L 1920 450 L 1870 450 L 1870 890 L 2080 890 L 2080 920" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 906 L 2080 920 L 2087 906" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nav-to-home"><path d="M 1900 530 L 960 530 L 960 690" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 953 676 L 960 690 L 967 676" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nav-to-mock"><path d="M 2260 530 L 2290 530 L 2290 660 L 2920 660 L 2920 690" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 676 L 2920 690 L 2927 676" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nav-to-results"><path d="M 2260 530 L 3740 530 L 3740 690" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3733 676 L 3740 690 L 3747 676" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="home-to-nav"><path d="M 960 690 L 960 660 L 2080 660 L 2080 580" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2087 594 L 2080 580 L 2073 594" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mock-to-nav"><path d="M 2920 690 L 2920 540 L 2290 540 L 2290 530 L 2260 530" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2274 523 L 2260 530 L 2274 537" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="results-to-nav"><path d="M 3740 690 L 3740 660 L 2930 660 L 2930 520 L 2290 520 L 2290 530 L 2260 530" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2274 523 L 2260 530 L 2274 537" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="home-to-vstart"><path d="M 820 740 L 300 740 L 300 930" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 293 916 L 300 930 L 307 916" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="home-to-skill"><path d="M 960 790 L 960 890 L 1020 890 L 1020 920" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1013 906 L 1020 920 L 1027 906" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vstart-to-vquiz"><path d="M 300 1030 L 300 1150" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 293 1136 L 300 1150 L 307 1136" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vquiz-to-vfeed"><path d="M 300 1250 L 300 1370" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 293 1356 L 300 1370 L 307 1356" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vfeed-to-vmore"><path d="M 300 1470 L 300 1580" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 293 1566 L 300 1580 L 307 1566" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vmore-to-vquiz"><path d="M 180 1640 L 150 1640 L 150 1500 L 130 1500 L 130 1200 L 160 1200" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 146 1207 L 160 1200 L 146 1193" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vmore-to-vsum"><path d="M 300 1700 L 300 1810" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 293 1796 L 300 1810 L 307 1796" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vsum-to-vquiz"><path d="M 440 1860 L 470 1860 L 470 1200 L 440 1200" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 454 1193 L 440 1200 L 454 1207" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vstart-to-vbrowse"><path d="M 160 980 L 130 980 L 130 1190 L 120 1190 L 120 2160 L 160 2160" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 146 2167 L 160 2160 L 146 2153" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vquiz-to-vbrowse"><path d="M 440 1200 L 480 1200 L 480 2160 L 440 2160" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 454 2153 L 440 2160 L 454 2167" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vbrowse-to-vstart"><path d="M 160 2160 L 130 2160 L 130 1510 L 110 1510 L 110 980 L 160 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 146 987 L 160 980 L 146 973" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vbrowse-to-vquiz"><path d="M 440 2160 L 470 2160 L 470 1870 L 490 1870 L 490 1190 L 470 1190 L 470 1200 L 440 1200" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 454 1193 L 440 1200 L 454 1207" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vsum-to-vstart"><path d="M 160 1860 L 110 1860 L 110 1520 L 100 1520 L 100 970 L 130 970 L 130 980 L 160 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 146 987 L 160 980 L 146 973" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vquiz-to-vstart"><path d="M 160 1200 L 120 1200 L 120 980 L 160 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 146 987 L 160 980 L 146 973" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="vstart-to-home"><path d="M 300 930 L 300 900 L 790 900 L 790 740 L 820 740" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 806 747 L 820 740 L 806 733" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="skill-to-g"><path d="M 860 980 L 830 980 L 830 1110 L 850 1110 L 850 1200 L 820 1200" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 834 1193 L 820 1200 L 834 1207" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="skill-to-parts"><path d="M 1180 980 L 1210 980 L 1210 1120 L 1110 1120 L 1110 1200 L 1140 1200" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1126 1207 L 1140 1200 L 1126 1193" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="g-to-topics"><path d="M 820 1200 L 850 1200 L 850 1340 L 820 1340 L 820 1420 L 850 1420" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 836 1427 L 850 1420 L 836 1413" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="parts-to-topics"><path d="M 1140 1200 L 1110 1200 L 1110 1340 L 1220 1340 L 1220 1420 L 1190 1420" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1204 1413 L 1190 1420 L 1204 1427" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="parts-to-home"><path d="M 1500 1200 L 1530 1200 L 1530 740 L 1100 740" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 1114 733 L 1100 740 L 1114 747" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="topics-to-home"><path d="M 850 1420 L 810 1420 L 810 1290 L 860 1290 L 860 1070 L 820 1070 L 820 820 L 960 820 L 960 790" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 967 804 L 960 790 L 953 804" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="topics-to-parts"><path d="M 1190 1420 L 1320 1420 L 1320 1250" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 1327 1264 L 1320 1250 L 1313 1264" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="topics-to-topicchoice"><path d="M 1020 1470 L 1020 1580" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1013 1566 L 1020 1580 L 1027 1566" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="topicchoice-to-mix"><path d="M 890 1640 L 860 1640 L 860 1860 L 830 1860" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 844 1853 L 830 1860 L 844 1867" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="topicchoice-to-versions"><path d="M 1150 1640 L 1180 1640 L 1180 1760 L 1130 1760 L 1130 1860 L 1160 1860" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1146 1867 L 1160 1860 L 1146 1853" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="versions-to-pick"><path d="M 1320 1930 L 1320 2030" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1313 2016 L 1320 2030 L 1327 2016" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="versions-to-practice"><path d="M 1480 1860 L 1510 1860 L 1510 2320 L 1200 2320" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1214 2313 L 1200 2320 L 1214 2327" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="pick-to-practice"><path d="M 1320 2130 L 1320 2160 L 1020 2160 L 1020 2270" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1013 2256 L 1020 2270 L 1027 2256" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mix-to-practice"><path d="M 680 1910 L 680 2240 L 1020 2240 L 1020 2270" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1013 2256 L 1020 2270 L 1027 2256" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mix-to-topics"><path d="M 530 1860 L 500 1860 L 500 1430 L 820 1430 L 820 1420 L 850 1420" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 836 1427 L 850 1420 L 836 1413" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="pick-to-topics"><path d="M 1460 2080 L 1490 2080 L 1490 1960 L 1520 1960 L 1520 1510 L 1220 1510 L 1220 1420 L 1190 1420" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 1204 1413 L 1190 1420 L 1204 1427" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="practice-to-runner"><path d="M 1200 2320 L 1230 2320 L 1230 2170 L 1880 2170 L 1880 1290 L 1870 1290 L 1870 980 L 1910 980" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1896 987 L 1910 980 L 1896 973" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="runner-to-answer"><path d="M 2080 1040 L 2080 1140" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 1126 L 2080 1140 L 2087 1126" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="runner-to-review"><path d="M 2250 980 L 2280 980 L 2280 1110 L 2500 1110 L 2500 1150" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2493 1136 L 2500 1150 L 2507 1136" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="review-to-runner"><path d="M 2350 1200 L 2310 1200 L 2310 990 L 2280 990 L 2280 980 L 2250 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2264 973 L 2250 980 L 2264 987" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="runner-to-quit"><path d="M 2250 980 L 2350 980" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2336 987 L 2350 980 L 2336 973" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="quit-to-runner"><path d="M 2500 915 L 2500 880 L 2080 880 L 2080 920" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2073 906 L 2080 920 L 2087 906" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="quit-to-return"><path d="M 2650 980 L 2680 980 L 2680 1420 L 2640 1420" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2654 1413 L 2640 1420 L 2654 1427" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="return-to-topics"><path d="M 2360 1420 L 2330 1420 L 2330 1330 L 1230 1330 L 1230 1420 L 1190 1420" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 1204 1413 L 1190 1420 L 1204 1427" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="return-to-mdetail"><path d="M 2640 1420 L 2670 1420 L 2670 1280 L 2740 1280 L 2740 1200 L 2770 1200" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2756 1207 L 2770 1200 L 2756 1193" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="answer-to-ai"><path d="M 1900 1200 L 1630 1200 L 1630 1360" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1623 1346 L 1630 1360 L 1637 1346" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="answer-to-check"><path d="M 2080 1260 L 2080 1360" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 1346 L 2080 1360 L 2087 1346" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="answer-to-next"><path d="M 2260 1200 L 2290 1200 L 2290 1640 L 2210 1640" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2224 1633 L 2210 1640 L 2224 1647" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="ai-to-next"><path d="M 1630 1480 L 1630 1640 L 1950 1640" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1936 1647 L 1950 1640 L 1936 1633" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="check-to-next"><path d="M 2080 1480 L 2080 1580" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 1566 L 2080 1580 L 2087 1566" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="next-to-runner"><path d="M 1950 1640 L 1920 1640 L 1920 1510 L 1860 1510 L 1860 970 L 1880 970 L 1880 980 L 1910 980" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1896 987 L 1910 980 L 1896 973" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="next-to-mode"><path d="M 2080 1700 L 2080 1800" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2073 1786 L 2080 1800 L 2087 1786" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="runner-to-timer"><path d="M 2250 980 L 2280 980 L 2280 970 L 2320 970 L 2320 1550 L 2500 1550 L 2500 1580" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2493 1566 L 2500 1580 L 2507 1566" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="timer-to-moresec"><path d="M 2500 1700 L 2500 2080 L 2790 2080" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2776 2087 L 2790 2080 L 2776 2073" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mode-to-done"><path d="M 1950 1860 L 1920 1860 L 1920 2700 L 1180 2700" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1194 2693 L 1180 2700 L 1194 2707" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="done-to-nexttopic"><path d="M 1020 2750 L 1020 2860" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 1013 2846 L 1020 2860 L 1027 2846" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nexttopic-to-topicchoice"><path d="M 890 2920 L 860 2920 L 860 2780 L 830 2780 L 830 2400 L 810 2400 L 810 1940 L 870 1940 L 870 1730 L 850 1730 L 850 1640 L 890 1640" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 876 1647 L 890 1640 L 876 1633" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nexttopic-to-topics"><path d="M 1150 2920 L 1240 2920 L 1240 2180 L 1120 2180 L 1120 1730 L 1230 1730 L 1230 1430 L 1220 1430 L 1220 1420 L 1190 1420" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 1204 1413 L 1190 1420 L 1204 1427" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mock-to-modes"><path d="M 2920 790 L 2920 920" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 906 L 2920 920 L 2927 906" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="modes-to-mdetail"><path d="M 2920 1040 L 2920 1150" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 1136 L 2920 1150 L 2927 1136" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mdetail-to-mstart"><path d="M 2920 1250 L 2920 1360" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 1346 L 2920 1360 L 2927 1346" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mdetail-to-mock"><path d="M 3070 1200 L 3100 1200 L 3100 750 L 3090 750 L 3090 740 L 3060 740" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3074 733 L 3060 740 L 3074 747" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mstart-to-runner"><path d="M 2760 1420 L 2730 1420 L 2730 1070 L 2290 1070 L 2290 980 L 2250 980" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2264 973 L 2250 980 L 2264 987" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="mode-to-submit"><path d="M 2210 1860 L 2770 1860" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2756 1867 L 2770 1860 L 2756 1853" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="submit-to-runner"><path d="M 2920 1790 L 2920 1760 L 2690 1760 L 2690 890 L 2280 890 L 2280 980 L 2250 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 2264 973 L 2250 980 L 2264 987" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="submit-to-moresec"><path d="M 2920 1930 L 2920 2020" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 2006 L 2920 2020 L 2927 2006" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="moresec-to-nextsec"><path d="M 2920 2140 L 2920 2270" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2913 2256 L 2920 2270 L 2927 2256" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nextsec-to-runner"><path d="M 2780 2320 L 2240 2320 L 2240 1650 L 2300 1650 L 2300 1080 L 2090 1080 L 2090 1070 L 2080 1070 L 2080 1040" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 2087 1054 L 2080 1040 L 2073 1054" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="moresec-to-score"><path d="M 3050 2080 L 3080 2080 L 3080 2240 L 3110 2240 L 3110 2700 L 3080 2700" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3094 2693 L 3080 2700 L 3094 2707" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="score-to-detail"><path d="M 3080 2700 L 3560 2700" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3546 2707 L 3560 2700 L 3546 2693" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="results-to-empty"><path d="M 3880 740 L 3910 740 L 3910 1200 L 3870 1200" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3884 1193 L 3870 1200 L 3884 1207" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="empty-to-hist"><path d="M 3740 1140 L 3740 1030" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3747 1044 L 3740 1030 L 3733 1044" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="empty-to-nohist"><path d="M 3740 1260 L 3740 1370" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3733 1356 L 3740 1370 L 3747 1356" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="hist-to-detail"><path d="M 3880 980 L 3950 980 L 3950 2700 L 3920 2700" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3934 2693 L 3920 2700 L 3934 2707" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="nohist-to-mock"><path d="M 3600 1420 L 3110 1420 L 3110 740 L 3060 740" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3074 733 L 3060 740 L 3074 747" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="results-to-explain"><path d="M 3600 740 L 3570 740 L 3570 1640 L 3600 1640" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3586 1647 L 3600 1640 L 3586 1633" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="explain-to-results"><path d="M 3880 1640 L 3910 1640 L 3910 1210 L 3920 1210 L 3920 740 L 3880 740" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3894 733 L 3880 740 L 3894 747" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="hist-to-clear"><path d="M 3600 980 L 3560 980 L 3560 1860 L 3610 1860" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3596 1867 L 3610 1860 L 3596 1853" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="clear-to-nohist"><path d="M 3610 1860 L 3580 1860 L 3580 1870 L 3550 1870 L 3550 1430 L 3570 1430 L 3570 1420 L 3600 1420" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3586 1427 L 3600 1420 L 3586 1413" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="clear-to-hist"><path d="M 3870 1860 L 3900 1860 L 3900 1720 L 3930 1720 L 3930 990 L 3910 990 L 3910 980 L 3880 980" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3894 973 L 3880 980 L 3894 987" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="detail-to-wrong"><path d="M 3740 2760 L 3740 2790 L 3480 2790 L 3480 2870" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3473 2856 L 3480 2870 L 3487 2856" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="wrong-to-detail"><path d="M 3345 2920 L 3320 2920 L 3320 2710 L 3530 2710 L 3530 2700 L 3560 2700" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3546 2707 L 3560 2700 L 3546 2693" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="detail-to-update"><path d="M 3740 2760 L 3740 2790 L 3950 2790 L 3950 2870" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M 3943 2856 L 3950 2870 L 3957 2856" fill="none" stroke="#0663E8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="update-to-detail"><path d="M 4090 2920 L 4120 2920 L 4120 2700 L 3920 2700" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3934 2693 L 3920 2700 L 3934 2707" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="detail-to-results"><path d="M 3560 2700 L 3530 2700 L 3530 740 L 3600 740" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3586 747 L 3600 740 L 3586 733" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g id="detail-to-detail"><path d="M 3740 2760 L 3740 2800 L 3960 2800 L 3960 2710 L 3950 2710 L 3950 2700 L 3920 2700" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/><path d="M 3934 2693 L 3920 2700 L 3934 2707" fill="none" stroke="#6995C9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g><rect x="2049.25" y="422.0" width="61.5" height="26" rx="4" fill="white"/><text x="2080.0" y="441.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="1845.0" y="657.0" width="50" height="26" rx="4" fill="white"/><text x="1870.0" y="676.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="1390.15" y="517.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="1430.0" y="536.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Kỹ năng</text></g>
+<g><rect x="2565.15" y="647.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="2605.0" y="666.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thi thử</text></g>
+<g><rect x="2960.15" y="517.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="3000.0" y="536.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Kết quả</text></g>
+<g><rect x="1480.15" y="647.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="1520.0" y="666.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đổi tab</text></g>
+<g><rect x="2565.15" y="527.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="2605.0" y="546.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đổi tab</text></g>
+<g><rect x="3295.15" y="647.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="3335.0" y="666.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đổi tab</text></g>
+<g><rect x="515.6" y="727.0" width="88.8" height="26" rx="4" fill="white"/><text x="560.0" y="746.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Học ngay</text></g>
+<g><rect x="897.4" y="827.0" width="125.19999999999999" height="26" rx="4" fill="white"/><text x="960.0" y="846.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn kỹ năng</text></g>
+<g><rect x="246.5" y="1077.0" width="107.0" height="26" rx="4" fill="white"/><text x="300.0" y="1096.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">20 / 40 từ</text></g>
+<g><rect x="260.15" y="1297.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="300.0" y="1316.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Trả lời</text></g>
+<g><rect x="251.05" y="1512.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="300.0" y="1531.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Tiếp theo</text></g>
+<g><rect x="105.0" y="1337.0" width="50" height="26" rx="4" fill="white"/><text x="130.0" y="1356.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="269.25" y="1742.0" width="61.5" height="26" rx="4" fill="white"/><text x="300.0" y="1761.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="380.1" y="1517.0" width="179.79999999999998" height="26" rx="4" fill="white"/><text x="470.0" y="1536.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Luyện lại / lô mới</text></g>
+<g><rect x="71.05000000000001" y="1662.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="120.0" y="1681.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Danh sách</text></g>
+<g><rect x="431.05" y="1667.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="480.0" y="1686.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Danh sách</text></g>
+<g><rect x="134.0" y="1932.5" width="270.79999999999995" height="26" rx="4" fill="white"/><text x="269.4" y="1951.5" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại lúc mở từ trang đầu</text></g>
+<g><rect x="386.45" y="1721.0" width="207.1" height="26" rx="4" fill="white"/><text x="490.0" y="1740.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại khi đang học</text></g>
+<g><rect x="55.6" y="1232.0" width="88.8" height="26" rx="4" fill="white"/><text x="100.0" y="1251.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="75.6" y="1077.0" width="88.8" height="26" rx="4" fill="white"/><text x="120.0" y="1096.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="500.6" y="887.0" width="88.8" height="26" rx="4" fill="white"/><text x="545.0" y="906.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="785.6" y="1054.1" width="88.8" height="26" rx="4" fill="white"/><text x="830.0" y="1073.1" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Ngữ pháp</text></g>
+<g><rect x="1138.3" y="1060.8" width="143.39999999999998" height="26" rx="4" fill="white"/><text x="1210.0" y="1079.8" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">5 kỹ năng khác</text></g>
+<g><rect x="1061.05" y="1257.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="1110.0" y="1276.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn phần</text></g>
+<g><rect x="1485.6" y="957.0" width="88.8" height="26" rx="4" fill="white"/><text x="1530.0" y="976.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="730.1" y="889.5" width="179.79999999999998" height="26" rx="4" fill="white"/><text x="820.0" y="908.5" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Ngữ pháp: quay lại</text></g>
+<g><rect x="1275.6" y="1322.0" width="88.8" height="26" rx="4" fill="white"/><text x="1320.0" y="1341.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="806.5" y="1737.0" width="107.0" height="26" rx="4" fill="white"/><text x="860.0" y="1756.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Luyện trộn</text></g>
+<g><rect x="1121.95" y="1707.4" width="116.1" height="26" rx="4" fill="white"/><text x="1180.0" y="1726.4" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn chủ đề</text></g>
+<g><rect x="1295.0" y="1967.0" width="50" height="26" rx="4" fill="white"/><text x="1320.0" y="1986.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="1479.25" y="2077.0" width="61.5" height="26" rx="4" fill="white"/><text x="1510.0" y="2096.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="1130.15" y="2147.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="1170.0" y="2166.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn đề</text></g>
+<g><rect x="810.15" y="2227.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="850.0" y="2246.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Bắt đầu</text></g>
+<g><rect x="615.6" y="1417.0" width="88.8" height="26" rx="4" fill="white"/><text x="660.0" y="1436.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="1475.6" y="1722.0" width="88.8" height="26" rx="4" fill="white"/><text x="1520.0" y="1741.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="1844.7" y="1717.0" width="70.6" height="26" rx="4" fill="white"/><text x="1880.0" y="1736.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Mở bài</text></g>
+<g><rect x="2336.5" y="1097.0" width="107.0" height="26" rx="4" fill="white"/><text x="2390.0" y="1116.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Câu đã làm</text></g>
+<g><rect x="2217.2" y="1082.0" width="88.8" height="26" rx="4" fill="white"/><text x="2261.6" y="1101.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="2269.25" y="967.0" width="61.5" height="26" rx="4" fill="white"/><text x="2300.0" y="986.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thoát</text></g>
+<g><rect x="2265.0" y="867.0" width="50" height="26" rx="4" fill="white"/><text x="2290.0" y="886.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Hủy</text></g>
+<g><rect x="2635.6" y="1261.8" width="88.8" height="26" rx="4" fill="white"/><text x="2680.0" y="1280.8" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Xác nhận</text></g>
+<g><rect x="1703.75" y="1317.0" width="152.5" height="26" rx="4" fill="white"/><text x="1780.0" y="1336.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thoát bài luyện</text></g>
+<g><rect x="2602.85" y="1337.0" width="134.3" height="26" rx="4" fill="white"/><text x="2670.0" y="1356.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thoát thi thử</text></g>
+<g><rect x="1688.75" y="1187.0" width="152.5" height="26" rx="4" fill="white"/><text x="1765.0" y="1206.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Viết / Nói thật</text></g>
+<g><rect x="1994.65" y="1297.0" width="170.7" height="26" rx="4" fill="white"/><text x="2080.0" y="1316.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Trắc nghiệm luyện</text></g>
+<g><rect x="2168.25" y="1539.0" width="243.5" height="26" rx="4" fill="white"/><text x="2290.0" y="1558.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thi thử / bài luyện tự do</text></g>
+<g><rect x="1727.4" y="1627.0" width="125.19999999999999" height="26" rx="4" fill="white"/><text x="1790.0" y="1646.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đã nhập điểm</text></g>
+<g><rect x="2031.05" y="1517.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="2080.0" y="1536.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Tiếp theo</text></g>
+<g><rect x="1835.0" y="1227.0" width="50" height="26" rx="4" fill="white"/><text x="1860.0" y="1246.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="2049.25" y="1737.0" width="61.5" height="26" rx="4" fill="white"/><text x="2080.0" y="1756.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="2239.2" y="1247.0" width="161.6" height="26" rx="4" fill="white"/><text x="2320.0" y="1266.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thi thử: hết giờ</text></g>
+<g><rect x="2451.05" y="1877.0" width="97.89999999999999" height="26" rx="4" fill="white"/><text x="2500.0" y="1896.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Tự chuyển</text></g>
+<g><rect x="1889.25" y="2267.0" width="61.5" height="26" rx="4" fill="white"/><text x="1920.0" y="2286.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="749.2" y="2577.0" width="161.6" height="26" rx="4" fill="white"/><text x="830.0" y="2596.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có: mở chủ đề kế</text></g>
+<g><rect x="1145.55" y="2537.0" width="188.9" height="26" rx="4" fill="white"/><text x="1240.0" y="2556.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không: về danh sách</text></g>
+<g><rect x="2861.95" y="1082.0" width="116.1" height="26" rx="4" fill="white"/><text x="2920.0" y="1101.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn chế độ</text></g>
+<g><rect x="2861.95" y="1292.0" width="116.1" height="26" rx="4" fill="white"/><text x="2920.0" y="1311.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Bắt đầu thi</text></g>
+<g><rect x="3055.6" y="885.5" width="88.8" height="26" rx="4" fill="white"/><text x="3100.0" y="904.5" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Quay lại</text></g>
+<g><rect x="2451.95" y="1057.0" width="116.1" height="26" rx="4" fill="white"/><text x="2510.0" y="1076.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Mở phần đầu</text></g>
+<g><rect x="2560.2" y="1847.0" width="50" height="26" rx="4" fill="white"/><text x="2585.2" y="1866.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="2460.0" y="877.0" width="50" height="26" rx="4" fill="white"/><text x="2485.0" y="896.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Hủy</text></g>
+<g><rect x="2875.6" y="1962.0" width="88.8" height="26" rx="4" fill="white"/><text x="2920.0" y="1981.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Xác nhận</text></g>
+<g><rect x="2895.0" y="2192.0" width="50" height="26" rx="4" fill="white"/><text x="2920.0" y="2211.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="2456.5" y="2307.0" width="107.0" height="26" rx="4" fill="white"/><text x="2510.0" y="2326.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Mở phần kế</text></g>
+<g><rect x="3079.25" y="2457.0" width="61.5" height="26" rx="4" fill="white"/><text x="3110.0" y="2476.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="3266.5" y="2687.0" width="107.0" height="26" rx="4" fill="white"/><text x="3320.0" y="2706.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Mở kết quả</text></g>
+<g><rect x="3829.2" y="1035.2" width="161.6" height="26" rx="4" fill="white"/><text x="3910.0" y="1054.2" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Kiểm tra lịch sử</text></g>
+<g><rect x="3715.0" y="1072.0" width="50" height="26" rx="4" fill="white"/><text x="3740.0" y="1091.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Có</text></g>
+<g><rect x="3709.25" y="1302.0" width="61.5" height="26" rx="4" fill="white"/><text x="3740.0" y="1321.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Không</text></g>
+<g><rect x="3887.4" y="1827.0" width="125.19999999999999" height="26" rx="4" fill="white"/><text x="3950.0" y="1846.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn lần thi</text></g>
+<g><rect x="3287.85" y="1407.0" width="134.3" height="26" rx="4" fill="white"/><text x="3355.0" y="1426.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Kiểm tra ngay</text></g>
+<g><rect x="3525.6" y="1330.0" width="88.8" height="26" rx="4" fill="white"/><text x="3570.0" y="1349.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Xem / ẩn</text></g>
+<g><rect x="3893.8" y="962.0" width="52.4" height="26" rx="4" fill="white"/><text x="3920.0" y="981.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đóng</text></g>
+<g><rect x="3506.5" y="1556.6" width="107.0" height="26" rx="4" fill="white"/><text x="3560.0" y="1575.6" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Xóa tất cả</text></g>
+<g><rect x="3505.6" y="1637.0" width="88.8" height="26" rx="4" fill="white"/><text x="3550.0" y="1656.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Xác nhận</text></g>
+<g><rect x="3905.0" y="1342.0" width="50" height="26" rx="4" fill="white"/><text x="3930.0" y="1361.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Hủy</text></g>
+<g><rect x="3570.15" y="2777.0" width="79.69999999999999" height="26" rx="4" fill="white"/><text x="3610.0" y="2796.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Câu sai</text></g>
+<g><rect x="3398.8" y="2697.0" width="52.4" height="26" rx="4" fill="white"/><text x="3425.0" y="2716.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Đóng</text></g>
+<g><rect x="3791.5" y="2777.0" width="107.0" height="26" rx="4" fill="white"/><text x="3845.0" y="2796.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Thiếu điểm</text></g>
+<g><rect x="3975.6" y="2687.0" width="88.8" height="26" rx="4" fill="white"/><text x="4020.0" y="2706.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Lưu điểm</text></g>
+<g><rect x="3458.3" y="1707.0" width="143.39999999999998" height="26" rx="4" fill="white"/><text x="3530.0" y="1726.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Tất cả kết quả</text></g>
+<g><rect x="3760.1" y="2787.0" width="179.79999999999998" height="26" rx="4" fill="white"/><text x="3850.0" y="2806.0" font-family="Arial" font-size="18" text-anchor="middle" fill="#16314D">Chọn lần thi trước</text></g>
+<g id="start">
+<rect x="1950.0" y="122.0" width="260" height="76" rx="38.0" fill="#0561E4" stroke="#0663E8" stroke-width="3"/>
+<text x="2080" y="167.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Mở web app</text>
+</g>
+<g id="restore">
+<path d="M 2080 270.0 L 2210.0 330 L 2080 390.0 L 1950.0 330 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2080" y="325.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Có phiên</text>
+<text x="2080" y="349.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">đang làm dở?</text>
+</g>
+<g id="nav">
+<rect x="1900.0" y="480.0" width="360" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="2080" y="525.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Thanh điều hướng</text>
+<text x="2080" y="549.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Kỹ năng · Thi thử · Kết quả</text>
+</g>
+<g id="home">
+<rect x="820.0" y="690.0" width="280" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="960" y="735.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Trang Kỹ năng</text>
+<text x="960" y="759.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Học ngay · 6 kỹ năng</text>
+</g>
+<g id="mock">
+<rect x="2780.0" y="690.0" width="280" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="735.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Trang Thi thử</text>
+<text x="2920" y="759.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Chọn một trong 4 chế độ</text>
+</g>
+<g id="results">
+<rect x="3600.0" y="690.0" width="280" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="3740" y="735.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Trang Kết quả</text>
+<text x="3740" y="759.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Bậc gần nhất · Lịch sử</text>
+</g>
+<g id="vstart">
+<rect x="160.0" y="930.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="300" y="975.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Học từ mới</text>
+<text x="300" y="999.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Chọn 20 hoặc 40 từ</text>
+</g>
+<g id="vquiz">
+<rect x="160.0" y="1150.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="300" y="1195.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Trắc nghiệm từ vựng</text>
+<text x="300" y="1219.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Anh → Việt / Việt → Anh</text>
+</g>
+<g id="vfeed">
+<rect x="160.0" y="1370.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="300" y="1415.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Phản hồi từng từ</text>
+<text x="300" y="1439.0" font-family="Arial" font-size="16.7" font-weight="400" text-anchor="middle" fill="#16314D">Đúng / sai · Đánh dấu đã học</text>
+</g>
+<g id="vmore">
+<path d="M 300 1580.0 L 420.0 1640 L 300 1700.0 L 180.0 1640 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="300" y="1635.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Còn từ</text>
+<text x="300" y="1659.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">trong lô?</text>
+</g>
+<g id="vsum">
+<rect x="160.0" y="1810.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="300" y="1855.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Tổng kết lô</text>
+<text x="300" y="1879.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Điểm · Từ cần ôn lại</text>
+</g>
+<g id="vbrowse">
+<rect x="160.0" y="2100.0" width="280" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="300" y="2143.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Danh sách từ</text>
+<text x="300" y="2167.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Tìm kiếm · Nghĩa · Ví dụ</text>
+<text x="300" y="2191.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Đánh dấu đã học</text>
+</g>
+<g id="skill">
+<rect x="860.0" y="920.0" width="320" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="1020" y="963.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chọn kỹ năng</text>
+<text x="1020" y="987.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Ngữ pháp · Đọc · Nghe</text>
+<text x="1020" y="1011.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Viết · Nói · Từ vựng</text>
+</g>
+<g id="g">
+<rect x="540.0" y="1140.0" width="280" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="680" y="1183.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Ngữ pháp</text>
+<text x="680" y="1207.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">2.612 câu · 139 chủ đề</text>
+<text x="680" y="1231.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">109 bộ nâng cao</text>
+</g>
+<g id="parts">
+<rect x="1140.0" y="1150.0" width="360" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="1320" y="1195.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chọn Phần 1–4</text>
+<text x="1320" y="1219.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Đọc · Nghe · Viết · Nói · Từ vựng</text>
+</g>
+<g id="topics">
+<rect x="850.0" y="1370.0" width="340" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="1020" y="1415.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Danh sách chủ đề</text>
+<text x="1020" y="1439.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Tiến độ · Số câu / phiên bản</text>
+</g>
+<g id="topicchoice">
+<path d="M 1020 1580.0 L 1150.0 1640 L 1020 1700.0 L 890.0 1640 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="1020" y="1635.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chọn cách</text>
+<text x="1020" y="1659.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">luyện tập?</text>
+</g>
+<g id="mix">
+<rect x="530.0" y="1810.0" width="300" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="680" y="1855.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Luyện trộn</text>
+<text x="680" y="1879.0" font-family="Arial" font-size="17.4" font-weight="400" text-anchor="middle" fill="#16314D">Số câu / bài · Tỉ lệ nguồn đề</text>
+</g>
+<g id="versions">
+<path d="M 1320 1790.0 L 1480.0 1860 L 1320 1930.0 L 1160.0 1860 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="1320" y="1855.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Nhiều phiên bản?</text>
+<text x="1320" y="1879.0" font-family="Arial" font-size="15.0" font-weight="400" text-anchor="middle" fill="#16314D">Ngoại trừ Ngữ pháp / Nghe 1</text>
+</g>
+<g id="pick">
+<rect x="1180.0" y="2030.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="1320" y="2075.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chọn phiên bản</text>
+<text x="1320" y="2099.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Mở đúng một đề</text>
+</g>
+<g id="practice">
+<rect x="840.0" y="2270.0" width="360" height="100" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="1020" y="2315.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Bắt đầu bài luyện</text>
+<text x="1020" y="2339.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Cả bộ / 1 phiên bản / đề trộn</text>
+</g>
+<g id="done">
+<rect x="860.0" y="2650.0" width="320" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="1020" y="2695.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Hoàn thành bài luyện</text>
+<text x="1020" y="2719.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Đánh dấu chủ đề nếu có</text>
+</g>
+<g id="nexttopic">
+<path d="M 1020 2860.0 L 1150.0 2920 L 1020 2980.0 L 890.0 2920 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="1020" y="2915.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Có chủ đề</text>
+<text x="1020" y="2939.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">kế tiếp?</text>
+</g>
+<g id="runner">
+<rect x="1910.0" y="920.0" width="340" height="120" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="2080" y="963.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Màn hình làm bài</text>
+<text x="2080" y="987.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Câu hiện tại · Tiến độ</text>
+<text x="2080" y="1011.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Lưu phiên đang làm</text>
+</g>
+<g id="answer">
+<rect x="1900.0" y="1140.0" width="360" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2080" y="1183.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Trả lời câu hỏi</text>
+<text x="2080" y="1207.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Chọn / ghép / sắp xếp</text>
+<text x="2080" y="1231.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Nghe audio hoặc làm đề Viết, Nói</text>
+</g>
+<g id="ai">
+<rect x="1475.0" y="1360.0" width="310" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="1630" y="1403.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Đề Viết / Nói thật</text>
+<text x="1630" y="1427.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Gửi ảnh đề và bài làm cho AI</text>
+<text x="1630" y="1451.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Nhập điểm 0–50</text>
+</g>
+<g id="check">
+<rect x="1910.0" y="1360.0" width="340" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2080" y="1403.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Kiểm tra đáp án</text>
+<text x="2080" y="1427.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Luyện: hiện đúng / sai</text>
+<text x="2080" y="1451.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Nghe 1 tự kiểm tra</text>
+</g>
+<g id="review">
+<rect x="2350.0" y="1150.0" width="300" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2500" y="1195.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Xem lại câu đã làm</text>
+<text x="2500" y="1219.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Chỉ đọc, không sửa</text>
+</g>
+<g id="quit">
+<path d="M 2500 915.0 L 2650.0 980 L 2500 1045.0 L 2350.0 980 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2500" y="975.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Xác nhận thoát?</text>
+<text x="2500" y="999.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Hủy hoặc xóa phiên</text>
+</g>
+<g id="next">
+<path d="M 2080 1580.0 L 2210.0 1640 L 2080 1700.0 L 1950.0 1640 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2080" y="1635.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Còn câu</text>
+<text x="2080" y="1659.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">trong phần?</text>
+</g>
+<g id="mode">
+<path d="M 2080 1800.0 L 2210.0 1860 L 2080 1920.0 L 1950.0 1860 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2080" y="1867.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Đang thi thử?</text>
+</g>
+<g id="timer">
+<rect x="2340.0" y="1580.0" width="320" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2500" y="1623.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Hết giờ phần thi</text>
+<text x="2500" y="1647.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Dừng audio · Tự chuyển phần</text>
+<text x="2500" y="1671.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Đọc / Viết có 120 giây đệm</text>
+</g>
+<g id="return">
+<rect x="2360.0" y="1370.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2500" y="1415.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Quay về màn trước</text>
+<text x="2500" y="1439.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Kỹ năng / Thi thử</text>
+</g>
+<g id="modes">
+<rect x="2780.0" y="920.0" width="280" height="120" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="963.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chọn chế độ</text>
+<text x="2920" y="987.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Nhanh 5′ · Vừa 30′</text>
+<text x="2920" y="1011.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Dài 60′ · Đầy đủ 162′</text>
+</g>
+<g id="mdetail">
+<rect x="2770.0" y="1150.0" width="300" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="1195.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chi tiết bài thi</text>
+<text x="2920" y="1219.0" font-family="Arial" font-size="17.4" font-weight="400" text-anchor="middle" fill="#16314D">Số câu · Thời gian · Các phần</text>
+</g>
+<g id="mstart">
+<rect x="2760.0" y="1360.0" width="320" height="120" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="1403.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Bắt đầu thi</text>
+<text x="2920" y="1427.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Ngữ pháp → Đọc → Nghe</text>
+<text x="2920" y="1451.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">→ Viết → Nói</text>
+</g>
+<g id="submit">
+<path d="M 2920 1790.0 L 3070.0 1860 L 2920 1930.0 L 2770.0 1860 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2920" y="1855.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Xác nhận</text>
+<text x="2920" y="1879.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">chuyển phần / nộp?</text>
+</g>
+<g id="moresec">
+<path d="M 2920 2020.0 L 3050.0 2080 L 2920 2140.0 L 2790.0 2080 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="2920" y="2087.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Còn phần thi?</text>
+</g>
+<g id="nextsec">
+<rect x="2780.0" y="2270.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="2315.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chuyển phần</text>
+<text x="2920" y="2339.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Không quay lại phần trước</text>
+</g>
+<g id="score">
+<rect x="2760.0" y="2640.0" width="320" height="120" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="2920" y="2683.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Chấm điểm &amp; lưu</text>
+<text x="2920" y="2707.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Điểm /50 · Lưu lịch sử</text>
+<text x="2920" y="2731.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Tối đa 60 lần thi</text>
+</g>
+<g id="hist">
+<rect x="3600.0" y="930.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="3740" y="975.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Lịch sử thi</text>
+<text x="3740" y="999.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Chọn một lần thi đã lưu</text>
+</g>
+<g id="empty">
+<path d="M 3740 1140.0 L 3870.0 1200 L 3740 1260.0 L 3610.0 1200 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="3740" y="1207.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Có lịch sử?</text>
+</g>
+<g id="nohist">
+<rect x="3600.0" y="1370.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="3740" y="1415.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Chưa có kết quả</text>
+<text x="3740" y="1439.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Kiểm tra ngay</text>
+</g>
+<g id="explain">
+<rect x="3600.0" y="1590.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="3740" y="1635.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Cách tính điểm</text>
+<text x="3740" y="1659.0" font-family="Arial" font-size="17.3" font-weight="400" text-anchor="middle" fill="#16314D">CEFR · Ước tính bài rút gọn</text>
+</g>
+<g id="clear">
+<path d="M 3740 1800.0 L 3870.0 1860 L 3740 1920.0 L 3610.0 1860 Z" fill="white" stroke="#0663E8" stroke-width="3" stroke-linejoin="round"/>
+<text x="3740" y="1855.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Xóa tất cả?</text>
+<text x="3740" y="1879.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Xác nhận / Hủy</text>
+</g>
+<g id="detail">
+<rect x="3560.0" y="2640.0" width="360" height="120" rx="16" fill="#4789EA" stroke="#0663E8" stroke-width="3"/>
+<text x="3740" y="2683.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="white">Chi tiết kết quả</text>
+<text x="3740" y="2707.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Điểm kỹ năng · Bậc / ước tính</text>
+<text x="3740" y="2731.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="white">Gợi ý Nói · Những lần trước</text>
+</g>
+<g id="wrong">
+<rect x="3345.0" y="2870.0" width="270" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="3480" y="2915.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Xem lại câu sai</text>
+<text x="3480" y="2939.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Trước / sau · Chỉ đọc</text>
+</g>
+<g id="update">
+<rect x="3810.0" y="2870.0" width="280" height="100" rx="16" fill="#D5EDFF" stroke="#0663E8" stroke-width="3"/>
+<text x="3950" y="2915.0" font-family="Arial" font-size="22.0" font-weight="700" text-anchor="middle" fill="#16314D">Nhập điểm còn thiếu</text>
+<text x="3950" y="2939.0" font-family="Arial" font-size="18.0" font-weight="400" text-anchor="middle" fill="#16314D">Lưu vào kết quả / lịch sử</text>
+</g>
+<text x="60" y="3240" font-family="Arial" font-size="26" font-weight="bold" fill="#16314D">Chi tiết màn Chọn Phần 1–4 theo kỹ năng</text>
+<rect x="60" y="3260" width="780" height="140" rx="15" fill="#D5EDFF" stroke="#0663E8" stroke-width="2"/>
+<text x="82" y="3296" font-family="Arial" font-size="22" fill="#16314D" font-weight="700">ĐỌC</text>
+<text x="82" y="3328" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">1 Hoàn thành câu · 2 Liên kết văn bản</text>
+<text x="82" y="3360" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">3 Ghép ý kiến · 4 Đọc văn bản dài</text>
+<rect x="880" y="3260" width="780" height="140" rx="15" fill="#D5EDFF" stroke="#0663E8" stroke-width="2"/>
+<text x="902" y="3296" font-family="Arial" font-size="22" fill="#16314D" font-weight="700">NGHE</text>
+<text x="902" y="3328" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">1 Nhận biết · 2 Ghép thông tin</text>
+<text x="902" y="3360" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">3 Ghép ý kiến · 4 Độc thoại</text>
+<rect x="1700" y="3260" width="780" height="140" rx="15" fill="#D5EDFF" stroke="#0663E8" stroke-width="2"/>
+<text x="1722" y="3296" font-family="Arial" font-size="22" fill="#16314D" font-weight="700">VIẾT</text>
+<text x="1722" y="3328" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">1 Từ · 2 Văn bản ngắn</text>
+<text x="1722" y="3360" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">3 Ba đoạn · 4 Email (gộp Club 1–4)</text>
+<rect x="2520" y="3260" width="780" height="140" rx="15" fill="#D5EDFF" stroke="#0663E8" stroke-width="2"/>
+<text x="2542" y="3296" font-family="Arial" font-size="22" fill="#16314D" font-weight="700">NÓI</text>
+<text x="2542" y="3328" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">1 Cá nhân · 2 Mô tả / ý kiến + tả ảnh</text>
+<text x="2542" y="3360" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">3 So sánh · 4 Kinh nghiệm</text>
+<rect x="3340" y="3260" width="780" height="140" rx="15" fill="#D5EDFF" stroke="#0663E8" stroke-width="2"/>
+<text x="3362" y="3296" font-family="Arial" font-size="22" fill="#16314D" font-weight="700">TỪ VỰNG</text>
+<text x="3362" y="3328" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">1 Ghép từ · 2 Định nghĩa</text>
+<text x="3362" y="3360" font-family="Arial" font-size="22" fill="#16314D" font-weight="400">3 Điền câu · 4 Kết hợp từ</text>
+</svg>

@@ -1,0 +1,4200 @@
+[
+  {
+    "id": "gt_01",
+    "part": "Phần 1: Nền tảng cơ bản",
+    "title": "Đại từ chủ ngữ",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "1.1",
+        "title": "Nói ai hoặc cái gì đang được nhắc đến khi giới thiệu, kể hành động hoặc mô tả",
+        "lead_example": {
+          "en": "Kylie is my daughter. She is upstairs.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đang nói về",
+            "Đại từ chủ ngữ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Bản thân người nói",
+              "I",
+              "I teach English."
+            ],
+            [
+              "Một người hoặc nhiều người đang nói chuyện với mình",
+              "You",
+              "You are ready."
+            ],
+            [
+              "Đức hoặc một người nam đã nhắc đến",
+              "He",
+              "Duc is my husband. He is here with me."
+            ],
+            [
+              "Trâm, Kylie hoặc một người nữ đã nhắc đến",
+              "She",
+              "Kylie is my daughter. She is upstairs."
+            ],
+            [
+              "Một đồ vật hoặc con vật đã nhắc đến",
+              "It",
+              "Where's the bag? It is by the door."
+            ],
+            [
+              "Mình và người khác",
+              "We",
+              "Duc and I are ready. We can go now."
+            ],
+            [
+              "Những người hoặc vật đã nhắc đến",
+              "They",
+              "Kylie and Kevin are my children. They are ready."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đại từ chủ ngữ + động từ",
+              "I teach English."
+            ],
+            [
+              "Đại từ chủ ngữ + am/is/are + thông tin phía sau",
+              "She is my daughter."
+            ],
+            [
+              "Đại từ chủ ngữ + can + động từ",
+              "We can go now."
+            ]
+          ]
+        },
+        "note": "Luôn viết hoa I, kể cả khi ở giữa câu. Các đại từ khác viết hoa khi đứng đầu câu. You dùng cho cả một người và nhiều người, đều đi với are.",
+        "summary": [
+          "Chọn đại từ theo người hoặc vật đang nói đến: I · you · he · she · it · we · they.",
+          "Đặt ở vị trí chủ ngữ, trước động từ, trước am/is/are hoặc can.",
+          "Dùng để nói câu đang nhắc đến ai hoặc cái gì khi giới thiệu, kể hành động, mô tả."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_02",
+    "part": "Phần 1: Nền tảng cơ bản",
+    "title": "Đại từ tân ngữ",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "2.1",
+        "title": "Nhắc người hoặc vật sau động từ",
+        "lead_example": {
+          "en": "Kylie is upstairs. Please call her.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Nếu làm chủ ngữ",
+            "Nếu đứng sau động từ hoặc giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "Can you help me?"
+            ],
+            [
+              "you",
+              "you",
+              "I can help you."
+            ],
+            [
+              "he",
+              "him",
+              "Duc is outside. Please call him."
+            ],
+            [
+              "she",
+              "her",
+              "Kylie is upstairs. Please call her."
+            ],
+            [
+              "it",
+              "it",
+              "The bag is here. I'll get it."
+            ],
+            [
+              "we",
+              "us",
+              "Come with us."
+            ],
+            [
+              "they",
+              "them",
+              "The keys are on the table. I'll get them."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Vị trí",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Sau động từ",
+              "Động từ + đại từ tân ngữ",
+              "Please call her."
+            ]
+          ]
+        },
+        "note": "Cùng một người: làm chủ ngữ thì dùng she, đứng sau động từ thì dùng her (She is upstairs. / Please call her.).",
+        "summary": [
+          "Đổi theo từng cặp: I → me · you → you · he → him · she → her · it → it · we → us · they → them.",
+          "Cùng một người: làm chủ ngữ thì dùng she, đứng sau động từ thì dùng her.",
+          "Nhắc người hoặc vật sau động từ: động từ + me/you/him/her/it/us/them."
+        ]
+      },
+      {
+        "code": "2.2",
+        "title": "Nhắc người hoặc vật sau giới từ",
+        "lead_example": {
+          "en": "Come with us.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Vị trí",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Sau giới từ",
+              "Giới từ + đại từ tân ngữ",
+              "Send it to me."
+            ],
+            [
+              "Sau giới từ",
+              "Giới từ + đại từ tân ngữ",
+              "Come with us."
+            ],
+            [
+              "Sau giới từ",
+              "Giới từ + đại từ tân ngữ",
+              "Sit next to him."
+            ]
+          ]
+        },
+        "note": "Xem bảng đổi dạng chủ ngữ ↔ tân ngữ ở Cách dùng 2.1 (trang công thức chung của bài).",
+        "summary": [
+          "Nhắc người hoặc vật sau giới từ như to, with, next to, for: giới từ + đại từ tân ngữ.",
+          "Sau giới từ dùng me/him/her/us/them, không dùng I/he/she/we/they."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_03",
+    "part": "Phần 1: Nền tảng cơ bản",
+    "title": "Tính từ sở hữu",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "3.1",
+        "title": "Nói đồ thuộc về ai",
+        "lead_example": {
+          "en": "My bag is black.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Người được nói đến",
+            "Tính từ sở hữu",
+            "Đi cùng danh từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I",
+              "my",
+              "my bag",
+              "My bag is black."
+            ],
+            [
+              "you",
+              "your",
+              "your name",
+              "What's your name?"
+            ],
+            [
+              "he",
+              "his",
+              "his bottle",
+              "His bottle is in his bag."
+            ],
+            [
+              "she",
+              "her",
+              "her bag",
+              "Her bag is blue."
+            ],
+            [
+              "it",
+              "its",
+              "its name",
+              "This is our cat. Its name is Coco."
+            ],
+            [
+              "we",
+              "our",
+              "our children",
+              "These are our children, Kylie and Kevin."
+            ],
+            [
+              "they",
+              "their",
+              "their bags",
+              "Their bags are here."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tính từ sở hữu + danh từ",
+              "my bag, her name, our children"
+            ],
+            [
+              "Tính từ sở hữu + tính từ mô tả + danh từ",
+              "my blue bag, his small bottle"
+            ]
+          ]
+        },
+        "note": "Chọn her/their... theo người sở hữu, danh từ phía sau cho biết có một hay nhiều món. Its = của nó, khác it's = it is.",
+        "summary": [
+          "Chọn theo người sở hữu: I → my · you → your · he → his · she → her · it → its · we → our · they → their.",
+          "Đứng trước danh từ: tính từ sở hữu + danh từ, hoặc tính từ sở hữu + tính từ mô tả + danh từ.",
+          "Nói đồ thuộc về ai: tính từ sở hữu + tên đồ vật."
+        ]
+      },
+      {
+        "code": "3.2",
+        "title": "Nói quan hệ hoặc thông tin gắn với một người",
+        "lead_example": {
+          "en": "These are our children, Kylie and Kevin.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": null,
+        "note": "Dùng tính từ sở hữu + từ chỉ người thân hoặc thông tin cá nhân (my husband, your name...). Xem bảng chọn tính từ sở hữu ở Cách dùng 3.1.",
+        "summary": [
+          "Nói quan hệ hoặc thông tin gắn với một người: tính từ sở hữu + từ chỉ người thân hoặc thông tin."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_04",
+    "part": "Phần 1: Nền tảng cơ bản",
+    "title": "To be",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "4.1",
+        "title": "Giới thiệu thông tin cá nhân",
+        "lead_example": {
+          "en": "I'm an English teacher.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Dạng đầy đủ",
+            "Dạng rút gọn",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I",
+              "I am",
+              "I'm",
+              "I'm an English teacher."
+            ],
+            [
+              "You",
+              "You are",
+              "You're",
+              "You're ready."
+            ],
+            [
+              "He",
+              "He is",
+              "He's",
+              "He's my husband."
+            ],
+            [
+              "She",
+              "She is",
+              "She's",
+              "She's my daughter."
+            ],
+            [
+              "It",
+              "It is",
+              "It's",
+              "It's on the desk."
+            ],
+            [
+              "We",
+              "We are",
+              "We're",
+              "We're at home."
+            ],
+            [
+              "They",
+              "They are",
+              "They're",
+              "They're by the slide."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tên hoặc danh tính",
+              "Chủ ngữ + am/is/are + tên",
+              "I am Tram."
+            ],
+            [
+              "Nghề nghiệp",
+              "Chủ ngữ + am/is/are + cụm chỉ nghề",
+              "I am an English teacher."
+            ],
+            [
+              "Quan hệ",
+              "Chủ ngữ + am/is/are + cụm chỉ quan hệ",
+              "He is my husband."
+            ],
+            [
+              "Tuổi",
+              "Chủ ngữ + am/is/are + số tuổi",
+              "I am thirty years old."
+            ],
+            [
+              "Quê quán",
+              "Chủ ngữ + am/is/are + from + nơi chốn",
+              "I am from Vietnam."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Chọn be theo chủ ngữ: I am · he/she/it is · you/we/they are.",
+          "Ba dạng câu: Tram is ready. · Tram is not ready. · Is Tram ready?",
+          "Giới thiệu tên, nghề, quan hệ hoặc quê quán: chủ ngữ + am/is/are + thông tin."
+        ]
+      },
+      {
+        "code": "4.2",
+        "title": "Mô tả đặc điểm, tình trạng hoặc cảm xúc",
+        "lead_example": {
+          "en": "I'm tired.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đặc điểm, tình trạng hoặc cảm xúc",
+              "Chủ ngữ + am/is/are + tính từ",
+              "The room is quiet. I am tired."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Tả đặc điểm, tình trạng hoặc cảm xúc: chủ ngữ + am/is/are + tính từ.",
+          "Nói về nhiều người hoặc vật thì dùng are."
+        ]
+      },
+      {
+        "code": "4.3",
+        "title": "Nói người hoặc vật ở đâu",
+        "lead_example": {
+          "en": "The phone is on the desk.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Vị trí",
+              "Chủ ngữ + am/is/are + cụm chỉ vị trí",
+              "The phone is on the desk."
+            ],
+            [
+              "Hỏi vị trí",
+              "Where + am/is/are + chủ ngữ?",
+              "Where is the phone?"
+            ]
+          ]
+        },
+        "note": "Bảng công thức của bài (dùng chung cho cả 3 cách dùng): khẳng định = chủ ngữ + am/is/are + thông tin (Tram is ready.); phủ định = chủ ngữ + am/is/are + not + thông tin (Tram is not ready. / I'm not ready. / He isn't ready. / They aren't ready.); câu hỏi = Am/Is/Are + chủ ngữ + thông tin? (Is Tram ready?), trả lời ngắn dùng dạng đầy đủ (Yes, I am. / Yes, he is. / Yes, they are.).",
+        "summary": [
+          "Nói ở đâu: chủ ngữ + am/is/are + cụm chỉ vị trí.",
+          "Hỏi ở đâu: Where + am/is/are + chủ ngữ?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_05",
+    "part": "Phần 1: Nền tảng cơ bản",
+    "title": "This/that/these/those",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "5.1",
+        "title": "Chỉ một người hoặc vật ở gần, ở xa",
+        "lead_example": {
+          "en": "How much is this shirt?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Số lượng",
+            "Ở gần người nói",
+            "Ở xa người nói"
+          ],
+          "rows": [
+            [
+              "Một người hoặc vật",
+              "this — this shirt",
+              "that — that bag"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "This + danh từ số ít",
+              "How much is this shirt?"
+            ],
+            [
+              "That + danh từ số ít",
+              "Can I see that bag over there?"
+            ]
+          ]
+        },
+        "note": "Giới thiệu người/vật: This is/That is + người/vật (This is my husband, Duc. · That is our car over there.). Câu hỏi: Is this/Is that...? trả lời ngắn bằng it.",
+        "summary": [
+          "Một người hoặc vật: ở gần dùng this, ở xa dùng that.",
+          "Đứng trước danh từ số ít: this/that + danh từ.",
+          "Giới thiệu: This is/That is + người hoặc vật.",
+          "Câu hỏi: Is this/Is that...? trả lời ngắn bằng it."
+        ]
+      },
+      {
+        "code": "5.2",
+        "title": "Chỉ nhiều người hoặc vật ở gần, ở xa",
+        "lead_example": {
+          "en": "These shoes are comfortable.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Số lượng",
+            "Ở gần người nói",
+            "Ở xa người nói"
+          ],
+          "rows": [
+            [
+              "Nhiều người hoặc vật",
+              "these — these shoes",
+              "those — those bags"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "These + danh từ số nhiều",
+              "These shoes are comfortable."
+            ],
+            [
+              "Those + danh từ số nhiều",
+              "Look at those bags. Are they our bags?"
+            ]
+          ]
+        },
+        "note": "Giới thiệu người/vật: These are/Those are + người/vật (These are our children, Kylie and Kevin.). Câu hỏi: Are these/Are those...? trả lời ngắn bằng they.",
+        "summary": [
+          "Nhiều người hoặc vật: ở gần dùng these, ở xa dùng those, đi với danh từ số nhiều và are."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_06",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Danh từ số ít",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "6.1",
+        "title": "Gọi tên một người hoặc một vật",
+        "lead_example": {
+          "en": "We need a chair for our guest.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Số lượng",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Một người hoặc vật",
+              "a/an + danh từ số ít",
+              "a chair, an apple"
+            ],
+            [
+              "Nhấn mạnh số lượng là một",
+              "one + danh từ số ít",
+              "one ticket"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Sau a/an/one, dùng danh từ số ít. Sau two, three, four..., dùng danh từ số nhiều. So sánh: We need one chair. / We need eight chairs.",
+        "summary": [
+          "Một người hoặc vật: a/an hoặc one + danh từ số ít."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_07",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Danh từ số nhiều",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "7.1",
+        "title": "Nói về từ hai người hoặc vật trở lên",
+        "lead_example": {
+          "en": "We need two rooms for four people.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Số lượng",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Từ hai người hoặc vật trở lên",
+              "Số lượng + danh từ số nhiều",
+              "two rooms, four people"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "So sánh: We need one chair. / We need eight chairs.",
+        "summary": [
+          "Từ hai người hoặc vật trở lên, hoặc khi nói chung về một nhóm: dùng danh từ số nhiều.",
+          "Đổi sang số nhiều: phần lớn thêm -s; từ kết thúc -s/-ss/-sh/-ch/-x/-z thêm -es; phụ âm + y đổi y → ies.",
+          "Một số danh từ có dạng số nhiều riêng: child → children · person → people · man → men."
+        ]
+      },
+      {
+        "code": "7.2",
+        "title": "Nói chung về một nhóm người hoặc vật",
+        "lead_example": {
+          "en": "Apples are easy to carry.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều đứng một mình, không có số đếm phía trước",
+              "Apples are easy to carry. Hotels are expensive there."
+            ]
+          ]
+        },
+        "note": "Bảng công thức đổi danh từ sang số nhiều (dùng chung cho cả bài): phần lớn thêm -s (bag→bags); từ kết thúc -s/-ss/-sh/-ch/-x/-z thêm -es (box→boxes, sandwich→sandwiches); một số từ kết thúc -o thêm -es (tomato→tomatoes, nhưng photo→photos); phụ âm+y đổi y→ies (city→cities); nguyên âm+y chỉ thêm -s (boy→boys); từ kết thúc -f/-fe đổi thành -ves (wife→wives, knife→knives, shelf→shelves); một số từ bất quy tắc: child→children, person→people, man→men, woman→women, foot→feet, tooth→teeth; một số từ giữ nguyên dạng: sheep→sheep.",
+        "summary": [
+          "Nói chung về một nhóm người hoặc vật: dùng danh từ số nhiều đứng một mình, không có số đếm phía trước."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_08",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Danh từ không đếm được",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "8.1",
+        "title": "Nói về thứ không đếm từng đơn vị như đồ ăn, nước uống, thông tin hoặc lời khuyên",
+        "lead_example": {
+          "en": "We need water.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Danh từ thường gặp",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "water — nước",
+              "We need water."
+            ],
+            [
+              "milk — sữa",
+              "We have some milk."
+            ],
+            [
+              "rice — gạo, cơm",
+              "Do we have any rice?"
+            ],
+            [
+              "bread — bánh mì",
+              "I'll buy some bread."
+            ],
+            [
+              "paper — giấy",
+              "We need some paper for the printer."
+            ],
+            [
+              "time — thời gian",
+              "We don't have much time."
+            ],
+            [
+              "money — tiền",
+              "We have a little money left."
+            ],
+            [
+              "information — thông tin",
+              "I need some information about the airport bus."
+            ],
+            [
+              "advice — lời khuyên",
+              "Can you give me some advice about buying a laptop?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Không dùng a/an ngay trước và không thêm -s: water, milk, rice, bread, paper, time, money. Khi làm chủ ngữ, danh từ không đếm được đi với is/has (The milk is cold.).",
+        "summary": [
+          "Không dùng a/an ngay trước và không thêm -s cho danh từ không đếm được.",
+          "Khi làm chủ ngữ, danh từ không đếm được đi với is/has."
+        ]
+      },
+      {
+        "code": "8.2",
+        "title": "Nêu lượng bằng đơn vị phù hợp",
+        "lead_example": {
+          "en": "Two bottles of water, please.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "a/an + đơn vị + of + danh từ không đếm được",
+              "a bottle of water · a bag of rice · a piece of paper"
+            ],
+            [
+              "Số lượng + đơn vị số nhiều + of + danh từ không đếm được",
+              "two bottles of water · three bags of rice · four pieces of paper"
+            ]
+          ]
+        },
+        "note": "So sánh cách đếm: một chai nước = one bottle of water, hai chai nước = two bottles of water, một tờ giấy = a piece of paper, hai tờ giấy = two pieces of paper, một ít bánh mì = some bread, hai lát bánh mì = two slices of bread. Số lượng đi với từ chỉ đơn vị (bottles, pieces, slices…), còn danh từ không đếm được (water, paper, bread…) giữ nguyên.",
+        "summary": [
+          "Muốn nói lượng cụ thể, thêm đơn vị: a/an + đơn vị + of + danh từ không đếm được.",
+          "Số lượng + đơn vị số nhiều + of + danh từ: số lượng đi với đơn vị, còn danh từ không đếm được giữ nguyên."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_09",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Have/has · Have got/has got",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "9.1",
+        "title": "Nói mình có đồ gì",
+        "lead_example": {
+          "en": "I have a charger.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I/you/we/they và danh từ số nhiều",
+              "have",
+              "We have two children. · Kylie and Kevin have their bags."
+            ],
+            [
+              "He/she/it và danh từ số ít",
+              "has",
+              "Duc has the key. · The bag has two pockets."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có đồ vật",
+              "Chủ ngữ + have/has + đồ vật",
+              "I have a charger."
+            ]
+          ]
+        },
+        "note": "Khẳng định, phủ định, câu hỏi (dùng chung cho cả 4 cách dùng của bài): I/you/we/they + have, don't have, Do...have...?; He/she/it + has, doesn't have, Does...have...?. Sau do/does/don't/doesn't luôn dùng \"have\" nguyên mẫu. Have got/has got: dạng rút gọn I've got, He's got; phủ định haven't got/hasn't got; câu hỏi Have/Has + chủ ngữ + got...?. Have got chỉ thay cho have khi nói sở hữu, người thân, đặc điểm, bệnh — với hoạt động (have breakfast) và quá khứ (had) chỉ dùng have.",
+        "summary": [
+          "Chọn theo chủ ngữ: I/you/we/they have · he/she/it has.",
+          "Phủ định: don't/doesn't + have. Câu hỏi: Do/Does + chủ ngữ + have...?",
+          "Have got/has got dùng thay have/has khi nói có đồ, người thân, đặc điểm, bệnh; không dùng cho hoạt động hoặc quá khứ."
+        ]
+      },
+      {
+        "code": "9.2",
+        "title": "Nói về gia đình hoặc các mối quan hệ",
+        "lead_example": {
+          "en": "We have two children.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có người thân hoặc mối quan hệ",
+              "Chủ ngữ + have/has + cụm chỉ người",
+              "We have two children."
+            ]
+          ]
+        },
+        "note": "Have got cũng dùng được: I've got a daughter and a son.",
+        "summary": [
+          "Nói về người thân hoặc mối quan hệ: chủ ngữ + have/has + cụm chỉ người."
+        ]
+      },
+      {
+        "code": "9.3",
+        "title": "Mô tả đặc điểm, bộ phận hoặc tiện ích",
+        "lead_example": {
+          "en": "The bag has two pockets.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có đặc điểm, bộ phận hoặc tiện ích",
+              "Chủ ngữ + have/has + đặc điểm/bộ phận/tiện ích",
+              "This bag has two pockets. · The hotel has a pool."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Tả đặc điểm, bộ phận hoặc tiện ích của đồ vật, nơi chốn: chủ ngữ + have/has + thứ đó."
+        ]
+      },
+      {
+        "code": "9.4",
+        "title": "Nói tình trạng sức khỏe thường gặp",
+        "lead_example": {
+          "en": "I have a headache.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có tình trạng sức khỏe thường gặp",
+              "Chủ ngữ + have/has + cụm chỉ tình trạng",
+              "I have a headache. · He has a cold."
+            ]
+          ]
+        },
+        "note": "So sánh have/has với have got/has got: I have a charger. = I've got a charger. · Do you have a charger? = Have you got a charger? · I don't have a charger. = I haven't got a charger. Với mẫu have got/has got, đưa have/has lên đầu để hỏi và thêm \"not\" vào have/has để phủ định.",
+        "summary": [
+          "Nói tình trạng sức khỏe thường gặp: chủ ngữ + have/has + cụm chỉ tình trạng."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_10",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "There is/There are",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "10.1",
+        "title": "Giới thiệu có người hoặc vật ở một nơi",
+        "lead_example": {
+          "en": "There is a desk by the window.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói có gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Một người hoặc vật",
+              "There is + a/an + danh từ số ít + nơi chốn",
+              "There is a desk by the window."
+            ],
+            [
+              "Nhiều người hoặc vật",
+              "There are + danh từ số nhiều + nơi chốn",
+              "There are two chairs in the room."
+            ],
+            [
+              "Một lượng chất hoặc thực phẩm",
+              "There is + danh từ không đếm được + nơi chốn",
+              "There is some milk in the fridge."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Phân biệt với have/has: người/địa điểm có gì thì dùng have/has (The hotel has a gym.); có gì ở một nơi thì dùng There is/are (There is a gym upstairs.). Dạng rút gọn: There is a desk. → There's a desk.",
+        "summary": [
+          "Nói có: There is + danh từ số ít hoặc không đếm được · There are + danh từ số nhiều.",
+          "Người/địa điểm có gì dùng have/has; có gì ở một nơi dùng There is/are."
+        ]
+      },
+      {
+        "code": "10.2",
+        "title": "Hỏi có một địa điểm, tiện ích hoặc đồ cần dùng không",
+        "lead_example": {
+          "en": "Is there a pharmacy near here?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Một người/vật hoặc danh từ không đếm được",
+            "Nhiều người/vật"
+          ],
+          "rows": [
+            [
+              "Câu hỏi",
+              "Is there...? (Is there a desk in the room? · Is there any milk in the fridge?)",
+              "Are there...? (Are there any chairs in the room?)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Hỏi và trả lời ngắn: Is there a pharmacy near here? → Yes, there is. / No, there isn't. · Are there any free tables? → Yes, there are. / No, there aren't.",
+        "summary": [
+          "Hỏi có không: Is there...? hoặc Are there...?"
+        ]
+      },
+      {
+        "code": "10.3",
+        "title": "Báo một nơi không có hoặc không còn thứ gì",
+        "lead_example": {
+          "en": "There isn't any milk in the fridge.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Một người/vật hoặc danh từ không đếm được",
+            "Nhiều người/vật"
+          ],
+          "rows": [
+            [
+              "Phủ định",
+              "There isn't... (There isn't a desk in the room. · There isn't any milk in the fridge.)",
+              "There aren't... (There aren't any chairs in the room.)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dạng rút gọn: There is not a desk. → There isn't a desk. · There are not any chairs. → There aren't any chairs.",
+        "summary": [
+          "Nói không có: There isn't hoặc There aren't."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_11",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Some/any",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "11.1",
+        "title": "Nói có một lượng hoặc một số thứ",
+        "lead_example": {
+          "en": "We have some eggs.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại danh từ",
+            "Với some"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều",
+              "some eggs, some bananas"
+            ],
+            [
+              "Danh từ không đếm được",
+              "some milk, some rice"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói có một số hoặc một lượng",
+              "have/has + some + danh từ",
+              "We have some eggs. · We have some rice."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Nói có một số hoặc một lượng: some + danh từ số nhiều hoặc danh từ không đếm được."
+        ]
+      },
+      {
+        "code": "11.2",
+        "title": "Kiểm tra còn hay có thứ gì không",
+        "lead_example": {
+          "en": "Do we have any eggs?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Kiểm tra có hay không",
+              "Do/Does...have + any + danh từ?",
+              "Do we have any eggs?"
+            ],
+            [
+              "Kiểm tra có gì ở một nơi",
+              "Is/Are there + any + danh từ?",
+              "Is there any milk in the fridge?"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Kiểm tra có hay không: any trong câu hỏi."
+        ]
+      },
+      {
+        "code": "11.3",
+        "title": "Báo không có hoặc không còn",
+        "lead_example": {
+          "en": "We don't have any coffee.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Báo không có hoặc hết",
+              "don't/doesn't have + any + danh từ",
+              "We don't have any coffee."
+            ],
+            [
+              "Báo một nơi không có hoặc hết",
+              "There isn't/aren't + any + danh từ",
+              "There aren't any free tables."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Báo không có hoặc hết: any trong câu phủ định."
+        ]
+      },
+      {
+        "code": "11.4",
+        "title": "Xin hoặc mời một lượng không xác định",
+        "lead_example": {
+          "en": "Can I have some water, please?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Xin một lượng hoặc một số",
+              "Can I have + some + danh từ?",
+              "Can I have some water, please?"
+            ],
+            [
+              "Mời một lượng hoặc một số",
+              "Would you like + some + danh từ?",
+              "Would you like some tea?"
+            ]
+          ]
+        },
+        "note": "Đặt cạnh nhau để so sánh: Do we have any water? (kiểm tra) ↔ Can I have some water? (xin). Is there any tea? (kiểm tra) ↔ Would you like some tea? (mời). Any thường gặp trong câu hỏi kiểm tra và câu phủ định; some thường gặp trong câu khẳng định, lời xin và lời mời.",
+        "summary": [
+          "Xin hoặc mời: some."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_12",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "Much/many",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "12.1",
+        "title": "Hỏi số lượng",
+        "lead_example": {
+          "en": "How many students are coming?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại danh từ",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều đếm được",
+              "many",
+              "many students, many chairs, many tickets"
+            ],
+            [
+              "Danh từ không đếm được",
+              "much",
+              "much milk, much time, much money"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "How many + danh từ số nhiều + …?",
+              "How many students are coming?",
+              "Eight students."
+            ],
+            [
+              "How many + danh từ số nhiều + …?",
+              "How many chairs do we need?",
+              "Ten chairs."
+            ],
+            [
+              "How much + danh từ không đếm được + …?",
+              "How much milk do we need?",
+              "One bottle."
+            ],
+            [
+              "How much + danh từ không đếm được + …?",
+              "How much time do we have?",
+              "Twenty minutes."
+            ]
+          ]
+        },
+        "note": "Much/many thường dùng trong câu phủ định và câu hỏi. Câu khẳng định thường dùng a lot of, như We have a lot of milk.",
+        "summary": [
+          "Chọn theo danh từ đứng sau: many + danh từ số nhiều đếm được · much + danh từ không đếm được.",
+          "Hỏi số lượng: How many + danh từ số nhiều…? · How much + danh từ không đếm được…?"
+        ]
+      },
+      {
+        "code": "12.2",
+        "title": "Nói lượng ít hoặc không nhiều trong câu phủ định",
+        "lead_example": {
+          "en": "We don't have much milk.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Còn ít hoặc không nhiều",
+            "Không có"
+          ],
+          "rows": [
+            [
+              "We don't have much milk.",
+              "We don't have any milk."
+            ],
+            [
+              "We don't have many eggs.",
+              "We don't have any eggs."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "don't/doesn't have + many + danh từ số nhiều",
+              "We don't have many eggs."
+            ],
+            [
+              "don't/doesn't have + much + danh từ không đếm được",
+              "We don't have much milk."
+            ],
+            [
+              "There aren't + many + danh từ số nhiều",
+              "There aren't many places left."
+            ],
+            [
+              "There isn't + much + danh từ không đếm được",
+              "There isn't much time left."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Nói không nhiều: dùng many/much trong câu phủ định.",
+          "Trong câu phủ định: còn ít hoặc không nhiều thì dùng much/many, không có thì dùng any."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_13",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "A few/a little",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "13.1",
+        "title": "Nói có một ít đồ đếm được",
+        "lead_example": {
+          "en": "We have a few eggs.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại danh từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều đếm được",
+              "a few + danh từ số nhiều",
+              "a few eggs · a few seats · a few students"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có một vài món",
+              "We have a few eggs."
+            ],
+            [
+              "Có một vài chỗ trống",
+              "There are a few seats by the window."
+            ]
+          ]
+        },
+        "note": "Giữ cả cụm a few và a little khi diễn đạt ý \"có một ít\" trong bài này.",
+        "summary": [
+          "Có một ít đồ đếm được: a few + danh từ số nhiều."
+        ]
+      },
+      {
+        "code": "13.2",
+        "title": "Nói có một ít chất, thời gian hoặc tiền",
+        "lead_example": {
+          "en": "We have a little time before the class.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại danh từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ không đếm được",
+              "a little + danh từ không đếm được",
+              "a little milk · a little time · a little money"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có một ít thời gian",
+              "We have a little time before the class."
+            ],
+            [
+              "Xin một ít sữa",
+              "Can I have a little milk, please?"
+            ]
+          ]
+        },
+        "note": "Giữ cả cụm a few và a little khi diễn đạt ý \"có một ít\" trong bài này.",
+        "summary": [
+          "Có một ít chất, thời gian hoặc tiền: a little + danh từ không đếm được."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_14",
+    "part": "Phần 2: Danh từ và sở hữu",
+    "title": "A lot of",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "14.1",
+        "title": "Nói có nhiều người, vật hoặc một lượng lớn",
+        "lead_example": {
+          "en": "I have a lot of work today.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại danh từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều đếm được",
+              "a lot of + danh từ số nhiều",
+              "a lot of cafés · a lot of books"
+            ],
+            [
+              "Danh từ không đếm được",
+              "a lot of + danh từ không đếm được",
+              "a lot of work · a lot of water"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Chủ ngữ + have/has + a lot of + danh từ",
+              "I have a lot of work today."
+            ],
+            [
+              "There are + a lot of + danh từ số nhiều",
+              "There are a lot of cafés on this street."
+            ],
+            [
+              "There is + a lot of + danh từ không đếm được",
+              "There is a lot of water in the bottle."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Nói có nhiều: a lot of + danh từ số nhiều hoặc danh từ không đếm được.",
+          "Trong câu: chủ ngữ + have/has + a lot of + danh từ.",
+          "Danh từ số nhiều đi với There are; danh từ không đếm được đi với There is."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_15",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Hiện tại đơn",
+    "relatedTopic": "Thì hiện tại đơn",
+    "usages": [
+      {
+        "code": "15.1",
+        "title": "Kể thói quen hoặc việc lặp lại",
+        "lead_example": {
+          "en": "I prepare my lessons every morning.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "I/you/we/they",
+            "He/she/it"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "động từ nguyên mẫu (I teach English.)",
+              "động từ thêm -s/-es (Tram teaches English.)"
+            ],
+            [
+              "Phủ định",
+              "don't + động từ nguyên mẫu (We don't work on Sundays.)",
+              "doesn't + động từ nguyên mẫu (Duc doesn't work on Sundays.)"
+            ],
+            [
+              "Câu hỏi có/không",
+              "Do + chủ ngữ + động từ nguyên mẫu? (Do you teach children?)",
+              "Does + chủ ngữ + động từ nguyên mẫu? (Does Tram teach children?)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Cách thêm -s/-es: phần lớn thêm -s (work→works); kết thúc -s/-ss/-sh/-ch/-x/-z thêm -es (teach→teaches, wash→washes); kết thúc -o thêm -es (go→goes, do→does); phụ âm+y đổi y→ies (study→studies); nguyên âm+y giữ y, thêm -s (play→plays); have→has. Thường kèm mốc như every morning, on Fridays.",
+        "summary": [
+          "I/you/we/they + động từ nguyên mẫu · he/she/it + động từ thêm -s/-es.",
+          "Phủ định và câu hỏi dùng don't/doesn't, Do/Does, theo sau là động từ nguyên mẫu.",
+          "Kể thói quen hoặc việc lặp lại, thường kèm mốc như every morning, on Fridays."
+        ]
+      },
+      {
+        "code": "15.2",
+        "title": "Nói sự thật hoặc tình trạng hiện tại tương đối ổn định",
+        "lead_example": {
+          "en": "I teach English.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Công việc hiện tại tương đối ổn định",
+              "I teach English."
+            ],
+            [
+              "Chỗ ở hiện tại tương đối ổn định",
+              "We live near the station."
+            ],
+            [
+              "Sở thích hoặc sự thật quen thuộc",
+              "I like tea. Coffee keeps me awake."
+            ]
+          ]
+        },
+        "note": "Với he/she/it, have đổi thành has (không viết haves).",
+        "summary": [
+          "Nói công việc, chỗ ở hoặc sở thích hiện tại tương đối ổn định.",
+          "Nói một sự thật quen thuộc."
+        ]
+      },
+      {
+        "code": "15.3",
+        "title": "Thông báo giờ theo lịch cố định",
+        "lead_example": {
+          "en": "The class starts at six tomorrow.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + am/is/are + thông tin",
+              "Tram is an English teacher."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + am/is/are + not + thông tin",
+              "The classroom isn't noisy."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Am/Is/Are + chủ ngữ + thông tin?",
+              "Are you ready?"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Giờ theo lịch cố định",
+              "The class starts at six tomorrow."
+            ]
+          ]
+        },
+        "note": "Báo giờ theo lịch cố định (tàu, xe, lớp học, giờ mở cửa), kể cả khi nói về ngày mai. Hỏi giờ theo lịch: What time + do/does + chủ ngữ + động từ nguyên mẫu? Sau do/does/don't/doesn't dùng động từ nguyên mẫu; với am/is/are, đưa chính am/is/are lên đầu để hỏi.",
+        "summary": [
+          "Báo giờ theo lịch cố định, kể cả khi nói về ngày mai.",
+          "Hỏi giờ theo lịch: What time + do/does + chủ ngữ + động từ nguyên mẫu?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_16",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Hiện tại tiếp diễn",
+    "relatedTopic": "Thì hiện tại tiếp diễn",
+    "usages": [
+      {
+        "code": "16.1",
+        "title": "Báo việc đang xảy ra tại thời điểm nói",
+        "lead_example": {
+          "en": "I am teaching now.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I",
+              "I am + động từ-ing",
+              "I am teaching."
+            ],
+            [
+              "He/she/it và chủ ngữ số ít",
+              "Chủ ngữ + is + động từ-ing",
+              "Kylie is drawing."
+            ],
+            [
+              "You/we/they và chủ ngữ số nhiều",
+              "Chủ ngữ + are + động từ-ing",
+              "We are waiting outside."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Thêm -ing: phần lớn thêm -ing (read→reading); kết thúc bằng một chữ e câm thì bỏ e (make→making); một số động từ ngắn gấp đôi phụ âm cuối (sit→sitting); kết thúc -ie đổi thành y rồi thêm -ing (lie→lying); kết thúc -y giữ y, thêm -ing (play→playing).",
+        "summary": [
+          "Chủ ngữ + am/is/are + động từ thêm -ing; chọn am/is/are theo chủ ngữ.",
+          "Báo việc đang xảy ra ngay lúc nói, thường kèm now."
+        ]
+      },
+      {
+        "code": "16.2",
+        "title": "Nói việc đang diễn ra trong giai đoạn hiện tại hoặc tình huống tạm thời",
+        "lead_example": {
+          "en": "I am teaching online this week.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Chi tiết giúp hiểu cách dùng"
+          ],
+          "rows": [
+            [
+              "Việc hoặc tình huống tạm thời",
+              "I am teaching online this week.",
+              "This week — tạm đổi cách dạy trong tuần."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Nói việc tạm thời trong giai đoạn này, thường kèm this week, this month."
+        ]
+      },
+      {
+        "code": "16.3",
+        "title": "Báo cuộc hẹn hoặc kế hoạch đã sắp xếp",
+        "lead_example": {
+          "en": "I am seeing the dentist tomorrow.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Chi tiết giúp hiểu cách dùng"
+          ],
+          "rows": [
+            [
+              "Cuộc hẹn tương lai đã sắp xếp",
+              "I am seeing the dentist tomorrow.",
+              "Tomorrow, kèm ngữ cảnh đã đặt lịch khám."
+            ]
+          ]
+        },
+        "note": "Hỏi kế hoạch đã có: What + are you doing + thời gian trong tương lai? Các động từ chỉ trạng thái như like, know, want thường dùng ở hiện tại đơn, không dùng hiện tại tiếp diễn trong những cách nói cơ bản này.",
+        "summary": [
+          "Báo cuộc hẹn hoặc kế hoạch đã sắp xếp, kèm thời gian trong tương lai.",
+          "Hỏi kế hoạch đã có: What + are you doing + thời gian trong tương lai?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_17",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Quá khứ đơn",
+    "relatedTopic": "Thì quá khứ đơn",
+    "usages": [
+      {
+        "code": "17.1",
+        "title": "Kể việc hoặc tình trạng ở một thời điểm đã qua",
+        "lead_example": {
+          "en": "I bought the tickets yesterday.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Khẳng định",
+            "Phủ định"
+          ],
+          "rows": [
+            [
+              "I/he/she/it và chủ ngữ số ít",
+              "was (Tram was at home.)",
+              "was not/wasn't (Tram wasn't well.)"
+            ],
+            [
+              "You/we/they và chủ ngữ số nhiều",
+              "were (The children were tired.)",
+              "were not/weren't (The children weren't at school.)"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + động từ quá khứ",
+              "I bought the tickets yesterday."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + didn't + động từ nguyên mẫu",
+              "I didn't buy the tickets yesterday."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Did + chủ ngữ + động từ nguyên mẫu?",
+              "Did you buy the tickets?"
+            ]
+          ]
+        },
+        "note": "Tạo dạng quá khứ: phần lớn thêm -ed (work→worked); kết thúc bằng -e thêm -d (live→lived); phụ âm+y đổi y→ied (study→studied); nguyên âm+y giữ y, thêm -ed (play→played); một số động từ ngắn gấp đôi phụ âm cuối (stop→stopped); động từ bất quy tắc có dạng riêng (go→went, buy→bought, have→had).",
+        "summary": [
+          "was đi với I/he/she/it · were đi với you/we/they; phủ định wasn't/weren't; hỏi đưa was/were lên đầu.",
+          "Động từ thường: khẳng định dùng động từ quá khứ; phủ định và câu hỏi dùng didn't/Did + động từ nguyên mẫu.",
+          "Kể một việc hoặc tình trạng ở một thời điểm đã qua, thường kèm yesterday, last night."
+        ]
+      },
+      {
+        "code": "17.2",
+        "title": "Kể chuỗi sự kiện đã xảy ra",
+        "lead_example": {
+          "en": "I missed the bus. Then I called a taxi.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Chuỗi sự kiện đã xảy ra",
+              "We arrived, checked in and had lunch."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Kể chuỗi sự kiện đã xảy ra: mọi động từ đều ở dạng quá khứ, theo đúng thứ tự."
+        ]
+      },
+      {
+        "code": "17.3",
+        "title": "Kể thói quen trong một giai đoạn đã kết thúc",
+        "lead_example": {
+          "en": "I walked to school every day when I was a child.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Thói quen trong giai đoạn đã kết thúc",
+              "I walked to school every day when I was a child."
+            ]
+          ]
+        },
+        "note": "Sau did/didn't dùng động từ nguyên mẫu. Với was/were, đưa chính was/were lên đầu để hỏi.",
+        "summary": [
+          "Kể thói quen trong một giai đoạn đã kết thúc, thường kèm when I was a child, when I lived with my parents."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_18",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Will",
+    "relatedTopic": "Thì tương lai đơn",
+    "usages": [
+      {
+        "code": "18.1",
+        "title": "Đưa ra quyết định ngay lúc nói",
+        "lead_example": {
+          "en": "I will have the chicken soup, please.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + will + động từ nguyên mẫu",
+              "I will send the exercises tonight."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + will not + động từ nguyên mẫu",
+              "I will not forget."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Will + chủ ngữ + động từ nguyên mẫu?",
+              "Will you be at home tonight?"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dạng rút gọn: I will → I'll, We will → We'll, will not → won't. Trong hội thoại tự nhiên, will thường được nói và viết thành dạng rút gọn.",
+        "summary": [
+          "Khẳng định: mọi chủ ngữ dùng will + động từ nguyên mẫu.",
+          "Quyết định ngay lúc nói, khi vừa biết thông tin mới hoặc khi gọi món."
+        ]
+      },
+      {
+        "code": "18.2",
+        "title": "Đề nghị giúp hoặc hứa làm gì",
+        "lead_example": {
+          "en": "I'll carry that bag for you.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Ngữ cảnh"
+          ],
+          "rows": [
+            [
+              "Đề nghị giúp hoặc hứa",
+              "I'll carry that bag for you. · I'll send the exercises tonight.",
+              "Chủ động giúp hoặc cam kết làm việc gì."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Đề nghị giúp hoặc hứa làm gì: will + động từ nguyên mẫu."
+        ]
+      },
+      {
+        "code": "18.3",
+        "title": "Nêu dự đoán hoặc ý kiến về tương lai",
+        "lead_example": {
+          "en": "I think you will like this dish.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Ngữ cảnh"
+          ],
+          "rows": [
+            [
+              "Dự đoán theo ý kiến",
+              "I think you will like this dish.",
+              "Người nói dự đoán dựa vào hiểu biết của mình."
+            ]
+          ]
+        },
+        "note": "Cần be khi cần động từ to be, như will be ready, won't be late. Kế hoạch đã sắp xếp hoặc đã đặt lịch thì không mặc định dùng will.",
+        "summary": [
+          "Nêu dự đoán hoặc ý kiến về tương lai, thường kèm I think, I'm sure."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_19",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Be going to",
+    "relatedTopic": "Thì tương lai gần",
+    "usages": [
+      {
+        "code": "19.1",
+        "title": "Nói ý định đã có trước lúc nói",
+        "lead_example": {
+          "en": "I am going to learn to drive.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I",
+              "I am going to + động từ nguyên mẫu",
+              "I am going to prepare the lesson."
+            ],
+            [
+              "He/she/it và chủ ngữ số ít",
+              "Chủ ngữ + is going to + động từ nguyên mẫu",
+              "Duc is going to make soup."
+            ],
+            [
+              "You/we/they và chủ ngữ số nhiều",
+              "Chủ ngữ + are going to + động từ nguyên mẫu",
+              "We are going to visit the museum."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Vừa quyết định thì dùng will (The bus isn't coming. I'll book a taxi.); đã có ý định từ trước thì dùng be going to (I am going to learn to drive this summer.).",
+        "summary": [
+          "Khẳng định: chủ ngữ + am/is/are + going to + động từ nguyên mẫu.",
+          "Nói ý định đã có trước lúc nói."
+        ]
+      },
+      {
+        "code": "19.2",
+        "title": "Dự đoán dựa trên dấu hiệu đang thấy",
+        "lead_example": {
+          "en": "It is going to rain.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ",
+            "Ngữ cảnh"
+          ],
+          "rows": [
+            [
+              "Dự đoán từ dấu hiệu đang thấy",
+              "It is going to rain.",
+              "Đang nhìn thấy nhiều mây đen."
+            ]
+          ]
+        },
+        "note": "So sánh các cách nói tương lai: vừa quyết định dùng will (The bus isn't coming. I'll book a taxi.); đã có ý định dùng am/is/are going to (I am going to learn to drive this summer.); cuộc hẹn đã sắp xếp dùng am/is/are + động từ-ing (I am seeing the dentist tomorrow.); giờ theo lịch cố định dùng hiện tại đơn (The train leaves at seven tomorrow.). Going to + động từ khác go to + nơi chốn.",
+        "summary": [
+          "Dự đoán từ dấu hiệu đang thấy hoặc thông tin đang có."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_20",
+    "part": "Phần 3: Các thì cơ bản và cách nói về thời gian",
+    "title": "Hiện tại hoàn thành",
+    "relatedTopic": "Thì hiện tại hoàn thành",
+    "usages": [
+      {
+        "code": "20.1",
+        "title": "Hỏi hoặc kể một người đã từng làm gì tính đến bây giờ",
+        "lead_example": {
+          "en": "Have you ever been to Hue?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "I/you/we/they và chủ ngữ số nhiều",
+              "Chủ ngữ + have + V3",
+              "I have sent the exercises."
+            ],
+            [
+              "He/she/it và chủ ngữ số ít",
+              "Chủ ngữ + has + V3",
+              "Duc has packed the bags."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Khi nói đã từng đến một nơi, dùng been to (đã đi và đã về), như Have you ever been to Hue? Còn gone to nghĩa là đã đi và chưa về, như Duc has gone to the supermarket. Với mốc quá khứ đã kết thúc như yesterday, last week, in 2024, dùng quá khứ đơn.",
+        "summary": [
+          "have/has + V3, he/she/it dùng has.",
+          "Hỏi hoặc kể trải nghiệm tính đến bây giờ: câu hỏi thường dùng ever, chưa từng thì dùng never."
+        ]
+      },
+      {
+        "code": "20.2",
+        "title": "Báo việc đã hoàn thành hoặc kết quả có liên quan đến hiện tại",
+        "lead_example": {
+          "en": "I have just sent the exercises.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Vừa làm xong",
+              "Chủ ngữ + have/has + just + V3",
+              "I have just sent the exercises."
+            ],
+            [
+              "Đã làm xong",
+              "Chủ ngữ + have/has + already + V3",
+              "I have already packed the bags."
+            ],
+            [
+              "Hỏi đã làm xong chưa",
+              "Have/Has + chủ ngữ + V3 + yet?",
+              "Have you packed the bags yet?"
+            ],
+            [
+              "Vẫn chưa làm xong",
+              "Chủ ngữ + haven't/hasn't + V3 + yet",
+              "I haven't packed the bags yet."
+            ]
+          ]
+        },
+        "note": "ever, never, just, already đứng trước V3; yet đứng cuối câu, trong câu hỏi và câu phủ định.",
+        "summary": [
+          "Báo việc vừa xong hoặc đã xong: have/has + just/already + V3.",
+          "Báo kết quả còn liên quan đến bây giờ."
+        ]
+      },
+      {
+        "code": "20.3",
+        "title": "Nói một tình trạng bắt đầu trước đây và vẫn tiếp tục đến hiện tại",
+        "lead_example": {
+          "en": "We have lived here for three years.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tình trạng kéo dài đến nay",
+              "Chủ ngữ + have/has + V3 + for/since + thời gian",
+              "We have lived here for three years."
+            ]
+          ]
+        },
+        "note": "for + khoảng thời gian (for three years) · since + mốc bắt đầu (since June). Hỏi bao lâu: How long + have/has...? So sánh với quá khứ đơn: We have lived here for three years (hiện vẫn sống) ↔ We lived there for three years (đã kết thúc).",
+        "summary": [
+          "Nói tình trạng bắt đầu trước đây và vẫn còn đến nay; hỏi bao lâu dùng How long + have/has...?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_21",
+    "part": "Phần 4: Khả năng, yêu cầu, lời khuyên và lời mời",
+    "title": "Can/can't",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "21.1",
+        "title": "Nói khả năng làm được hoặc chưa làm được một việc",
+        "lead_example": {
+          "en": "Tram can speak English.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khẳng định",
+              "Chủ ngữ + can + động từ nguyên mẫu",
+              "Tram can speak English."
+            ],
+            [
+              "Phủ định",
+              "Chủ ngữ + can't + động từ nguyên mẫu",
+              "Kevin can't swim yet."
+            ],
+            [
+              "Câu hỏi có/không",
+              "Can + chủ ngữ + động từ nguyên mẫu?",
+              "Can Kylie swim?"
+            ]
+          ]
+        },
+        "note": "Không thêm -s, -ing hoặc to vào động từ ngay sau can/can't. Dạng đầy đủ của can't là cannot. Trả lời ngắn bằng can/can't.",
+        "summary": [
+          "Khả năng: can/can't + động từ nguyên mẫu, mọi chủ ngữ dùng cùng một dạng."
+        ]
+      },
+      {
+        "code": "21.2",
+        "title": "Xin phép, cho phép hoặc nói điều không được phép",
+        "lead_example": {
+          "en": "Can I use your pen?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Xin phép làm gì",
+              "Can I/we + động từ?",
+              "Can I use your pen? · Can we sit here?"
+            ],
+            [
+              "Cho phép làm gì",
+              "You can + động từ",
+              "You can park behind the building."
+            ],
+            [
+              "Nói điều không được phép",
+              "You can't + động từ",
+              "You can't park here."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Xin phép: Can I/we + động từ? Cho phép hoặc không được phép: You can/can't + động từ."
+        ]
+      },
+      {
+        "code": "21.3",
+        "title": "Nhờ người khác làm một việc",
+        "lead_example": {
+          "en": "Can you send me the address?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Mẫu thường dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nhờ người khác làm gì",
+              "Can you + động từ?",
+              "Can you send me the address?"
+            ]
+          ]
+        },
+        "note": "Phân biệt theo ngữ cảnh: Can you swim? hỏi khả năng; Can I swim here? xin phép; Can you open the door? nhờ việc.",
+        "summary": [
+          "Nhờ ai làm gì: Can you + động từ?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_22",
+    "part": "Phần 4: Khả năng, yêu cầu, lời khuyên và lời mời",
+    "title": "Must/have to · Mustn't — Don't have to",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "22.1",
+        "title": "Nói việc cần hoặc bắt buộc phải làm",
+        "lead_example": {
+          "en": "You must show your passport.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Chủ ngữ",
+            "Khẳng định",
+            "Không bắt buộc"
+          ],
+          "rows": [
+            [
+              "I/you/we/they và chủ ngữ số nhiều",
+              "have to + động từ (I have to leave at four.)",
+              "don't have to + động từ (I don't have to leave now.)"
+            ],
+            [
+              "He/she/it và chủ ngữ số ít",
+              "has to + động từ (Tram has to leave at four.)",
+              "doesn't have to + động từ (Tram doesn't have to leave now.)"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Must giữ nguyên với mọi chủ ngữ. Câu hỏi: Do/Does + chủ ngữ + have to + động từ? Khi phân biệt must và have to, cần dựa vào ngữ cảnh vì cả hai đều có thể diễn đạt sự bắt buộc.",
+        "summary": [
+          "Bắt buộc: must + động từ, hoặc have to/has to + động từ."
+        ]
+      },
+      {
+        "code": "22.2",
+        "title": "Nói điều bị cấm",
+        "lead_example": {
+          "en": "You mustn't take photos here.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói điều bị cấm",
+              "Chủ ngữ + mustn't + động từ nguyên mẫu",
+              "We mustn't run by the pool."
+            ]
+          ]
+        },
+        "note": "Must giữ nguyên với mọi chủ ngữ. Mustn't là dạng rút gọn của must not.",
+        "summary": [
+          "Bị cấm: mustn't + động từ."
+        ]
+      },
+      {
+        "code": "22.3",
+        "title": "Nói việc không bắt buộc, người nghe có thể tự chọn",
+        "lead_example": {
+          "en": "You don't have to print the ticket.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Không bắt buộc làm",
+              "don't/doesn't have to + động từ",
+              "You don't have to print the ticket."
+            ]
+          ]
+        },
+        "note": "Đừng nhầm: mustn't là không được làm, don't have to là không cần làm. You mustn't take photos here. ↔ You don't have to print the ticket. Sau does/doesn't dùng have to.",
+        "summary": [
+          "Không bắt buộc: don't/doesn't have to + động từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_23",
+    "part": "Phần 4: Khả năng, yêu cầu, lời khuyên và lời mời",
+    "title": "Should/shouldn't",
+    "relatedTopic": "Động từ khuyết thiếu",
+    "usages": [
+      {
+        "code": "23.1",
+        "title": "Xin lời khuyên",
+        "lead_example": {
+          "en": "What should I do?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn hỏi",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nên làm gì",
+              "What should...?",
+              "What should I do to improve my listening?"
+            ],
+            [
+              "Nên đi đâu",
+              "Where should...?",
+              "Where should we meet?"
+            ],
+            [
+              "Nên làm lúc nào",
+              "When should...?",
+              "When should we book the tickets?"
+            ],
+            [
+              "Nên đi lúc mấy giờ",
+              "What time should...?",
+              "What time should we leave?"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Xin lời khuyên: Should + chủ ngữ + động từ? hoặc từ hỏi + should + chủ ngữ + động từ?"
+        ]
+      },
+      {
+        "code": "23.2",
+        "title": "Khuyên nên làm một việc",
+        "lead_example": {
+          "en": "We should book the tickets early.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đây là việc nên làm",
+              "You should arrive early."
+            ],
+            [
+              "Đây là việc bắt buộc",
+              "You must show your ID."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Khuyên nên làm: should + động từ nguyên mẫu, mọi chủ ngữ dùng cùng một dạng.",
+          "Lời khuyên dùng should; việc bắt buộc dùng must."
+        ]
+      },
+      {
+        "code": "23.3",
+        "title": "Khuyên tránh làm một việc",
+        "lead_example": {
+          "en": "You shouldn't wait until the last minute.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Khuyên tránh làm",
+              "Chủ ngữ + shouldn't + động từ nguyên mẫu",
+              "You shouldn't wait until the last minute."
+            ]
+          ]
+        },
+        "note": "Shouldn't là dạng rút gọn của should not. Động từ ngay sau should/shouldn't giữ nguyên mẫu.",
+        "summary": [
+          "Khuyên tránh làm: shouldn't + động từ nguyên mẫu."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_24",
+    "part": "Phần 4: Khả năng, yêu cầu, lời khuyên và lời mời",
+    "title": "Let's/let's not",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "24.1",
+        "title": "Rủ hoặc đề xuất làm cùng nhau",
+        "lead_example": {
+          "en": "Let's go for a walk.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Rủ cùng làm",
+              "Let's + động từ nguyên mẫu",
+              "Let's go for a walk."
+            ],
+            [
+              "Đề xuất cùng ở trạng thái nào đó",
+              "Let's be + tính từ",
+              "Let's be quiet. The children are asleep."
+            ]
+          ]
+        },
+        "note": "Let's mang ý \"chúng ta hãy...\", nên lời đề xuất bao gồm cả người nói. Viết let's có dấu nháy, khác lets.",
+        "summary": [
+          "Rủ cùng làm: Let's + động từ nguyên mẫu. Đề xuất cùng ở một trạng thái: Let's be + tính từ."
+        ]
+      },
+      {
+        "code": "24.2",
+        "title": "Đề xuất cả nhóm tránh một việc",
+        "lead_example": {
+          "en": "Let's not leave too late.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đề xuất cùng tránh làm",
+              "Let's not + động từ nguyên mẫu",
+              "Let's not leave too late."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Đề xuất cùng tránh làm: Let's not + động từ nguyên mẫu."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_25",
+    "part": "Phần 4: Khả năng, yêu cầu, lời khuyên và lời mời",
+    "title": "Would like",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "25.1",
+        "title": "Nói điều muốn có một cách lịch sự",
+        "lead_example": {
+          "en": "I would like a coffee, please.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Muốn có một món hoặc thứ gì",
+              "Chủ ngữ + would like + danh từ",
+              "I would like some tea."
+            ]
+          ]
+        },
+        "note": "Dạng rút gọn của would like là 'd like: I'd like a coffee, please. · We'd like to book a room. Khi gọi đồ uống, a coffee nghĩa là một cốc cà phê, two teas là hai cốc trà.",
+        "summary": [
+          "Muốn có một thứ: would like + danh từ."
+        ]
+      },
+      {
+        "code": "25.2",
+        "title": "Nói điều muốn làm một cách lịch sự",
+        "lead_example": {
+          "en": "I would like to book a room.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Muốn làm một việc",
+              "Chủ ngữ + would like + to + động từ nguyên mẫu",
+              "I would like to book a room."
+            ]
+          ]
+        },
+        "note": "Khi nói việc muốn làm, dùng would like to + động từ nguyên mẫu; khi nói món muốn có, đặt danh từ ngay sau would like.",
+        "summary": [
+          "Muốn làm một việc: would like to + động từ nguyên mẫu."
+        ]
+      },
+      {
+        "code": "25.3",
+        "title": "Mời đồ ăn, thức uống hoặc mời tham gia",
+        "lead_example": {
+          "en": "Would you like some tea?",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Mời một món",
+              "Would you like + danh từ?",
+              "Would you like some tea?"
+            ],
+            [
+              "Mời làm một việc",
+              "Would you like + to + động từ nguyên mẫu?",
+              "Would you like to join us?"
+            ]
+          ]
+        },
+        "note": "Đáp lại lời mời: mời một món thì đáp Yes, please./No, thank you.; mời làm một việc thì đáp I'd love to./I'd love to, but... Đối chiếu like và would like: like + danh từ/động từ-ing nói sở thích (I like tea.); would like + danh từ/to + động từ nói mong muốn lịch sự (I would like some tea.).",
+        "summary": [
+          "Mời: Would you like + danh từ? hoặc Would you like to + động từ nguyên mẫu?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_26",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "Tính từ",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "26.1",
+        "title": "Mô tả để chỉ đúng người hoặc vật",
+        "lead_example": {
+          "en": "I need two small boxes.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Mô tả để chỉ đúng người hoặc vật",
+              "Tính từ + danh từ",
+              "the blue bag · two small boxes"
+            ]
+          ]
+        },
+        "note": "Tính từ giữ nguyên khi số lượng thay đổi: a small box · two small boxes.",
+        "summary": [
+          "Chỉ đúng người hoặc vật: tính từ đứng trước danh từ."
+        ]
+      },
+      {
+        "code": "26.2",
+        "title": "Nói đặc điểm của người hoặc vật",
+        "lead_example": {
+          "en": "The room is bright.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Tính từ đứng trước danh từ",
+            "Tính từ đứng sau be"
+          ],
+          "rows": [
+            [
+              "It's a quiet room.",
+              "The room is quiet."
+            ],
+            [
+              "These are comfortable shoes.",
+              "These shoes are comfortable."
+            ]
+          ]
+        },
+        "note": "Phủ định và câu hỏi với be: The room isn't quiet. · Is the room quiet?",
+        "summary": [
+          "Nói đặc điểm: chủ ngữ + am/is/are + tính từ.",
+          "Hai vị trí: tính từ đứng trước danh từ, hoặc đứng sau be."
+        ]
+      },
+      {
+        "code": "26.3",
+        "title": "Nói cảm xúc hoặc tình trạng",
+        "lead_example": {
+          "en": "I am tired.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói cảm xúc hoặc tình trạng",
+              "Chủ ngữ + am/is/are + tính từ",
+              "I am tired. · The children are ready."
+            ]
+          ]
+        },
+        "note": "Hỏi cảm xúc hoặc tình trạng: How + am/is/are + chủ ngữ? (How are you? — I'm tired.)",
+        "summary": [
+          "Nói cảm xúc hoặc tình trạng: chủ ngữ + am/is/are + tính từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_27",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "Trạng từ chỉ cách làm",
+    "relatedTopic": "Trạng từ",
+    "usages": [
+      {
+        "code": "27.1",
+        "title": "Nói một việc được làm như thế nào",
+        "lead_example": {
+          "en": "Kylie speaks clearly.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Cấu trúc thường gặp",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Chủ ngữ + động từ + trạng từ",
+              "Kylie speaks clearly."
+            ],
+            [
+              "Chủ ngữ + động từ + người/vật + trạng từ",
+              "Duc carries the box carefully."
+            ]
+          ]
+        },
+        "note": "Cách tạo trạng từ: thường thêm -ly (slow→slowly); phụ âm+y đổi y→ily (easy→easily); dạng riêng good→well; giữ nguyên fast→fast, hard→hard. Tính từ tả người hoặc vật, trạng từ tả cách làm: Duc is a careful driver. · Duc drives carefully.",
+        "summary": [
+          "Nói việc được làm thế nào: chủ ngữ + động từ + trạng từ.",
+          "Trạng từ đứng sau động từ; nếu có người/vật nhận hành động thì đứng sau cụm đó."
+        ]
+      },
+      {
+        "code": "27.2",
+        "title": "Hướng dẫn hoặc nhờ ai làm theo một cách",
+        "lead_example": {
+          "en": "Please speak slowly.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Cấu trúc thường gặp",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Please + động từ + trạng từ",
+              "Please speak slowly."
+            ],
+            [
+              "Please + động từ + người/vật + trạng từ",
+              "Please carry this box carefully."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Hướng dẫn hoặc nhờ: Please + động từ (+ người/vật) + trạng từ."
+        ]
+      },
+      {
+        "code": "27.3",
+        "title": "Nhận xét một kỹ năng hoặc cách làm",
+        "lead_example": {
+          "en": "You cook well.",
+          "vi": null
+        },
+        "rule_table": null,
+        "pattern_table": {
+          "columns": [
+            "Mô tả người hoặc vật bằng tính từ",
+            "Mô tả cách làm bằng trạng từ"
+          ],
+          "rows": [
+            [
+              "Duc is a careful driver.",
+              "Duc drives carefully."
+            ],
+            [
+              "Duc is a good cook.",
+              "Duc cooks well."
+            ]
+          ]
+        },
+        "note": "Khi có người/vật nhận hành động, đặt trạng từ sau cụm đó: read the question carefully · carry the box carefully.",
+        "summary": [
+          "Nhận xét kỹ năng hoặc cách làm: chủ ngữ + động từ + trạng từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_28",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "So sánh hơn",
+    "relatedTopic": "So sánh hơn",
+    "usages": [
+      {
+        "code": "28.1",
+        "title": "So hai người, vật hoặc phương án theo một đặc điểm",
+        "lead_example": {
+          "en": "This hotel is cheaper than the other one.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại tính từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tính từ ngắn, thường có một âm tiết",
+              "A + be + tính từ-er + than + B",
+              "The blue bag is bigger than the black one."
+            ],
+            [
+              "Tính từ dài, thường có từ hai âm tiết trở lên (trừ tính từ hai âm tiết kết thúc bằng phụ âm + y)",
+              "A + be + more + tính từ + than + B",
+              "A taxi is more convenient than the bus."
+            ],
+            [
+              "Tính từ hai âm tiết kết thúc bằng phụ âm + y",
+              "A + be + tính từ đổi y thành -ier + than + B",
+              "This chair is heavier than that one."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Which hotel is cheaper?",
+              "This hotel is cheaper than the other one."
+            ],
+            [
+              "Is the blue bag bigger than the black one?",
+              "Yes, it is."
+            ]
+          ]
+        },
+        "note": "Chọn -er hoặc more theo từ, ví dụ cheaper, more expensive. Khi nêu đối tượng được so sánh, dùng than, không phải then.",
+        "summary": [
+          "Tính từ ngắn: tính từ thêm -er + than. · Tính từ dài: more + tính từ + than.",
+          "Biến đổi: thêm -er (cheap → cheaper), đổi y → ier (heavy → heavier); dạng riêng: good → better, bad → worse.",
+          "So hai đối tượng theo một đặc điểm: A + be + dạng so sánh hơn + than + B."
+        ]
+      },
+      {
+        "code": "28.2",
+        "title": "So cách thực hiện hành động",
+        "lead_example": {
+          "en": "The train gets there faster than the bus.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại trạng từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Trạng từ có dạng -ly",
+              "Động từ + more + trạng từ + than…",
+              "Tram speaks more clearly than before."
+            ],
+            [
+              "Một số trạng từ ngắn",
+              "Động từ + trạng từ-er + than…",
+              "The train gets there faster than the bus."
+            ],
+            [
+              "Well",
+              "Động từ + better + than…",
+              "This printer works better than the old one."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Which gets there faster, the train or the bus?",
+              "The train gets there faster."
+            ]
+          ]
+        },
+        "note": "Bảng công thức của bài (dùng chung cho cả 2 cách dùng): cách đổi tính từ sang so sánh hơn — cheap→cheaper (thêm -er), nice→nicer (đã có -e, thêm -r), big→bigger (gấp đôi phụ âm cuối, từ ngắn), heavy→heavier (đổi y→ier), careful→more careful, famous→more famous, quiet→quieter (một số tính từ hai âm tiết vẫn thêm -er), expensive→more expensive, comfortable→more comfortable; dạng riêng: good→better, bad→worse.",
+        "summary": [
+          "So cách làm: more + trạng từ + than, hoặc trạng từ ngắn thêm -er + than.",
+          "Dạng riêng: well → better.",
+          "Nêu rõ hai đối tượng đang so sánh; dùng than, không phải then."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_29",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "So sánh nhất",
+    "relatedTopic": "So sánh nhất",
+    "usages": [
+      {
+        "code": "29.1",
+        "title": "Chỉ người, vật hoặc phương án có mức cao nhất hoặc thấp nhất trong một nhóm",
+        "lead_example": {
+          "en": "This hotel is the cheapest.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại tính từ",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tính từ ngắn",
+              "Chủ ngữ + be + the + tính từ-est",
+              "This hotel is the cheapest."
+            ],
+            [
+              "Tính từ dài, thường có từ hai âm tiết trở lên (trừ tính từ hai âm tiết kết thúc bằng phụ âm + y)",
+              "Chủ ngữ + be + the most + tính từ",
+              "This chair is the most comfortable."
+            ],
+            [
+              "Tính từ hai âm tiết kết thúc bằng phụ âm + y",
+              "Chủ ngữ + be + the + tính từ đổi y thành -iest",
+              "This bag is the heaviest."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Dạng gốc/so sánh hơn/so sánh nhất thường gặp: cheap-cheaper-the cheapest, nice-nicer-the nicest, big-bigger-the biggest, heavy-heavier-the heaviest, careful-more careful-the most careful, famous-more famous-the most famous, quiet-quieter-the quietest, expensive-more expensive-the most expensive, comfortable-more comfortable-the most comfortable, good-better-the best, bad-worse-the worst.",
+        "summary": [
+          "Tính từ ngắn: the + tính từ thêm -est. · Tính từ dài: the most + tính từ.",
+          "Biến đổi: đổi y thành -iest (heavy → the heaviest); dạng riêng: good → the best, bad → the worst.",
+          "Nói rõ nhóm đang so sánh: in + nơi/nhóm, hoặc of the three."
+        ]
+      },
+      {
+        "code": "29.2",
+        "title": "Chỉ ai hoặc cách nào thực hiện một việc ở mức nổi bật nhất trong nhóm",
+        "lead_example": {
+          "en": "The train gets there fastest.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Động từ + trạng từ-est",
+              "Of the three options, the train gets there fastest."
+            ],
+            [
+              "Động từ + most + trạng từ",
+              "In the third recording, you speak most clearly."
+            ],
+            [
+              "Động từ + best",
+              "Of these three printers, this one works best."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Which gets there fastest?",
+              "The train gets there fastest."
+            ]
+          ]
+        },
+        "note": "Bảng công thức của bài (dùng chung cho cả bài): nói rõ nhóm đang so sánh bằng …the + so sánh nhất + in + nơi/nhóm (This is the biggest room in the hotel.), …the + so sánh nhất + of the three (This bag is the lightest of the three.), hoặc …the + so sánh nhất + danh từ (This is the shortest route.).",
+        "summary": [
+          "So cách làm trong nhóm: trạng từ thêm -est, most + trạng từ, hoặc best.",
+          "Với tính từ so sánh nhất dùng the; trạng từ so sánh nhất (runs fastest, works best) thường dùng trực tiếp, không ép thêm the."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_30",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "So sánh ngang bằng",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "30.1",
+        "title": "Nói hai người hoặc vật có mức tương đương theo một đặc điểm",
+        "lead_example": {
+          "en": "The blue bag is as light as the black one.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hai vật có mức độ tương đương",
+              "A + be + as + tính từ + as + B",
+              "The blue bag is as light as the black one."
+            ],
+            [
+              "Hai người làm việc với mức tương đương",
+              "Chủ ngữ + động từ + as + trạng từ + as…",
+              "Duc types as quickly as Tram."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Đồng ý",
+            "Phủ định"
+          ],
+          "rows": [
+            [
+              "Is this bag as light as that one?",
+              "Yes, it is.",
+              "No, it isn't."
+            ],
+            [
+              "Can you type as fast as Tram?",
+              "Yes, I can.",
+              "No, I can't."
+            ]
+          ]
+        },
+        "note": "Giữa as…as, dùng dạng gốc của tính từ hoặc trạng từ như light, quiet, fast, kể cả với tính từ dài như comfortable.",
+        "summary": [
+          "Ngang bằng: as + tính từ dạng gốc + as.",
+          "So cách làm ngang bằng: động từ + as + trạng từ + as."
+        ]
+      },
+      {
+        "code": "30.2",
+        "title": "Nói một người hoặc vật có mức thấp hơn đối tượng được so sánh",
+        "lead_example": {
+          "en": "This room isn't as quiet as the other room.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Một vật có mức độ thấp hơn",
+              "A + be + not as + tính từ + as + B",
+              "This room isn't as quiet as the other room."
+            ],
+            [
+              "Một người chưa làm được ở mức như người khác",
+              "Chủ ngữ + can't + động từ + as + trạng từ + as…",
+              "I can't type as fast as you."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hai túi nhẹ như nhau",
+              "This bag is as light as that one."
+            ],
+            [
+              "Túi này không nhẹ bằng túi kia",
+              "This bag isn't as light as that one."
+            ],
+            [
+              "Túi này nhẹ hơn túi kia",
+              "This bag is lighter than that one."
+            ]
+          ]
+        },
+        "note": "Giữ tính từ hoặc trạng từ ở dạng gốc giữa hai từ as, kể cả ở câu phủ định; phủ định đặt \"not\" trước cụm as...as.",
+        "summary": [
+          "Mức thấp hơn: not as + tính từ + as.",
+          "So cách làm: động từ + as + trạng từ + as; chưa làm được bằng thì dùng can't."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_31",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "Too",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "31.1",
+        "title": "Nói mức độ vượt quá mức phù hợp hoặc mong muốn",
+        "lead_example": {
+          "en": "The music is too loud.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Mẫu",
+            "Ý nghĩa",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "very + tính từ",
+              "Mức độ cao",
+              "The bag is very heavy, but I can carry it."
+            ],
+            [
+              "too + tính từ",
+              "Vượt mức phù hợp với tình huống",
+              "The bag is too heavy for me to carry."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Quá mức về một đặc điểm",
+              "too + tính từ",
+              "The music is too loud."
+            ],
+            [
+              "Quá mức về cách thực hiện",
+              "Động từ + too + trạng từ",
+              "You're speaking too quickly."
+            ],
+            [
+              "Quá mức đối với một người/nhóm",
+              "too + tính từ + for + người/nhóm",
+              "This room is too small for us."
+            ]
+          ]
+        },
+        "note": "Too cho thấy mức độ đang gây trở ngại hoặc không phù hợp với nhu cầu, khác với very chỉ nói mức độ cao.",
+        "summary": [
+          "Quá mức: too + tính từ, hoặc động từ + too + trạng từ.",
+          "Quá mức đối với ai: too + tính từ + for + người/nhóm."
+        ]
+      },
+      {
+        "code": "31.2",
+        "title": "Giải thích trở ngại hoặc việc không làm được",
+        "lead_example": {
+          "en": "The soup is too hot to eat.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Quá mức để làm một việc",
+              "too + tính từ + to + động từ nguyên mẫu",
+              "The soup is too hot to eat."
+            ],
+            [
+              "Quá mức để một người làm việc gì",
+              "too + tính từ + for + người + to + động từ nguyên mẫu",
+              "The bag is too heavy for me to carry."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Đánh giá mức độ",
+            "Giải thích việc không làm được"
+          ],
+          "rows": [
+            [
+              "The bag is too heavy.",
+              "The bag is too heavy for me to carry."
+            ],
+            [
+              "The soup is too hot.",
+              "The soup is too hot to eat."
+            ],
+            [
+              "The room is too small.",
+              "The room is too small for our family."
+            ]
+          ]
+        },
+        "note": "very là mức độ cao; too là vượt mức phù hợp với tình huống, thường dẫn đến việc không làm được một việc cụ thể.",
+        "summary": [
+          "Quá mức để làm một việc: too + tính từ (+ for + người) + to + động từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_32",
+    "part": "Phần 5: Tính từ, trạng từ và so sánh",
+    "title": "Enough/not enough",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "32.1",
+        "title": "Nói đủ hoặc chưa đủ mức độ để làm một việc",
+        "lead_example": {
+          "en": "The soup is cool enough to eat.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đi cùng loại từ nào?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tính từ",
+              "Tính từ + enough",
+              "The bag is big enough."
+            ],
+            [
+              "Trạng từ",
+              "Trạng từ + enough",
+              "Please speak loudly enough for everyone to hear."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Is the room big enough?",
+              "Yes, it is."
+            ],
+            [
+              "Is the photo clear enough to read?",
+              "No, it isn't."
+            ]
+          ]
+        },
+        "note": "Đối chiếu too và not enough: cùng một tình huống có thể nói theo hướng quá mức (The bag is too heavy for Kevin to carry.) hoặc theo hướng chưa đủ (The bag isn't light enough for Kevin to carry.).",
+        "summary": [
+          "Mức độ: tính từ/trạng từ + enough.",
+          "Chưa đủ: be + not + tính từ + enough.",
+          "Đủ để làm gì: tính từ + enough (+ for + người) + to + động từ nguyên mẫu."
+        ]
+      },
+      {
+        "code": "32.2",
+        "title": "Nói đủ hoặc thiếu số lượng",
+        "lead_example": {
+          "en": "We have enough chairs.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đi cùng loại từ nào?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Danh từ số nhiều",
+              "enough + danh từ số nhiều",
+              "We have enough chairs."
+            ],
+            [
+              "Danh từ không đếm được",
+              "enough + danh từ không đếm được",
+              "We have enough water."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có đủ",
+              "Chủ ngữ + have/has + enough + danh từ",
+              "We have enough chairs."
+            ],
+            [
+              "Không có đủ",
+              "Chủ ngữ + don't/doesn't have + enough + danh từ",
+              "We don't have enough time."
+            ],
+            [
+              "Có đủ ở một nơi",
+              "There is/are + enough + danh từ",
+              "There are enough seats for everyone."
+            ],
+            [
+              "Không có đủ ở một nơi",
+              "There isn't/aren't + enough + danh từ",
+              "There isn't enough water for everyone."
+            ]
+          ]
+        },
+        "note": "Enough đứng sau tính từ/trạng từ nhưng đứng trước danh từ. Hỏi đã đủ chưa: Do we have enough + danh từ? · Is/Are there enough + danh từ?",
+        "summary": [
+          "Số lượng: enough + danh từ.",
+          "Có đủ hoặc không đủ ở một nơi: There is/are (not) + enough + danh từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_33",
+    "part": "Phần 6: Giới từ",
+    "title": "Giới từ chỉ thời gian",
+    "relatedTopic": "Giới từ",
+    "usages": [
+      {
+        "code": "33.1",
+        "title": "Nói một việc diễn ra lúc mấy giờ hoặc tại một mốc giờ",
+        "lead_example": {
+          "en": "The class starts at six.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại thời gian",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Giờ cụ thể",
+              "at",
+              "at six, at 8:30"
+            ],
+            [
+              "Một số mốc trong ngày",
+              "at",
+              "at noon, at midnight"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn hỏi",
+            "Mẫu câu",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Lúc mấy giờ",
+              "What time…?",
+              "At six."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "at + giờ cụ thể, mốc trong ngày, ban đêm nói chung: at six, at noon, at night."
+        ]
+      },
+      {
+        "code": "33.2",
+        "title": "Nói một việc diễn ra vào thứ, ngày hoặc một buổi thuộc ngày cụ thể",
+        "lead_example": {
+          "en": "Our next class is on Monday.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại thời gian",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Thứ trong tuần",
+              "on",
+              "on Monday, on Friday"
+            ],
+            [
+              "Ngày cụ thể",
+              "on",
+              "on 15 June"
+            ],
+            [
+              "Một buổi thuộc ngày cụ thể",
+              "on",
+              "on Friday morning, on Monday evening"
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Nói cả giờ và ngày: at + giờ + on + thứ hoặc ngày (Let's meet at nine on Friday.). Với next, last, this, every: không thêm at/on/in (See you next Monday.).",
+        "summary": [
+          "on + thứ, ngày cụ thể, buổi thuộc ngày cụ thể: on Monday, on 15 June, on Friday morning."
+        ]
+      },
+      {
+        "code": "33.3",
+        "title": "Nói một việc diễn ra trong tháng, năm hoặc một buổi trong ngày",
+        "lead_example": {
+          "en": "We're going away in July.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại thời gian",
+            "Dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tháng",
+              "in",
+              "in July"
+            ],
+            [
+              "Năm",
+              "in",
+              "in 2024"
+            ],
+            [
+              "Mùa",
+              "in",
+              "in summer"
+            ],
+            [
+              "Buổi trong ngày nói chung",
+              "in",
+              "in the morning, in the afternoon, in the evening"
+            ],
+            [
+              "Ban đêm nói chung",
+              "at",
+              "at night"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn hỏi",
+            "Mẫu câu",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Khi nào, nói chung",
+              "When…?",
+              "In July. / On Friday."
+            ]
+          ]
+        },
+        "note": "Buổi nói chung dùng in the morning/afternoon/evening; buổi của một ngày cụ thể dùng on (I prepare my lessons in the morning. · We're meeting on Friday morning.). Với next, last, this, every: không thêm at/on/in.",
+        "summary": [
+          "in + tháng, năm, mùa, buổi trong ngày nói chung: in July, in 2024, in summer, in the morning.",
+          "Ban đêm nói chung dùng at night."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_34",
+    "part": "Phần 6: Giới từ",
+    "title": "Giới từ chỉ vị trí",
+    "relatedTopic": "Giới từ",
+    "usages": [
+      {
+        "code": "34.1",
+        "title": "Nói người hoặc đồ vật ở bên trong, trên bề mặt hoặc phía dưới một nơi khác",
+        "lead_example": {
+          "en": "The keys are in the bag.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Vị trí muốn nói",
+            "Giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Bên trong",
+              "in",
+              "The keys are in the bag."
+            ],
+            [
+              "Trên bề mặt",
+              "on",
+              "The worksheets are on the desk."
+            ],
+            [
+              "Phía dưới",
+              "under",
+              "The ball is under the chair."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Dạng câu",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói vị trí",
+              "Chủ ngữ + am/is/are + cụm chỉ vị trí",
+              "The phone is on the desk."
+            ],
+            [
+              "Hỏi vị trí",
+              "Where + am/is/are + chủ ngữ?",
+              "Where are the children?"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Bên trong: in · trên bề mặt: on · phía dưới: under."
+        ]
+      },
+      {
+        "code": "34.2",
+        "title": "Nói người, vật hoặc địa điểm nằm cạnh, giữa, trước hoặc sau một mốc khác",
+        "lead_example": {
+          "en": "The pharmacy is next to the bank.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Vị trí muốn nói",
+            "Giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Bên cạnh",
+              "next to",
+              "The pharmacy is next to the bank."
+            ],
+            [
+              "Ở giữa hai người hoặc vật",
+              "between … and …",
+              "Kevin is between Kylie and Duc."
+            ],
+            [
+              "Phía trước",
+              "in front of",
+              "The car is in front of the house."
+            ],
+            [
+              "Phía sau",
+              "behind",
+              "The parking area is behind the hotel."
+            ],
+            [
+              "Đối diện",
+              "opposite",
+              "The café is opposite the station."
+            ],
+            [
+              "Gần",
+              "near",
+              "We live near the station."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Với between, dùng and để nối hai mốc trong mẫu between the bank and the café.",
+        "summary": [
+          "So với một mốc: next to, between … and …, in front of, behind, opposite, near."
+        ]
+      },
+      {
+        "code": "34.3",
+        "title": "Nói vị trí tại một điểm hẹn hoặc địa điểm hoạt động",
+        "lead_example": {
+          "en": "I'm at the entrance.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Vị trí muốn nói",
+            "Giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tại một điểm hoặc địa điểm hoạt động",
+              "at",
+              "Tram is at the entrance. · Tram is at the language school."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Có mặt tại một địa điểm",
+              "Tram is at the language school."
+            ],
+            [
+              "Ở bên trong một không gian",
+              "Tram is in the classroom."
+            ],
+            [
+              "Ở trên một bề mặt",
+              "The book is on the desk."
+            ]
+          ]
+        },
+        "note": "Các cụm thông dụng như at home, at work, at school không thêm to hay một giới từ khác.",
+        "summary": [
+          "Tại một điểm hoặc địa điểm hoạt động: at.",
+          "Phân biệt: at là có mặt tại một điểm; in là ở bên trong một không gian."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_35",
+    "part": "Phần 6: Giới từ",
+    "title": "Giới từ chỉ hướng hoặc chuyển động",
+    "relatedTopic": "Giới từ",
+    "usages": [
+      {
+        "code": "35.1",
+        "title": "Nói nơi đến hoặc nơi xuất phát của việc di chuyển",
+        "lead_example": {
+          "en": "We walk from the hotel to the station.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Hướng di chuyển",
+            "Giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đến một nơi",
+              "to",
+              "We're going to the station."
+            ],
+            [
+              "Từ một nơi",
+              "from",
+              "We're walking from the hotel."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn hướng dẫn",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đi đến một mốc",
+              "Go/Walk + to + nơi chốn",
+              "Walk to the traffic lights."
+            ],
+            [
+              "Rẽ",
+              "Turn left/right",
+              "Turn left at the bank."
+            ]
+          ]
+        },
+        "note": "Với home, dùng trực tiếp go home, get home, leave home (không thêm to); đang ở nhà là be at home.",
+        "summary": [
+          "Nơi đến: to; nơi xuất phát: from."
+        ]
+      },
+      {
+        "code": "35.2",
+        "title": "Nói di chuyển vào trong hoặc ra khỏi một nơi",
+        "lead_example": {
+          "en": "The students are walking into the classroom.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đang ở đâu",
+            "Di chuyển theo hướng nào"
+          ],
+          "rows": [
+            [
+              "The students are in the classroom.",
+              "The students are walking into the classroom."
+            ],
+            [
+              "The children are in the house.",
+              "The children are running out of the house."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Đang ở bên trong dùng in; di chuyển vào trong dùng into.",
+        "summary": [
+          "Vào trong: into; ra khỏi: out of."
+        ]
+      },
+      {
+        "code": "35.3",
+        "title": "Nói di chuyển qua một khu vực hoặc dọc theo một tuyến đường",
+        "lead_example": {
+          "en": "Walk along this street.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Hướng di chuyển",
+            "Giới từ",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Từ bên này sang bên kia",
+              "across",
+              "Walk across the road at the traffic lights."
+            ],
+            [
+              "Dọc theo",
+              "along",
+              "Walk along this street."
+            ],
+            [
+              "Đi qua bên trong một khu vực",
+              "through",
+              "We walk through the park."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn hỏi",
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Cách đến một nơi",
+              "How do I get to + nơi chốn?",
+              "Walk along this street, then turn right."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Sang bên kia: across; dọc theo: along; đi xuyên qua: through."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_36",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "And",
+    "relatedTopic": "Từ nối/Liên từ",
+    "usages": [
+      {
+        "code": "36.1",
+        "title": "Thêm người, vật, đặc điểm hoặc thông tin",
+        "lead_example": {
+          "en": "We need bread and milk.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nối gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hai người hoặc vật",
+              "Danh từ + and + danh từ",
+              "We need bread and milk."
+            ],
+            [
+              "Hai đặc điểm",
+              "Tính từ + and + tính từ",
+              "The room is bright and quiet."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": null,
+        "summary": [
+          "Thêm người, vật hoặc đặc điểm: danh từ + and + danh từ, tính từ + and + tính từ."
+        ]
+      },
+      {
+        "code": "36.2",
+        "title": "Nối các hành động",
+        "lead_example": {
+          "en": "We checked in and went to our room.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nối gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hai hành động của cùng một người hoặc nhóm",
+              "Chủ ngữ + động từ + and + động từ",
+              "We checked in and went to our room."
+            ],
+            [
+              "Hai ý có chủ ngữ riêng",
+              "Câu 1 + and + câu 2",
+              "Tram prepares the lessons, and Duc prints the worksheets."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Can you + việc thứ nhất + and + việc thứ hai?",
+              "Can you get the bags and put them by the door?"
+            ],
+            [
+              "Please + việc thứ nhất + and + việc thứ hai.",
+              "Please read the question and choose an answer."
+            ]
+          ]
+        },
+        "note": "Khi hai hành động có cùng chủ ngữ, có thể nhắc chủ ngữ một lần, như We arrived and checked in.",
+        "summary": [
+          "Nối hai hành động cùng chủ ngữ: chủ ngữ + động từ + and + động từ.",
+          "Nối hai ý có chủ ngữ riêng: câu 1 + and + câu 2."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_37",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "But",
+    "relatedTopic": "Từ nối/Liên từ",
+    "usages": [
+      {
+        "code": "37.1",
+        "title": "Nêu hai thông tin tương phản hoặc một điểm khác với mong đợi",
+        "lead_example": {
+          "en": "This room is big, but it's noisy.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Hai đặc điểm tương phản",
+              "Chủ ngữ + be + tính từ + but + tính từ",
+              "The room is small but comfortable."
+            ],
+            [
+              "Một điểm tốt và một điểm bất tiện",
+              "Câu 1 + but + câu 2",
+              "The bag is light, but it's expensive."
+            ],
+            [
+              "Muốn làm nhưng có trở ngại",
+              "Điều muốn làm + but + trở ngại",
+              "I'd like to join you, but I'm busy tonight."
+            ],
+            [
+              "Làm được việc này nhưng chưa làm được việc khác",
+              "can + động từ + but + can't + động từ",
+              "I can swim, but I can't dive."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Dạng đầy đủ",
+            "Dạng gọn"
+          ],
+          "rows": [
+            [
+              "The room is small, but it is comfortable.",
+              "The room is small but comfortable."
+            ],
+            [
+              "I like the bag, but I don't like the price.",
+              "I like the bag but don't like the price."
+            ]
+          ]
+        },
+        "note": "But có thể dẫn vào điểm tốt hoặc điểm bất tiện, tùy điều người nói muốn nhấn mạnh. Cùng chủ ngữ có thể nói gọn, bỏ chủ ngữ thứ hai.",
+        "summary": [
+          "Nối hai ý tương phản: câu 1 + but + câu 2.",
+          "Muốn làm nhưng có trở ngại: điều muốn làm + but + trở ngại."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_38",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "Because",
+    "relatedTopic": "Từ nối/Liên từ",
+    "usages": [
+      {
+        "code": "38.1",
+        "title": "Giải thích lý do hoặc nguyên nhân",
+        "lead_example": {
+          "en": "I took a taxi because the bus was late.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Vị trí của lý do",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nói sự việc trước, lý do sau",
+              "Sự việc + because + lý do",
+              "I took a taxi because the bus was late."
+            ],
+            [
+              "Nêu lý do trước",
+              "Because + lý do, + sự việc",
+              "Because the bus was late, I took a taxi."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "Why did you take a taxi?",
+              "Because the bus was late."
+            ],
+            [
+              "Why do you want this hotel?",
+              "Because it's near the station."
+            ]
+          ]
+        },
+        "note": "Phần sau because luôn có chủ ngữ và động từ. Khi phần because đứng đầu một câu đầy đủ, đặt dấu phẩy trước ý tiếp theo.",
+        "summary": [
+          "Sự việc trước, lý do sau: sự việc + because + lý do.",
+          "Lý do trước: Because + lý do, + sự việc.",
+          "Trả lời câu hỏi Why bằng Because + lý do."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_39",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "So",
+    "relatedTopic": "Từ nối/Liên từ",
+    "usages": [
+      {
+        "code": "39.1",
+        "title": "Nêu kết quả hoặc việc làm tiếp theo do tình huống trước đó",
+        "lead_example": {
+          "en": "The bus was late, so I took a taxi.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Nguyên nhân hoặc tình huống + so + kết quả",
+              "The bus was late, so I took a taxi."
+            ],
+            [
+              "Nguyên nhân hoặc tình huống + so + việc cần làm",
+              "We have ten students, so we need two more chairs."
+            ],
+            [
+              "Nguyên nhân hoặc tình huống + so + đề xuất",
+              "The café is closed, so let's meet at the bakery."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Đối chiếu because và so: because là sự việc → lý do (I took a taxi because the bus was late.); so là nguyên nhân → kết quả (The bus was late, so I took a taxi.). Không dùng cả hai từ nối trong cùng một câu.",
+        "summary": [
+          "Mẫu: nguyên nhân hoặc tình huống + so + kết quả.",
+          "Sau so cũng có thể là việc cần làm hoặc lời đề xuất."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_40",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "Câu điều kiện loại 0",
+    "relatedTopic": "Câu điều kiện",
+    "usages": [
+      {
+        "code": "40.1",
+        "title": "Nói điều nhìn chung đúng hoặc quy trình thường xảy ra",
+        "lead_example": {
+          "en": "If you press this button, the light comes on.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thành phần",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Vế điều kiện",
+              "If/When + chủ ngữ + hiện tại đơn",
+              "If you press this button"
+            ],
+            [
+              "Vế kết quả",
+              "Chủ ngữ + hiện tại đơn",
+              "the light comes on"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Quy trình thường xảy ra",
+              "If you press this button, the screen locks."
+            ],
+            [
+              "Điều nhìn chung đúng",
+              "If plants don't get enough water, they die."
+            ]
+          ]
+        },
+        "note": "Cả hai vế chia hiện tại đơn theo chủ ngữ, kể cả khi phủ định. Hai vế đổi chỗ được; vế if đứng trước thì có dấu phẩy. If nhấn mạnh kết quả xảy ra trong điều kiện được nêu; when nhấn mạnh kết quả xảy ra mỗi khi thực hiện thao tác đó.",
+        "summary": [
+          "Mẫu: If/When + hiện tại đơn, hiện tại đơn.",
+          "Vế kết quả không thêm will."
+        ]
+      },
+      {
+        "code": "40.2",
+        "title": "Nói phản ứng hoặc thói quen thường xảy ra với bản thân",
+        "lead_example": {
+          "en": "If I drink coffee at night, I can't sleep.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Cách xử lý quen thuộc",
+              "If it rains, we take a taxi."
+            ],
+            [
+              "Phản ứng quen thuộc của bản thân",
+              "If I drink coffee at night, I can't sleep."
+            ]
+          ]
+        },
+        "pattern_table": null,
+        "note": "Ở vế kết quả có thể dùng can/can't + động từ để nói khả năng trong điều kiện đó.",
+        "summary": [
+          "Nói phản ứng hoặc cách xử lý quen thuộc của mình: If + hiện tại đơn, hiện tại đơn.",
+          "Vế kết quả có thể dùng can/can't + động từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt_41",
+    "part": "Phần 7: Liên từ phổ biến và câu điều kiện",
+    "title": "Câu điều kiện loại 1",
+    "relatedTopic": "Câu điều kiện",
+    "usages": [
+      {
+        "code": "41.1",
+        "title": "Lập kế hoạch tùy một điều kiện có thể xảy ra",
+        "lead_example": {
+          "en": "If it rains, we'll eat inside.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thành phần",
+            "Mẫu",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Vế điều kiện",
+              "If + chủ ngữ + hiện tại đơn",
+              "If it rains tomorrow"
+            ],
+            [
+              "Vế kết quả",
+              "Chủ ngữ + will + động từ nguyên mẫu",
+              "we'll eat inside"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói",
+            "Cấu trúc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Điều kiện có xảy ra",
+              "If + hiện tại đơn, will + động từ",
+              "If I finish early, we'll go to the park."
+            ],
+            [
+              "Điều kiện không xảy ra",
+              "If + chủ ngữ + don't/doesn't + động từ, chủ ngữ + will + động từ",
+              "If it doesn't rain, we'll eat outside."
+            ],
+            [
+              "Kết quả không xảy ra",
+              "If + hiện tại đơn, won't + động từ",
+              "If we leave now, we won't miss the train."
+            ]
+          ]
+        },
+        "note": "Hỏi về phương án: What will we do if it rains? · Will you help me if I need it?",
+        "summary": [
+          "Lập kế hoạch tùy điều kiện: If + hiện tại đơn, will + động từ nguyên mẫu.",
+          "Phủ định: vế if dùng don't/doesn't, vế kết quả dùng won't."
+        ]
+      },
+      {
+        "code": "41.2",
+        "title": "Cảnh báo hậu quả có thể xảy ra",
+        "lead_example": {
+          "en": "If we leave late, we'll miss the train.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Cảnh báo hậu quả",
+              "If we leave late, we'll miss the train."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Câu hỏi",
+            "Câu trả lời mẫu"
+          ],
+          "rows": [
+            [
+              "What will happen if we leave late?",
+              "We'll miss the train."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Cảnh báo hậu quả: If + hiện tại đơn, will/won't + động từ.",
+          "Hỏi hậu quả: What will happen if …?"
+        ]
+      },
+      {
+        "code": "41.3",
+        "title": "Đề nghị hoặc hứa làm gì khi có điều kiện",
+        "lead_example": {
+          "en": "If you need help, I'll carry the boxes.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Ý muốn nói",
+            "Câu mẫu"
+          ],
+          "rows": [
+            [
+              "Kể cách xử lý thường ngày mỗi khi trời mưa. Dùng điều kiện loại 0 cho thói quen lặp lại.",
+              "If it rains, we take a taxi."
+            ],
+            [
+              "Chốt phương án cho một lần cụ thể trong tương lai. Dùng điều kiện loại 1 cho việc có thể xảy ra ngày mai.",
+              "If it rains tomorrow, we'll take a taxi."
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Muốn nói điều gì?",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Đề nghị giúp khi cần",
+              "If you need help, I'll carry the boxes."
+            ],
+            [
+              "Hứa làm khi có điều kiện",
+              "If you're free, I'll book a table."
+            ]
+          ]
+        },
+        "note": "Cùng mẫu If + hiện tại đơn, will + động từ còn dùng để cảnh báo hậu quả, đề nghị hoặc hứa, tùy ngữ cảnh.",
+        "summary": [
+          "Đề nghị hoặc hứa: If + hiện tại đơn, I'll + động từ."
+        ]
+      }
+    ]
+  }
+]

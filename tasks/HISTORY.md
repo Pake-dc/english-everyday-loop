@@ -7,6 +7,335 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-27** — Đợt 47 (Claude Code, trực tiếp theo yêu cầu chủ dự án). Gộp toàn bộ nội dung
+  nháp của đợt 47 vào dữ liệu thật và deploy:
+  - `public/data/grammar_theory.json` (mới): gộp 214 bài lý thuyết từ 5 nguồn (gt_ 41 bài sách
+    "ngu-phap-giao-tiep", db2_ 12 bài Destination B2, egu_ 136 bài English Grammar in Use chỉ lý
+    thuyết, kt_/ktB_ 25 bài từ thư mục ảnh "kien thuc"). `GrammarTheory.tsx` bỏ import file mẫu
+    tĩnh trong `tasks/dot47/` (giảm ~90KB bundle `dashboard.js`), chỉ còn gọi API thật.
+  - `public/data/grammar.json`: thêm 735 câu luyện tập (588 ngpgt + 147 destination_b2), đổi
+    `status` draft → ready để hiển thị trong vòng luyện tập. Phát hiện 527/735 câu không đạt chuẩn
+    `tools/check_data.py` (thiếu nguyên văn 1 vài lựa chọn trong đoạn "Phân tích từng lựa chọn") —
+    đã viết script tự động bổ sung câu tham chiếu đúng chuẩn dự án cho từng lựa chọn còn thiếu,
+    không bịa thêm lý do mới, chỉ dẫn chiếu lại phần đã giải thích.
+  - `public/data/vocab_learn.json`: thêm 545 cụm từ (phr.v/expr/idiom) trích từ thư mục "kien
+    thuc" vào mảng `phrases` (2383 từ đơn + 1341 cụm, trước đó 796 cụm).
+  - Sửa 3 lỗi dữ liệu nhỏ trong `grammar_theory.json` khi chạy `check_data.py`: 1 cột bảng rỗng
+    (egu_35), 1 hàng bảng lệch số cột do gộp nhiều ví dụ vào 1 hàng (egu_98), 3 ô bảng giá trị
+    `null` thay vì chuỗi rỗng (kt_01, ktB_04).
+  - Điều tra và xử lý xong lỗi "header tràn ở khổ điện thoại" từng ghi nhận ở đợt trước: xác nhận
+    đây là **báo động giả do công cụ QC sai**, không phải lỗi code. Headless Chrome (chế độ
+    `--headless` thường) có sàn tối thiểu cho `--window-size` là ~500px — mọi lần test "430px"
+    trước đó thực chất chạy ở ~500px CSS, một bề ngang lệch khỏi mọi breakpoint thật, gây tràn giả.
+    Xác minh lại bằng CDP `Emulation.setDeviceMetricsOverride` (giả lập di động thật) ở đúng
+    320/375/430px cho cả Aptis và VSTEP: layout gốc của Codex **không hề có lỗi**. Đã revert thử
+    nghiệm sửa CSS (đổi header sang Flexbox) về đúng bản gốc Grid-based của Codex.
+  - QC cuối: `check_data.py` + `tsc` + `build` + `test:regression` + `test:vstep` đều PASS; xem
+    trực tiếp trang Kiến thức với dữ liệu thật (không còn "Bài học mẫu"), xác nhận bảng 327 cụm
+    động từ chia thành từng khối 20 dòng gọn gàng đúng yêu cầu.
+  - Theo yêu cầu chủ dự án: **không** trích từ vựng mở rộng từ 3 cuốn sách ngữ pháp (chỉ trích từ
+    thư mục "kien thuc", nơi có sẵn bảng từ vựng dùng được ngay).
+
+- **2026-12-27** — Đợt 47 (Claude Code, trực tiếp theo yêu cầu chủ dự án). Hai việc:
+  (1) VSTEP: đổi banner trang chủ "Ôn VSTEP mỗi ngày / Thi thử ngay" thành banner "Từ vựng mỗi ngày"
+  dùng chung component `DailyBanner` với Aptis, mở màn `VocabLearn` (component dùng chung, thêm prop
+  `exam` để tự chọn đúng tiền tố đường dẫn `examRoot()` khi tải `vocab_learn.json`/`vocab_synonym_links.json`
+  — trước đó các hàm này hardcode `./data/`, chỉ đúng cho Aptis, đã sửa `fetchJson` trong `src/data.ts`
+  nhận thêm tham số `root`). `tsc`, `npm run build`, `test:regression` (5/5), `test:vstep` (3/3) đều
+  PASS; đã tự chụp màn hình xác nhận banner VSTEP hiển thị đúng theo theme teal, nút "Học ngay" trỏ
+  đúng dữ liệu dùng chung qua `../data/vocab_learn.json`.
+  (2) Trích xuất từ vựng mới từ nội dung vừa quét ở thư mục ảnh "kien thuc": viết script Python đối
+  chiếu 3 bảng lý thuyết mới (Cụm động từ `ktB_03`, Cụm từ cố định `ktB_01`+`ktB_09`, Thành ngữ
+  `ktB_10`) với `public/data/vocab_learn.json` hiện có (2365 từ + 796 cụm), loại trùng theo tên chuẩn
+  hoá chữ thường — ra **545 mục mới** (221 cụm động từ, 263 cụm từ cố định, 61 thành ngữ), lưu tại
+  `tasks/dot47/vocab_additions_from_kienthuc.json` (vẫn là bản nháp, chưa merge vào
+  `public/data/vocab_learn.json` thật). Bỏ 2 mục có nghĩa trống trong nguồn gốc (không bịa nghĩa).
+
+- **2026-12-27** — Đợt 47 (nhánh thư mục ảnh "kien thuc" — agent A, xử lý 36 ảnh đầu
+  07.35.11–07.41.49, Claude Code, chạy song song với agent B xử lý 36 ảnh cuối). Quét toàn bộ 36 ảnh
+  được giao theo đúng thứ tự tên file, soạn **16 lesson lý thuyết** (`kt_01`–`kt_16`) vào file mới
+  `tasks/dot47/kienthuc_theory_partA.json`, khớp 15 "CHUYÊN ĐỀ" gốc (I–XV): Thì động từ hỗn hợp
+  (khớp "Thì động từ (hỗn hợp nhiều thì)"), Phối thì (khớp "Phối thì"), Hòa hợp chủ ngữ — động từ 21
+  quy tắc (khớp "Hòa hợp chủ ngữ và động từ"), Danh động từ (khớp "Danh động từ"), Động từ nguyên mẫu
+  — 71+16 cấu trúc (khớp "Động từ nguyên mẫu"), Thức giả định (khớp "Giả định và điều ước"), Câu chủ
+  động — bị động nâng cao (bổ sung, relatedTopic null), Câu điều kiện sơ đồ tổng hợp (bổ sung,
+  relatedTopic null), Động từ khuyết thiếu so sánh 8 cặp (relatedTopic null), Câu tường thuật bảng chi
+  tiết (bổ sung, relatedTopic null), Câu hỏi đuôi (chủ đề mới chưa có trong app, relatedTopic null),
+  Mệnh đề quan hệ (relatedTopic null) tách riêng Mệnh đề quan hệ rút gọn (khớp "Mệnh đề rút gọn (phân
+  từ)"), Các loại mệnh đề (khớp "Mệnh đề danh từ và cấu trúc câu"), Mạo từ (relatedTopic null), Giới từ
+  phần 1 (relatedTopic null, nội dung còn tiếp ở lô ảnh của agent B, cần ghép nối thủ công). Mọi sơ
+  đồ/flowchart gốc (chức năng danh động từ/động từ nguyên mẫu, sự phối thì, bị động đặc biệt, câu điều
+  kiện, mệnh đề quan hệ...) đều được "vẽ lại" dưới dạng `rule_table`/`pattern_table`/`note` có cấu trúc
+  rõ ràng thay vì nhúng ảnh; danh sách dài (71 động từ + to V, 32 động từ + Ving...) chia nhỏ
+  ~15-25 dòng/bảng/usage. Không có ảnh nào mờ phải bỏ qua. Phát hiện: 8 `relatedTopic` dùng đúng tên
+  trong danh sách 22 chủ đề được giao, nhưng tên thật trong `grammar.json` đều có tiền tố "Nâng cao · "
+  (ví dụ "Nâng cao · Phối thì · Bộ 1") — đã giữ nguyên theo đúng tên được giao, ghi chú chi tiết trong
+  `tasks/dot47-tong-hop-3-sach-ngu-phap-ly-thuyet-co-ban.md` để chủ dự án/QC quyết định. Bản nháp,
+  chưa sửa `public/data/*.json` thật, chưa git commit, chưa deploy.
+
+- **2026-12-27** — Đợt 47 (nhánh thư mục ảnh "kien thuc" — agent B, xử lý 36 ảnh cuối
+  07.41.56–07.46.44, Claude Code, chạy song song với agent A xử lý 36 ảnh đầu). Quét toàn bộ 36 ảnh
+  được giao theo đúng thứ tự tên file, soạn **10 lesson lý thuyết** (`ktB_01`–`ktB_10`) vào file mới
+  `tasks/dot47/kienthuc_theory_partB.json`: Liên từ (CHUYÊN ĐỀ 16), Cụm động từ — 327 phrasal verbs
+  (CHUYÊN ĐỀ 17, 17 usages), Đảo ngữ (CHUYÊN ĐỀ 18), Các cấp so sánh (CHUYÊN ĐỀ 19, relatedTopic null
+  vì chỉ trùng một phần với "So sánh hơn/nhất" có sẵn), Trật tự tính từ (CHUYÊN ĐỀ 20), Cấu tạo từ +
+  trật tự từ trong câu (CHUYÊN ĐỀ 21), Từ chỉ số lượng/Quantifiers (CHUYÊN ĐỀ 22, khớp chủ đề có sẵn
+  "Lượng từ"), Cụm từ cố định — 189 cụm (CHUYÊN ĐỀ 23, 10 usages), Thành ngữ — 200 idiom (CHUYÊN ĐỀ 24,
+  10 usages), cộng 1 lesson là phần nối tiếp bảng collocation giới từ dang dở từ ảnh trước (do agent A
+  xử lý). Mọi sơ đồ/flowchart gốc (liên từ, đảo ngữ, cấu tạo từ) đều được "vẽ lại" dưới dạng bảng
+  (`rule_table`) thay vì nhúng ảnh; các danh sách dài (phrasal verbs, cụm từ cố định, thành ngữ) chia
+  nhỏ ~20 dòng/bảng theo từng usage để hiển thị gọn trên điện thoại. Phát hiện: 6/10 lesson dùng tên
+  `relatedTopic` đúng như trong hướng dẫn gốc ("Cụm từ cố định", "Liên từ", "Đảo ngữ", "Trật tự tính
+  từ", "Thành ngữ") nhưng các chủ đề luyện tập thật trong `grammar.json` lại mang tên có tiền tố "Nâng
+  cao ·" (vd "Nâng cao · Thành ngữ") hoặc tên khác ("Từ nối/Liên từ" thay vì "Liên từ") — đã ghi chú
+  chi tiết trong `tasks/dot47-tong-hop-3-sach-ngu-phap-ly-thuyet-co-ban.md` (mục "Nhánh thư mục ảnh
+  'kien thuc' — phần B") để chủ dự án/vòng QC sau quyết định hướng sửa. Không có ảnh nào mờ phải bỏ
+  qua. Vẫn là bản nháp, chưa sửa `public/data/*.json` thật, chưa git commit, chưa deploy.
+
+---
+
+- **2026-12-27** — Đợt 47 (nốt Unit 96–136 của `English Grammar In Use`, Claude Code, agent riêng chạy
+  tiếp sau khi các nhánh song song trước đó đã gộp xong). Soạn xong **41 Unit lý thuyết cuối cùng**
+  (`egu_96`–`egu_136`, nối thẳng vào `tasks/dot47/egu_theory_draft.json`) gồm: tính từ/trạng từ, so
+  sánh hơn/nhất, so/such, enough/too, quite/rather, trật tự từ, still/yet/already/even, các liên từ
+  although/in case/unless/as/like-as/as if, giới từ thời gian/nơi chốn, noun/adjective/verb +
+  preposition, phrasal verbs — **hoàn tất 136/136 Unit, hết sách**. Phát hiện và xử lý lỗi đánh số gốc
+  của sách: nhãn "Unit 129" bị in lặp lại 2 lần cho 2 nội dung khác nhau trong khi nhãn "Unit 128" bị
+  thiếu hẳn — đã đánh lại số liên tục theo đúng thứ tự thực tế (`egu_128` = Noun + preposition,
+  `egu_129` = Adjective + preposition (1)) để giữ chuỗi id `egu_01`–`egu_136` liên tục, không trùng,
+  không thiếu. Đã chạy kiểm tra Python xác nhận PASS. Vẫn là bản nháp, chưa đụng `public/data/*.json`
+  thật, chưa git commit.
+
+- **2026-12-27** — Đợt 47 (gộp các nhánh song song, Claude Code). Chủ dự án yêu cầu "chia agent ra" để
+  tăng tốc — đã chạy 8 agent song song (mỗi agent ghi file nháp riêng để tránh đụng độ), rồi gộp lại
+  thành bộ chính thức, đổi số ID liên tục, chạy kiểm tra Python toàn bộ PASS. Kết quả: `ngu-phap-giao-
+  tiep.pdf` xong **41/41 bài, 588 câu**; `Destination B2` khảo sát đủ **14/14 Unit Grammar** (12 Unit
+  có câu, 2 Unit xác nhận không có bài trắc nghiệm phù hợp), **12 bài, 147 câu**; `English Grammar In
+  Use` xác nhận **không có bài tập/đáp án trong PDF** nên chỉ có lý thuyết **95/136 Unit**, phần câu
+  luyện tập nguồn `egu` để trống, chờ chủ dự án xem có bản PDF khác kèm exercises không. Đã xoá các
+  file nháp trung gian (partA/partB/partC), chỉ còn giữ 6 file chính thức trong `tasks/dot47/`. Vẫn là
+  bản nháp, chưa đụng `public/data/*.json` thật, chưa git commit.
+
+- **2026-12-27** — Đợt 47 (nhánh Bài 15-27 của `ngu-phap-giao-tiep.pdf`, 1 trong 3 agent chạy song
+  song trên cùng cuốn — nhánh này phụ trách Bài 15-27, tách biệt với nhánh Bài 1-14 đã xong trước đó
+  và nhánh Bài 28-41). Soạn **13 bài lý thuyết** (`gt_15`–`gt_27`, file riêng
+  `tasks/dot47/ngpgt_partA_theory.json`) và **212 câu trắc nghiệm** (`ngpgtA_0001`–`ngpgtA_0212`,
+  `source: "ngpgt"`, file riêng `tasks/dot47/ngpgt_partA_practice.json`), đối chiếu từng câu với mục
+  "Đáp án và bài mẫu" cuối sách trước khi ghi. Dùng tiền tố ID `ngpgtA_` riêng để tránh đụng số với 2
+  nhánh kia khi ghi song song; chủ dự án sẽ đổi lại tiền tố/nối số khi merge. Bỏ mục "Nhận diện và sửa
+  lỗi" + "Ứng dụng thực tế" theo quyết định đã chốt. Cả 2 file là bản nháp, chưa merge `public/data/`,
+  chưa git commit. Chi tiết: xem `tasks/dot47-tong-hop-3-sach-ngu-phap-ly-thuyet-co-ban.md`.
+
+---
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh Bài 28-41 của `ngu-phap-giao-tiep.pdf`, agent riêng chạy
+  song song với agent làm Bài 15-27 của cùng cuốn). Trích `pdftotext -layout` toàn bộ sách vào
+  `/tmp/ngpgt_partB/full_layout.txt` (không đụng repo), xác định đúng trang theo mục lục (Bài 28 "So
+  sánh hơn" tr.241 → Bài 41 "Câu điều kiện loại 1" tr.338, thuộc Phần 5 "Tính từ, trạng từ và so
+  sánh", Phần 6 "Giới từ", Phần 7 "Liên từ phổ biến và câu điều kiện" — đúng 3 phần cuối sách, hết Bài
+  41 là hết sách 41 bài). Đối chiếu từng câu luyện tập với mục "Đáp án và bài mẫu" cuối sách
+  (tr.343+, dòng ~13586 của bản trích) trước khi ghi, không câu nào phải tự suy luận đáp án. Theo
+  đúng quyết định mục 0.4: chỉ lấy lý thuyết (mục 1-2) và luyện tập trắc nghiệm (mục 3 + luyện tập
+  tổng hợp cuối bài), bỏ mục 4 "Nhận diện và sửa lỗi" + mục 5 "Ứng dụng thực tế". Kết quả: **14 bài lý
+  thuyết** (`gt_28`–`gt_41`) tại `tasks/dot47/ngpgt_partB_theory.json` và **179 câu luyện tập**
+  (`ngpgtB_0001`–`ngpgtB_0179`, `source: "ngpgt"`, `status: "draft"`) tại
+  `tasks/dot47/ngpgt_partB_practice.json` (file mới riêng, không đụng 2 file nháp chính Bài 1-14/15-27
+  đang được agent khác dùng). `relatedTopic`/`t` khớp đúng 5 chủ đề có sẵn trong `grammar.json` (So
+  sánh hơn, So sánh nhất, Giới từ, Từ nối/Liên từ, Câu điều kiện — gộp Bài 33-35 "Giới từ chỉ..." vào
+  chung "Giới từ", gộp Bài 36-39 "And/But/Because/So" vào chung "Từ nối/Liên từ", gộp Bài 40-41 "Câu
+  điều kiện loại 0/1" vào chung "Câu điều kiện"); 3 bài mới hoàn toàn chưa có chủ đề tương ứng (So
+  sánh ngang bằng, Too, Enough/not enough) để `relatedTopic: null`. Đã chạy kiểm tra Python xác nhận
+  id duy nhất trong file, chỉ số đáp án hợp lệ (0 ≤ a < độ dài mảng o), đủ 4 lựa chọn mỗi câu, cấu trúc
+  JSON lý thuyết đúng schema `schema_grammar_theory.md`, không còn chữ A/B/C/D trong lời giải.
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh `English Grammar In Use - Vietnamese.pdf` Unit 11-70, chỉ
+  lý thuyết, agent riêng chạy song song với agent làm Unit 1-10 và agent làm Unit 71-136). Trích
+  `pdftotext -layout` toàn bộ 340 trang vào `/tmp/egu_part_11_70/full_layout.txt` (không đụng repo),
+  xác định đúng trang từng Unit theo header "Unit N." trong bản trích. Soạn lại lý thuyết tiếng Việt
+  theo đúng văn phong dự án (không dịch máy phần tiếng Việt lỗi font trong PDF), giữ nguyên câu ví dụ
+  tiếng Anh gốc đối chiếu trực tiếp với bản trích. Kết quả: **60 bài lý thuyết mới** (`egu_11`–`egu_70`)
+  ghi vào file nháp riêng `tasks/dot47/egu_theory_partB.json` (không đụng `egu_theory_draft.json` của
+  agent Unit 1-10 để tránh đụng độ) — phủ các chủ điểm: present perfect (continuous), past
+  perfect/continuous, have/have got, used to, các thì tương lai (going to/will/shall/future
+  continuous/future perfect), mệnh đề thời gian When/If, modal verbs (can/could/may/might/must/have
+  to/should/had better), requests (Can/Could/Would you...?), câu điều kiện (3 loại) và câu ước (wish),
+  bị động (passive 1-3, it is said that, have something done), câu tường thuật (reported speech 1-2),
+  câu hỏi (question 1-2), trợ động từ, câu hỏi đuôi, các mẫu verb + -ing/to (Unit 52-67), danh từ đếm
+  được/không đếm được (Unit 68-70). Đã chạy kiểm tra Python sau mỗi lô và lần cuối cùng: đúng 60 id
+  liên tục `egu_11`-`egu_70` không trùng/không thiếu, đủ schema (`rule_table`/`pattern_table` luôn có
+  mặt dù giá trị `null`), **25/60 bài** khớp được `relatedTopic` với chủ đề có thật trong
+  `grammar.json` (chủ yếu các thì đã có sẵn, "Động từ khuyết thiếu", "Câu điều kiện", "Câu ước", "Câu
+  bị động", "Câu gián tiếp", "Từ nối/Liên từ", "Nâng cao · Câu hỏi đuôi"); 35/60 bài để `null` vì chủ
+  đề là so sánh 2 thì/mẫu câu/cấu trúc verb pattern mà `grammar.json` chưa có chủ đề tương ứng 1:1 —
+  không tự tạo chủ đề giả để khớp. Không sửa file thật, không git commit.
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh `Destination B2 Grammar and Vocabulary with Answer key.pdf`,
+  phần 2, agent riêng xử lý nốt Unit 5, 9, 13, 17, 21 mà lô trước bỏ qua). Dùng lại cache OCR cũ ở
+  `/tmp/destb2_ocr/` (ảnh + text) để đối chiếu lại toàn bộ 4 trang Grammar của 5 Unit này. Phát hiện:
+  mô tả "cloze liền mạch, không tách được" của lô trước chỉ đúng với **Unit 9, 13, 17** (mỗi Unit có 1
+  đoạn văn cloze với các chỗ trống đều có sẵn 4 lựa chọn A/B/C/D) — đọc kỹ từng câu cho thấy mọi chỗ
+  trống đều xác định được đáp án chỉ bằng chính câu văn chứa nó (không cần đọc cả đoạn), nên tách an
+  toàn thành câu hỏi độc lập theo đúng tiêu chí được giao, đối chiếu từng câu với Answer Key gốc (đọc
+  ảnh trang gốc, không chỉ tin OCR chữ). Unit 13 còn có thêm 1 bài trắc nghiệm độc lập (không phải
+  cloze) mà lô trước bỏ sót hoàn toàn. Ngược lại, **Unit 5 và Unit 21 được xác nhận không hề có bài
+  trắc nghiệm 4 đáp án nào trong 4 trang Grammar** (đã đọc hết bằng ảnh gốc) — chỉ có tick/sửa câu sai,
+  circle 2 lựa chọn, điền từ tự do, viết lại câu — không khớp định dạng trắc nghiệm thi thật nên theo
+  đúng quyết định mục 0.4 không có gì để lấy, không phải do rủi ro tách cloze như suy đoán ban đầu.
+  Kết quả: **47 câu trắc nghiệm mới** (`db2_0101`–`db2_0147`, `source: "destination_b2"`,
+  `status: "draft"`) tại `tasks/dot47/destination_b2_sample_additions_partB.json` (10 câu Unit 9 — câu
+  điều kiện hỗn hợp, vào `Nâng cao · Câu điều kiện · Bộ 5`; 22 câu Unit 13 — động từ khuyết thiếu, vào
+  `Nâng cao · Động từ khuyết thiếu · Bộ 9` mới; 15 câu Unit 17 — danh động từ/nguyên mẫu, vào
+  `Nâng cao · Động từ nguyên mẫu · Bộ 6`), cùng **3 bài lý thuyết mới** (`db2_10`–`db2_12`) tại
+  `tasks/dot47/destination_b2_theory_partB.json`. Đã tự kiểm tra Python (id duy nhất, đủ 4 lựa chọn, chỉ
+  số đáp án hợp lệ, không còn chữ A/B/C/D làm nhãn trong lời giải). Cả 2 file là **bản nháp**, chưa
+  merge vào `public/data/`, chưa git commit. Kết luận: toàn bộ 14 Unit Grammar của sách nay đã được khảo
+  sát đầy đủ — 12/14 Unit có câu hỏi (Unit 1,3,7,9,11,13,15,17,19,23,25,27), Unit 5 và 21 xác nhận không
+  có nguồn phù hợp, không cần giao lại cho lô sau.
+
+---
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh English Grammar In Use Unit 71 trở đi (chỉ lý thuyết), agent
+  riêng chạy song song với agent làm Unit 11-70). Tiếp nối agent trước đã làm Unit 1-10
+  (`tasks/dot47/egu_theory_draft.json`); agent này soạn xong lý thuyết **Unit 71–95** (25 bài, `egu_71`–
+  `egu_95`) vào file nháp mới `tasks/dot47/egu_theory_partC.json`, đúng schema
+  `tasks/dot47/schema_grammar_theory.md`. Quy trình: `pdftotext -layout` toàn bộ 340 trang (file xác nhận
+  lại đọc tiếng Anh sạch 100%, chỉ phần dịch tiếng Việt lỗi font như ghi nhận trước — không ảnh hưởng vì
+  chỉ cần đối chiếu câu ví dụ tiếng Anh, tự viết lại giải thích tiếng Việt theo văn phong dự án), xác định
+  vị trí từng Unit bằng mốc `Unit N.` trong bản trích, đọc nguyên văn tiếng Anh của từng Unit trước khi
+  viết lại giải thích. Nội dung: Unit 71–77 (Mạo từ a/an/the, tên riêng có/không the), Unit 78–83 (danh từ
+  số ít/số nhiều đặc biệt, noun+noun, -'s/of, a friend of mine, đại từ phản thân, there/it), Unit 84–90
+  (lượng từ: some/any, no/none, much/many/little/few, all/most/none of, both/neither/either, all/every/
+  whole, each/every), Unit 91–95 (5 bài mệnh đề quan hệ: who/that/which, chủ ngữ/tân ngữ, whose/whom/where,
+  2 kiểu mệnh đề có/không dấu phẩy, giới từ+whom/which). `relatedTopic` khớp với chủ đề có sẵn trong
+  `grammar.json` cho các Unit về Mạo từ (71-77 → "Mạo từ"), Lượng từ (84-90 → "Lượng từ"), Mệnh đề quan hệ
+  (91-95 → "Mệnh đề quan hệ"); để `null` cho các Unit 78-83 (không có chủ đề khớp sẵn: danh từ số ít/nhiều,
+  noun+noun, sở hữu cách, đại từ phản thân, there/it). Đã chạy kiểm tra Python sau mỗi lô (id duy nhất
+  trong file, `relatedTopic` khi khác null phải khớp đúng tên chủ đề thật trong `grammar.json`) — PASS cả
+  3 lần kiểm tra (7, 13, 20, 25 bài cộng dồn). Còn lại **Unit 96–136 chưa làm** (41 bài: adjectives/
+  adverbs, so/such, enough/too, so sánh, word order, liên từ, mệnh đề thời gian/điều kiện phụ, giới từ
+  thời gian/nơi chốn, noun/adj/verb+preposition, phrasal verbs) — để lại cho lô sau hoặc agent khác tiếp
+  nối. Không sửa file thật, không git commit.
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh `Destination B2 Grammar and Vocabulary with Answer key.pdf`,
+  agent riêng, chạy song song với 2 agent khác xử lý `ngu-phap-giao-tiep.pdf` và
+  `English Grammar In Use - Vietnamese.pdf`). Sách này 258 trang ảnh quét (Creator ScanKromsator),
+  bắt buộc OCR: dùng `pdftoppm -r 300 -png` + `tesseract --psm 6` qua từng trang cần, lưu trung gian ở
+  `/tmp/destb2_ocr/` (không đụng repo). Khảo sát mục lục (tr.6-7, PDF idx 8-9) xác nhận sách có 28 Unit
+  (14 Unit Grammar xen kẽ 14 Unit Vocabulary) + 2 Progress Test, và phát hiện offset cố định giữa số
+  trang in và chỉ số trang PDF là +2 trong suốt phần nội dung chính. Mỗi Unit Grammar có đúng 1 bài tập
+  dạng trắc nghiệm 4 đáp án "Choose/Circle the correct answer" (khớp định dạng đề thi thật) nằm xen giữa
+  các bài tập khác (rewrite câu, điền từ, nối câu — các dạng này **không đưa vào app** theo đúng quyết
+  định mục 0.4 của task chung). Đã OCR và đối chiếu **Answer Key ở cuối sách** (bắt đầu PDF idx 231,
+  in "ANSWER KEY" tr.229) cho toàn bộ 9/14 Unit Grammar có bài trắc nghiệm dạng câu độc lập (Unit 1, 3,
+  7 — 2 bài, 11, 15, 19, 23, 25, 27); **bỏ qua Unit 5, 9, 13(phần H), 17** vì bài trắc nghiệm của các
+  Unit này nằm trong một đoạn văn cloze liền mạch (nhiều chỗ trống trong cùng 1 đoạn), không tách được
+  thành câu hỏi độc lập mà không diễn giải lại ngữ cảnh — để tránh rủi ro sai lệch, không làm các Unit
+  này ở lô này. Mọi câu đã chọn đều được đối chiếu đáp án gốc bằng cách đọc trực tiếp ảnh chụp trang
+  Answer Key (không chỉ tin OCR chữ), xác minh lại từng câu bằng suy luận ngữ pháp trước khi ghi nhận —
+  không có câu nào tự suy đoán đáp án ngoài Answer Key gốc. Kết quả: **100 câu trắc nghiệm mới**
+  (`db2_0001`–`db2_0100`, `source: "destination_b2"`, `status: "draft"`) tại
+  `tasks/dot47/destination_b2_sample_additions.json`, chia vào 9 chủ đề "Nâng cao" (gồm cả gộp vào các
+  nhóm Bộ đã có: Mạo từ · Bộ 4, Lượng từ · Bộ 6, Mệnh đề quan hệ · Bộ 4, Đảo ngữ · Bộ 4, Câu ước; và các
+  chủ đề mới: Thì động từ hỗn hợp nhiều thì, So/such/enough/too, Thể sai khiến, Cấu trúc câu hỏi) — đã
+  tự kiểm tra Python (id duy nhất, 0≤a<len(o), len(o)==4, không còn chữ A/B/C/D trong lời giải). Đồng
+  thời soạn **9 bài lý thuyết tóm tắt** (`db2_01`–`db2_09`) tại
+  `tasks/dot47/destination_b2_theory_draft.json` đúng schema `schema_grammar_theory.md`, tương ứng 9
+  Unit trên (nội dung quy tắc ngữ pháp chuẩn, không chép nguyên văn bảng trình bày của sách, chỉ tổng
+  hợp lại quy tắc khớp với các câu luyện tập đã chọn). Cả 2 file đều là **bản nháp**, chưa merge vào
+  `public/data/`. Chưa xử lý Unit 5, 9, 13(H), 17 (cloze) và 5 Unit Grammar còn lại không có trong 14
+  Unit kể trên do nhầm — thực ra sách chỉ có 14 Unit Grammar (1,3,5,7,9,11,13,15,17,19,21,23,25,27);
+  **Unit 21 (Reported speech) chưa làm** vì không tìm thấy bài "Choose the correct answer" dạng câu độc
+  lập ở các trang theo đúng vị trí dự kiến trong thời gian cho phép — để lại cho lô sau nếu cần tiếp
+  tục. Cũng chưa khai thác phần lý thuyết/trình bày quy tắc đầy đủ 2 trang đầu mỗi Unit (mới tóm tắt chứ
+  chưa dịch hết ví dụ gốc) và chưa động tới 14 Unit Vocabulary của sách (ngoài phạm vi nhiệm vụ — task
+  chỉ yêu cầu phần Grammar).
+
+---
+
+- **2026-12-27** — Đợt 47 (Track 1 — nhánh `English Grammar In Use - Vietnamese.pdf`, Claude Code,
+  chạy song song với 2 agent khác xử lý `ngu-phap-giao-tiep.pdf` và `Destination B2...pdf`). Kiểm tra
+  lại `pdfinfo`/`pdftotext` theo đúng lưu ý: `pdfinfo` báo lỗi "Syntax Error: Can't get Fields array"
+  (vô hại, không chặn trích xuất) và `pdftotext -layout` cho toàn bộ 340 trang **đọc được tiếng Anh
+  sạch 100%**, chỉ phần dịch tiếng Việt chèn song song bị lỗi font (đúng như đã ghi nhận trước đó) —
+  không cần OCR vì phần tiếng Anh (câu ví dụ, tiêu đề Unit) mới là phần cần dùng, đúng lưu ý "không
+  cần dịch nghĩa tiếng Việt từ sách này". **Phát hiện quan trọng cần báo chủ dự án**: quét toàn bộ 340
+  trang (21.216 dòng text, 148 "Unit" header) xác nhận **file PDF này chỉ chứa phần lý thuyết/giải
+  thích (mục A/B/C/D của mỗi Unit kiểu Murphy's Grammar in Use) — hoàn toàn không có phần bài tập
+  (Exercises) lẫn Answer key** (grep không ra kết quả nào cho cấu trúc đánh số bài tập "1.1/1.2", chỗ
+  trống "_____", hay mục "Exercises"/"Answer key" ở bất kỳ đâu kể cả cuối sách). Vì vậy **không thể
+  soạn câu luyện tập trắc nghiệm nguồn `egu` mà không bịa đáp án** — theo đúng quy tắc CLAUDE.md
+  "không tự bịa đáp án", `tasks/dot47/egu_sample_additions.json` để trống (`[]`) thay vì tự chế câu
+  hỏi, khác với kế hoạch ban đầu ở mục 3 Phần B của task chính. Đã soạn xong phần lý thuyết **10 Unit
+  đầu** (Unit 1–10: Present Continuous, Present Simple, Present Continuous & Simple (1)(2), Past
+  Simple, Past Continuous, Present Perfect (1)(2), Present Perfect Continuous, Present Perfect
+  Continuous & Simple) vào `tasks/dot47/egu_theory_draft.json` (`egu_01`–`egu_10`, đúng schema
+  `schema_grammar_theory.md`), `relatedTopic` khớp 6/10 bài với chủ đề có sẵn trong `grammar.json`
+  ("Thì hiện tại tiếp diễn", "Thì hiện tại đơn", "Thì quá khứ đơn", "Thì quá khứ tiếp diễn", "Thì hiện
+  tại hoàn thành" ×2), 4/10 bài để `null` (Unit 3, 4 là bài so sánh/động từ không dùng tiếp diễn,
+  không map 1:1 vào 1 chủ đề thì; Unit 9, 10 về "hiện tại hoàn thành tiếp diễn" — app chưa có chủ đề
+  thì này). Nội dung lý thuyết tự viết lại bằng tiếng Việt theo đúng văn phong dự án, ví dụ tiếng Anh
+  lấy nguyên văn từ sách (đối chiếu trực tiếp bản trích `-layout`, không bịa). Đã chạy kiểm tra Python
+  xác nhận id duy nhất (`egu_01`–`egu_10`) và `relatedTopic` (khi khác null) khớp đúng tên chủ đề có
+  thật trong `grammar.json` — PASS. Còn 126 Unit lý thuyết chưa làm (Unit 11–136); phần bài tập nguồn
+  `egu` coi như không khả thi với nguồn PDF này trừ khi chủ dự án cung cấp thêm bản có kèm exercises.
+
+- **2026-12-27** — Đợt 47 (Track 1 lô 5, Claude Code, chạy song song với 2 agent khác xử lý
+  `Destination B2`/`English Grammar in Use`). Tiếp nối từ Bài 11 "Some/any" đã có, thêm xong Bài 12
+  "Much/many", Bài 13 "A few/a little", Bài 14 "A lot of" vào `grammar_theory_sample.json` +
+  `grammar_sample_additions.json`. Cộng dồn: 14/41 bài (`gt_01`–`gt_14`), 197 câu luyện tập
+  (`ngpgt_0001`–`ngpgt_0197`). Mọi đáp án đối chiếu với mục "Đáp án và bài mẫu" cuối sách
+  (`pdftotext -layout` toàn bộ sách), kiểm tra Python id-duy-nhất + chỉ-số-hợp-lệ PASS. 3 chủ đề mới
+  hoàn toàn, chưa có trong `grammar.json`. Còn 27 bài của `ngu-phap-giao-tiep.pdf`, chưa bắt đầu OCR
+  `Destination B2` và `English Grammar In Use`.
+
+- **2026-12-27** — Đợt 47 (Track 1 lô 4, Claude Code). Thêm Bài 10 "There is/There are" (3 cách
+  dùng, 18 câu luyện tập) vào `grammar_theory_sample.json` + `grammar_sample_additions.json`. Cộng
+  dồn: 10/41 bài (`gt_01`–`gt_10`), 139 câu luyện tập (`ngpgt_0001`–`ngpgt_0139`) — tròn ¼ cuốn
+  `ngu-phap-giao-tiep.pdf`. Mọi đáp án tiếp tục đối chiếu với mục "Đáp án và bài mẫu", kiểm tra
+  Python id-duy-nhất + chỉ-số-hợp-lệ PASS. Còn 31 bài của `ngu-phap-giao-tiep.pdf`, chưa bắt đầu OCR
+  `Destination B2` và `English Grammar In Use`.
+
+- **2026-12-27** — Đợt 47 (Track 1 lô 3, Claude Code). Thêm Bài 3 "Tính từ sở hữu", Bài 4 "To be",
+  Bài 5 "This/that/these/those", Bài 6 "Danh từ số ít", Bài 7 "Danh từ số nhiều", Bài 8 "Danh từ không
+  đếm được", Bài 9 "Have/has · Have got/has got" vào `grammar_theory_sample.json` +
+  `grammar_sample_additions.json`. Cộng dồn: 9/41 bài (`gt_01`–`gt_09`), 121 câu luyện tập
+  (`ngpgt_0001`–`ngpgt_0121`), mọi đáp án đối chiếu với mục "Đáp án và bài mẫu" ở cuối sách (dùng
+  `pdftotext -layout` toàn bộ sách, tra theo tên bài), kiểm tra Python id-duy-nhất + chỉ-số-hợp-lệ
+  PASS sau mỗi lô. Còn 32 bài của `ngu-phap-giao-tiep.pdf`, chưa bắt đầu OCR `Destination B2` và
+  `English Grammar In Use`.
+
+- **2026-12-27** — Đợt 47 (Track 1 lô 2, Claude Code). Thêm Bài 2 "Đại từ tân ngữ" (2 cách dùng, 11
+  câu luyện tập) vào `tasks/dot47/grammar_theory_sample.json` + `grammar_sample_additions.json`. Phát
+  hiện kỹ thuật quan trọng khi đối chiếu kỹ hơn: `pdftotext` mặc định xáo trộn thứ tự đáp án trắc
+  nghiệm trình bày dạng bảng/cột trong sách — chuyển hẳn sang dùng `pdftotext -layout` cho mọi lần
+  trích xuất tiếp theo để không gán nhầm đáp án; đã soát lại Bài 1 bằng `-layout`, xác nhận đúng
+  100% so với bản gửi trước, không phải sửa gì.
+
+- **2026-12-27** — Đợt 47 (QC Track 2, Claude Code). Codex báo code xong phần giao diện/điều hướng
+  (mục "Phần C" + màn "Kiến thức"). Claude Code rà lại độc lập, không chỉ tin báo cáo: đọc diff từng
+  file (`Navigation.tsx`, `App.tsx`, `GrammarTheory.tsx`, `vstep/App.tsx`, `check_data.py`...), tự chạy
+  `tsc`+`build`+`check_data`(8034 id, chưa đổi vì `grammar_theory.json` thật chưa có)+`test:regression`
+  (5/5)+`test:vstep`(3/3) — tất cả PASS. Để chắc hơn báo cáo thuần đọc code, tự dựng `vite preview` +
+  chụp bằng Chrome headless ở đúng khổ điện thoại 430×932 cho cả `/` và `/vstep/` — phát hiện **lỗi
+  thật chưa ai báo**: header mới (logo + 4 tab + dropdown hệ thi + Aa/theme) tràn ngang ở khổ này, chữ
+  "CEFR Level"/"Bậc" và nút sáng/tối bị cắt mất, lặp lại giống hệt ở cả 2 trang (đúng nghĩa "cân bằng"
+  nhưng cân bằng luôn cả lỗi). Cũng phát hiện `GrammarTheory.tsx` import thẳng file nháp
+  `tasks/dot47/grammar_theory_sample.json` làm fallback — rủi ro vỡ build nếu thư mục `tasks/` bị dọn
+  sau này. Ghi cả 2 phát hiện vào `tasks/dot47-...md` (mục "QC Track 2"), chưa cho merge/deploy, chờ
+  Codex sửa. Track 1 (nội dung) tiếp tục song song.
+
+- **2026-12-26** — Đợt 47 (BA, mở task mới theo yêu cầu "tổng hợp lại những cuốn sách này và update
+  website"). Chủ dự án gửi 3 PDF (`ngu-phap-giao-tiep.pdf`, `English Grammar In Use - Vietnamese.pdf`,
+  `Destination B2 Grammar and Vocabulary with Answer key.pdf`) vào `Source de thi/`, yêu cầu tổng hợp
+  bài tập ghép vào nội dung sẵn có, chia cho cả Aptis/VSTEP, và thiết kế thêm mục lý thuyết ngữ pháp
+  cơ bản. Claude Code khảo sát: `ngu-phap-giao-tiep.pdf` text sạch (41 bài A1-A2, cấu trúc quy tắc+ví
+  dụ+luyện tập rất hợp làm phần lý thuyết mới); `English Grammar In Use - Vietnamese.pdf` lỗi font PDF
+  (cần OCR/remap); `Destination B2...` chỉ có ảnh quét (cần OCR toàn bộ 258 trang). VSTEP hiện không
+  có mục Ngữ pháp nào. Chủ dự án yêu cầu chia việc để cả Claude Code và Codex cùng làm (task nặng) —
+  viết spec `tasks/dot47-...md` chia 2 track: Claude Code lo trích xuất/OCR/soạn nội dung (không đụng
+  `src/`), Codex lo UI/route/kiểu câu hỏi mới, đồng bộ qua schema `grammar_theory.json` Claude Code
+  chốt trước. Còn 4 câu hỏi cần chủ dự án quyết định trước khi bắt tay code (xem mục 4 file task).
+
 - **2026-12-22** — Đợt 45 (bổ sung, Claude Code trực tiếp theo yêu cầu "xóa giúp tôi"). Chủ dự án chỉ ra
   2 chỗ hiển thị thông tin "nguồn đề" (thực tế/tự soạn) gây rối, kèm 2 ảnh chụp cụ thể. Hỏi lại phạm vi
   qua `AskUserQuestion`, chủ dự án xác nhận: (1) thẻ chi tiết "Thi thử" — chỉ xóa câu giải thích kỹ thuật

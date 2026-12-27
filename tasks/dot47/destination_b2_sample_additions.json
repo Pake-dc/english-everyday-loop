@@ -1,0 +1,2207 @@
+[
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Jan ___ a shower at the moment, so could you call back in about half an hour?",
+    "o": [
+      "takes",
+      "is taking",
+      "has taken",
+      "has been taking"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"is taking\". Giải thích: hành động \"tắm\" đang diễn ra ngay lúc nói (\"at the moment\") nên dùng thì hiện tại tiếp diễn \"is taking\".\n\nPhân tích từng lựa chọn: \"takes\" là hiện tại đơn, diễn tả thói quen/sự thật chung, không hợp với \"at the moment\". \"has taken\" là hiện tại hoàn thành, nhấn mạnh kết quả đã hoàn tất, không diễn tả hành động đang xảy ra. \"has been taking\" là hiện tại hoàn thành tiếp diễn, nhấn mạnh khoảng thời gian kéo dài tới hiện tại, không khớp với một hành động đang diễn ra ngay lúc này.\n\nDịch: Jan đang tắm, lát nữa gọi lại được không?",
+    "id": "db2_0001",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "___ to Ipswich before?",
+    "o": [
+      "Do you ever go",
+      "Are you ever going",
+      "Have you ever been",
+      "Have you ever been going"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"Have you ever been\". Giải thích: \"before\" (trước đây, tính đến hiện tại) là dấu hiệu của thì hiện tại hoàn thành, nên dùng \"Have you ever been\".\n\nPhân tích từng lựa chọn: \"Do you ever go\" là hiện tại đơn, hỏi về thói quen lặp lại, không khớp với \"before\" (trải nghiệm tính đến hiện tại). \"Are you ever going\" là hiện tại tiếp diễn, không dùng để hỏi về trải nghiệm trong quá khứ. \"Have you ever been going\" sai cấu trúc, động từ \"be\" không chia tiếp diễn theo kiểu này trong câu hỏi trải nghiệm.\n\nDịch: Bạn đã bao giờ đến Ipswich chưa?",
+    "id": "db2_0002",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "I ___ to all the local newspapers and TV stations to complain.",
+    "o": [
+      "already write",
+      "already writing",
+      "have already written",
+      "have already been writing"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"have already written\". Giải thích: \"already\" đi với thì hiện tại hoàn thành để nói một việc đã hoàn tất, nên dùng \"have already written\".\n\nPhân tích từng lựa chọn: \"already write\" thiếu trợ động từ \"have\", không phải dạng đúng của hiện tại hoàn thành. \"already writing\" thiếu trợ động từ \"have\", không thành câu hoàn chỉnh. \"have already been writing\" là hiện tại hoàn thành tiếp diễn, nhấn mạnh quá trình đang kéo dài, không hợp với ý \"đã hoàn tất việc viết thư\" mà \"already\" gợi ý.\n\nDịch: Tôi đã viết thư cho tất cả các báo và đài truyền hình địa phương để khiếu nại.",
+    "id": "db2_0003",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "___ TV for the last four hours? Turn it off and get some exercise!",
+    "o": [
+      "Do you watch",
+      "Are you watching",
+      "Watched you",
+      "Have you been watching"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"Have you been watching\". Giải thích: \"for the last four hours\" (khoảng thời gian kéo dài tới hiện tại) là dấu hiệu của thì hiện tại hoàn thành tiếp diễn, nên dùng \"Have you been watching\".\n\nPhân tích từng lựa chọn: \"Do you watch\" là hiện tại đơn, không diễn tả hành động kéo dài liên tục trong một khoảng thời gian. \"Are you watching\" là hiện tại tiếp diễn, không nhấn mạnh được khoảng thời gian kéo dài \"for the last four hours\". \"Watched you\" sai cấu trúc câu hỏi, không có dạng đảo ngữ này với động từ thường ở quá khứ.\n\nDịch: Bạn xem TV suốt bốn tiếng qua à? Tắt đi và vận động một chút!",
+    "id": "db2_0004",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Eric, ___ hockey competitively or just for fun?",
+    "o": [
+      "do you usually play",
+      "are you usually playing",
+      "have you usually played",
+      "have you usually been playing"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"do you usually play\". Giải thích: \"usually\" (thường xuyên, thói quen) đi với thì hiện tại đơn, nên dùng \"do you usually play\".\n\nPhân tích từng lựa chọn: \"are you usually playing\" là hiện tại tiếp diễn, không hợp với trạng từ chỉ thói quen \"usually\". \"have you usually played\" hiện tại hoàn thành không đi tự nhiên với \"usually\" theo cách hỏi về thói quen hiện tại. \"have you usually been playing\" hiện tại hoàn thành tiếp diễn không phù hợp để hỏi về thói quen chung.\n\nDịch: Eric này, cậu chơi khúc côn cầu chuyên nghiệp hay chỉ chơi cho vui thôi?",
+    "id": "db2_0005",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "That's the first time ___ an answer right today!",
+    "o": [
+      "I get",
+      "I am getting",
+      "I have got",
+      "I have been getting"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"I have got\". Giải thích: Cấu trúc \"It's the first time...\" luôn đi với thì hiện tại hoàn thành, nên dùng \"I have got\".\n\nPhân tích từng lựa chọn: \"I get\" là hiện tại đơn, không đúng cấu trúc cố định sau \"It's the first time...\". \"I am getting\" là hiện tại tiếp diễn, cũng không đúng cấu trúc cố định này. \"I have been getting\" hiện tại hoàn thành tiếp diễn không dùng sau \"It's the first time\", chỉ hiện tại hoàn thành đơn mới đúng.\n\nDịch: Đây là lần đầu tiên tôi trả lời đúng một câu hôm nay!",
+    "id": "db2_0006",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Jessica has ___ left, I'm afraid.",
+    "o": [
+      "already",
+      "yet",
+      "still",
+      "so far"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"already\". Giải thích: \"already\" dùng trong câu khẳng định với hiện tại hoàn thành để nói việc đã xảy ra, phù hợp với \"has ... left\".\n\nPhân tích từng lựa chọn: \"yet\" chỉ dùng trong câu phủ định hoặc nghi vấn, không dùng trong câu khẳng định này. \"still\" diễn tả một việc vẫn đang tiếp diễn, không hợp nghĩa với việc Jessica đã rời đi. \"so far\" thường đứng cuối câu và mang nghĩa \"tính đến giờ\", không khớp vị trí giữa \"has\" và \"left\".\n\nDịch: Tôi e là Jessica đã rời đi rồi.",
+    "id": "db2_0007",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Dan ___ in the living room while we redecorate his bedroom.",
+    "o": [
+      "sleeps",
+      "is sleeping",
+      "has slept",
+      "does sleep"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"is sleeping\". Giải thích: Đây là một tình huống tạm thời (trong lúc sửa phòng), nên dùng thì hiện tại tiếp diễn \"is sleeping\".\n\nPhân tích từng lựa chọn: \"sleeps\" là hiện tại đơn, diễn tả thói quen lâu dài, không hợp với tình huống tạm thời này. \"has slept\" là hiện tại hoàn thành, nhấn mạnh việc đã hoàn tất, không phù hợp với một trạng thái đang diễn ra. \"does sleep\" dùng \"does\" để nhấn mạnh, nhưng vẫn là hiện tại đơn, không hợp với tình huống tạm thời.\n\nDịch: Dan đang ngủ ở phòng khách trong lúc chúng tôi sửa sang lại phòng ngủ của cậu ấy.",
+    "id": "db2_0008",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Unfortunately, Simone ___ a day off very often.",
+    "o": [
+      "doesn't get",
+      "isn't getting",
+      "hasn't got",
+      "hasn't been getting"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"doesn't get\". Giải thích: \"very often\" là trạng từ chỉ tần suất, đi với thì hiện tại đơn, nên dùng \"doesn't get\".\n\nPhân tích từng lựa chọn: \"isn't getting\" là hiện tại tiếp diễn, không hợp với trạng từ tần suất \"very often\". \"hasn't got\" là hiện tại hoàn thành, không diễn tả thói quen lặp lại. \"hasn't been getting\" là hiện tại hoàn thành tiếp diễn, không phù hợp với ý nói về tần suất thói quen chung.\n\nDịch: Thật không may, Simone không mấy khi được nghỉ.",
+    "id": "db2_0009",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Actually, I ___ a cup of tea first thing every morning but then I switch to coffee.",
+    "o": [
+      "do drink",
+      "am drinking",
+      "have drunk",
+      "have been drinking"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"do drink\". Giải thích: \"every morning\" chỉ thói quen lặp lại, đi với thì hiện tại đơn; \"do\" ở đây dùng để nhấn mạnh, nên \"do drink\" là đúng.\n\nPhân tích từng lựa chọn: \"am drinking\" là hiện tại tiếp diễn, không hợp với thói quen lặp lại \"every morning\". \"have drunk\" là hiện tại hoàn thành, không diễn tả thói quen lặp lại hằng ngày. \"have been drinking\" là hiện tại hoàn thành tiếp diễn, không phù hợp với một thói quen được lặp lại mỗi sáng.\n\nDịch: Thật ra buổi sáng nào tôi cũng uống một tách trà trước tiên, rồi mới chuyển sang cà phê.",
+    "id": "db2_0010",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "My brother and I ___ swimming almost every day last summer.",
+    "o": [
+      "went",
+      "had been going",
+      "were going",
+      "had gone"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"went\". Giải thích: \"almost every day last summer\" diễn tả một thói quen lặp lại trong quá khứ, nên dùng quá khứ đơn \"went\".\n\nPhân tích từng lựa chọn: \"had been going\" là quá khứ hoàn thành tiếp diễn, dùng để nói hành động kéo dài trước một mốc khác trong quá khứ, không hợp với một thói quen đơn giản. \"were going\" là quá khứ tiếp diễn, diễn tả hành động đang xảy ra tại một thời điểm cụ thể, không hợp với thói quen lặp lại \"almost every day\". \"had gone\" là quá khứ hoàn thành, dùng khi có một hành động khác xảy ra sau đó trong quá khứ, không phù hợp ở đây.\n\nDịch: Mùa hè năm ngoái, tôi và anh trai hầu như ngày nào cũng đi bơi.",
+    "id": "db2_0011",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "We ___ when someone knocked at the door.",
+    "o": [
+      "talked",
+      "had talked",
+      "were talking",
+      "were talked"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"were talking\". Giải thích: Hành động \"đang nói chuyện\" bị gián đoạn bởi hành động khác (\"knocked\") nên dùng quá khứ tiếp diễn \"were talking\".\n\nPhân tích từng lựa chọn: \"talked\" là quá khứ đơn, không diễn tả được hành động đang xảy ra thì bị gián đoạn. \"had talked\" là quá khứ hoàn thành, diễn tả hành động xảy ra trước một mốc khác, không phù hợp vì ở đây hai việc xảy ra cùng lúc. \"were talked\" là dạng bị động, không hợp nghĩa chủ động \"đang nói chuyện\".\n\nDịch: Chúng tôi đang nói chuyện thì có ai đó gõ cửa.",
+    "id": "db2_0012",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "When the robbery happened, the security guard ___ .",
+    "o": [
+      "slept",
+      "was sleeping",
+      "had slept",
+      "was slept"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"was sleeping\". Giải thích: Hành động \"đang ngủ\" diễn ra tại đúng thời điểm vụ cướp xảy ra, nên dùng quá khứ tiếp diễn \"was sleeping\".\n\nPhân tích từng lựa chọn: \"slept\" là quá khứ đơn, không nhấn mạnh được việc đang diễn ra tại thời điểm vụ cướp xảy ra. \"had slept\" là quá khứ hoàn thành, diễn tả việc đã hoàn tất trước một mốc khác, không hợp ở đây. \"was slept\" là dạng bị động, không hợp nghĩa chủ động \"đang ngủ\".\n\nDịch: Khi vụ cướp xảy ra, người bảo vệ đang ngủ.",
+    "id": "db2_0013",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Jack ___ chess before so I showed him what to do.",
+    "o": [
+      "hadn't been playing",
+      "didn't play",
+      "wasn't playing",
+      "hadn't played"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"hadn't played\". Giải thích: \"before\" tính đến một mốc trong quá khứ (trước khi được chỉ cách chơi) là dấu hiệu của quá khứ hoàn thành, nên dùng \"hadn't played\".\n\nPhân tích từng lựa chọn: \"hadn't been playing\" là quá khứ hoàn thành tiếp diễn, nhấn mạnh quá trình kéo dài, không hợp với ý đơn giản \"chưa từng chơi\". \"didn't play\" là quá khứ đơn, không thể hiện được mốc thời gian \"trước đó\" so với việc được chỉ dẫn. \"wasn't playing\" là quá khứ tiếp diễn, không hợp với ý nói về kinh nghiệm trước đây.\n\nDịch: Jack trước đó chưa từng chơi cờ vua nên tôi đã chỉ cho cậu ấy cách chơi.",
+    "id": "db2_0014",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "I wasn't sure how Belinda would react because I ___ her long.",
+    "o": [
+      "didn't know",
+      "wasn't knowing",
+      "hadn't been knowing",
+      "hadn't known"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"hadn't known\". Giải thích: \"long\" tính đến thời điểm trong quá khứ (trước khi phản ứng xảy ra) là dấu hiệu quá khứ hoàn thành, nên dùng \"hadn't known\".\n\nPhân tích từng lựa chọn: \"didn't know\" là quá khứ đơn, không thể hiện được mốc \"trước một thời điểm khác trong quá khứ\". \"wasn't knowing\" \"know\" là động từ trạng thái (stative verb), không dùng ở dạng tiếp diễn. \"hadn't been knowing\" cũng sai vì \"know\" là động từ trạng thái, không chia tiếp diễn.\n\nDịch: Tôi không chắc Belinda sẽ phản ứng thế nào vì tôi chưa quen cô ấy lâu.",
+    "id": "db2_0015",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "Ian ___ at the factory long when he was made a manager.",
+    "o": [
+      "hadn't been working",
+      "wasn't working",
+      "didn't work",
+      "wasn't worked"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"hadn't been working\". Giải thích: \"long\" tính đến mốc \"khi được lên làm quản lý\" và nhấn mạnh quá trình, nên dùng quá khứ hoàn thành tiếp diễn \"hadn't been working\".\n\nPhân tích từng lựa chọn: \"wasn't working\" là quá khứ tiếp diễn, không thể hiện được mốc \"trước một thời điểm khác\" và quá trình kéo dài. \"didn't work\" là quá khứ đơn, không nhấn mạnh được quá trình kéo dài tính đến mốc trong quá khứ. \"wasn't worked\" là dạng bị động, không hợp nghĩa chủ động \"làm việc\".\n\nDịch: Ian chưa làm ở nhà máy được bao lâu thì đã được cất nhắc lên làm quản lý.",
+    "id": "db2_0016",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "I wanted to say goodbye to Jerry, but he ___ .",
+    "o": [
+      "was already left",
+      "already left",
+      "had already been leaving",
+      "had already left"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"had already left\". Giải thích: Việc Jerry rời đi xảy ra trước hành động muốn chào tạm biệt, nên dùng quá khứ hoàn thành \"had already left\".\n\nPhân tích từng lựa chọn: \"was already left\" sai cấu trúc bị động, không hợp nghĩa chủ động \"đã rời đi\". \"already left\" là quá khứ đơn, không thể hiện được mốc \"trước một hành động khác trong quá khứ\". \"had already been leaving\" là quá khứ hoàn thành tiếp diễn, không hợp vì \"rời đi\" là hành động đã hoàn tất, không phải một quá trình kéo dài.\n\nDịch: Tôi muốn chào tạm biệt Jerry nhưng cậu ấy đã rời đi rồi.",
+    "id": "db2_0017",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "q": "When we got to the airport, I realised I ___ my passport at home!",
+    "o": [
+      "was left",
+      "had left",
+      "left",
+      "had been leaving"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"had left\". Giải thích: Việc bỏ quên hộ chiếu xảy ra trước khi nhận ra tại sân bay, nên dùng quá khứ hoàn thành \"had left\".\n\nPhân tích từng lựa chọn: \"was left\" là dạng bị động, không hợp nghĩa chủ động \"bỏ quên\". \"left\" là quá khứ đơn, không thể hiện được mốc \"trước khi nhận ra\" tại sân bay. \"had been leaving\" là quá khứ hoàn thành tiếp diễn, không hợp vì \"bỏ quên hộ chiếu\" là một hành động đã hoàn tất, không phải quá trình kéo dài.\n\nDịch: Khi đến sân bay, tôi nhận ra là mình đã để quên hộ chiếu ở nhà!",
+    "id": "db2_0018",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "Oh, I didn't tell you! We've got ___ new English teacher.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"a\". Giải thích: Đây là lần đầu nhắc đến một giáo viên tiếng Anh mới, danh từ đếm được số ít chưa xác định cụ thể nên dùng mạo từ \"a\".\n\nPhân tích từng lựa chọn: \"an\" chỉ dùng trước từ bắt đầu bằng âm nguyên âm, mà \"new\" bắt đầu bằng phụ âm /n/. \"the\" dùng khi người nghe đã biết rõ đối tượng cụ thể, trong khi đây là thông tin mới lần đầu nhắc đến. \"no word\" không hợp vì đây là danh từ đếm được số ít, bắt buộc phải có mạo từ đứng trước.\n\nDịch: Ôi, tôi chưa kể cho bạn nghe! Chúng tôi vừa có một giáo viên tiếng Anh mới.",
+    "id": "db2_0019",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "Here's ___ DVD you asked to borrow.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"the\". Giải thích: Đây là chiếc đĩa DVD cụ thể mà người nghe đã hỏi mượn trước đó, cả hai bên đều biết rõ nên dùng \"the\".\n\nPhân tích từng lựa chọn: \"a\" dùng cho vật chưa xác định, trong khi DVD này đã được nhắc đến cụ thể (đã được hỏi mượn). \"an\" cũng là mạo từ chỉ vật chưa xác định, không hợp với vật cụ thể đã biết. \"no word\" không hợp vì đây là danh từ đếm được số ít, cần có mạo từ.\n\nDịch: Đây là chiếc đĩa DVD mà bạn hỏi mượn.",
+    "id": "db2_0020",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "We're out of ___ coffee, so could you get some from the supermarket?",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"no word\". Giải thích: \"coffee\" ở đây là danh từ không đếm được, nói chung chung (không xác định cụ thể loại nào) nên không dùng mạo từ.\n\nPhân tích từng lựa chọn: \"a\" không dùng mạo từ \"a\" trước danh từ không đếm được \"coffee\". \"an\" cũng không dùng trước danh từ không đếm được. \"the\" chỉ dùng khi nói đến một loại cà phê cụ thể đã biết, ở đây là nói chung chung.\n\nDịch: Nhà hết cà phê rồi, bạn mua giúp ở siêu thị được không?",
+    "id": "db2_0021",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "The prize is ___ unique opportunity to travel the world!",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"a\". Giải thích: \"unique\" được phát âm bắt đầu bằng âm bán nguyên âm /j/ (như \"you\"), nên vẫn dùng mạo từ \"a\" chứ không phải \"an\".\n\nPhân tích từng lựa chọn: \"an\" chỉ dùng trước từ bắt đầu bằng âm nguyên âm, còn \"unique\" bắt đầu bằng âm /j/ nên không dùng \"an\". \"the\" dùng khi cơ hội này đã được xác định cụ thể từ trước, ở đây là giới thiệu một cơ hội mới nói chung. \"no word\" không hợp vì đây là danh từ đếm được số ít, cần có mạo từ.\n\nDịch: Giải thưởng là một cơ hội có một không hai để đi du lịch vòng quanh thế giới!",
+    "id": "db2_0022",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "It looks like ___ glass in your bedroom window is cracked.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"the\". Giải thích: \"glass in your bedroom window\" là tấm kính cụ thể, xác định rõ (kính cửa sổ phòng ngủ của người nghe) nên dùng \"the\".\n\nPhân tích từng lựa chọn: \"a\" dùng cho vật chưa xác định, trong khi tấm kính này đã được xác định rõ là của cửa sổ phòng ngủ. \"an\" cũng là mạo từ chỉ vật chưa xác định, không hợp ở đây. \"no word\" không hợp vì ở đây \"glass\" được dùng với nghĩa đếm được (tấm kính), đã xác định cụ thể nên cần mạo từ \"the\".\n\nDịch: Hình như tấm kính cửa sổ phòng ngủ của bạn bị nứt rồi.",
+    "id": "db2_0023",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "It's ___ honour to be here this evening to speak to you.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"an\". Giải thích: \"honour\" được phát âm bắt đầu bằng âm nguyên âm (âm \"h\" câm: /ˈɒnə/), nên dùng mạo từ \"an\".\n\nPhân tích từng lựa chọn: \"a\" không dùng trước từ bắt đầu bằng âm nguyên âm như \"honour\". \"the\" dùng khi nói đến điều đã xác định cụ thể từ trước, ở đây là một vinh dự nói chung, lần đầu nhắc đến. \"no word\" không hợp vì đây là danh từ đếm được số ít, cần có mạo từ.\n\nDịch: Thật vinh dự khi được có mặt ở đây tối nay để nói chuyện với quý vị.",
+    "id": "db2_0024",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "There's ___ good chance we'll be late for the meeting.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"a\". Giải thích: \"chance\" là danh từ đếm được số ít, chưa xác định cụ thể (một khả năng nói chung) nên dùng \"a\".\n\nPhân tích từng lựa chọn: \"an\" chỉ dùng trước từ bắt đầu bằng âm nguyên âm, mà \"good\" bắt đầu bằng phụ âm. \"the\" dùng khi khả năng này đã được xác định cụ thể từ trước, ở đây là nhận định chung, lần đầu nhắc đến. \"no word\" không hợp vì đây là danh từ đếm được số ít, cần có mạo từ.\n\nDịch: Rất có khả năng chúng ta sẽ đến muộn cuộc họp.",
+    "id": "db2_0025",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "Reports are coming in of a major oil spill in ___ Mediterranean.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"the\". Giải thích: Tên vùng biển \"(the) Mediterranean\" luôn đi kèm mạo từ \"the\" theo quy tắc tên địa lý đặc biệt (biển, đại dương, sông...).\n\nPhân tích từng lựa chọn: \"a\" không dùng mạo từ \"a\" với tên riêng của một vùng biển cụ thể. \"an\" cũng không dùng \"an\" với tên riêng địa lý này. \"no word\" tên các vùng biển/đại dương luôn cần có \"the\" đứng trước, không được bỏ mạo từ.\n\nDịch: Có tin báo về một vụ tràn dầu lớn ở Địa Trung Hải.",
+    "id": "db2_0026",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "I went to see the doctor because I'm finding it difficult to sleep at ___ night.",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"no word\". Giải thích: \"at night\" là cụm cố định chỉ thời gian chung chung (về đêm nói chung), không dùng mạo từ.\n\nPhân tích từng lựa chọn: \"a\" không dùng mạo từ trong cụm cố định \"at night\". \"an\" cũng không dùng \"an\" trong cụm cố định này. \"the\" \"at the night\" không phải cụm đúng; khi nói về đêm một cách chung chung, không dùng \"the\".\n\nDịch: Tôi đi khám bác sĩ vì thấy khó ngủ về đêm.",
+    "id": "db2_0027",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mạo từ · Bộ 4",
+    "q": "Do you think that they'll ever send a manned mission to ___ Venus?",
+    "o": [
+      "a",
+      "an",
+      "the",
+      "no word"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"no word\". Giải thích: Tên hành tinh (Venus, Mars...) không đi kèm mạo từ, nên không cần từ nào ở đây.\n\nPhân tích từng lựa chọn: \"a\" không dùng mạo từ trước tên riêng của hành tinh. \"an\" cũng không dùng \"an\" trước tên riêng của hành tinh. \"the\" tên các hành tinh thường không đi kèm \"the\" (khác với tên một số thiên thể đặc biệt như \"the Moon\", \"the Sun\").\n\nDịch: Bạn nghĩ họ có bao giờ đưa người lên sao Kim không?",
+    "id": "db2_0028",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "If you have ___ time at the end of the exam, check your answers.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"a little\". Giải thích: \"time\" là danh từ không đếm được, và câu mang nghĩa tích cực \"nếu còn chút ít thời gian thì...\" nên dùng \"a little\" (có một ít, mang tính tích cực).\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"time\" (không đếm được). \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"time\". \"little\" mang nghĩa tiêu cực \"hầu như không có\", không hợp với ý \"nếu còn chút thời gian thì nên tận dụng\".\n\nDịch: Nếu còn chút thời gian vào cuối bài thi, hãy kiểm tra lại các câu trả lời.",
+    "id": "db2_0029",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Give me ___ minutes and I'll be ready.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"a few\". Giải thích: \"minutes\" là danh từ đếm được số nhiều, mang nghĩa tích cực \"một vài phút thôi\" nên dùng \"a few\".\n\nPhân tích từng lựa chọn: \"few\" mang nghĩa tiêu cực \"rất ít, hầu như không có\", không hợp với ý chỉ cần một ít thời gian ngắn là xong. \"little\" dùng cho danh từ không đếm được, không hợp với \"minutes\" (đếm được). \"a little\" cũng dùng cho danh từ không đếm được, không hợp với \"minutes\".\n\nDịch: Cho tôi vài phút rồi tôi sẽ sẵn sàng.",
+    "id": "db2_0030",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "We've only got ___ milk left so get some when you go shopping.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"a little\". Giải thích: \"milk\" không đếm được, và câu có ý tích cực \"vẫn còn một chút\" (chưa hết hẳn) nên dùng \"a little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"milk\". \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"milk\". \"little\" mang nghĩa tiêu cực \"hầu như hết sạch\", trong khi câu chỉ đơn giản báo còn một ít và nhắc mua thêm.\n\nDịch: Nhà chỉ còn một ít sữa thôi, khi nào đi chợ thì mua thêm nhé.",
+    "id": "db2_0031",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Just ___ practice every day and you'll soon be able to play the piano.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"a little\". Giải thích: \"practice\" không đếm được, mang nghĩa tích cực \"chỉ cần một chút luyện tập mỗi ngày\" nên dùng \"a little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"practice\". \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"practice\". \"little\" mang nghĩa tiêu cực \"gần như không luyện tập\", trái ngược với ý khuyến khích luyện tập đều.\n\nDịch: Chỉ cần luyện tập một chút mỗi ngày là bạn sẽ sớm chơi được piano.",
+    "id": "db2_0032",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "We were disappointed that ___ of the members came to the youth club party.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"few\". Giải thích: Câu mang nghĩa tiêu cực (thất vọng vì số người đến rất ít), với danh từ đếm được \"members\", nên dùng \"few\".\n\nPhân tích từng lựa chọn: \"a few\" mang nghĩa tích cực \"có một vài người\", không hợp với cảm xúc thất vọng được nêu trong câu. \"little\" dùng cho danh từ không đếm được, không hợp với \"members\" (đếm được). \"a little\" cũng dùng cho danh từ không đếm được, không hợp với \"members\".\n\nDịch: Chúng tôi thất vọng vì rất ít thành viên đến dự tiệc của câu lạc bộ thanh niên.",
+    "id": "db2_0033",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Sprinkle ___ sugar on the strawberries.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"a little\". Giải thích: \"sugar\" không đếm được, mang nghĩa tích cực \"rắc một chút đường\" nên dùng \"a little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"sugar\". \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"sugar\". \"little\" mang nghĩa tiêu cực \"hầu như không có\", không hợp với một hướng dẫn nấu ăn đơn giản là rắc một ít đường.\n\nDịch: Rắc một ít đường lên dâu tây.",
+    "id": "db2_0034",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "I suppose now I'm 43, I have ___ hope of playing football for England.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"little\". Giải thích: \"hope\" không đếm được, câu mang nghĩa tiêu cực \"hầu như không còn hy vọng\" (vì đã 43 tuổi) nên dùng \"little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"hope\" (không đếm được). \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"hope\". \"a little\" mang nghĩa tích cực \"còn một chút hy vọng\", không hợp với ngữ cảnh tự trào vì tuổi đã cao, khó có cơ hội.\n\nDịch: Tôi đoán giờ đã 43 tuổi rồi thì hầu như chẳng còn hy vọng được đá cho đội tuyển Anh nữa.",
+    "id": "db2_0035",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Could you help me with ___ exercises I don't understand?",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"a few\". Giải thích: \"exercises\" đếm được số nhiều, mang nghĩa tích cực \"một vài bài tập\" nên dùng \"a few\".\n\nPhân tích từng lựa chọn: \"few\" mang nghĩa tiêu cực \"rất ít, hầu như không có\", không hợp với yêu cầu giúp đỡ cụ thể về một số bài còn vướng. \"little\" dùng cho danh từ không đếm được, không hợp với \"exercises\" (đếm được). \"a little\" cũng dùng cho danh từ không đếm được, không hợp với \"exercises\".\n\nDịch: Bạn giúp mình với vài bài tập mình chưa hiểu được không?",
+    "id": "db2_0036",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "There's ___ coffee left, if anyone wants some.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"a little\". Giải thích: \"coffee\" không đếm được, câu mang nghĩa tích cực \"vẫn còn một chút\" nên dùng \"a little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"coffee\". \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"coffee\". \"little\" mang nghĩa tiêu cực \"gần như hết sạch\", không hợp với lời mời thân thiện \"nếu ai muốn thì vẫn còn\".\n\nDịch: Vẫn còn một ít cà phê, nếu ai muốn uống.",
+    "id": "db2_0037",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Becoming an astronaut is so demanding that ___ people manage it.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"few\". Giải thích: \"people\" đếm được số nhiều, câu mang nghĩa tiêu cực \"rất ít người làm được\" (vì quá khắt khe) nên dùng \"few\".\n\nPhân tích từng lựa chọn: \"a few\" mang nghĩa tích cực \"có một vài người\", không nhấn mạnh được mức độ khó khăn như câu muốn diễn tả. \"little\" dùng cho danh từ không đếm được, không hợp với \"people\" (đếm được). \"a little\" cũng dùng cho danh từ không đếm được, không hợp với \"people\".\n\nDịch: Trở thành phi hành gia khắt khe đến mức rất ít người làm được.",
+    "id": "db2_0038",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "I'll meet you in half an hour - I've got ___ e-mails to write first.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"a few\". Giải thích: \"e-mails\" đếm được số nhiều, mang nghĩa tích cực \"một vài email thôi\" nên dùng \"a few\".\n\nPhân tích từng lựa chọn: \"few\" mang nghĩa tiêu cực \"rất ít, hầu như không có\", không hợp với việc chỉ cần viết thêm một chút rồi gặp nhau. \"little\" dùng cho danh từ không đếm được, không hợp với \"e-mails\" (đếm được). \"a little\" cũng dùng cho danh từ không đếm được, không hợp với \"e-mails\".\n\nDịch: Tôi sẽ gặp bạn sau nửa tiếng nữa - tôi phải viết vài email đã.",
+    "id": "db2_0039",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Lượng từ · Bộ 6",
+    "q": "Many people feel there's ___ point in voting, even in a general election.",
+    "o": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"little\". Giải thích: \"point\" ở đây không đếm được (nghĩa trừu tượng \"ý nghĩa, tác dụng\"), mang nghĩa tiêu cực \"hầu như vô ích\" nên dùng \"little\".\n\nPhân tích từng lựa chọn: \"few\" dùng cho danh từ đếm được số nhiều, không hợp với \"point\" ở nghĩa trừu tượng này. \"a few\" cũng dùng cho danh từ đếm được số nhiều, không hợp với \"point\". \"a little\" mang nghĩa tích cực \"vẫn còn chút ý nghĩa\", không hợp với cảm giác bi quan \"đi bầu cũng vô ích\" mà câu diễn tả.\n\nDịch: Nhiều người cảm thấy việc đi bầu cử cũng chẳng có ý nghĩa gì, kể cả trong cuộc tổng tuyển cử.",
+    "id": "db2_0040",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "It was ___ windy that I couldn't stand up!",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"so\". Giải thích: Trước tính từ \"windy\" (không có danh từ đi kèm) và có \"that\" phía sau nên dùng \"so\" + tính từ + \"that\".\n\nPhân tích từng lựa chọn: \"such\" dùng trước cụm danh từ (such + a/an + tính từ + danh từ), không dùng trực tiếp trước một tính từ đứng một mình. \"enough\" đứng sau tính từ (tính từ + enough), không đứng trước tính từ, và không đi với \"that\" theo cấu trúc này. \"too\" mang nghĩa \"quá mức cần thiết\" và không đi kèm \"that... couldn't\" theo cấu trúc kết quả như \"so...that\".\n\nDịch: Gió to đến mức tôi không đứng vững được!",
+    "id": "db2_0041",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "Everyone had ___ a good time when we went bowling that we agreed to go again.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"such\". Giải thích: Trước cụm danh từ \"a good time\" nên dùng \"such\" + a + tính từ + danh từ + \"that\".\n\nPhân tích từng lựa chọn: \"so\" dùng trực tiếp trước tính từ, không dùng trước cụm có mạo từ \"a\" + danh từ. \"enough\" đứng sau tính từ hoặc trước danh từ với nghĩa \"đủ\", không hợp nghĩa \"vui đến mức mà...\" ở đây. \"too\" mang nghĩa \"quá mức\", không hợp với cấu trúc \"such...that\" diễn tả kết quả tích cực này.\n\nDịch: Mọi người đã chơi bowling vui đến mức chúng tôi đồng ý sẽ đi chơi lại lần nữa.",
+    "id": "db2_0042",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "Emma and Karen used to be ___ good friends that I'm surprised they don't get on now.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"such\". Giải thích: Trước cụm \"good friends\" (tính từ + danh từ số nhiều) nên dùng \"such\" + tính từ + danh từ + \"that\".\n\nPhân tích từng lựa chọn: \"so\" dùng trực tiếp trước tính từ đứng một mình, không dùng trước cụm tính từ + danh từ. \"enough\" mang nghĩa \"đủ\", không hợp với ý nhấn mạnh mức độ thân thiết dẫn đến kết quả bất ngờ. \"too\" mang nghĩa \"quá mức\", không phù hợp với cấu trúc \"such...that\" ở đây.\n\nDịch: Emma và Karen từng rất thân nhau đến mức tôi ngạc nhiên khi thấy giờ họ không hợp nhau nữa.",
+    "id": "db2_0043",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "I hope I've got ___ money to pay for this meal!",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"enough\". Giải thích: \"enough\" mang nghĩa \"đủ\", đứng trước danh từ \"money\", đúng với ý \"hy vọng có đủ tiền trả bữa ăn\".\n\nPhân tích từng lựa chọn: \"so\" không mang nghĩa \"đủ\", không hợp với ý cần một lượng tiền vừa đủ. \"such\" dùng để nhấn mạnh mức độ (như vậy), không mang nghĩa \"đủ số lượng\". \"too\" mang nghĩa \"quá nhiều\", trái ngược với lo lắng không đủ tiền.\n\nDịch: Tôi hy vọng mình có đủ tiền để trả cho bữa ăn này!",
+    "id": "db2_0044",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "I'm sorry, but I've got ___ much work to do to come to the beach today.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"too\". Giải thích: \"too much\" mang nghĩa \"quá nhiều (đến mức không thể làm việc khác)\", đúng với ý từ chối vì bận.\n\nPhân tích từng lựa chọn: \"so\" \"so much work\" không đi kèm được với \"to do... today\" theo nghĩa phủ định khả năng đi chơi như câu cần. \"such\" không dùng \"such much\", cấu trúc này không tồn tại. \"enough\" mang nghĩa \"đủ\", trái nghĩa với việc có quá nhiều việc khiến không đi được.\n\nDịch: Xin lỗi nhưng tôi có quá nhiều việc phải làm nên không đi biển hôm nay được.",
+    "id": "db2_0045",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "My mum was ___ angry that I'd better disappear for a while.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"so\". Giải thích: Trước tính từ \"angry\" đứng một mình và có \"that\" phía sau nên dùng \"so\" + tính từ + \"that\".\n\nPhân tích từng lựa chọn: \"such\" dùng trước cụm danh từ, không dùng trực tiếp trước một tính từ đứng một mình như \"angry\". \"enough\" đứng sau tính từ, không đứng trước, và không đi với \"that\" theo cấu trúc kết quả này. \"too\" mang nghĩa \"quá mức\", không đi kèm \"that\" theo cấu trúc \"so...that\" diễn tả kết quả.\n\nDịch: Mẹ tôi giận đến mức tôi nên tránh đi một lúc thì hơn.",
+    "id": "db2_0046",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "They were ___ beautiful shoes that I decided I had to get them.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"such\". Giải thích: Trước cụm \"beautiful shoes\" (tính từ + danh từ số nhiều) nên dùng \"such\" + tính từ + danh từ + \"that\".\n\nPhân tích từng lựa chọn: \"so\" dùng trực tiếp trước tính từ đứng một mình, không dùng trước cụm tính từ + danh từ. \"enough\" mang nghĩa \"đủ\", không hợp với ý nhấn mạnh độ đẹp dẫn đến quyết định mua. \"too\" mang nghĩa \"quá mức\", không phù hợp với cấu trúc \"such...that\" ở đây.\n\nDịch: Đó là đôi giày đẹp đến mức tôi quyết định phải mua cho bằng được.",
+    "id": "db2_0047",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "The earthquake was ___ powerful that the town was destroyed.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"so\". Giải thích: Trước tính từ \"powerful\" đứng một mình và có \"that\" phía sau nên dùng \"so\" + tính từ + \"that\".\n\nPhân tích từng lựa chọn: \"such\" dùng trước cụm danh từ, không dùng trực tiếp trước một tính từ đứng một mình. \"enough\" đứng sau tính từ, không đứng trước, và không đi với \"that\" theo cấu trúc kết quả này. \"too\" mang nghĩa \"quá mức\", không đi kèm \"that\" theo cấu trúc \"so...that\" diễn tả kết quả.\n\nDịch: Trận động đất mạnh đến mức cả thị trấn bị phá hủy.",
+    "id": "db2_0048",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "The shot was ___ quick for the goalkeeper and the ball hit the back of the net.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"too\". Giải thích: \"too quick for...\" mang nghĩa \"quá nhanh đối với ai đó (nên không kịp phản ứng)\", đúng với ý thủ môn không kịp cản bóng.\n\nPhân tích từng lựa chọn: \"so\" \"so quick\" cần đi kèm \"that\" để nêu kết quả, không dùng với \"for the goalkeeper\" theo cấu trúc này. \"such\" dùng trước cụm danh từ, không dùng trực tiếp trước tính từ \"quick\" đứng một mình. \"enough\" mang nghĩa \"đủ\", trái nghĩa với việc cú sút quá nhanh khiến thủ môn không kịp phản ứng.\n\nDịch: Cú sút quá nhanh khiến thủ môn không kịp phản ứng và bóng đi thẳng vào lưới.",
+    "id": "db2_0049",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · So, such, enough, too",
+    "q": "I had ___ a bad headache that I went to lie down for a while.",
+    "o": [
+      "so",
+      "such",
+      "enough",
+      "too"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"such\". Giải thích: Trước cụm \"a bad headache\" (tính từ + danh từ số ít) nên dùng \"such\" + a + tính từ + danh từ + \"that\".\n\nPhân tích từng lựa chọn: \"so\" dùng trực tiếp trước tính từ đứng một mình, không dùng trước cụm có mạo từ \"a\" + danh từ. \"enough\" mang nghĩa \"đủ\", không hợp với ý nhấn mạnh mức độ đau đầu dẫn đến việc phải nằm nghỉ. \"too\" mang nghĩa \"quá mức\", không phù hợp với cấu trúc \"such...that\" ở đây.\n\nDịch: Tôi bị đau đầu dữ dội đến mức phải đi nằm nghỉ một lúc.",
+    "id": "db2_0050",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "We ___ a swimming pool put in this week.",
+    "o": [
+      "get",
+      "are having",
+      "have",
+      "have got"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"are having\". Giải thích: Thể sai khiến diễn tả việc nhờ/thuê người khác làm một việc gì đó sắp diễn ra, dùng \"are having something done\": \"are having a swimming pool put in\".\n\nPhân tích từng lựa chọn: \"get\" cấu trúc sai khiến với \"get\" cần dạng \"get something done\" (get a pool put in), không chia \"get\" ở hiện tại đơn trơn như vậy trong câu này. \"have\" thiếu trợ động từ \"are\" để tạo thì hiện tại tiếp diễn phù hợp với việc đang được sắp xếp \"tuần này\". \"have got\" mang nghĩa \"sở hữu\" (có một cái gì), không mang nghĩa sai khiến \"nhờ người khác lắp đặt\".\n\nDịch: Tuần này chúng tôi sẽ cho lắp một bể bơi.",
+    "id": "db2_0051",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "Why don't you get a doctor ___ at your arm?",
+    "o": [
+      "to look",
+      "looked",
+      "look",
+      "be looking"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"to look\". Giải thích: Cấu trúc \"get someone to do something\" (nhờ ai làm gì) dùng động từ nguyên mẫu có \"to\", nên là \"get a doctor to look\".\n\nPhân tích từng lựa chọn: \"looked\" là dạng quá khứ phân từ, không dùng trong cấu trúc \"get someone + to-infinitive\" này. \"look\" cấu trúc \"get someone to do\" bắt buộc phải có \"to\" trước động từ, không dùng động từ nguyên mẫu không \"to\". \"be looking\" không đúng dạng động từ cần thiết sau \"get a doctor\" trong cấu trúc nhờ ai làm gì.\n\nDịch: Sao bạn không nhờ bác sĩ khám cho cánh tay của mình?",
+    "id": "db2_0052",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "My teeth were a little yellow so I ___ by the dentist.",
+    "o": [
+      "had cleaned them",
+      "have them cleaned",
+      "was cleaned them",
+      "had them cleaned"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"had them cleaned\". Giải thích: Thể sai khiến ở thì quá khứ: chủ thể nhờ người khác làm cho mình, dùng \"had something done\": \"had them cleaned by the dentist\".\n\nPhân tích từng lựa chọn: \"had cleaned them\" sai trật tự từ của cấu trúc sai khiến, đúng phải là \"had them cleaned\" (tân ngữ đứng trước phân từ). \"have them cleaned\" chia sai thì, câu đang ở quá khứ (\"were\") nên cần \"had\" chứ không phải \"have\". \"was cleaned them\" sai cấu trúc bị động lẫn sai khiến, không phải dạng đúng.\n\nDịch: Răng tôi hơi ố vàng nên tôi đã nhờ nha sĩ làm sạch cho.",
+    "id": "db2_0053",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "Stuart's thinking of having ___ !",
+    "o": [
+      "shaved his head",
+      "his head shaving",
+      "his head shaved",
+      "shaved to his head"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"his head shaved\". Giải thích: Thể sai khiến \"have something done\": tân ngữ \"his head\" đứng trước quá khứ phân từ \"shaved\", nên là \"having his head shaved\".\n\nPhân tích từng lựa chọn: \"shaved his head\" sai trật tự từ, đúng cấu trúc sai khiến phải là tân ngữ trước rồi mới đến quá khứ phân từ. \"his head shaving\" dùng nhầm dạng V-ing thay vì quá khứ phân từ, không đúng cấu trúc sai khiến. \"shaved to his head\" không phải cấu trúc đúng ngữ pháp, không tồn tại dạng này.\n\nDịch: Stuart đang định đi cạo trọc đầu đấy!",
+    "id": "db2_0054",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "My sister ___ her ear pierced last weekend.",
+    "o": [
+      "made",
+      "got",
+      "did",
+      "took"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"got\". Giải thích: Thể sai khiến thường dùng \"get something done\" trong văn nói, nên \"got her ear pierced\" là đúng.\n\nPhân tích từng lựa chọn: \"made\" không dùng \"made\" trong cấu trúc sai khiến \"something + done\" theo cách này. \"did\" không phải động từ dùng trong cấu trúc sai khiến \"have/get something done\". \"took\" không phải động từ dùng trong cấu trúc sai khiến \"have/get something done\".\n\nDịch: Cuối tuần trước chị tôi đã đi xỏ lỗ tai.",
+    "id": "db2_0055",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "Mum and Dad didn't fancy cooking, so we got a pizza ___ .",
+    "o": [
+      "be delivered",
+      "to be delivered",
+      "delivered",
+      "deliver"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"delivered\". Giải thích: Thể sai khiến \"get something done\": tân ngữ \"a pizza\" đứng trước quá khứ phân từ \"delivered\".\n\nPhân tích từng lựa chọn: \"be delivered\" thiếu đúng dạng cần thiết, không khớp mẫu \"get something + quá khứ phân từ\". \"to be delivered\" không đúng cấu trúc \"get something done\", vốn không cần \"to be\" ở đây. \"deliver\" là động từ nguyên mẫu, không đúng dạng quá khứ phân từ cần có trong cấu trúc sai khiến.\n\nDịch: Bố mẹ không muốn nấu ăn nên chúng tôi đặt một chiếc pizza giao tới.",
+    "id": "db2_0056",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "You should ___ a professional to check your house for earthquake damage.",
+    "o": [
+      "have",
+      "make",
+      "take",
+      "get"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"get\". Giải thích: Cấu trúc \"get someone to do something\" (nhờ ai làm gì) phù hợp ở đây: \"get a professional to check\".\n\nPhân tích từng lựa chọn: \"have\" \"have someone do something\" cũng là cấu trúc sai khiến nhưng động từ theo sau là nguyên mẫu không \"to\" (have a professional check), không khớp với \"to check\" đã cho. \"make\" \"make someone do something\" mang nghĩa ép buộc, không hợp ngữ cảnh nhờ chuyên gia kiểm tra. \"take\" không phải động từ dùng trong cấu trúc nhờ ai làm gì theo mẫu này.\n\nDịch: Bạn nên nhờ một chuyên gia đến kiểm tra nhà xem có bị hư hại do động đất không.",
+    "id": "db2_0057",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "Kelly wanted to have a live band ___ at her wedding.",
+    "o": [
+      "to be played",
+      "play",
+      "played",
+      "been playing"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"play\". Giải thích: \"have someone do something\" (nhờ ai làm gì, không phải vật bị tác động) dùng động từ nguyên mẫu không \"to\": \"have a live band play\".\n\nPhân tích từng lựa chọn: \"to be played\" dùng cho vật bị tác động (have something done), nhưng ở đây ban nhạc là người thực hiện hành động chơi nhạc, không phải bị tác động. \"played\" cũng là dạng dùng cho vật bị tác động (have something done), không hợp vì ban nhạc tự biểu diễn. \"been playing\" không đúng dạng động từ cần thiết sau \"have a live band\" trong cấu trúc này.\n\nDịch: Kelly muốn mời một ban nhạc sống chơi tại đám cưới của mình.",
+    "id": "db2_0058",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "Can we ___ this summer?",
+    "o": [
+      "get installed air-conditioning",
+      "get air-conditioning to install",
+      "have installed air-conditioning",
+      "have air-conditioning installed"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"have air-conditioning installed\". Giải thích: Thể sai khiến \"have something done\": tân ngữ \"air-conditioning\" đứng trước quá khứ phân từ \"installed\".\n\nPhân tích từng lựa chọn: \"get installed air-conditioning\" sai trật tự từ, quá khứ phân từ phải đứng sau tân ngữ, không phải đứng trước. \"get air-conditioning to install\" không đúng cấu trúc sai khiến \"get something done\", vốn dùng quá khứ phân từ chứ không phải \"to install\". \"have installed air-conditioning\" sai trật tự từ, đúng phải là tân ngữ đứng trước quá khứ phân từ.\n\nDịch: Mùa hè này mình lắp điều hòa được không?",
+    "id": "db2_0059",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Thể sai khiến (have/get something done)",
+    "q": "We ___ while we were on holiday.",
+    "o": [
+      "were burgled our house",
+      "had our house burgled",
+      "had burgled our house",
+      "got burgled our house"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"had our house burgled\". Giải thích: Thể sai khiến diễn tả việc không mong muốn xảy ra với tài sản của mình: \"have something done\" (ở đây mang nghĩa bị việc xấu xảy ra): \"had our house burgled\".\n\nPhân tích từng lựa chọn: \"were burgled our house\" sai cấu trúc, không thể vừa dùng bị động \"were burgled\" vừa thêm tân ngữ \"our house\" phía sau. \"had burgled our house\" sai trật tự từ, quá khứ phân từ \"burgled\" phải đứng sau tân ngữ \"our house\", không phải đứng trước. \"got burgled our house\" sai cấu trúc, nếu dùng \"got burgled\" thì không thể thêm trực tiếp \"our house\" phía sau theo cách này.\n\nDịch: Nhà chúng tôi bị trộm đột nhập trong lúc đi nghỉ.",
+    "id": "db2_0060",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "Oh, I'm sorry! ___ disturbing you?",
+    "o": [
+      "Do I",
+      "Have I",
+      "Should I",
+      "Am I"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"Am I\". Giải thích: Câu hỏi về trạng thái đang diễn ra (có đang làm phiền không) dùng hiện tại tiếp diễn, đảo động từ \"be\" lên trước chủ ngữ: \"Am I disturbing you?\".\n\nPhân tích từng lựa chọn: \"Do I\" dùng cho hiện tại đơn, không hợp với hành động đang diễn ra ngay lúc nói. \"Have I\" dùng cho hiện tại hoàn thành, không hợp với trạng thái đang diễn ra ngay lúc nói. \"Should I\" mang nghĩa xin lời khuyên, không hợp với câu hỏi về việc đang xảy ra hay không.\n\nDịch: Ôi, xin lỗi! Tôi có đang làm phiền bạn không?",
+    "id": "db2_0061",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "Did Dorothy ___ you about the meeting on Friday?",
+    "o": [
+      "told",
+      "tell",
+      "has told",
+      "tells"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"tell\". Giải thích: Sau trợ động từ \"Did\" trong câu hỏi quá khứ đơn, động từ chính phải ở dạng nguyên mẫu: \"Did Dorothy tell you...?\".\n\nPhân tích từng lựa chọn: \"told\" là dạng quá khứ, nhưng sau \"Did\" động từ chính phải ở nguyên mẫu, không chia quá khứ nữa. \"has told\" là hiện tại hoàn thành, không dùng cùng trợ động từ \"Did\" của câu hỏi quá khứ đơn. \"tells\" là dạng chia ngôi thứ ba số ít ở hiện tại đơn, không dùng sau \"Did\".\n\nDịch: Dorothy đã báo cho bạn về cuộc họp thứ Sáu chưa?",
+    "id": "db2_0062",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "___ hot when you were in Spain?",
+    "o": [
+      "Was it",
+      "It was",
+      "Did it",
+      "It made"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"Was it\". Giải thích: Câu hỏi với động từ \"be\" ở quá khứ cần đảo \"was\" lên trước chủ ngữ \"it\": \"Was it hot...?\".\n\nPhân tích từng lựa chọn: \"It was\" là trật tự câu khẳng định, không phải câu hỏi (thiếu đảo ngữ). \"Did it\" dùng \"did\" chỉ khi động từ chính là động từ thường, không dùng khi vị ngữ là tính từ đi với \"be\". \"It made\" sai cấu trúc và sai động từ, không hợp nghĩa hỏi về thời tiết/nhiệt độ.\n\nDịch: Khi bạn ở Tây Ban Nha trời có nóng không?",
+    "id": "db2_0063",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "Tony, ___ got time to call Mrs Roberts?",
+    "o": [
+      "do you have",
+      "you have",
+      "are you",
+      "have you"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"have you\". Giải thích: \"have got\" là cách nói \"have\" kiểu Anh-Anh, câu hỏi đảo trợ động từ \"have\" lên trước chủ ngữ: \"have you got time...?\".\n\nPhân tích từng lựa chọn: \"do you have\" trộn hai cấu trúc khác nhau; nếu dùng \"do\" thì không được có thêm \"got\" (phải là \"Do you have time\" không có \"got\"). \"you have\" thiếu đảo ngữ, đây là trật tự câu khẳng định chứ không phải câu hỏi. \"are you\" động từ \"be\" không đi với \"got time\" theo cấu trúc này.\n\nDịch: Tony này, cậu có thời gian gọi cho bà Roberts không?",
+    "id": "db2_0064",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "When your boss arrived, ___ finished the report?",
+    "o": [
+      "you had",
+      "did you have",
+      "had you",
+      "were you"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"had you\". Giải thích: Câu hỏi với quá khứ hoàn thành cần đảo trợ động từ \"had\" lên trước chủ ngữ: \"had you finished...?\".\n\nPhân tích từng lựa chọn: \"you had\" thiếu đảo ngữ, đây là trật tự câu khẳng định chứ không phải câu hỏi. \"did you have\" trộn sai thì, câu cần quá khứ hoàn thành (had finished) chứ không phải quá khứ đơn với \"did\". \"were you\" động từ \"be\" không hợp vì vị ngữ chính ở đây là \"finished\" (quá khứ phân từ của \"finish\"), cần trợ động từ \"had\".\n\nDịch: Khi sếp bạn đến, bạn đã hoàn thành báo cáo chưa?",
+    "id": "db2_0065",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "I know Jane's pretty, but ___ seen someone spend so much time in front of the mirror?",
+    "o": [
+      "do you ever",
+      "you have never",
+      "have you ever",
+      "ever have you"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"have you ever\". Giải thích: Câu hỏi với hiện tại hoàn thành kèm \"ever\" cần đảo trợ động từ \"have\" lên trước chủ ngữ: \"have you ever seen...?\".\n\nPhân tích từng lựa chọn: \"do you ever\" dùng cho hiện tại đơn, không hợp với \"seen\" (quá khứ phân từ cần đi với \"have\"). \"you have never\" thiếu đảo ngữ và sai nghĩa phủ định, không phải dạng câu hỏi. \"ever have you\" sai trật tự từ, \"ever\" phải đứng sau trợ động từ và chủ ngữ, không đứng đầu câu kiểu này.\n\nDịch: Tôi biết Jane xinh đấy, nhưng bạn đã bao giờ thấy ai soi gương lâu như vậy chưa?",
+    "id": "db2_0066",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "It's raining, so ___ cancel the concert?",
+    "o": [
+      "will they",
+      "they will",
+      "do they will",
+      "are they"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"will they\". Giải thích: Câu hỏi với \"will\" (dự đoán/quyết định tương lai) cần đảo \"will\" lên trước chủ ngữ: \"will they cancel...?\".\n\nPhân tích từng lựa chọn: \"they will\" thiếu đảo ngữ, đây là trật tự câu khẳng định chứ không phải câu hỏi. \"do they will\" trộn sai hai trợ động từ \"do\" và \"will\" cùng lúc, không đúng ngữ pháp. \"are they\" động từ \"be\" không hợp với động từ chính \"cancel\", cần trợ động từ \"will\".\n\nDịch: Trời đang mưa, vậy họ có hủy buổi hòa nhạc không?",
+    "id": "db2_0067",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "___ pass me the salt, please?",
+    "o": [
+      "You could",
+      "You are",
+      "Are you",
+      "Could you"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"Could you\". Giải thích: Câu hỏi lịch sự nhờ vả dùng \"Could you...?\" với trợ động từ \"could\" đảo lên trước chủ ngữ.\n\nPhân tích từng lựa chọn: \"You could\" thiếu đảo ngữ, đây là trật tự câu khẳng định chứ không phải câu hỏi nhờ vả lịch sự. \"You are\" động từ \"be\" không hợp với động từ chính \"pass\", cần trợ động từ tình thái như \"could\". \"Are you\" động từ \"be\" không đi với động từ chính \"pass\" theo cấu trúc nhờ vả này.\n\nDịch: Bạn chuyển giúp mình lọ muối được không?",
+    "id": "db2_0068",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "Sir, ___ repeat what the homework is, please?",
+    "o": [
+      "do you",
+      "have you",
+      "could you",
+      "are you"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"could you\". Giải thích: Câu hỏi lịch sự nhờ vả dùng \"Could you...?\" với trợ động từ \"could\" đảo lên trước chủ ngữ.\n\nPhân tích từng lựa chọn: \"do you\" trợ động từ \"do\" không dùng trong cách nhờ vả lịch sự kiểu này với \"please\". \"have you\" trợ động từ \"have\" không hợp với động từ chính \"repeat\" theo cấu trúc nhờ vả. \"are you\" động từ \"be\" không đi với động từ chính \"repeat\" theo cấu trúc nhờ vả này.\n\nDịch: Thưa thầy/cô, thầy/cô nhắc lại bài tập về nhà là gì được không ạ?",
+    "id": "db2_0069",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "___ the couple you met in France last year staying at the same hotel?",
+    "o": [
+      "Did",
+      "Have",
+      "Were",
+      "Could"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"Were\". Giải thích: Câu hỏi với động từ \"be\" ở quá khứ tiếp diễn (\"staying\") cần trợ động từ \"were\" (chủ ngữ số nhiều \"the couple\"): \"Were the couple staying...?\".\n\nPhân tích từng lựa chọn: \"Did\" dùng cho động từ thường ở quá khứ đơn, không hợp với động từ \"staying\" cần trợ động từ \"be\". \"Have\" dùng cho hiện tại hoàn thành, không hợp với \"staying\" ở đây. \"Could\" mang nghĩa khả năng, không hợp với câu hỏi đơn thuần về việc đang lưu trú ở đâu trong quá khứ.\n\nDịch: Cặp đôi mà bạn gặp ở Pháp năm ngoái có đang ở cùng khách sạn không?",
+    "id": "db2_0070",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "I know how to pronounce 'controversy', but what ___ ?",
+    "o": [
+      "does it mean",
+      "it means",
+      "is it mean",
+      "means it"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"does it mean\". Giải thích: Câu hỏi với \"what\" làm tân ngữ của động từ thường \"mean\" ở hiện tại đơn cần trợ động từ \"does\": \"what does it mean?\".\n\nPhân tích từng lựa chọn: \"it means\" thiếu đảo ngữ/trợ động từ, đây là trật tự câu khẳng định chứ không phải câu hỏi. \"is it mean\" trộn sai động từ \"be\" với động từ thường \"mean\", không đúng ngữ pháp. \"means it\" sai trật tự, động từ thường không tự đảo lên trước chủ ngữ mà cần trợ động từ \"does\".\n\nDịch: Tôi biết phát âm từ 'controversy' rồi, nhưng từ đó nghĩa là gì?",
+    "id": "db2_0071",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Cấu trúc câu hỏi",
+    "q": "It's a great idea, but ___ it will work?",
+    "o": [
+      "are you think",
+      "do you think",
+      "you think",
+      "you do think"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"do you think\". Giải thích: Câu hỏi với động từ thường \"think\" ở hiện tại đơn cần trợ động từ \"do\" đảo lên trước chủ ngữ: \"do you think...?\".\n\nPhân tích từng lựa chọn: \"are you think\" trộn sai động từ \"be\" với động từ thường \"think\", không đúng ngữ pháp. \"you think\" thiếu đảo ngữ/trợ động từ, đây là trật tự câu khẳng định chứ không phải câu hỏi. \"you do think\" sai vị trí trợ động từ \"do\", trong câu hỏi \"do\" phải đứng trước chủ ngữ, không đứng sau.\n\nDịch: Đó là một ý hay đấy, nhưng bạn nghĩ nó có hiệu quả không?",
+    "id": "db2_0072",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Who's that over there?' 'Oh, it's our new teacher, ___ just started work today.'",
+    "o": [
+      "that",
+      "who he",
+      "which he",
+      "who"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"who\". Giải thích: Mệnh đề quan hệ bổ nghĩa cho người (\"our new teacher\") làm chủ ngữ của mệnh đề quan hệ nên dùng \"who\" (không lặp lại chủ ngữ bằng \"he\").\n\nPhân tích từng lựa chọn: \"that\" có thể dùng cho người trong mệnh đề quan hệ xác định, nhưng ở đây mệnh đề mang tính bổ sung thông tin (có dấu phẩy), nên dùng \"who\" tự nhiên hơn và đúng với đáp án được chọn. \"who he\" thừa đại từ \"he\" vì \"who\" đã đóng vai trò chủ ngữ của mệnh đề quan hệ, không cần nhắc lại chủ ngữ. \"which he\" \"which\" dùng cho vật, không dùng cho người, và cũng thừa đại từ \"he\".\n\nDịch: Ồ, đó là giáo viên mới của chúng tôi, người mới bắt đầu làm việc hôm nay.",
+    "id": "db2_0073",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Which CD did you get Marcus in the end?' 'I got him the one ___ said he really wanted to hear.'",
+    "o": [
+      "that",
+      "who he",
+      "which he",
+      "which"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"that\". Giải thích: Mệnh đề quan hệ bổ nghĩa cho vật (\"the one\" - đĩa CD) làm chủ ngữ của mệnh đề quan hệ, có thể dùng \"that\" hoặc \"which\"; đáp án đúng ở đây là \"that\".\n\nPhân tích từng lựa chọn: \"who he\" \"who\" dùng cho người, không dùng cho vật như đĩa CD, và thừa đại từ \"he\". \"which he\" thừa đại từ \"he\" vì đại từ quan hệ đã đóng vai trò chủ ngữ của mệnh đề, không cần nhắc lại chủ ngữ. \"which\" cũng có thể dùng về nghĩa, nhưng ở câu gốc có thêm \"he\" phía trước \"said\" khiến phương án đúng phải là \"that\" không kèm đại từ thừa; \"which\" đơn thuần không khớp với vị trí \"he\" xuất hiện trong câu gốc.\n\nDịch: Tôi đã mua cho cậu ấy chiếc đĩa mà cậu ấy nói là rất muốn nghe.",
+    "id": "db2_0074",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Who did you send a Valentine's card to?' 'I'm not telling you, but it was someone ___ name begins with \"B\".'",
+    "o": [
+      "which",
+      "who her",
+      "whose",
+      "whose her"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"whose\". Giải thích: \"whose\" dùng để chỉ sự sở hữu (tên của người đó) đứng trước danh từ \"name\", đúng với ý \"người có tên bắt đầu bằng B\".\n\nPhân tích từng lựa chọn: \"which\" dùng cho vật, không dùng cho người, và không mang nghĩa sở hữu. \"who her\" \"who\" không mang nghĩa sở hữu, và thừa đại từ \"her\" không cần thiết. \"whose her\" thừa đại từ \"her\" vì \"whose\" đã mang nghĩa sở hữu, không cần thêm \"her\" phía sau.\n\nDịch: Tôi không nói đâu, nhưng đó là người có tên bắt đầu bằng chữ 'B'.",
+    "id": "db2_0075",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Have you seen Jason Green's latest film?' 'Is that the one in ___ joins the FBI?'",
+    "o": [
+      "which he",
+      "that he",
+      "whom he",
+      "which"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"which he\". Giải thích: Giới từ \"in\" đi với đại từ quan hệ chỉ vật \"which\", và chủ ngữ của mệnh đề là \"he\" (Jason Green) nên cần \"in which he joins...\".\n\nPhân tích từng lựa chọn: \"that he\" không dùng \"that\" ngay sau giới từ \"in\"; khi giới từ đứng trước đại từ quan hệ, phải dùng \"which\", không dùng \"that\". \"whom he\" \"whom\" dùng cho người, không dùng cho vật như \"the one\" (bộ phim) ở đây. \"which\" thiếu chủ ngữ \"he\" của mệnh đề quan hệ (ai gia nhập FBI), nên câu không trọn nghĩa nếu thiếu \"he\".\n\nDịch: Có phải đó là bộ phim mà trong đó anh ấy gia nhập FBI không?",
+    "id": "db2_0076",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Why do you like Tania so much?' 'Well, she's one of the few people to ___ I can really talk.'",
+    "o": [
+      "which",
+      "whom",
+      "that",
+      "who"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"whom\". Giải thích: Giới từ \"to\" đứng trước đại từ quan hệ chỉ người phải dùng \"whom\" (không dùng \"who\" ngay sau giới từ).\n\nPhân tích từng lựa chọn: \"which\" dùng cho vật, không dùng cho người như \"people\" ở đây. \"that\" không đứng ngay sau giới từ \"to\"; khi giới từ đứng trước đại từ quan hệ chỉ người, phải dùng \"whom\". \"who\" không đứng ngay sau giới từ; cấu trúc trang trọng \"giới từ + đại từ quan hệ\" chỉ người bắt buộc dùng \"whom\".\n\nDịch: À, cô ấy là một trong số ít người mà tôi có thể thực sự tâm sự.",
+    "id": "db2_0077",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Why don't we go to Lionel's for dinner tonight?' 'Is that the new restaurant ___ has just opened on the other side of town?'",
+    "o": [
+      "which",
+      "that it",
+      "where",
+      "which it"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"which\". Giải thích: Mệnh đề quan hệ bổ nghĩa cho vật (\"the new restaurant\") làm chủ ngữ của mệnh đề nên dùng \"which\" (không thêm đại từ thừa \"it\").\n\nPhân tích từng lựa chọn: \"that it\" thừa đại từ \"it\" vì đại từ quan hệ đã đóng vai trò chủ ngữ của mệnh đề. \"where\" \"where\" dùng để chỉ nơi chốn làm trạng ngữ, trong khi ở đây \"the new restaurant\" chính là chủ ngữ của mệnh đề quan hệ (đã mở cửa), không phải trạng ngữ nơi chốn. \"which it\" thừa đại từ \"it\", không cần nhắc lại chủ ngữ sau \"which\".\n\nDịch: Có phải đó là nhà hàng mới vừa mở ở phía bên kia thị trấn không?",
+    "id": "db2_0078",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'Could you lend me some money?' 'I'd like you to give me one good reason ___ I should.'",
+    "o": [
+      "that",
+      "why",
+      "which",
+      "who"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"why\". Giải thích: Mệnh đề quan hệ bổ nghĩa cho \"reason\" (lý do) dùng \"why\" để chỉ nguyên nhân.\n\nPhân tích từng lựa chọn: \"that\" có thể dùng về mặt ý nghĩa chung, nhưng khi bổ nghĩa cho \"reason\" (lý do), từ quan hệ tự nhiên và đúng ở đây là \"why\". \"which\" dùng cho vật nói chung, không chuyên dùng để chỉ lý do như \"why\". \"who\" dùng cho người, không dùng để bổ nghĩa cho danh từ \"reason\".\n\nDịch: Tôi muốn bạn cho tôi một lý do xác đáng tại sao tôi nên cho vay.",
+    "id": "db2_0079",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Mệnh đề quan hệ · Bộ 4",
+    "q": "'What do you want to do this summer?' 'I think we should go somewhere ___ has plenty of sun and sand.'",
+    "o": [
+      "who",
+      "where",
+      "when",
+      "that"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"that\". Giải thích: Mệnh đề quan hệ bổ nghĩa cho \"somewhere\" làm chủ ngữ của mệnh đề (nơi đó có nắng và cát) nên dùng \"that\".\n\nPhân tích từng lựa chọn: \"who\" \"who\" dùng cho người, không dùng cho địa điểm như \"somewhere\". \"where\" \"where\" dùng làm trạng ngữ chỉ nơi chốn trong mệnh đề, không dùng làm chủ ngữ của mệnh đề như ở đây (chủ ngữ của \"has\" phải là một đại từ quan hệ). \"when\" \"when\" dùng cho thời gian, không dùng cho địa điểm \"somewhere\".\n\nDịch: Tôi nghĩ chúng ta nên đi đâu đó có nhiều nắng và cát.",
+    "id": "db2_0080",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "It's about time you ___ thinking about setting up your own business.",
+    "o": [
+      "start",
+      "have started",
+      "started",
+      "to start"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"started\". Giải thích: Cấu trúc \"It's (about/high) time + chủ ngữ + quá khứ đơn\" diễn tả điều lẽ ra nên làm rồi (nhưng chưa làm), nên dùng \"started\".\n\nPhân tích từng lựa chọn: \"start\" là hiện tại đơn, không đúng với cấu trúc \"it's time\" cần động từ ở quá khứ đơn mang nghĩa giả định. \"have started\" là hiện tại hoàn thành, không đúng dạng cần thiết sau \"it's time\". \"to start\" động từ nguyên mẫu có \"to\" không dùng trực tiếp sau cấu trúc \"it's time + chủ ngữ\" theo nghĩa giả định này.\n\nDịch: Đã đến lúc bạn nên nghĩ đến việc tự mở công việc kinh doanh riêng rồi.",
+    "id": "db2_0081",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "I'd really rather you ___ the kids drop bits of pizza all over my new sofa.",
+    "o": [
+      "don't let",
+      "aren't letting",
+      "won't let",
+      "didn't let"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"didn't let\". Giải thích: \"I'd rather + chủ ngữ khác + quá khứ đơn\" diễn tả mong muốn về hành vi của người khác ở hiện tại/tương lai, nên dùng \"didn't let\".\n\nPhân tích từng lựa chọn: \"don't let\" là hiện tại đơn, không đúng dạng cần thiết sau \"I'd rather + chủ ngữ khác\" mang nghĩa giả định. \"aren't letting\" là hiện tại tiếp diễn, cũng không đúng cấu trúc \"I'd rather\" này. \"won't let\" không đúng cấu trúc \"I'd rather\", vốn cần động từ ở dạng quá khứ đơn mang nghĩa giả định, không dùng \"will\".\n\nDịch: Tôi thực sự mong là bạn đừng để bọn trẻ làm rơi vãi pizza khắp ghế sofa mới của tôi.",
+    "id": "db2_0082",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "___ anything particular in mind or are you just browsing?",
+    "o": [
+      "Do you have",
+      "Are you having",
+      "Can you have",
+      "Had you"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"Do you have\". Giải thích: Đây là câu hỏi thông thường về trạng thái hiện tại (có ý định cụ thể gì không), dùng hiện tại đơn \"Do you have\".\n\nPhân tích từng lựa chọn: \"Are you having\" \"have\" mang nghĩa sở hữu/ý định ở đây là động từ trạng thái, không dùng ở dạng tiếp diễn. \"Can you have\" mang nghĩa khả năng, không hợp với câu hỏi đơn thuần về việc có ý định gì không. \"Had you\" là quá khứ, không hợp với ngữ cảnh hỏi về hiện tại khi đang mua sắm.\n\nDịch: Bạn có đang tìm món gì cụ thể không, hay chỉ xem thôi?",
+    "id": "db2_0083",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "I wish Karen ___ that we're not trying to interfere in her life.",
+    "o": [
+      "understands",
+      "would understand",
+      "has understood",
+      "is going to understand"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"would understand\". Giải thích: \"wish + would\" dùng để diễn tả mong muốn ai đó thay đổi một hành vi/thái độ ở hiện tại khiến người nói khó chịu.\n\nPhân tích từng lựa chọn: \"understands\" là hiện tại đơn, không đúng cấu trúc \"wish\" diễn tả mong muốn thay đổi hành vi của người khác. \"has understood\" là hiện tại hoàn thành, không đúng cấu trúc \"wish + would\" cần thiết ở đây. \"is going to understand\" không đúng cấu trúc sau \"wish\" khi diễn tả mong muốn thay đổi thái độ hiện tại của người khác.\n\nDịch: Tôi ước gì Karen hiểu rằng chúng tôi không có ý can thiệp vào cuộc sống của cô ấy.",
+    "id": "db2_0084",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "I'd have been able to say goodbye to Trish if only ___ to the airport in time.",
+    "o": [
+      "I get",
+      "I got",
+      "I have got",
+      "I had got"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"I had got\". Giải thích: Vế trước dùng điều kiện loại 3 (\"I'd have been able to\"), nên vế \"if only\" cũng cần quá khứ hoàn thành \"I had got\".\n\nPhân tích từng lựa chọn: \"I get\" là hiện tại đơn, không phù hợp với câu điều kiện loại 3 nói về quá khứ không có thật. \"I got\" là quá khứ đơn, chỉ hợp với điều kiện loại 2, không khớp với \"I'd have been able to\" của loại 3. \"I have got\" là hiện tại hoàn thành, không phù hợp với câu điều kiện loại 3.\n\nDịch: Tôi đã có thể chào tạm biệt Trish nếu tôi đến sân bay kịp giờ.",
+    "id": "db2_0085",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "Don't you sometimes wish you ___ invisible?",
+    "o": [
+      "could be",
+      "would be",
+      "will be",
+      "are"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"could be\". Giải thích: \"wish + could\" dùng để diễn tả mong muốn về một khả năng không có thật ở hiện tại (ước có thể tàng hình).\n\nPhân tích từng lựa chọn: \"would be\" \"wish + would\" dùng để phàn nàn về hành vi của người/vật khác, không hợp với mong muốn về khả năng của bản thân. \"will be\" không đúng cấu trúc sau \"wish\" khi diễn tả điều không có thật ở hiện tại. \"are\" là hiện tại đơn, không đúng với cấu trúc \"wish\" diễn tả điều không có thật.\n\nDịch: Đôi lúc bạn có ước mình có thể tàng hình không?",
+    "id": "db2_0086",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "Suppose we ___ we could go and live on another planet. Would you want to go?",
+    "o": [
+      "to hear",
+      "hearing",
+      "heard",
+      "having heard"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"heard\". Giải thích: \"Suppose + quá khứ đơn\" diễn tả một giả định không có thật ở hiện tại/tương lai, nên dùng \"heard\".\n\nPhân tích từng lựa chọn: \"to hear\" động từ nguyên mẫu có \"to\" không dùng ngay sau \"suppose\" theo nghĩa giả định này. \"hearing\" dạng V-ing không đúng cấu trúc \"suppose + quá khứ đơn\" diễn tả giả định. \"having heard\" dạng hoàn thành của V-ing không đúng cấu trúc \"suppose\" diễn tả giả định ở đây.\n\nDịch: Giả sử chúng ta nghe tin có thể đi sống ở một hành tinh khác. Bạn có muốn đi không?",
+    "id": "db2_0087",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "Do you wish ___ an official complaint?",
+    "o": [
+      "making",
+      "to make",
+      "you made",
+      "you make"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"to make\". Giải thích: \"wish to do something\" (mong muốn làm gì, cách nói lịch sự tương đương \"would like to\") dùng động từ nguyên mẫu có \"to\": \"wish to make\".\n\nPhân tích từng lựa chọn: \"making\" dạng V-ing không dùng sau \"wish\" theo nghĩa lịch sự \"muốn làm gì\" này. \"you made\" cấu trúc \"wish + chủ ngữ + quá khứ đơn\" mang nghĩa khác (ước một điều không có thật), không hợp với câu hỏi lịch sự về việc khiếu nại chính thức. \"you make\" thiếu đúng cấu trúc cần thiết; khi \"wish\" mang nghĩa \"muốn\", chủ ngữ theo sau phải là chính người được hỏi với động từ nguyên mẫu có \"to\", không lặp lại chủ ngữ \"you\".\n\nDịch: Bạn có muốn gửi đơn khiếu nại chính thức không?",
+    "id": "db2_0088",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "Adrian was ___ enough money to buy a new computer for the school.",
+    "o": [
+      "wishing to have raised",
+      "wishing he will raise",
+      "hoping to have raised",
+      "hoping he will raise"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"hoping to have raised\". Giải thích: \"hoping to have done something\" diễn tả hy vọng về một kết quả đã đạt được (quyên góp đủ tiền), dùng \"hoping to have raised\".\n\nPhân tích từng lựa chọn: \"wishing to have raised\" \"wish to have done\" không phải cách diễn đạt tự nhiên cho ý hy vọng đạt kết quả như \"hope\" ở đây. \"wishing he will raise\" \"wish + will\" không đúng cấu trúc, \"wish\" không đi với \"will\" theo cách này. \"hoping he will raise\" không hợp vì chủ ngữ của \"raise\" chính là Adrian, không cần tách thành hai chủ ngữ khác nhau.\n\nDịch: Adrian đang hy vọng đã quyên góp đủ tiền để mua một chiếc máy tính mới cho trường.",
+    "id": "db2_0089",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu ước",
+    "q": "Don't you wish we ___ the exam a week on Monday and not tomorrow?",
+    "o": [
+      "take",
+      "will take",
+      "would take",
+      "were taking"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"were taking\". Giải thích: \"wish + quá khứ tiếp diễn\" dùng để ước một sắp xếp/lịch trình ở hiện tại/tương lai khác đi, nên dùng \"were taking\".\n\nPhân tích từng lựa chọn: \"take\" là hiện tại đơn, không đúng cấu trúc \"wish\" diễn tả điều không có thật về một sắp xếp. \"will take\" không đúng cấu trúc sau \"wish\" khi ước về một sắp xếp hiện tại/tương lai khác đi. \"would take\" \"wish + would\" dùng để phàn nàn về hành vi của người/vật khác, không hợp với việc ước một lịch trình thi khác đi.\n\nDịch: Bạn không ước là chúng ta thi vào thứ Hai tuần sau chứ không phải ngày mai à?",
+    "id": "db2_0090",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "No sooner ___ down than the phone rang.",
+    "o": [
+      "I had sat",
+      "do I sit",
+      "had I sat",
+      "was I sitting"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"had I sat\". Giải thích: Cấu trúc đảo ngữ \"No sooner + had + chủ ngữ + quá khứ phân từ + than...\" diễn tả việc vừa xảy ra thì việc khác xảy ra ngay sau đó.\n\nPhân tích từng lựa chọn: \"I had sat\" thiếu đảo ngữ; khi \"no sooner\" đứng đầu câu, trợ động từ \"had\" phải đảo lên trước chủ ngữ. \"do I sit\" sai thì; cấu trúc này cần quá khứ hoàn thành (\"had sat\"), không dùng hiện tại đơn với \"do\". \"was I sitting\" quá khứ tiếp diễn không đúng cấu trúc \"no sooner...than\", vốn cần quá khứ hoàn thành.\n\nDịch: Tôi vừa mới ngồi xuống thì điện thoại reo.",
+    "id": "db2_0091",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Never ___ a greater day in the history of mankind.",
+    "o": [
+      "did there be",
+      "was there",
+      "there was",
+      "there has been"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"was there\". Giải thích: Cấu trúc đảo ngữ với \"Never\" đứng đầu câu cần đảo động từ \"be\" lên trước \"there\": \"Never was there...\".\n\nPhân tích từng lựa chọn: \"did there be\" sai cấu trúc, \"be\" không chia cùng trợ động từ \"did\" theo kiểu đảo ngữ này. \"there was\" thiếu đảo ngữ; khi \"Never\" đứng đầu câu để nhấn mạnh, bắt buộc phải đảo động từ lên trước chủ ngữ \"there\". \"there has been\" thiếu đảo ngữ, đây là trật tự câu thường, không phải câu đảo ngữ cần có sau \"Never\" đứng đầu.\n\nDịch: Chưa từng có ngày nào vĩ đại hơn trong lịch sử nhân loại.",
+    "id": "db2_0092",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "At no time ___ that he was the killer.",
+    "o": [
+      "I didn't suspect",
+      "was I suspect",
+      "I had suspected",
+      "did I suspect"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"did I suspect\". Giải thích: Cấu trúc đảo ngữ với cụm phủ định \"At no time\" đứng đầu câu cần đảo trợ động từ \"did\" lên trước chủ ngữ: \"did I suspect\".\n\nPhân tích từng lựa chọn: \"I didn't suspect\" thiếu đảo ngữ; khi cụm phủ định đứng đầu câu, trợ động từ phải đảo lên trước chủ ngữ. \"was I suspect\" sai cấu trúc, động từ \"suspect\" là động từ thường, không chia cùng \"was\" theo kiểu này. \"I had suspected\" thiếu đảo ngữ và sai thì cần thiết cho cấu trúc nhấn mạnh này.\n\nDịch: Không một lúc nào tôi nghi ngờ rằng anh ta chính là kẻ giết người.",
+    "id": "db2_0093",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Little ___ that I knew his secret.",
+    "o": [
+      "did John know",
+      "John did know",
+      "was John know",
+      "John knew"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"did John know\". Giải thích: Cấu trúc đảo ngữ với \"Little\" đứng đầu câu (mang nghĩa phủ định \"hầu như không\") cần đảo trợ động từ \"did\" lên trước chủ ngữ: \"did John know\".\n\nPhân tích từng lựa chọn: \"John did know\" thiếu đảo ngữ; khi \"Little\" đứng đầu câu mang nghĩa phủ định, trợ động từ phải đảo lên trước chủ ngữ. \"was John know\" sai cấu trúc, động từ \"know\" là động từ thường, không chia cùng \"was\" theo kiểu này. \"John knew\" thiếu đảo ngữ, đây là trật tự câu thường, không phải câu đảo ngữ cần có sau \"Little\" đứng đầu.\n\nDịch: John hầu như không hề biết rằng tôi biết bí mật của anh ta.",
+    "id": "db2_0094",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Not until ___ her did I realise how beautiful she was.",
+    "o": [
+      "I saw",
+      "did I see",
+      "was I saw",
+      "saw I"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"I saw\". Giải thích: Cấu trúc đảo ngữ \"Not until + mệnh đề bình thường + did + chủ ngữ + động từ nguyên mẫu\": mệnh đề sau \"until\" giữ trật tự thường \"I saw\", còn đảo ngữ nằm ở mệnh đề chính \"did I realise\".\n\nPhân tích từng lựa chọn: \"did I see\" mệnh đề sau \"until\" không đảo ngữ; phần đảo ngữ \"did...\" đã nằm ở mệnh đề chính phía sau (\"did I realise\"), không lặp lại ở đây. \"was I saw\" sai cấu trúc, trộn động từ \"be\" với quá khứ của \"see\", không đúng ngữ pháp. \"saw I\" sai trật tự từ, mệnh đề sau \"until\" giữ trật tự chủ ngữ trước động từ như câu thường.\n\nDịch: Mãi đến khi nhìn thấy cô ấy tôi mới nhận ra cô ấy xinh đẹp nhường nào.",
+    "id": "db2_0095",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Not only ___ my keys, I've lost my wallet, too.",
+    "o": [
+      "I have lost",
+      "are I lost",
+      "I did lose",
+      "have I lost"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"have I lost\". Giải thích: Cấu trúc đảo ngữ với \"Not only\" đứng đầu câu cần đảo trợ động từ \"have\" lên trước chủ ngữ: \"have I lost\".\n\nPhân tích từng lựa chọn: \"I have lost\" thiếu đảo ngữ; khi \"Not only\" đứng đầu câu, trợ động từ phải đảo lên trước chủ ngữ. \"are I lost\" sai cấu trúc, động từ \"be\" không hợp với \"lost\" theo kiểu chia này. \"I did lose\" thiếu đảo ngữ và sai thì; câu cần hiện tại hoàn thành (\"have lost\") vì có \"too\" so sánh với vế sau cùng thì.\n\nDịch: Tôi không chỉ làm mất chìa khóa, mà còn làm mất cả ví nữa.",
+    "id": "db2_0096",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Rarely ___ about the environment enough to give up their car.",
+    "o": [
+      "do people care",
+      "people care",
+      "are people care",
+      "care people"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"do people care\". Giải thích: Cấu trúc đảo ngữ với \"Rarely\" đứng đầu câu cần đảo trợ động từ \"do\" lên trước chủ ngữ: \"do people care\".\n\nPhân tích từng lựa chọn: \"people care\" thiếu đảo ngữ; khi \"Rarely\" đứng đầu câu để nhấn mạnh, trợ động từ phải đảo lên trước chủ ngữ. \"are people care\" sai cấu trúc, trộn động từ \"be\" với động từ thường \"care\", không đúng ngữ pháp. \"care people\" sai trật tự từ, động từ thường không tự đảo lên trước chủ ngữ mà cần trợ động từ \"do\".\n\nDịch: Hiếm khi người ta quan tâm đến môi trường đủ để từ bỏ việc dùng xe hơi.",
+    "id": "db2_0097",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Only when ___ may vehicles cross the train tracks.",
+    "o": [
+      "is the green light on",
+      "the green light is on",
+      "the green light on is",
+      "is on the green light"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"the green light is on\". Giải thích: Trong cấu trúc \"Only when + mệnh đề trạng ngữ, + đảo ngữ ở mệnh đề chính\", mệnh đề sau \"when\" giữ trật tự thường \"the green light is on\"; đảo ngữ (\"may vehicles cross\") đã nằm ở mệnh đề chính.\n\nPhân tích từng lựa chọn: \"is the green light on\" mệnh đề trạng ngữ sau \"when\" không đảo ngữ; phần đảo ngữ của cấu trúc này nằm ở mệnh đề chính phía sau (\"may vehicles cross\"), không lặp lại ở mệnh đề \"when\". \"the green light on is\" sai trật tự từ, không đúng ngữ pháp tiếng Anh. \"is on the green light\" sai trật tự từ và không đúng cấu trúc câu.\n\nDịch: Chỉ khi đèn xanh bật thì xe cộ mới được phép băng qua đường ray tàu.",
+    "id": "db2_0098",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Seldom ___ such a rude person!",
+    "o": [
+      "I have met",
+      "have I met",
+      "I did meet",
+      "did I meet"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"have I met\". Giải thích: Cấu trúc đảo ngữ với \"Seldom\" đứng đầu câu cần đảo trợ động từ \"have\" lên trước chủ ngữ: \"have I met\".\n\nPhân tích từng lựa chọn: \"I have met\" thiếu đảo ngữ; khi \"Seldom\" đứng đầu câu để nhấn mạnh, trợ động từ phải đảo lên trước chủ ngữ. \"I did meet\" thiếu đảo ngữ và sai thì; câu nói về trải nghiệm tính đến hiện tại nên cần hiện tại hoàn thành (\"have met\"), không phải quá khứ đơn. \"did I meet\" sai thì; câu nói về trải nghiệm tính đến hiện tại nên cần hiện tại hoàn thành (\"have met\"), không phải quá khứ đơn với \"did\".\n\nDịch: Hiếm khi tôi gặp một người thô lỗ đến vậy!",
+    "id": "db2_0099",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Đảo ngữ · Bộ 4",
+    "q": "Only after doing his chores ___ to go out and play.",
+    "o": [
+      "was Jason allowed",
+      "Jason was allowed",
+      "did Jason allow",
+      "allowed was Jason"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"was Jason allowed\". Giải thích: Cấu trúc đảo ngữ với \"Only after...\" đứng đầu câu cần đảo trợ động từ \"was\" lên trước chủ ngữ: \"was Jason allowed\".\n\nPhân tích từng lựa chọn: \"Jason was allowed\" thiếu đảo ngữ; khi \"Only after\" đứng đầu câu, trợ động từ phải đảo lên trước chủ ngữ. \"did Jason allow\" sai nghĩa và sai cấu trúc; câu cần dạng bị động \"was allowed\" (được phép), không phải chủ động \"allow\" (cho phép ai đó). \"allowed was Jason\" sai trật tự từ, không đúng ngữ pháp tiếng Anh.\n\nDịch: Chỉ sau khi làm xong việc nhà, Jason mới được phép ra ngoài chơi.",
+    "id": "db2_0100",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If this theory about parallel universes ___, it means that we're living in more than one universe at the same time.",
+    "o": [
+      "will be",
+      "is",
+      "would have been",
+      "has been"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"is\". Giải thích: đây là câu điều kiện loại 0, diễn tả một hệ quả logic/sự thật được coi là đúng nếu một điều gì đó đúng, nên cả hai mệnh đề đều dùng thì hiện tại đơn (if + hiện tại đơn, hiện tại đơn).\n\nPhân tích từng lựa chọn: \"will be\" là thì tương lai đơn, không hợp với cấu trúc if + hiện tại đơn của câu điều kiện loại 0. \"would have been\" là dạng giả định của câu điều kiện loại 3, không khớp vì mệnh đề chính vẫn ở hiện tại đơn (\"it means\"), không phải giả định trái thực tế trong quá khứ. \"has been\" là hiện tại hoàn thành, không phải dạng được dùng trong mệnh đề if của câu điều kiện loại 0.\n\nDịch: Nếu lý thuyết này về các vũ trụ song song là đúng, điều đó có nghĩa là chúng ta đang sống trong nhiều hơn một vũ trụ cùng một lúc.",
+    "id": "db2_0101",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If this theory about parallel universes is correct, it ___ that we're living in more than one universe at the same time.",
+    "o": [
+      "has meant",
+      "meant",
+      "had meant",
+      "means"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"means\". Giải thích: vẫn là câu điều kiện loại 0 (if + hiện tại đơn, hiện tại đơn), nên mệnh đề chính phải chia hiện tại đơn \"means\".\n\nPhân tích từng lựa chọn: \"has meant\" là hiện tại hoàn thành, không phù hợp với câu điều kiện loại 0 vốn chỉ dùng hiện tại đơn ở cả hai mệnh đề. \"meant\" là quá khứ đơn, không khớp vì mệnh đề if đang ở hiện tại đơn (\"is correct\"), hai mệnh đề phải cùng thì. \"had meant\" là quá khứ hoàn thành, dùng cho câu điều kiện loại 3 (giả định quá khứ), không phù hợp ở đây.\n\nDịch: Nếu lý thuyết này về các vũ trụ song song là đúng, điều đó có nghĩa là chúng ta đang sống trong nhiều hơn một vũ trụ cùng một lúc.",
+    "id": "db2_0102",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "But if that ___ true — if I was doing different things in different universes — I'd know about it.",
+    "o": [
+      "will be",
+      "was being",
+      "were",
+      "has been"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"were\". Giải thích: mệnh đề chính dùng \"I'd know\" (would + V nguyên mẫu) cho thấy đây là câu điều kiện loại 2 (giả định không có thật ở hiện tại), nên mệnh đề if phải chia quá khứ đơn, và với \"that\" (chủ ngữ số ít/trừu tượng) trong văn phong giả định trang trọng dùng \"were\" thay vì \"was\".\n\nPhân tích từng lựa chọn: \"will be\" là tương lai đơn, không khớp với \"I'd know\" (would + V) của câu điều kiện loại 2. \"was being\" là quá khứ tiếp diễn, không phải dạng chuẩn của mệnh đề if trong câu điều kiện loại 2. \"has been\" là hiện tại hoàn thành, sai thì so với mệnh đề chính dùng \"would\".\n\nDịch: Nhưng nếu điều đó đúng — nếu tôi đang làm những việc khác nhau ở những vũ trụ khác nhau — thì tôi sẽ biết về điều đó.",
+    "id": "db2_0103",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If that were true — if I was doing different things in different universes — ___ about it.",
+    "o": [
+      "I'd know",
+      "I'll know",
+      "I have known",
+      "I know"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"I'd know\". Giải thích: mệnh đề if chia quá khứ đơn \"were\" (giả định không có thật ở hiện tại) nên mệnh đề chính phải dùng \"would + V nguyên mẫu\" — \"I'd know\" (viết tắt của \"I would know\").\n\nPhân tích từng lựa chọn: \"I'll know\" dùng \"will\", chỉ hợp với câu điều kiện loại 1 (mệnh đề if ở hiện tại đơn), không khớp với \"were\" ở mệnh đề if. \"I have known\" là hiện tại hoàn thành, không phải cấu trúc của câu điều kiện loại 2. \"I know\" là hiện tại đơn, không thể hiện được tính giả định cần có khi mệnh đề if dùng \"were\".\n\nDịch: Nếu điều đó đúng — nếu tôi đang làm những việc khác nhau ở những vũ trụ khác nhau — thì tôi sẽ biết về điều đó.",
+    "id": "db2_0104",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "And if I ___ about it, how could it be me doing these things?",
+    "o": [
+      "wouldn't know",
+      "don't know",
+      "won't know",
+      "didn't know"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"didn't know\". Giải thích: mệnh đề chính dùng \"how could it be me\" (could — dạng quá khứ của modal, thể hiện giả định không có thật ở hiện tại), nên mệnh đề if phải chia quá khứ đơn \"didn't know\" theo đúng cấu trúc câu điều kiện loại 2.\n\nPhân tích từng lựa chọn: \"wouldn't know\" dùng \"would\" ở mệnh đề if là sai cấu trúc — mệnh đề if của câu điều kiện không chia \"would\". \"don't know\" là hiện tại đơn, chỉ hợp với câu điều kiện loại 1 (mệnh đề chính sẽ phải dùng \"can\", không phải \"could\"). \"won't know\" dùng \"will\", cũng sai vì đây không phải câu điều kiện loại 1.\n\nDịch: Và nếu tôi không biết về điều đó, làm sao có thể là tôi đang làm những việc này được?",
+    "id": "db2_0105",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If I ___ the lottery last year in a parallel universe, and decided to sail round the world, how is that me?",
+    "o": [
+      "had won",
+      "was winning",
+      "have won",
+      "win"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"had won\". Giải thích: có mốc thời gian quá khứ rõ ràng \"last year\" cho một việc giả định không có thật, kết hợp với động từ quá khứ đơn \"decided\" ngay sau đó, nên mệnh đề if phải chia quá khứ hoàn thành \"had won\" theo đúng cấu trúc câu điều kiện loại 3/hỗn hợp.\n\nPhân tích từng lựa chọn: \"was winning\" là quá khứ tiếp diễn, không diễn tả được một sự kiện giả định đã hoàn tất (trúng số) trước một mốc quá khứ khác. \"have won\" là hiện tại hoàn thành, không khớp với mốc thời gian quá khứ cụ thể \"last year\". \"win\" là hiện tại đơn, sai hoàn toàn với ngữ cảnh giả định về quá khứ.\n\nDịch: Nếu năm ngoái tôi đã trúng số ở một vũ trụ song song, và quyết định đi vòng quanh thế giới bằng thuyền, thì làm sao đó lại là tôi được?",
+    "id": "db2_0106",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If I do something, it ___ consequences.",
+    "o": [
+      "would have",
+      "would have had",
+      "will have",
+      "had had"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"will have\". Giải thích: mệnh đề if chia hiện tại đơn \"I do\", đây là câu điều kiện loại 1 diễn tả một quy luật/điều có thể xảy ra, nên mệnh đề chính phải dùng \"will + V nguyên mẫu\".\n\nPhân tích từng lựa chọn: \"would have\" là dạng dùng cho câu điều kiện loại 2, không khớp vì mệnh đề if đang ở hiện tại đơn, không phải quá khứ đơn. \"would have had\" là cấu trúc giả định quá khứ (loại 3), hoàn toàn không phù hợp với mệnh đề if ở hiện tại đơn. \"had had\" là quá khứ hoàn thành, không phải dạng của mệnh đề chính trong bất kỳ loại câu điều kiện nào.\n\nDịch: Nếu tôi làm điều gì đó, nó sẽ có hậu quả.",
+    "id": "db2_0107",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "For example, if I ___ study, I might not pass my exams.",
+    "o": [
+      "won't",
+      "haven't",
+      "don't",
+      "hadn't"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"don't\". Giải thích: mệnh đề chính dùng \"might\" (diễn tả khả năng ở hiện tại/tương lai), đây là câu điều kiện loại 1 (biến thể dùng might/could thay will), nên mệnh đề if phải chia hiện tại đơn \"don't study\".\n\nPhân tích từng lựa chọn: \"won't\" là tương lai đơn, không phải dạng chia đúng của mệnh đề if trong câu điều kiện loại 1 (mệnh đề if luôn ở hiện tại đơn). \"haven't\" là hiện tại hoàn thành, không khớp với cấu trúc \"if + hiện tại đơn\" cần thiết ở đây. \"hadn't\" là quá khứ hoàn thành, chỉ dùng cho câu điều kiện loại 3, không phù hợp với \"might\" ở mệnh đề chính trong ngữ cảnh này.\n\nDịch: Chẳng hạn, nếu tôi không học bài, tôi có thể sẽ trượt các kỳ thi của mình.",
+    "id": "db2_0108",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If I just ___ about the universe I actually live in, then I'm sure I'll be okay!",
+    "o": [
+      "think",
+      "to think",
+      "am thinking",
+      "have thought"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"think\". Giải thích: mệnh đề chính dùng \"I'll be\" (will), đây là câu điều kiện loại 1, nên mệnh đề if phải chia động từ ở hiện tại đơn \"think\".\n\nPhân tích từng lựa chọn: \"to think\" là dạng động từ nguyên mẫu có to, không thể đứng ngay sau chủ ngữ \"I\" làm động từ chính của mệnh đề if. \"am thinking\" là hiện tại tiếp diễn, không phải dạng chuẩn được dùng trong mệnh đề if của câu điều kiện loại 1. \"have thought\" là hiện tại hoàn thành, cũng không đúng cấu trúc \"if + hiện tại đơn\" cần có.\n\nDịch: Nếu tôi chỉ nghĩ về vũ trụ mà tôi thực sự đang sống, thì tôi chắc chắn mình sẽ ổn thôi!",
+    "id": "db2_0109",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Câu điều kiện · Bộ 5",
+    "q": "If I just think about the universe I actually live in, then I'm sure ___ okay!",
+    "o": [
+      "I'd be",
+      "I've been",
+      "I'd have been",
+      "I'll be"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"I'll be\". Giải thích: mệnh đề if chia hiện tại đơn \"I think\", đây là câu điều kiện loại 1 diễn tả điều có khả năng xảy ra ở tương lai, nên mệnh đề chính phải dùng \"will + V nguyên mẫu\" — \"I'll be\" (I will be).\n\nPhân tích từng lựa chọn: \"I'd be\" (I would be) là dạng của câu điều kiện loại 2, không khớp vì mệnh đề if đang ở hiện tại đơn chứ không phải quá khứ đơn. \"I've been\" là hiện tại hoàn thành, không phải cấu trúc mệnh đề chính của bất kỳ loại câu điều kiện nào. \"I'd have been\" (I would have been) là dạng giả định quá khứ của câu điều kiện loại 3, hoàn toàn không phù hợp với mệnh đề if ở hiện tại đơn.\n\nDịch: Nếu tôi chỉ nghĩ về vũ trụ mà tôi thực sự đang sống, thì tôi chắc chắn mình sẽ ổn thôi!",
+    "id": "db2_0110",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "___ I have a look at those shoes in the window, please?",
+    "o": [
+      "Must",
+      "Would",
+      "Should",
+      "Could"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"Could\". Giải thích: đây là câu xin phép lịch sự (\"tôi có thể xem đôi giày đó được không\"), \"could\" là cách xin phép lịch sự, phổ biến trong văn nói.\n\nPhân tích từng lựa chọn: \"Must\" diễn tả nghĩa vụ bắt buộc, không dùng để xin phép theo cách này. \"Would\" không phải động từ khuyết thiếu dùng để xin phép trực tiếp theo khuôn \"Would I have a look...\" (không tự nhiên/không đúng ngữ pháp xin phép). \"Should\" diễn tả lời khuyên/nên làm gì, không phù hợp với hành động xin phép xem đồ.\n\nDịch: Tôi có thể xem đôi giày đó trong tủ kính được không?",
+    "id": "db2_0111",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "We ___ pay for the tickets as Josie won them in a competition.",
+    "o": [
+      "mustn't",
+      "didn't have to",
+      "couldn't",
+      "hadn't to"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"didn't have to\". Giải thích: câu nói về việc không cần thiết phải trả tiền vé (vì Josie đã thắng chúng trong một cuộc thi) — đây là \"không bắt buộc\", không phải \"bị cấm\", nên dùng \"didn't have to\".\n\nPhân tích từng lựa chọn: \"mustn't\" diễn tả việc bị cấm, không được phép làm, trong khi ở đây chỉ là không cần thiết phải trả tiền (vẫn được phép trả nếu muốn), sai nghĩa. \"couldn't\" diễn tả không có khả năng làm được, không liên quan đến việc có cần trả tiền hay không. \"hadn't to\" không phải cấu trúc đúng ngữ pháp tiếng Anh (have to ở thể phủ định quá khứ phải là \"didn't have to\").\n\nDịch: Chúng tôi không cần phải trả tiền vé vì Josie đã thắng chúng trong một cuộc thi.",
+    "id": "db2_0112",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "You really ___ make such a mountain out of a molehill!",
+    "o": [
+      "can't",
+      "won't",
+      "mightn't",
+      "shouldn't"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"shouldn't\". Giải thích: đây là lời khuyên/phê bình nhẹ nhàng về cách hành xử của người nghe (đừng làm quá sự việc nhỏ thành to), đúng với cách dùng \"shouldn't\" để khuyên không nên làm gì.\n\nPhân tích từng lựa chọn: \"can't\" diễn tả không có khả năng, không phù hợp với ý khuyên bảo. \"won't\" diễn tả sự từ chối/không chịu làm gì, không khớp với ý nghĩa lời khuyên ở đây. \"mightn't\" diễn tả khả năng phủ định (có thể sẽ không), không phải lời khuyên.\n\nDịch: Bạn thực sự không nên làm quá một chuyện nhỏ thành chuyện lớn như vậy!",
+    "id": "db2_0113",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "You won't ___ to connect to the Internet once you've got broadband as you're online twenty-four hours a day.",
+    "o": [
+      "need",
+      "must",
+      "ought",
+      "able"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"need\". Giải thích: cấu trúc \"won't need to + V\" (sẽ không cần phải) diễn tả việc không cần thiết trong tương lai, đúng với ý nghĩa của câu (có mạng internet băng thông rộng 24/7 nên không cần kết nối nữa).\n\nPhân tích từng lựa chọn: \"must\" không đi được sau \"won't\" theo cấu trúc modal kép như vậy. \"ought\" phải đi với \"to\" ngay sau nó dưới dạng \"ought to\", không khớp với cấu trúc \"won't ___ to\" ở đây theo đúng trật tự từ cần thiết. \"able\" cần có \"be\" đứng trước (\"won't be able to\"), ở đây thiếu \"be\" nên không đúng ngữ pháp.\n\nDịch: Bạn sẽ không cần phải kết nối Internet nữa khi đã có mạng băng thông rộng vì bạn trực tuyến 24 giờ một ngày.",
+    "id": "db2_0114",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "I hope we ___ find the cinema easily.",
+    "o": [
+      "could",
+      "may",
+      "might",
+      "can"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"can\". Giải thích: sau \"I hope\" diễn tả hy vọng về khả năng ở hiện tại/tương lai gần, dùng \"can\" để nói về khả năng thực hiện được việc gì.\n\nPhân tích từng lựa chọn: \"could\" thường dùng cho khả năng trong quá khứ hoặc giả định lịch sự, không tự nhiên sau \"I hope\" khi nói về việc sắp xảy ra. \"may\" diễn tả khả năng xảy ra nhưng không phù hợp bằng \"can\" khi nói về khả năng tự thân (tìm được rạp chiếu phim). \"might\" diễn tả khả năng thấp hơn, ít phù hợp với ngữ cảnh hy vọng đơn giản về khả năng tìm đường.\n\nDịch: Tôi hy vọng chúng ta có thể tìm thấy rạp chiếu phim dễ dàng.",
+    "id": "db2_0115",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "We couldn't find a hotel room so we ___ sleep in the car. It was awful!",
+    "o": [
+      "must",
+      "should",
+      "had to",
+      "could"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"had to\". Giải thích: câu kể lại một việc bắt buộc đã xảy ra trong quá khứ (không tìm được phòng khách sạn nên buộc phải ngủ trong xe), dùng \"had to\" — dạng quá khứ của nghĩa vụ bắt buộc.\n\nPhân tích từng lựa chọn: \"must\" không có dạng quá khứ, không thể dùng để kể lại sự việc bắt buộc đã xảy ra trong quá khứ. \"should\" diễn tả lời khuyên, không phải việc bắt buộc đã thực sự xảy ra. \"could\" diễn tả khả năng, không diễn tả được tính bắt buộc của việc phải ngủ trong xe.\n\nDịch: Chúng tôi không tìm được phòng khách sạn nên phải ngủ trong xe. Thật kinh khủng!",
+    "id": "db2_0116",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "We'd love to ___ afford to go on a round-the-world cruise.",
+    "o": [
+      "can",
+      "be able to",
+      "will have to",
+      "have to"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"be able to\". Giải thích: sau \"would love to\" cần một động từ nguyên mẫu có to, và \"can\" không có dạng nguyên mẫu nên phải dùng dạng thay thế \"be able to\" để diễn tả khả năng.\n\nPhân tích từng lựa chọn: \"can\" không thể đứng sau \"to\" vì \"can\" không có dạng nguyên mẫu \"to can\". \"will have to\" diễn tả nghĩa vụ bắt buộc trong tương lai, sai nghĩa so với ý muốn nói về khả năng chi trả được. \"have to\" cũng diễn tả nghĩa vụ bắt buộc, không phù hợp với ý nghĩa \"có khả năng\" mà câu cần.\n\nDịch: Chúng tôi rất muốn có khả năng chi trả để đi một chuyến du thuyền vòng quanh thế giới.",
+    "id": "db2_0117",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Fiona can't ___ about the meeting. I reminded her this morning!",
+    "o": [
+      "forget",
+      "be forgetting",
+      "have forgotten",
+      "have been forgetting"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"have forgotten\". Giải thích: đây là suy đoán gần như chắc chắn sai về một việc đã xảy ra trong quá khứ (dựa vào bằng chứng đã nhắc Fiona sáng nay), nên dùng \"can't have + quá khứ phân từ\".\n\nPhân tích từng lựa chọn: \"forget\" là động từ nguyên mẫu, không diễn tả được việc suy đoán về một hành động đã xảy ra trong quá khứ. \"be forgetting\" không đúng cấu trúc suy đoán về việc đã hoàn tất, và không hợp nghĩa (quên là trạng thái, không dùng tiếp diễn). \"have been forgetting\" (tiếp diễn hoàn thành) sai vì \"forget\" không dùng ở dạng tiếp diễn để chỉ trạng thái quên.\n\nDịch: Fiona chắc chắn không thể quên về cuộc họp được. Tôi đã nhắc cô ấy sáng nay rồi!",
+    "id": "db2_0118",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "She could ___ in the garage when we came round, which would explain why she didn't hear the bell.",
+    "o": [
+      "work",
+      "be working",
+      "have worked",
+      "have been working"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"have been working\". Giải thích: đây là suy đoán về một hành động đang diễn ra kéo dài tại một thời điểm cụ thể trong quá khứ (khi chúng tôi đến), nên dùng \"could have been + V-ing\" để nhấn mạnh quá trình đang xảy ra.\n\nPhân tích từng lựa chọn: \"work\" là động từ nguyên mẫu đơn giản, không diễn tả được hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ. \"be working\" thiếu \"have\", không phải cấu trúc suy đoán đúng về việc đã xảy ra trong quá khứ. \"have worked\" (could have worked) chỉ diễn tả một hành động hoàn tất chung chung, không nhấn mạnh được quá trình đang diễn ra để giải thích vì sao cô ấy không nghe thấy chuông.\n\nDịch: Có thể cô ấy đang làm việc trong ga-ra khi chúng tôi đến, điều đó sẽ giải thích vì sao cô ấy không nghe thấy tiếng chuông.",
+    "id": "db2_0119",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "You'll ___ tell the police that your house was broken into.",
+    "o": [
+      "have to",
+      "must",
+      "had to",
+      "should"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"have to\". Giải thích: sau \"will\" cần một động từ nguyên mẫu, và \"must\" không có dạng nguyên mẫu nên phải dùng \"have to\" để diễn tả nghĩa vụ bắt buộc trong tương lai (\"will have to\").\n\nPhân tích từng lựa chọn: \"must\" không thể đứng ngay sau \"will\" vì hai modal không thể đứng liền nhau như vậy trong tiếng Anh chuẩn. \"had to\" là dạng quá khứ, không hợp vì câu đang nói về việc cần làm trong tương lai (will). \"should\" diễn tả lời khuyên, không diễn tả việc bắt buộc gần như chắc chắn phải làm (báo cảnh sát) trong tình huống này.\n\nDịch: Bạn sẽ phải báo cảnh sát rằng nhà bạn đã bị đột nhập.",
+    "id": "db2_0120",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Choosing to go to a gym regularly ___ change your life for the better.",
+    "o": [
+      "must",
+      "would",
+      "should",
+      "will have to"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"should\". Giải thích: đây là một lời khẳng định mang tính khuyên nhủ/kỳ vọng chung (việc tập gym đều đặn được kỳ vọng sẽ cải thiện cuộc sống), phù hợp với \"should\" diễn tả điều được mong đợi xảy ra.\n\nPhân tích từng lựa chọn: \"must\" diễn tả nghĩa vụ bắt buộc chắc chắn, quá mạnh và không tự nhiên khi nói về một kỳ vọng tích cực chung chung như vậy. \"would\" cần một điều kiện giả định đi kèm, trong khi câu này không có mệnh đề điều kiện nào. \"will have to\" diễn tả nghĩa vụ bắt buộc trong tương lai, không phù hợp với ý nghĩa \"được kỳ vọng sẽ\" của câu.\n\nDịch: Việc chọn đi tập gym đều đặn sẽ giúp cuộc sống của bạn tốt lên. Đừng để nó trở thành một quyết định bạn phải hối tiếc!",
+    "id": "db2_0121",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Good gyms ___ provide exercise equipment that is just too expensive to buy and their trained staff are able to provide quality health and fitness advice.",
+    "o": [
+      "can",
+      "could",
+      "would",
+      "must"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"can\". Giải thích: câu nói về khả năng/lợi ích chung mà các phòng gym tốt mang lại ở hiện tại, phù hợp với \"can\" diễn tả khả năng chung đang đúng.\n\nPhân tích từng lựa chọn: \"could\" thường dùng cho khả năng trong quá khứ hoặc giả định lịch sự, không hợp với phát biểu về khả năng chung đang đúng ở hiện tại. \"would\" cần đi với điều kiện giả định, không có trong câu này. \"must\" diễn tả nghĩa vụ bắt buộc, không phù hợp với ý nghĩa \"có khả năng cung cấp\" của câu.\n\nDịch: Các phòng gym tốt có thể cung cấp các thiết bị tập luyện quá đắt đỏ để tự mua, và đội ngũ nhân viên được đào tạo của họ có thể đưa ra lời khuyên sức khỏe và thể chất chất lượng.",
+    "id": "db2_0122",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Good gyms can provide exercise equipment that is just too expensive to buy and their trained staff are ___ to provide quality health and fitness advice.",
+    "o": [
+      "made",
+      "forced",
+      "allowed",
+      "able"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"able\". Giải thích: cụm \"be able to + V\" diễn tả khả năng làm được việc gì, phù hợp với ý nói nhân viên được đào tạo có khả năng tư vấn sức khỏe/thể chất chất lượng.\n\nPhân tích từng lựa chọn: \"made\" (be made to) diễn tả bị bắt buộc làm gì, sai nghĩa vì đây không phải việc bị ép buộc. \"forced\" (be forced to) cũng diễn tả bị ép buộc, không phù hợp với ngữ cảnh năng lực chuyên môn tích cực. \"allowed\" (be allowed to) diễn tả được cho phép, không phải khả năng chuyên môn mà câu đang muốn nhấn mạnh.\n\nDịch: Các phòng gym tốt có thể cung cấp các thiết bị tập luyện quá đắt đỏ để tự mua, và đội ngũ nhân viên được đào tạo của họ có khả năng đưa ra lời khuyên sức khỏe và thể chất chất lượng.",
+    "id": "db2_0123",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "But if you're planning to join a gym, you ___ definitely ask to look round before you become a member.",
+    "o": [
+      "should",
+      "would",
+      "might",
+      "will"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"should\". Giải thích: đây là lời khuyên mạnh mẽ kèm \"definitely\", phù hợp với cách dùng \"should definitely\" để nhấn mạnh một lời khuyên nên làm.\n\nPhân tích từng lựa chọn: \"would\" không tạo thành lời khuyên tự nhiên trong mệnh đề chính đi theo điều kiện \"if\" kiểu này mà không có ý nghĩa giả định phù hợp. \"might\" diễn tả khả năng thấp, không phù hợp với \"definitely\" vốn mang tính chắc chắn/nhấn mạnh. \"will\" chỉ diễn tả sự việc chắc chắn sẽ xảy ra, không mang sắc thái khuyên nhủ như \"should\".\n\nDịch: Nhưng nếu bạn định đăng ký một phòng gym, bạn chắc chắn nên yêu cầu được xem qua trước khi trở thành thành viên.",
+    "id": "db2_0124",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Before the law changed a few years ago, anyone ___ set up a gym and even today gyms don't have to employ trained fitness instructors.",
+    "o": [
+      "can",
+      "could",
+      "might",
+      "may"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"could\". Giải thích: câu nói về khả năng chung đã từng đúng trong quá khứ (trước khi luật thay đổi), nên dùng \"could\" — dạng quá khứ của \"can\" diễn tả khả năng chung.\n\nPhân tích từng lựa chọn: \"can\" là hiện tại, không khớp với mốc thời gian quá khứ \"before the law changed a few years ago\". \"might\" diễn tả khả năng không chắc chắn, không phù hợp với ý nói về một điều từng được phép làm một cách chung chung trong quá khứ. \"may\" cũng diễn tả khả năng không chắc chắn, hơn nữa không có dạng quá khứ phù hợp ở đây như \"could\".\n\nDịch: Trước khi luật thay đổi vài năm trước, bất kỳ ai cũng có thể mở một phòng gym, và ngay cả ngày nay các phòng gym cũng không bắt buộc phải thuê huấn luyện viên thể hình đã qua đào tạo.",
+    "id": "db2_0125",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Before the law changed a few years ago, anyone could set up a gym and even today gyms ___ employ trained fitness instructors.",
+    "o": [
+      "mustn't",
+      "don't have to",
+      "can't",
+      "shouldn't"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"don't have to\". Giải thích: câu nói về việc không bắt buộc (các phòng gym hiện nay không nhất thiết phải thuê huấn luyện viên đã qua đào tạo), đúng nghĩa với \"don't have to\" — không bắt buộc.\n\nPhân tích từng lựa chọn: \"mustn't\" diễn tả bị cấm, không được phép, sai nghĩa vì việc thuê huấn luyện viên không hề bị cấm. \"can't\" diễn tả không có khả năng, không đúng với ý nghĩa \"không bắt buộc\" của câu. \"shouldn't\" diễn tả lời khuyên không nên làm, cũng sai nghĩa so với \"không bắt buộc phải làm\".\n\nDịch: Trước khi luật thay đổi vài năm trước, bất kỳ ai cũng có thể mở một phòng gym, và ngay cả ngày nay các phòng gym cũng không bắt buộc phải thuê huấn luyện viên thể hình đã qua đào tạo.",
+    "id": "db2_0126",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "You ___ be put off by the gym's hard sell.",
+    "o": [
+      "mustn't",
+      "couldn't",
+      "won't",
+      "mightn't"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"mustn't\". Giải thích: đây là lời cảnh báo/khuyên mạnh mẽ không nên để bị tác động bởi chiêu bán hàng gắt gao của phòng gym, phù hợp với \"mustn't\" diễn tả điều không nên/không được để xảy ra.\n\nPhân tích từng lựa chọn: \"couldn't\" diễn tả không có khả năng, không phù hợp với ý nghĩa cảnh báo/khuyên nhủ ở đây. \"won't\" chỉ diễn tả một dự đoán/từ chối, không mang sắc thái cảnh báo mạnh mẽ như \"mustn't\". \"mightn't\" diễn tả khả năng phủ định yếu, không phù hợp với một lời khuyên mạnh mẽ.\n\nDịch: Bạn không nên để bị tác động bởi chiêu bán hàng gắt gao của phòng gym.",
+    "id": "db2_0127",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Just because they want you to sign up — they want your money, after all — that doesn't mean you ___ decide there and then.",
+    "o": [
+      "can't",
+      "can",
+      "would",
+      "have to"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"have to\". Giải thích: câu nói rằng việc phòng gym muốn bạn đăng ký không có nghĩa là bạn bắt buộc phải quyết định ngay lập tức, đúng với nghĩa phủ định của sự bắt buộc \"have to\" (you don't have to decide).\n\nPhân tích từng lựa chọn: \"can't\" diễn tả không có khả năng, sai nghĩa vì vấn đề ở đây là có bắt buộc hay không, không phải có khả năng hay không. \"can\" diễn tả khả năng được phép làm, không khớp với ý nghĩa về nghĩa vụ/bắt buộc mà câu đang nói đến. \"would\" không diễn tả được ý nghĩa bắt buộc cần có trong câu.\n\nDịch: Chỉ vì họ muốn bạn đăng ký — xét cho cùng họ muốn tiền của bạn — không có nghĩa là bạn phải quyết định ngay lúc đó.",
+    "id": "db2_0128",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "There's little point joining a gym and then thinking a few months later, 'I ___ have chosen a gym with a pool.'",
+    "o": [
+      "ought to",
+      "must",
+      "have to",
+      "can't"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"ought to\". Giải thích: \"ought to have + quá khứ phân từ\" diễn tả sự tiếc nuối/phê bình về một việc đáng lẽ nên làm trong quá khứ nhưng đã không làm (đáng lẽ nên chọn phòng gym có bể bơi).\n\nPhân tích từng lựa chọn: \"must\" không có dạng \"must have\" mang nghĩa tiếc nuối theo kiểu này một cách tự nhiên trong ngữ cảnh lời khuyên muộn màng. \"have to\" diễn tả nghĩa vụ bắt buộc, không diễn tả được sự tiếc nuối về lựa chọn đã qua. \"can't\" (can't have) diễn tả suy đoán phủ định về một việc đã xảy ra, không phù hợp với ý nghĩa tiếc nuối ở đây.\n\nDịch: Việc đăng ký một phòng gym rồi vài tháng sau lại nghĩ, 'Đáng lẽ mình nên chọn một phòng gym có bể bơi' thì chẳng có ý nghĩa gì.",
+    "id": "db2_0129",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "Do you ___ book equipment in advance, or can you just turn up and use it?",
+    "o": [
+      "able",
+      "must",
+      "have to",
+      "allowed"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"have to\". Giải thích: câu hỏi về việc có bắt buộc phải đặt trước thiết bị hay không, dùng \"have to\" trong câu hỏi với trợ động từ \"do\" (Do you have to...?).\n\nPhân tích từng lựa chọn: \"able\" cần có \"be\" đứng trước và không tạo câu hỏi tự nhiên với \"do\" theo cấu trúc này. \"must\" không dùng với trợ động từ \"do\" để tạo câu hỏi (không nói \"Do you must...?\"). \"allowed\" (be allowed to) cần \"be\", không khớp với cấu trúc câu hỏi dùng \"Do you...\" ở đây.\n\nDịch: Bạn có phải đặt trước thiết bị không, hay bạn có thể đến và sử dụng luôn?",
+    "id": "db2_0130",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "It ___ be very pleasant turning up to find there's no room in the changing room and there's a huge queue for each piece of equipment.",
+    "o": [
+      "won't have to",
+      "doesn't have to",
+      "mustn't",
+      "won't"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"won't\". Giải thích: câu dự đoán về mức độ dễ chịu (hay không) của một tình huống trong tương lai (đến nơi mà phòng thay đồ chật kín, phải xếp hàng), phù hợp với \"won't be\" (sẽ không) diễn tả dự đoán phủ định.\n\nPhân tích từng lựa chọn: \"won't have to\" mang nghĩa \"sẽ không bắt buộc phải\", không khớp vì câu đang nói về mức độ dễ chịu, không phải nghĩa vụ. \"doesn't have to\" cũng sai vì diễn tả không bắt buộc, không phải dự đoán về cảm giác dễ chịu. \"mustn't\" diễn tả bị cấm, hoàn toàn không phù hợp với một câu miêu tả/dự đoán tình huống.\n\nDịch: Sẽ không dễ chịu chút nào khi đến nơi và thấy phòng thay đồ không còn chỗ trống và phải xếp hàng dài chờ từng thiết bị.",
+    "id": "db2_0131",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ khuyết thiếu · Bộ 9",
+    "q": "It ___ also be a good idea to talk to people who already go to that gym to find out their opinion.",
+    "o": [
+      "must",
+      "might",
+      "has to",
+      "ought to"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"might\". Giải thích: câu đưa ra một gợi ý nhẹ nhàng, không chắc chắn (có thể cũng là một ý hay), phù hợp với \"might\" diễn tả khả năng/gợi ý ở mức độ nhẹ.\n\nPhân tích từng lựa chọn: \"must\" diễn tả nghĩa vụ bắt buộc mạnh, quá gay gắt so với một gợi ý nhẹ nhàng như trong câu. \"has to\" cũng diễn tả sự bắt buộc, không phù hợp với sắc thái gợi ý của câu. \"ought to\" diễn tả lời khuyên khá chắc chắn, mạnh hơn sắc thái \"có thể cũng là một ý hay\" mà câu muốn thể hiện.\n\nDịch: Có thể cũng là một ý hay nếu bạn trò chuyện với những người đã tập ở phòng gym đó để biết ý kiến của họ.",
+    "id": "db2_0132",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "People appear ___ in different ways.",
+    "o": [
+      "learning",
+      "to learn",
+      "learn",
+      "having learnt"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"to learn\". Giải thích: động từ \"appear\" (dường như, có vẻ) luôn theo sau bởi động từ nguyên mẫu có to (appear to + V), nên đáp án đúng là \"to learn\".\n\nPhân tích từng lựa chọn: \"learning\" (-ing) sai vì \"appear\" không đi với danh động từ. \"learn\" là động từ nguyên mẫu không to, sai vì \"appear\" bắt buộc phải có \"to\" theo sau. \"having learnt\" là dạng hoàn thành của danh động từ, cũng không phải cấu trúc đi với \"appear\".\n\nDịch: Mọi người dường như học theo những cách khác nhau.",
+    "id": "db2_0133",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "Some people expect ___ mistakes in their studies and are capable of benefiting from their mistakes.",
+    "o": [
+      "making",
+      "to make",
+      "make",
+      "having made"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"to make\". Giải thích: động từ \"expect\" (mong đợi, lường trước) luôn theo sau bởi động từ nguyên mẫu có to (expect to + V), nên đáp án đúng là \"to make\".\n\nPhân tích từng lựa chọn: \"making\" (-ing) sai vì \"expect\" không đi với danh động từ. \"make\" là nguyên mẫu không to, sai cấu trúc vì \"expect\" cần \"to\" theo sau. \"having made\" là dạng hoàn thành của danh động từ, không phải cấu trúc chuẩn đi với \"expect\".\n\nDịch: Một số người lường trước việc mình sẽ mắc lỗi trong quá trình học và có khả năng rút kinh nghiệm từ những lỗi đó.",
+    "id": "db2_0134",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "Some people expect to make mistakes in their studies and are capable of ___ from their mistakes.",
+    "o": [
+      "benefiting",
+      "to benefit",
+      "benefit",
+      "to have benefited"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"benefiting\". Giải thích: cụm \"be capable of\" luôn theo sau bởi danh động từ (-ing) vì \"of\" là giới từ, nên đáp án đúng là \"benefiting\".\n\nPhân tích từng lựa chọn: \"to benefit\" sai vì sau giới từ \"of\" không dùng động từ nguyên mẫu có to. \"benefit\" là nguyên mẫu không to, cũng sai vì không thể đứng ngay sau giới từ \"of\". \"to have benefited\" là dạng nguyên mẫu hoàn thành, cũng không đi được sau giới từ \"of\".\n\nDịch: Một số người lường trước việc mình sẽ mắc lỗi trong quá trình học và có khả năng rút kinh nghiệm từ những lỗi đó.",
+    "id": "db2_0135",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They don't mind ___ by their teacher and indeed often ask to be corrected.",
+    "o": [
+      "correcting",
+      "being corrected",
+      "to correct",
+      "to be corrected"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"being corrected\". Giải thích: động từ \"mind\" (phiền, ngại) luôn theo sau bởi danh động từ (-ing), và ở đây cần dạng bị động vì chủ ngữ \"they\" là người được sửa lỗi (không tự sửa), nên đáp án đúng là \"being corrected\" (danh động từ bị động).\n\nPhân tích từng lựa chọn: \"correcting\" là danh động từ chủ động, sai nghĩa vì chủ thể ở đây bị sửa lỗi chứ không phải người đi sửa lỗi. \"to correct\" vừa sai cấu trúc (mind không đi với to-V) vừa sai nghĩa (chủ động thay vì bị động). \"to be corrected\" tuy đúng nghĩa bị động nhưng sai cấu trúc vì \"mind\" không đi với động từ nguyên mẫu có to.\n\nDịch: Họ không ngại bị giáo viên sửa lỗi và thực ra còn thường xuyên yêu cầu được sửa lỗi.",
+    "id": "db2_0136",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They don't mind being corrected by their teacher and indeed often ask ___ corrected.",
+    "o": [
+      "being",
+      "be",
+      "to have been",
+      "to be"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"to be\". Giải thích: động từ \"ask\" (yêu cầu) theo sau bởi động từ nguyên mẫu có to, và ở đây cần dạng bị động (được sửa lỗi), nên đáp án đúng là \"to be\" (to be corrected).\n\nPhân tích từng lựa chọn: \"being\" là danh động từ, sai cấu trúc vì \"ask\" không đi với danh động từ theo cách này. \"be\" là nguyên mẫu không to, sai vì \"ask\" cần \"to\" đi kèm. \"to have been\" là dạng nguyên mẫu hoàn thành bị động, không hợp vì câu không nói về việc đã hoàn tất mà là một yêu cầu thường xuyên ở hiện tại.\n\nDịch: Họ không ngại bị giáo viên sửa lỗi và thực ra còn thường xuyên yêu cầu được sửa lỗi.",
+    "id": "db2_0137",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "Others, however, dislike ___ mistakes.",
+    "o": [
+      "making",
+      "to make",
+      "to be making",
+      "make"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"making\". Giải thích: động từ \"dislike\" (không thích) luôn theo sau bởi danh động từ (-ing), nên đáp án đúng là \"making\".\n\nPhân tích từng lựa chọn: \"to make\" sai cấu trúc vì \"dislike\" không đi với động từ nguyên mẫu có to. \"to be making\" cũng sai vì vẫn ở dạng nguyên mẫu có to, không phải danh động từ mà \"dislike\" yêu cầu. \"make\" là nguyên mẫu không to, cũng không phải cấu trúc đúng sau \"dislike\".\n\nDịch: Tuy nhiên, những người khác lại không thích mắc lỗi.",
+    "id": "db2_0138",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They try to avoid ___ anything which they might do badly.",
+    "o": [
+      "doing",
+      "to do",
+      "having done",
+      "to have done"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"doing\". Giải thích: động từ \"avoid\" (tránh) luôn theo sau bởi danh động từ (-ing), nên đáp án đúng là \"doing\".\n\nPhân tích từng lựa chọn: \"to do\" sai cấu trúc vì \"avoid\" không đi với động từ nguyên mẫu có to. \"having done\" là dạng hoàn thành của danh động từ, diễn tả việc đã xảy ra trước đó, không phù hợp với nghĩa \"tránh làm\" ở hiện tại/tương lai. \"to have done\" là nguyên mẫu hoàn thành, càng không đúng cấu trúc đi với \"avoid\".\n\nDịch: Họ cố tránh làm bất cứ việc gì mà họ có thể làm không tốt.",
+    "id": "db2_0139",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They would rather ___ something in small steps and be sure they have got it right than attempt to do a task based on a subject they don't feel they have finished exploring yet.",
+    "o": [
+      "to perfect",
+      "perfecting",
+      "perfect",
+      "be perfected"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"perfect\". Giải thích: cấu trúc \"would rather + V nguyên mẫu (không to)\" là quy tắc cố định, nên đáp án đúng là \"perfect\" (động từ nguyên mẫu không to).\n\nPhân tích từng lựa chọn: \"to perfect\" sai vì \"would rather\" không đi với động từ nguyên mẫu có to. \"perfecting\" (danh động từ) cũng sai cấu trúc vì \"would rather\" không đi với -ing. \"be perfected\" là dạng bị động, sai cả cấu trúc lẫn nghĩa vì ở đây chủ ngữ \"they\" chủ động hoàn thiện việc, không phải bị hoàn thiện.\n\nDịch: Họ thà hoàn thiện một việc gì đó theo từng bước nhỏ và chắc chắn rằng mình đã làm đúng, còn hơn là thử làm một nhiệm vụ dựa trên một chủ đề mà họ cảm thấy mình chưa tìm hiểu xong.",
+    "id": "db2_0140",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They would rather perfect something in small steps and be sure they have got it right ___ attempt to do a task based on a subject they don't feel they have finished exploring yet.",
+    "o": [
+      "to",
+      "from",
+      "that",
+      "than"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"than\". Giải thích: cấu trúc so sánh \"would rather + làm việc này + than + làm việc kia\" (thà làm việc này còn hơn làm việc kia) là cấu trúc cố định, nên đáp án đúng là \"than\".\n\nPhân tích từng lựa chọn: \"to\" không tạo thành cấu trúc so sánh đúng với \"would rather\". \"from\" không phải giới từ đi kèm với cấu trúc \"would rather\". \"that\" không phù hợp ngữ pháp ở vị trí này, không tạo được cấu trúc so sánh cần thiết.\n\nDịch: Họ thà hoàn thiện một việc gì đó theo từng bước nhỏ và chắc chắn rằng mình đã làm đúng, còn hơn là thử làm một nhiệm vụ dựa trên một chủ đề mà họ cảm thấy mình chưa tìm hiểu xong.",
+    "id": "db2_0141",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "They would rather perfect something in small steps than attempt to do a task based on a subject they don't feel they have finished ___ yet.",
+    "o": [
+      "explore",
+      "to explore",
+      "exploring",
+      "being explored"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"exploring\". Giải thích: động từ \"finish\" (hoàn tất) luôn theo sau bởi danh động từ (-ing), nên đáp án đúng là \"exploring\".\n\nPhân tích từng lựa chọn: \"explore\" là nguyên mẫu không to, sai cấu trúc vì \"finish\" không đi với dạng này. \"to explore\" cũng sai vì \"finish\" không đi với động từ nguyên mẫu có to. \"being explored\" là dạng bị động, sai nghĩa vì chủ ngữ \"they\" chủ động tìm hiểu chủ đề, không phải bị tìm hiểu.\n\nDịch: Họ thà hoàn thiện một việc gì đó theo từng bước nhỏ, còn hơn là thử làm một nhiệm vụ dựa trên một chủ đề mà họ cảm thấy mình chưa tìm hiểu xong.",
+    "id": "db2_0142",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "Both ways of learning seem ___ equally valid, but a combination of the two may be the best solution.",
+    "o": [
+      "that",
+      "to be",
+      "as",
+      "being"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"to be\". Giải thích: động từ \"seem\" (dường như) luôn theo sau bởi động từ nguyên mẫu có to (seem to be), nên đáp án đúng là \"to be\".\n\nPhân tích từng lựa chọn: \"that\" không tạo thành cấu trúc đúng ngữ pháp ở vị trí này sau \"seem\". \"as\" cũng không phải giới từ/liên từ đi kèm đúng với \"seem\" theo cách này. \"being\" (danh động từ) sai cấu trúc vì \"seem\" không đi với -ing theo khuôn này.\n\nDịch: Cả hai cách học dường như đều hợp lý như nhau, nhưng kết hợp cả hai có thể là giải pháp tốt nhất.",
+    "id": "db2_0143",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "In ___ to learn effectively, students have to remember to take risks sometimes.",
+    "o": [
+      "desire",
+      "demand",
+      "need",
+      "order"
+    ],
+    "a": 3,
+    "e": "Đáp án đúng: \"order\". Giải thích: cụm từ chỉ mục đích \"in order to + V\" (để mà) là cấu trúc cố định, nên đáp án đúng là \"order\".\n\nPhân tích từng lựa chọn: \"desire\" không tạo thành cụm từ chỉ mục đích chuẩn trong tiếng Anh. \"demand\" cũng không phải từ dùng trong cụm chỉ mục đích này. \"need\" tương tự không tạo thành cấu trúc \"in need to\" có nghĩa chỉ mục đích như vậy.\n\nDịch: Để học hiệu quả, học sinh phải nhớ rằng đôi khi cần chấp nhận rủi ro.",
+    "id": "db2_0144",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "In order to learn effectively, students have to remember ___ risks sometimes.",
+    "o": [
+      "to take",
+      "taking",
+      "to have taken",
+      "having taken"
+    ],
+    "a": 0,
+    "e": "Đáp án đúng: \"to take\". Giải thích: \"remember to + V\" mang nghĩa \"nhớ (phải làm) một việc sắp tới\", đúng với ngữ cảnh câu đang nhắc học sinh nhớ rằng cần chấp nhận rủi ro (việc chưa làm, cần ghi nhớ để thực hiện).\n\nPhân tích từng lựa chọn: \"taking\" (remember + -ing) mang nghĩa \"nhớ là đã làm\" (hành động trong quá khứ), sai nghĩa vì câu đang nói về việc cần làm, chưa xảy ra. \"to have taken\" là nguyên mẫu hoàn thành, không phù hợp ngữ cảnh đơn giản về việc cần ghi nhớ để thực hiện. \"having taken\" là danh động từ hoàn thành, cũng sai cấu trúc sau \"remember\" trong ngữ cảnh này.\n\nDịch: Để học hiệu quả, học sinh phải nhớ rằng đôi khi cần chấp nhận rủi ro.",
+    "id": "db2_0145",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "But they also have to feel comfortable and secure with what they're doing so ___ not to become demotivated.",
+    "o": [
+      "that",
+      "much",
+      "as",
+      "many"
+    ],
+    "a": 2,
+    "e": "Đáp án đúng: \"as\". Giải thích: cụm \"so as not to + V\" (để mà không, nhằm tránh) là cấu trúc cố định diễn tả mục đích phủ định, nên đáp án đúng là \"as\".\n\nPhân tích từng lựa chọn: \"that\" không tạo thành cụm chỉ mục đích phủ định chuẩn này. \"much\" không phải từ dùng trong cấu trúc chỉ mục đích này. \"many\" cũng tương tự không phù hợp, không tạo thành cụm từ cố định \"so as not to\".\n\nDịch: Nhưng họ cũng cần cảm thấy thoải mái và an tâm với việc mình đang làm để không bị mất động lực.",
+    "id": "db2_0146",
+    "source": "destination_b2",
+    "status": "draft"
+  },
+  {
+    "t": "Nâng cao · Động từ nguyên mẫu · Bộ 6",
+    "q": "All students should at least think about ___ the way that they approach learning.",
+    "o": [
+      "to question",
+      "questioning",
+      "question",
+      "to be questioned"
+    ],
+    "a": 1,
+    "e": "Đáp án đúng: \"questioning\". Giải thích: cụm \"think about\" có giới từ \"about\" nên theo sau phải là danh động từ (-ing), nên đáp án đúng là \"questioning\".\n\nPhân tích từng lựa chọn: \"to question\" sai vì sau giới từ \"about\" không dùng động từ nguyên mẫu có to. \"question\" là nguyên mẫu không to, cũng không thể đứng ngay sau giới từ \"about\". \"to be questioned\" vừa sai cấu trúc (sau giới từ không dùng to-V) vừa sai nghĩa (bị động trong khi học sinh chủ động xem xét lại cách học của mình).\n\nDịch: Tất cả học sinh nên ít nhất cân nhắc việc xem xét lại cách mà mình tiếp cận việc học.",
+    "id": "db2_0147",
+    "source": "destination_b2",
+    "status": "draft"
+  }
+]

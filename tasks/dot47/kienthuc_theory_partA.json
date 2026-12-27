@@ -1,0 +1,3062 @@
+[
+  {
+    "id": "kt_01",
+    "part": "Chuyên đề I: Thì động từ",
+    "title": "Tổng hợp 12 thì động từ (Summary of tenses)",
+    "relatedTopic": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+    "usages": [
+      {
+        "code": "1.1",
+        "title": "Bảng tổng hợp cách dùng, công thức và từ nhận biết của 12 thì trong tiếng Anh",
+        "lead_example": {
+          "en": "When he saw me, he smiled at me.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thì",
+            "Cách dùng",
+            "Công thức",
+            "Từ nhận biết"
+          ],
+          "rows": [
+            [
+              "1. Thì hiện tại đơn",
+              "Diễn tả hành động thường xuyên xảy ra; diễn tả thói quen; diễn tả thời gian biểu, lịch trình, thông báo; diễn tả sự thật, chân lí; diễn tả nghề nghiệp, sở thích, nguồn gốc, bình phẩm.",
+              "S + V(bare)/V(s/es) số ít; S + am/is/are. Phủ định: S + do/does + not + V(bare); S + am/is/are + not. Nghi vấn: Do/Does + S + V(bare)?; Am/Is/Are + S...?",
+              "seldom, rarely, hardly, sometimes, occasionally, often, usually, frequently, always, constantly, ever, never, every"
+            ],
+            [
+              "2. Thì quá khứ đơn",
+              "Diễn tả hành động đã xảy ra và chấm dứt trong quá khứ, không còn liên quan tới hiện tại; diễn tả hành động xảy ra nối tiếp nhau trong quá khứ; diễn tả hồi ức, kỉ niệm.",
+              "S + V-ed/V(cột 2); S + was(số ít)/were(số nhiều). Phủ định: S + did + not + V(bare); S + was/were + not. Nghi vấn: Did + S + V(bare)?; Was/Were + S...?",
+              "ago, last, yesterday, in + mốc thời gian quá khứ (in 2000...)"
+            ],
+            [
+              "3. Thì tương lai đơn",
+              "Diễn tả những hành động sẽ xảy ra trong tương lai; diễn tả những dự đoán; diễn tả lời hứa.",
+              "S + will + V(bare). Phủ định: S + will + not + V(bare). Nghi vấn: Will + S + V(bare)?",
+              "tomorrow, next, soon, in + khoảng thời gian (in an hour...)"
+            ],
+            [
+              "4. Thì hiện tại tiếp diễn",
+              "Diễn tả hành động đang xảy ra tại thời điểm nói; diễn tả hành động sẽ xảy ra trong tương lai (có kế hoạch từ trước); diễn tả sự thay đổi của thói quen; diễn tả sự ca thán, phàn nàn.",
+              "S + am/is/are + V-ing. Phủ định: S + am/is/are + not + V-ing. Nghi vấn: Am/Is/Are + S + V-ing?",
+              "now, at the moment, at present, right now, look/hear (!)"
+            ],
+            [
+              "5. Thì quá khứ tiếp diễn",
+              "Diễn tả hành động đang xảy ra tại một thời điểm xác định trong quá khứ; diễn tả hành động đang xảy ra thì có hành động khác xen vào (hành động xảy ra trước chia quá khứ tiếp diễn, hành động xảy ra sau chia quá khứ đơn).",
+              "S + was/were + V-ing. Phủ định: S + was/were + not + V-ing. Nghi vấn: Was/Were + S + V-ing?",
+              "giờ + trạng từ quá khứ (at 3pm yesterday...); at this/that time + trạng từ quá khứ (at this time last week...)"
+            ],
+            [
+              "6. Thì tương lai tiếp diễn",
+              "Diễn tả hành động đang diễn ra vào một thời điểm cụ thể trong tương lai; diễn tả hành động sẽ đang xảy ra trong tương lai thì có hành động khác xen vào (hành động xảy ra trước chia tương lai tiếp diễn, hành động xảy ra sau chia hiện tại đơn).",
+              "S + will + be + V-ing. Phủ định: S + will + not + be + V-ing. Nghi vấn: Will + S + be + V-ing?",
+              "giờ + trạng từ tương lai (at 3pm tomorrow...); at this/that time + trạng từ tương lai (at this time next week...)"
+            ],
+            [
+              "7. Thì hiện tại hoàn thành",
+              "Diễn tả hành động xảy ra trong quá khứ nhưng không rõ thời gian; hành động lặp đi lặp lại nhiều lần trong quá khứ; hành động xảy ra trong quá khứ nhưng để lại dấu hiệu/hậu quả ở hiện tại; những trải nghiệm; hành động xảy ra trong quá khứ nhưng kéo dài tới hiện tại và có thể tiếp diễn trong tương lai.",
+              "S + have/has + V(pp). Phủ định: S + have/has + not + V(pp). Nghi vấn: Have/Has + S + V(pp)?",
+              "for, since, ever, never, so far, recently, lately, before (đứng cuối câu), up to now/up to present/until now, yet, just, already"
+            ],
+            [
+              "8. Thì quá khứ hoàn thành",
+              "Diễn tả những hành động xảy ra và hoàn thành trước một hành động khác trong quá khứ.",
+              "S + had + V(pp). Phủ định: S + had + not + V(pp). Nghi vấn: Had + S + V(pp)?",
+              "before/by the time (trước chia quá khứ hoàn thành, sau chia quá khứ đơn); after (trước chia quá khứ đơn, sau chia quá khứ hoàn thành)"
+            ],
+            [
+              "9. Thì tương lai hoàn thành",
+              "Diễn tả hành động sẽ được hoàn thành trước khi một hành động khác xảy đến.",
+              "S + will + have + V(pp). Phủ định: S + will + not + have + V(pp). Nghi vấn: Will + S + have + V(pp)?",
+              null
+            ],
+            [
+              "10. Thì hiện tại hoàn thành tiếp diễn",
+              "Nhấn mạnh khoảng thời gian của một hành động đã xảy ra trong quá khứ và tiếp tục tới hiện tại (có thể tiếp diễn trong tương lai).",
+              "S + have/has + been + V-ing. Phủ định: S + have/has + not + been + V-ing. Nghi vấn: Have/Has + S + been + V-ing?",
+              "all day/week..., almost every day this week..., in the past year..."
+            ],
+            [
+              "11. Thì quá khứ hoàn thành tiếp diễn",
+              "Nhấn mạnh khoảng thời gian của một hành động đã xảy ra trong quá khứ và kết thúc trước một hành động quá khứ khác.",
+              "S + had + been + V-ing. Phủ định: S + had + not + been + V-ing. Nghi vấn: Had + S + been + V-ing?",
+              "until then, prior to that time"
+            ],
+            [
+              "12. Thì tương lai hoàn thành tiếp diễn",
+              "Nhấn mạnh khoảng thời gian của một hành động sẽ đang xảy ra trong tương lai và kết thúc trước một hành động tương lai khác.",
+              "S + will + have + been + V-ing. Phủ định: S + will + not + have + been + V-ing. Nghi vấn: Will + S + have + been + V-ing?",
+              null
+            ]
+          ]
+        },
+        "note": "Đây là bảng tổng hợp để ôn lại toàn bộ hệ thống 12 thì — học viên cần đã nắm cơ bản từng thì riêng lẻ trước khi dùng bảng này để so sánh, phân biệt và chọn đúng thì khi làm bài tập hỗn hợp nhiều thì.",
+        "summary": [
+          "12 thì chia theo 3 mốc thời gian (hiện tại/quá khứ/tương lai) và 4 dạng (đơn/tiếp diễn/hoàn thành/hoàn thành tiếp diễn).",
+          "Dựa vào từ nhận biết và mốc thời gian trong câu để chọn đúng thì.",
+          "Khi làm bài hỗn hợp nhiều thì, luôn xác định hành động nào xảy ra trước/sau để chọn đúng thì quá khứ đơn/quá khứ hoàn thành hay tương lai đơn/tương lai hoàn thành."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_02",
+    "part": "Chuyên đề II: Sự phối thì",
+    "title": "Phối hợp thì động từ với các liên từ/cụm từ chỉ thời gian",
+    "relatedTopic": "Nâng cao · Phối thì · Bộ 1",
+    "usages": [
+      {
+        "code": "2.1",
+        "title": "Cách phối thì với WHEN, AS SOON AS, SINCE, BY + TIME, AT THIS/THAT TIME, BY THE TIME, AFTER, BEFORE, UNTIL/TILL",
+        "lead_example": {
+          "en": "When he saw me, he smiled at me.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Liên từ/cụm từ",
+            "Cách dùng",
+            "Công thức",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "WHEN (khi)",
+              "Diễn tả 2 hành động nối tiếp nhau, hoặc một hành động đang xảy ra thì hành động khác xen vào, hoặc một hành động xảy ra xong trước hành động khác.",
+              "Quá khứ: When + S + V(qkđ), S + V(qkđ)/V(qk tiếp diễn)/V(qk hoàn thành). Tương lai: When + S + V(htđ), S + V(tương lai đơn/tiếp diễn/hoàn thành).",
+              "When he saw me, he smiled at me. When I came to see her, she was cooking dinner. When I arrived at the airport, the plane had taken off. When you return to the town, they will have finished building a new bridge."
+            ],
+            [
+              "AS SOON AS (ngay khi)",
+              "Diễn tả hành động xảy ra nối tiếp ngay sau nhau.",
+              "Quá khứ: As soon as + S + V(qkđ), S + V(qkđ). Tương lai: As soon as + S + V(htđ/ht hoàn thành), S + V(tương lai đơn).",
+              "As soon as she saw a mouse, she shouted and ran away. I will call you as soon as I have finished/finish the work."
+            ],
+            [
+              "SINCE (từ khi)",
+              "Diễn tả một mốc bắt đầu trong quá khứ kéo dài tới hiện tại.",
+              "S + V(hiện tại hoàn thành) + since + S + V(quá khứ đơn).",
+              "We have known each other since we were at high school."
+            ],
+            [
+              "BY + TIME (tính đến)",
+              "Diễn tả hành động kết thúc tính đến một điểm nào đó trong quá khứ/tương lai.",
+              "Quá khứ: By + trạng từ quá khứ, S + V(quá khứ hoàn thành). Tương lai: By + trạng từ tương lai, S + V(tương lai hoàn thành).",
+              "By last month, we had worked for the company for 9 years. By next month, we will have worked for the company for 9 years."
+            ],
+            [
+              "AT THIS/THAT TIME",
+              "Diễn tả hành động đang xảy ra tại một thời điểm xác định trong quá khứ/tương lai.",
+              "Quá khứ: At this/that time + trạng từ quá khứ, S + V(quá khứ tiếp diễn). Tương lai: At this/that time + trạng từ tương lai, S + V(tương lai tiếp diễn).",
+              "At this time last week, we were preparing for Tet. At this time next week, we will be having a big party in the garden."
+            ],
+            [
+              "BY THE TIME (vào lúc, cho tới lúc/khi)",
+              "Diễn tả mốc thời gian một hành động khác hoàn tất.",
+              "Quá khứ: By the time + S + V(quá khứ đơn), S + V(quá khứ hoàn thành). Tương lai: By the time + S + V(hiện tại đơn), S + V(tương lai hoàn thành).",
+              "By the time she got home, everyone had gone to bed. By the time she gets home, everyone will have gone to bed."
+            ],
+            [
+              "AFTER (sau khi)",
+              "Diễn tả hành động xảy ra xong rồi mới tới hành động khác.",
+              "Quá khứ: After + S + V(quá khứ hoàn thành), S + V(quá khứ đơn). Tương lai: After + S + V(hiện tại hoàn thành), S + V(hiện tại đơn).",
+              "After she had done her homework, she went out for a walk. After she has done her homework, she goes out for a walk."
+            ],
+            [
+              "BEFORE (trước khi)",
+              "Diễn tả hành động xảy ra trước khi có hành động khác tới.",
+              "Quá khứ: Before + S + V(quá khứ đơn), S + V(quá khứ hoàn thành). Tương lai: Before + S + V(hiện tại đơn), S + V(tương lai hoàn thành).",
+              "Before she went to bed, she had locked all the doors. Hurry up or the film will have ended before we go to the movie."
+            ],
+            [
+              "UNTIL/TILL (cho tới khi)",
+              "Diễn tả mốc thời gian một hành động/trạng thái kết thúc.",
+              "S + V(tương lai đơn)/V(bare)/DON'T + V(bare) + UNTIL/TILL + S + V(hiện tại đơn/hiện tại hoàn thành).",
+              "I will wait for you until it is possible. Wait here until I come back."
+            ]
+          ]
+        },
+        "note": "Luôn xác định hành động nào xảy ra trước, hành động nào xảy ra sau để chọn đúng cặp thì phối hợp ở hai mệnh đề.",
+        "summary": [
+          "Mỗi liên từ/cụm từ chỉ thời gian đi kèm một cặp thì cố định ở hai mệnh đề.",
+          "Phân biệt rõ cặp thì dùng trong quá khứ và cặp thì dùng trong tương lai với cùng một liên từ.",
+          "BY/BY THE TIME thường đi với thì hoàn thành ở mệnh đề chính."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_03",
+    "part": "Chuyên đề III: Sự hòa hợp giữa chủ ngữ và động từ",
+    "title": "Quy tắc chung và 21 quy tắc hòa hợp chủ ngữ — động từ",
+    "relatedTopic": "Nâng cao · Hòa hợp chủ ngữ và động từ",
+    "usages": [
+      {
+        "code": "3.1",
+        "title": "Quy tắc chung và các quy tắc 1–11",
+        "lead_example": {
+          "en": "My sister and I like listening to classical music.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Quy tắc",
+            "Nội dung",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Quy tắc 1: Hai danh từ nối bằng \"and\"",
+              "Động từ chia số nhiều. TRỪ khi 2 danh từ chỉ cùng một người/một bộ phận/một món ăn → số ít; phép cộng (toán học) → số ít.",
+              "My sister and I like listening to classical music. The professor and secretary is on business (1 người). Two and three is five."
+            ],
+            [
+              "Quy tắc 2: Each, Every, Many a... + N",
+              "+ V (số ít)",
+              "Each person is allowed 20kg luggage. Every student is told about the changes of the timetable. Many a politician has promised to make changes."
+            ],
+            [
+              "Quy tắc 3: Sau \"To infinitive/V-ing\" làm chủ ngữ",
+              "+ V (số ít)",
+              "To jog/Jogging every day is good for your health."
+            ],
+            [
+              "Quy tắc 4: Mệnh đề danh từ làm chủ ngữ",
+              "+ V (số ít)",
+              "What you have said is not true. That tree lose their leaves is a sign of winter."
+            ],
+            [
+              "Quy tắc 5: Tựa đề (sách, phim...) làm chủ ngữ",
+              "+ V (số ít)",
+              "\"Tom and Jerry\" is my son's favorite cartoon."
+            ],
+            [
+              "Quy tắc 6: Danh từ kết thúc bằng \"s\" nhưng dùng số ít",
+              "Tên môn học (Physics, Mathematics, Economics, Linguistics, Politics, Genetics, Phonetics...); tên môn thể thao (Athletics, Billiards, Checkers, Darts, Dominoes...); tên bệnh (Measles, Mumps, Diabetes, Rabies, Shingles, Rickets...); cụm danh từ chỉ kích thước/khoảng cách/thời gian/số tiền (Two pounds is..., Ten miles is..., Ten years is..., Ten dollars is...); tên quốc gia/thành phố (The United States, the Philippines, Wales, Marseilles, Brussels, Athens, Paris...).",
+              "Economics is interesting. The United States is a developed country."
+            ],
+            [
+              "Quy tắc 7: Danh từ không kết thúc bằng \"s\" nhưng dùng số nhiều",
+              "People, cattle, police, army, children, women, men, teeth, feet, mice...",
+              "The police are investigating the case."
+            ],
+            [
+              "Quy tắc 8: The + adj = N (chỉ người)",
+              "+ V (số nhiều)",
+              "The blind are the people who can't see anything."
+            ],
+            [
+              "Quy tắc 9: either...or / neither...nor / not only...but also",
+              "Động từ chia theo chủ ngữ gần nó nhất.",
+              "Neither she nor her children were inherited from the will. Either they or their son is not allowed to come in. Not only she but also her friends are going to the cinema."
+            ],
+            [
+              "Quy tắc 10: as well as, with, together with, along with, accompanied by",
+              "Động từ chia theo danh từ phía trước (chủ ngữ chính).",
+              "She as well as I is going to university this year (chia theo \"she\"). Mrs. Smith together with her sons is away for holiday (chia theo \"Mrs. Smith\")."
+            ],
+            [
+              "Quy tắc 11: Hai danh từ nối nhau bằng \"of\"",
+              "Chia theo danh từ phía trước. Nhưng nếu danh từ phía trước \"of\" là some, all, most, majority, enough, minority, half, phân số, phần trăm... thì chia theo danh từ phía sau.",
+              "A box of apples is on the table (chia theo \"box\"). Most of the students are hard-working (chia theo \"students\")."
+            ]
+          ]
+        },
+        "note": "Quy tắc chung: khi danh từ số ít hoặc danh từ không đếm được làm chủ ngữ thì động từ chia ở dạng số ít; khi danh từ số nhiều làm chủ ngữ thì động từ chia ở dạng số nhiều. Các quy tắc 1–11 là những trường hợp đặc biệt bổ sung cho quy tắc chung.",
+        "summary": [
+          "Hai danh từ nối bằng \"and\" → số nhiều, trừ khi chỉ cùng 1 người/vật.",
+          "To-infinitive/V-ing/mệnh đề danh từ/tựa đề làm chủ ngữ → luôn số ít.",
+          "Either...or/neither...nor → chia theo chủ ngữ gần nhất; as well as/with/together with → chia theo chủ ngữ phía trước; of → thường chia theo danh từ phía trước, trừ some/all/most/majority... of."
+        ]
+      },
+      {
+        "code": "3.2",
+        "title": "Lưu ý và các quy tắc 12–21",
+        "lead_example": {
+          "en": "A number of students are going to the class picnic.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Quy tắc",
+            "Nội dung",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Lưu ý: Từ đứng một mình (đại diện cho danh từ đã nhắc)",
+              "Suy nghĩ xem nó đại diện cho danh từ nào; nếu danh từ đó đếm được thì dùng số nhiều, ngược lại dùng số ít.",
+              "The majority think that... (đa số nghĩ rằng...): suy ra \"majority\" đại diện cho danh từ đếm được (người) → dùng số nhiều."
+            ],
+            [
+              "Quy tắc 12: \"A number of\" và \"The number of\"",
+              "A number of + N(số nhiều) + V(số nhiều). The number of + N(số nhiều) + V(số ít).",
+              "A number of students are going to the class picnic. The number of days in a week is seven."
+            ],
+            [
+              "Quy tắc 13: Danh từ chỉ tập hợp (family, staff, team, group, congress, crowd, committee...)",
+              "Nếu chỉ hành động của từng thành viên → V số nhiều; nếu chỉ tính chất của tập thể như một đơn vị → V số ít.",
+              "The family are having breakfast (từng thành viên). The family is very conservative (cả gia đình như một đơn vị)."
+            ],
+            [
+              "Quy tắc 14: Cấu trúc với \"There\"",
+              "Chia động từ theo danh từ đứng ngay sau \"there is/are\".",
+              "There is a book on the table. There are two books on the table. (There is a book and two pens on the table — vẫn chia theo \"a book\")."
+            ],
+            [
+              "Quy tắc 15: Mệnh đề quan hệ",
+              "Chia động từ theo danh từ đứng trước đại từ quan hệ.",
+              "One of the girls who go out is very good (chia theo \"the girls\")."
+            ],
+            [
+              "Quy tắc 16: Đại từ sở hữu (mine, his, hers, yours, ours, theirs)",
+              "Phải xem nó thay thế cho danh từ gì, danh từ đó số ít hay số nhiều để chia động từ tương ứng.",
+              "Give me your scissors. Mine (ở đây là \"my scissors\" — số nhiều) → Mine are very old."
+            ],
+            [
+              "Quy tắc 17: Những danh từ luôn chia động từ số nhiều",
+              "pants (quần dài), trousers (quần), pliers (kìm), scissors (kéo), shears (kéo lớn), tongs (kẹp) → luôn đi với V số nhiều. Nhưng khi có \"a pair of/two pairs of...\" đứng trước làm chủ từ thì chia V số ít.",
+              "The scissors are very sharp. A pair of scissors was left on the table."
+            ],
+            [
+              "Quy tắc 18: Đại từ bất định (someone, anyone, no one, everyone, something, anything, everything, nothing...)",
+              "+ V (số ít)",
+              "Everything seems perfect. Nobody loves me."
+            ],
+            [
+              "Quy tắc 19: Chủ ngữ có \"no\"",
+              "Nếu sau \"no\" là danh từ số ít → V số ít; nếu sau \"no\" là danh từ số nhiều → V số nhiều.",
+              "No money has been invested for this company for 2 months. No lessons were given to us by our teacher this morning."
+            ],
+            [
+              "Quy tắc 20: Đảo ngữ với cụm trạng từ chỉ nơi chốn",
+              "Khi cụm trạng từ chỉ nơi chốn được đặt lên đầu câu, động từ hòa hợp với (cụm) danh từ đứng sau động từ.",
+              "On the top of the hill is a temple."
+            ],
+            [
+              "Quy tắc 21: Sau none of/either of/neither of/one of",
+              "+ V (số ít)",
+              "None of my children has blue eyes."
+            ]
+          ]
+        },
+        "note": "A number of (nhiều) luôn đi với V số nhiều; The number of (số lượng) luôn đi với V số ít — đây là hai cấu trúc rất dễ nhầm lẫn.",
+        "summary": [
+          "A number of + N số nhiều + V số nhiều; The number of + N số nhiều + V số ít.",
+          "Danh từ tập hợp (family, team, staff...) chia theo nghĩa: từng thành viên (số nhiều) hay cả khối (số ít).",
+          "There is/are, mệnh đề quan hệ, đảo ngữ nơi chốn đều chia theo danh từ đứng ngay sau/trước nó; đại từ bất định và none/either/neither/one of luôn chia số ít."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_04",
+    "part": "Chuyên đề IV: Danh động từ",
+    "title": "Danh động từ (Gerund) và phân từ hiện tại (Present participle)",
+    "relatedTopic": "Nâng cao · Danh động từ",
+    "usages": [
+      {
+        "code": "4.1",
+        "title": "Chức năng của danh động từ (V-ing) và phân từ hiện tại",
+        "lead_example": {
+          "en": "Swimming is good for your health.",
+          "vi": null
+        },
+        "note": "Danh động từ (V-ing) có 5 chức năng: (1) làm chủ ngữ; (2) làm tân ngữ; (3) làm bổ ngữ; (4) làm ngữ động vị (thường sau giới từ); (5) làm danh từ ghép (vd: swimming pool, waiting room).\n\nPhân từ hiện tại (V-ing) dùng: (1) trong các thì tiếp diễn; (2) thay cho một mệnh đề (mệnh đề độc lập trong câu ghép, mệnh đề phụ, mệnh đề trạng ngữ chỉ thời gian, mệnh đề trạng ngữ chỉ lý do); (3) dùng như một tính từ; (4) trong cấu trúc: There + be + Noun + V-ing; (5) trong cấu trúc: S + sit/stand/lie/come/run (cụm từ chỉ nơi chốn) + V-ing; (6) sau một số động từ tri giác (see, hear, smell, feel, taste, overhear...), catch, find, spend, waste.",
+        "summary": [
+          "V-ing vừa có thể là danh động từ (chức năng như danh từ) vừa có thể là phân từ hiện tại (chức năng như tính từ/rút gọn mệnh đề).",
+          "Phân từ hiện tại thường rút gọn cho mệnh đề có chủ ngữ trùng với mệnh đề chính và động từ ở dạng chủ động."
+        ]
+      },
+      {
+        "code": "4.2",
+        "title": "Những động từ theo sau bởi V-ing (nhóm 1/2)",
+        "lead_example": {
+          "en": "He admitted stealing the money.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Admit doing st",
+              "thú nhận làm gì"
+            ],
+            [
+              "Appreciate doing st",
+              "cảm kích làm gì"
+            ],
+            [
+              "Avoid doing st",
+              "tránh làm gì"
+            ],
+            [
+              "Be busy doing st",
+              "bận làm gì"
+            ],
+            [
+              "Be worth doing st",
+              "đáng làm gì"
+            ],
+            [
+              "Can't help/stand/bear doing st",
+              "không thể chịu/nhịn được"
+            ],
+            [
+              "Consider doing st",
+              "xem xét, cân nhắc làm gì"
+            ],
+            [
+              "Delay/postpone/put off doing st",
+              "hoãn lại làm gì"
+            ],
+            [
+              "Deny doing st",
+              "phủ nhận làm gì"
+            ],
+            [
+              "Enjoy/fancy doing st",
+              "thích làm gì"
+            ],
+            [
+              "Feel like doing st",
+              "thích/muốn làm gì"
+            ],
+            [
+              "Finish doing st",
+              "hoàn thành làm gì"
+            ],
+            [
+              "Get/be accustomed/used to doing st",
+              "quen làm gì"
+            ],
+            [
+              "Hate/detest/resent doing st",
+              "ghét làm gì"
+            ],
+            [
+              "Have difficulty (in) doing st",
+              "gặp khó khăn trong việc làm gì"
+            ],
+            [
+              "Imagine doing st",
+              "tưởng tượng làm gì"
+            ],
+            [
+              "Involve doing st",
+              "có liên quan làm gì"
+            ]
+          ]
+        },
+        "summary": [
+          "Ghi nhớ các động từ bắt buộc V-ing theo sau để tránh dùng nhầm to-V."
+        ]
+      },
+      {
+        "code": "4.3",
+        "title": "Những động từ theo sau bởi V-ing (nhóm 2/2)",
+        "lead_example": {
+          "en": "I suggest going to the beach this weekend.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Keep doing st",
+              "cứ làm gì"
+            ],
+            [
+              "Look forward to doing st",
+              "mong đợi làm gì"
+            ],
+            [
+              "Mention doing st",
+              "đề cập làm gì"
+            ],
+            [
+              "Mind doing st",
+              "phiền/ngại làm gì"
+            ],
+            [
+              "Miss doing st",
+              "suýt, lỡ làm gì"
+            ],
+            [
+              "Practice doing st",
+              "thực hành làm gì"
+            ],
+            [
+              "Recall doing st",
+              "nhớ lại làm gì"
+            ],
+            [
+              "Recommend doing st",
+              "đề xuất làm gì"
+            ],
+            [
+              "Resist doing st",
+              "phản đối làm gì"
+            ],
+            [
+              "Risk doing st",
+              "liều lĩnh làm gì"
+            ],
+            [
+              "Spend time doing st",
+              "dành thời gian làm gì"
+            ],
+            [
+              "Suggest doing st",
+              "gợi ý làm gì"
+            ],
+            [
+              "There is no point in doing st = It's no use/good doing st",
+              "không đáng làm gì"
+            ],
+            [
+              "Tolerate doing st",
+              "chịu đựng làm gì"
+            ],
+            [
+              "Waste time doing st",
+              "lãng phí thời gian làm gì"
+            ]
+          ]
+        },
+        "note": "Công thức danh động từ/phân từ hoàn thành: HAVING + V(pp). Danh động từ hoàn thành (Having + Vp2) dùng thay cho hình thức hiện tại của danh động từ khi đề cập đến hành động đã xảy ra trong quá khứ. Phân từ hoàn thành (Having + Vp2) dùng để rút gọn mệnh đề khi hành động trong mệnh đề đó xảy ra trước hành động ở mệnh đề chính, và dùng để rút gọn mệnh đề trạng ngữ chỉ thời gian.",
+        "summary": [
+          "Having + Vp2 luôn nhấn mạnh thứ tự trước-sau giữa hai hành động."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_05",
+    "part": "Chuyên đề V: Động từ nguyên mẫu",
+    "title": "Động từ nguyên mẫu có \"to\" (to-infinitive) và không \"to\" (bare infinitive)",
+    "relatedTopic": "Nâng cao · Động từ nguyên mẫu",
+    "usages": [
+      {
+        "code": "5.1",
+        "title": "Chức năng của to-infinitive và bare infinitive",
+        "lead_example": {
+          "en": "To learn English well takes time.",
+          "vi": null
+        },
+        "note": "To-infinitive (to V) có 4 chức năng: làm chủ ngữ, làm tân ngữ, làm bổ ngữ, dùng trong các cấu trúc cố định.\n\nBare infinitive (V không \"to\") dùng: (1) sau các trợ động từ tình thái (modal verbs); (2) sau các động từ let, make, help, see, hear, feel, watch, notice + tân ngữ; (3) sau các cụm động từ had better, would rather, had sooner và sau why/why not.",
+        "summary": [
+          "Phân biệt rõ ngữ cảnh bắt buộc to-V và bắt buộc bare-V để không mắc lỗi thêm/bớt \"to\"."
+        ]
+      },
+      {
+        "code": "5.2",
+        "title": "Động từ theo sau bởi to-V (nhóm 1/4): động từ + to V",
+        "lead_example": {
+          "en": "I decided to study abroad.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Afford to do st",
+              "có đủ khả năng làm gì"
+            ],
+            [
+              "Agree to do st",
+              "đồng ý làm gì"
+            ],
+            [
+              "Arrange to do st",
+              "sắp xếp làm gì"
+            ],
+            [
+              "Appear to do st",
+              "hóa ra là"
+            ],
+            [
+              "Ask to do st",
+              "yêu cầu làm gì"
+            ],
+            [
+              "Attempt to do st",
+              "nỗ lực làm gì"
+            ],
+            [
+              "Care to do st",
+              "quan tâm làm gì"
+            ],
+            [
+              "Choose to do st",
+              "chọn làm gì"
+            ],
+            [
+              "Claim to do st",
+              "thú nhận làm gì"
+            ],
+            [
+              "Decide to do st",
+              "quyết định làm gì"
+            ],
+            [
+              "Demand to do st",
+              "yêu cầu làm gì"
+            ],
+            [
+              "Deserve to do st",
+              "xứng đáng làm gì"
+            ],
+            [
+              "Expect to do st",
+              "mong muốn làm gì"
+            ],
+            [
+              "Fail to do st",
+              "thất bại làm gì"
+            ],
+            [
+              "Happen to do st",
+              "tình cờ làm gì"
+            ],
+            [
+              "Hesitate to do st",
+              "ngập ngừng làm gì"
+            ],
+            [
+              "Hope to do st",
+              "hy vọng làm gì"
+            ],
+            [
+              "Intend to do st",
+              "dự định làm gì"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "5.3",
+        "title": "Động từ theo sau bởi to-V (nhóm 2/4): động từ + to V",
+        "lead_example": {
+          "en": "He promised to help me.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Learn to do st",
+              "học làm gì"
+            ],
+            [
+              "Manage to do st",
+              "xoay xở làm gì"
+            ],
+            [
+              "Neglect to do st",
+              "sao nhãng làm gì"
+            ],
+            [
+              "Offer to do st",
+              "đề nghị làm gì"
+            ],
+            [
+              "Plan to do st",
+              "có kế hoạch làm gì"
+            ],
+            [
+              "Prepare to do st",
+              "chuẩn bị làm gì"
+            ],
+            [
+              "Pretend to do st",
+              "giả vờ làm gì"
+            ],
+            [
+              "Promise to do st",
+              "hứa làm gì"
+            ],
+            [
+              "Propose to do st",
+              "đề xuất làm gì"
+            ],
+            [
+              "Refuse to do st",
+              "từ chối làm gì"
+            ],
+            [
+              "Seem to do st",
+              "dường như làm gì"
+            ],
+            [
+              "Swear to do st",
+              "thề làm gì"
+            ],
+            [
+              "Tend to do st",
+              "có khuynh hướng làm gì"
+            ],
+            [
+              "Threaten to do st",
+              "dọa làm gì"
+            ],
+            [
+              "Vow to do st",
+              "thề làm gì"
+            ],
+            [
+              "Wait to do st",
+              "chờ làm gì"
+            ],
+            [
+              "Want to do st",
+              "muốn làm gì"
+            ],
+            [
+              "Wish to do st",
+              "ước mơ làm gì"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "5.4",
+        "title": "Động từ theo sau bởi to-V (nhóm 3/4): động từ + sb + to V",
+        "lead_example": {
+          "en": "She asked him to close the door.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Would like to do st",
+              "muốn, thích làm gì"
+            ],
+            [
+              "Yearn/desire to do st",
+              "khát khao làm gì"
+            ],
+            [
+              "Ask/tell sb to do st",
+              "bảo ai đó làm gì"
+            ],
+            [
+              "Assume sb to do st",
+              "cho rằng ai đó làm gì"
+            ],
+            [
+              "Beg sb to do st",
+              "cầu xin ai làm gì"
+            ],
+            [
+              "Believe sb to do st",
+              "tin tưởng ai làm gì"
+            ],
+            [
+              "Cause sb to do st",
+              "khiến cho ai làm gì"
+            ],
+            [
+              "Challenge sb to do st",
+              "mời ai đó tham gia vào"
+            ],
+            [
+              "Command sb to do st",
+              "yêu cầu ai làm gì"
+            ],
+            [
+              "Compel sb to do st",
+              "bắt buộc ai làm gì"
+            ],
+            [
+              "Consider sb to do st",
+              "xem xét ai làm gì"
+            ],
+            [
+              "Enable sb to do st",
+              "làm cho ai có thể làm gì"
+            ],
+            [
+              "Encourage sb to do st",
+              "khuyến khích ai làm gì"
+            ],
+            [
+              "Expect sb to do st",
+              "mong đợi ai làm gì"
+            ],
+            [
+              "Forbid sb to do st",
+              "cấm ai làm gì"
+            ],
+            [
+              "Force sb to do st",
+              "ép ai đó làm gì"
+            ],
+            [
+              "Get sb to do st",
+              "bảo ai đó làm gì"
+            ],
+            [
+              "Instruct sb to do st",
+              "chỉ dẫn ai làm gì"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "5.5",
+        "title": "Động từ theo sau bởi to-V (nhóm 4/4) và các cấu trúc với to-V",
+        "lead_example": {
+          "en": "It takes her two hours to do homework.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Invite sb to do st",
+              "mời ai đó làm gì"
+            ],
+            [
+              "Order sb to do st",
+              "ra lệnh cho ai làm gì"
+            ],
+            [
+              "Prefer sb to do st",
+              "muốn ai đó làm gì hơn"
+            ],
+            [
+              "Persuade sb to do st",
+              "thuyết phục ai làm gì"
+            ],
+            [
+              "Remind sb to do st",
+              "nhắc nhở ai làm gì"
+            ],
+            [
+              "Request sb to do st",
+              "đòi hỏi ai làm gì"
+            ],
+            [
+              "Warn sb not to do st",
+              "cảnh báo ai không làm gì"
+            ],
+            [
+              "Teach sb to do st",
+              "dạy ai làm gì"
+            ],
+            [
+              "Urge sb to do st",
+              "hối thúc ai làm gì"
+            ],
+            [
+              "Tempt sb to do st",
+              "xúi giục ai làm gì"
+            ],
+            [
+              "Want sb to do st",
+              "muốn ai đó làm gì"
+            ],
+            [
+              "To/in order to/so as to + V",
+              "để làm gì (chỉ mục đích)"
+            ],
+            [
+              "It takes sb + time + to V",
+              "ai đó tốn bao nhiêu thời gian để làm gì"
+            ],
+            [
+              "Be about to V (= be going to V)",
+              "chuẩn bị làm gì"
+            ],
+            [
+              "How/when/where/what/who/whether + to V",
+              "cấu trúc nghi vấn từ + to V"
+            ],
+            [
+              "Find it + adj + to V",
+              "thấy cái gì như thế nào để làm gì"
+            ],
+            [
+              "The first/second/third/.../last/only + to V",
+              "đầu tiên/thứ hai/thứ ba.../cuối cùng/duy nhất làm gì"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "5.6",
+        "title": "Những động từ theo sau được cả \"to V\", \"V-ing\" hoặc \"V(bare)\" — nghĩa thay đổi theo dạng",
+        "lead_example": {
+          "en": "I remember locking the door, but I don't remember turning off the lights.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Try to do st / Try doing st",
+              "cố gắng làm gì / thử làm gì"
+            ],
+            [
+              "Remember to do st / Remember doing st",
+              "nhớ phải làm gì / nhớ đã làm gì"
+            ],
+            [
+              "Forget to do st / Forget doing st",
+              "quên phải làm gì / quên đã làm gì"
+            ],
+            [
+              "Advise sb to do st / Advise doing st",
+              "khuyên ai đó làm gì / khuyên làm gì"
+            ],
+            [
+              "Allow/permit sb to do st / Allow/permit doing st",
+              "cho phép ai đó làm gì / cho phép làm gì"
+            ],
+            [
+              "Recommend sb to do st / Recommend doing st",
+              "khuyên bảo/dặn/đề nghị ai đó làm gì / khuyên bảo/dặn/đề nghị làm gì"
+            ],
+            [
+              "Encourage sb to do st / Encourage doing st",
+              "khuyến khích ai đó làm gì / khuyến khích làm gì"
+            ],
+            [
+              "Mean to do st / Mean doing st",
+              "dự định làm gì / có nghĩa là"
+            ],
+            [
+              "Regret to do st / Regret doing st",
+              "rất lấy làm tiếc khi phải làm gì / hối tiếc vì đã làm gì"
+            ],
+            [
+              "Go on to do st / Go on doing st",
+              "tiếp tục làm điều gì sau khi hoàn tất một công việc / chỉ sự liên tục của hành động"
+            ],
+            [
+              "V(tri giác) + O + V(bare) / V-ing",
+              "khi chứng kiến toàn bộ sự việc / khi chứng kiến một phần sự việc"
+            ],
+            [
+              "Stop to do st / Stop doing st",
+              "dừng lại để làm gì / dừng hẳn làm gì"
+            ],
+            [
+              "Need to do st / Need doing st",
+              "cần phải làm gì / cần phải được làm"
+            ],
+            [
+              "Help sb do/to do st",
+              "giúp ai đó làm gì"
+            ],
+            [
+              "Have sb do st (= get sb to do st) / Have/get st done",
+              "nhờ ai đó làm gì / có cái gì được làm bởi ai"
+            ],
+            [
+              "Used to do st / Be/get used to doing st",
+              "thường làm gì trong quá khứ / quen làm gì ở hiện tại"
+            ]
+          ]
+        },
+        "note": "Đây là nhóm động từ dễ gây nhầm lẫn nhất vì nghĩa thay đổi hoàn toàn tuỳ theo dạng V đi kèm (to V hay V-ing).",
+        "summary": [
+          "Remember/forget + to V: việc chưa làm (nhớ/quên PHẢI làm); + V-ing: việc đã làm (nhớ/quên ĐÃ làm).",
+          "Stop + to V: dừng lại ĐỂ làm việc khác; + V-ing: dừng HẲN việc đang làm.",
+          "Try + to V: cố gắng làm; + V-ing: thử làm (một cách khác)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_06",
+    "part": "Chuyên đề VI: Thức giả định",
+    "title": "Thức giả định (Subjunctive mood)",
+    "relatedTopic": "Nâng cao · Giả định và điều ước",
+    "usages": [
+      {
+        "code": "6.1",
+        "title": "Cấu trúc: S + V (động từ yêu cầu/đề nghị) + that + S + (not) + V nguyên mẫu (giả định)",
+        "lead_example": {
+          "en": "He suggested that we organize a warm party.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "advise",
+              "khuyên bảo"
+            ],
+            [
+              "demand",
+              "đòi hỏi, yêu cầu"
+            ],
+            [
+              "prefer",
+              "thích hơn, ưa hơn"
+            ],
+            [
+              "require",
+              "đòi hỏi, yêu cầu"
+            ],
+            [
+              "insist",
+              "cứ nhất định, khăng khăng đòi, cố nài"
+            ],
+            [
+              "propose",
+              "đề nghị, đề xuất, đưa ra"
+            ],
+            [
+              "stipulate",
+              "quy định, đặt điều kiện"
+            ],
+            [
+              "command",
+              "ra lệnh, chỉ thị"
+            ],
+            [
+              "move",
+              "chuyển, khuấy động, làm cảm động, đề nghị"
+            ],
+            [
+              "recommend",
+              "giới thiệu, tiến cử"
+            ],
+            [
+              "suggest",
+              "đề nghị, đề xuất, gợi ý"
+            ],
+            [
+              "decree",
+              "ra lệnh, quy định bằng sắc lệnh"
+            ],
+            [
+              "order",
+              "ra lệnh"
+            ],
+            [
+              "request",
+              "thỉnh cầu, yêu cầu, đề nghị"
+            ],
+            [
+              "urge",
+              "hối thúc, thúc giục"
+            ],
+            [
+              "ask",
+              "đòi hỏi, xin, yêu cầu, thỉnh cầu"
+            ]
+          ]
+        },
+        "note": "Sau các động từ chỉ sự yêu cầu/đề nghị/ra lệnh này, mệnh đề \"that\" luôn dùng động từ nguyên mẫu (bare infinitive, không chia theo ngôi/thì) ở thể giả định hiện tại, dù mệnh đề chính ở bất kỳ thì nào.",
+        "summary": [
+          "Dạng phủ định của thức giả định: that + S + not + V(bare)."
+        ]
+      },
+      {
+        "code": "6.2",
+        "title": "Cấu trúc: It + be (bất kỳ thì nào) + Adj + that + S + (not) + V nguyên mẫu (giả định)",
+        "lead_example": {
+          "en": "It is essential that she be present at the meeting.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Tính từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "important",
+              "quan trọng"
+            ],
+            [
+              "necessary",
+              "cần thiết, thiết yếu"
+            ],
+            [
+              "urgent",
+              "khẩn thiết, cấp bách"
+            ],
+            [
+              "obligatory",
+              "bắt buộc, cưỡng bách"
+            ],
+            [
+              "essential",
+              "cần thiết, cốt yếu, chủ yếu"
+            ],
+            [
+              "advisable",
+              "nên, thích hợp, đáng theo"
+            ],
+            [
+              "recommended",
+              "được giới thiệu, tiến cử"
+            ],
+            [
+              "required",
+              "đòi hỏi, cần thiết"
+            ],
+            [
+              "mandatory",
+              "có tính cách bắt buộc"
+            ],
+            [
+              "proposed",
+              "được đề nghị, dự kiến"
+            ],
+            [
+              "suggested",
+              "giới thiệu, đề nghị"
+            ],
+            [
+              "vital",
+              "sống còn, quan trọng"
+            ],
+            [
+              "crucial",
+              "quyết định, cốt yếu, chủ yếu"
+            ],
+            [
+              "imperative",
+              "bắt buộc, cấp bách"
+            ]
+          ]
+        },
+        "summary": [
+          "Cấu trúc này tương đương về ý nghĩa với cấu trúc động từ + that + S ở usage 6.1."
+        ]
+      },
+      {
+        "code": "6.3",
+        "title": "Danh từ xuất phát từ các động từ/tính từ trên — và WOULD RATHER, câu điều kiện, câu ước, AS IF, IT'S TIME, OTHERWISE",
+        "lead_example": {
+          "en": "I'd rather you came tomorrow.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Danh từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "demand",
+              "đòi hỏi, yêu cầu"
+            ],
+            [
+              "recommendation",
+              "sự giới thiệu, sự tiến cử"
+            ],
+            [
+              "insistence",
+              "sự khăng khăng đòi, sự cố nài"
+            ],
+            [
+              "request",
+              "lời thỉnh cầu, lời yêu cầu"
+            ],
+            [
+              "proposal",
+              "sự đề nghị, sự đề xuất"
+            ],
+            [
+              "suggestion",
+              "sự đề nghị, sự gợi ý"
+            ],
+            [
+              "preference",
+              "sự thích hơn"
+            ],
+            [
+              "importance",
+              "sự quan trọng"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa / Ví dụ"
+          ],
+          "rows": [
+            [
+              "WOULD RATHER: S1 + would rather that + S2 + V(quá khứ đơn)",
+              "nếu có dấu hiệu của hiện tại"
+            ],
+            [
+              "WOULD RATHER: S1 + would rather that + S2 + V(quá khứ hoàn thành)",
+              "nếu có dấu hiệu của quá khứ"
+            ],
+            [
+              "CÂU ĐIỀU KIỆN loại 2: If + S + V(quá khứ đơn), S + would/could + V(nguyên dạng)",
+              "diễn tả điều kiện không có thật ở hiện tại/không thể xảy ra ở tương lai"
+            ],
+            [
+              "CÂU ĐIỀU KIỆN loại 3: If + S + V(quá khứ hoàn thành), S + would/could + have + Vp2",
+              "diễn tả giả thuyết không có thật trong quá khứ"
+            ],
+            [
+              "CÂU ƯỚC: (S + wish)/If only + S + V(quá khứ đơn)",
+              "ước không có thực ở hiện tại (wish = if only)"
+            ],
+            [
+              "CÂU ƯỚC: (S + wish)/If only + S + V(quá khứ hoàn thành)",
+              "diễn đạt ý cầu mong/giả định đã không xảy ra trong quá khứ"
+            ],
+            [
+              "AS IF/AS THOUGH: S1 + V(hiện tại đơn) + as if/as though + S2 + V(quá khứ đơn)",
+              "trước as if/as though là thì gì thì sau as if/as though lùi một thì"
+            ],
+            [
+              "AS IF/AS THOUGH: S1 + V(hiện tại đơn) + as if/as though + S2 + V(quá khứ hoàn thành)",
+              "diễn tả điều trái ngược đã xảy ra trong quá khứ"
+            ],
+            [
+              "IT'S TIME: It's (high/about) time + S + V(quá khứ đơn) = It's time for sb to do st",
+              "đã đến lúc cho ai đó làm gì"
+            ],
+            [
+              "OTHERWISE: S + V(hiện tại đơn) + otherwise + S + would/could + V(bare)",
+              "nếu không thì (giả định hiện tại)"
+            ],
+            [
+              "OTHERWISE: S + V(quá khứ đơn) + otherwise + S + would/could + have + Vp2",
+              "nếu không thì (giả định quá khứ)"
+            ]
+          ]
+        },
+        "summary": [
+          "Would rather dùng that + S2 + V như thức giả định (quá khứ đơn cho hiện tại, quá khứ hoàn thành cho quá khứ).",
+          "Câu điều kiện loại 2/3 và câu ước (wish/if only) đều lùi một thì so với nghĩa thật.",
+          "As if/as though cũng lùi một thì để diễn tả điều không có thật/trái sự thật."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_07",
+    "part": "Chuyên đề VII: Câu chủ động – bị động",
+    "title": "Câu bị động nâng cao: bảng chia 9 thì và các dạng bị động đặc biệt",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "7.1",
+        "title": "Ngoại động từ – nội động từ và bảng chia chủ động – bị động theo 9 thì",
+        "lead_example": {
+          "en": "He bought a bunch of flowers. → A bunch of flowers was bought by him.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thì",
+            "Chủ động",
+            "Bị động"
+          ],
+          "rows": [
+            [
+              "1. Present simple (hiện tại đơn)",
+              "S + V(bare)/V(s/es)",
+              "S + am/is/are + Vp2"
+            ],
+            [
+              "2. Past simple (quá khứ đơn)",
+              "S + Ved/V(cột 2)",
+              "S + was/were + Vp2"
+            ],
+            [
+              "3. Simple future (tương lai đơn)",
+              "S + will + V(bare)",
+              "S + will + be + Vp2"
+            ],
+            [
+              "4. Present continuous (hiện tại tiếp diễn)",
+              "S + am/is/are + V-ing",
+              "S + am/is/are + being + Vp2"
+            ],
+            [
+              "5. Past continuous (quá khứ tiếp diễn)",
+              "S + was/were + V-ing",
+              "S + was/were + being + Vp2"
+            ],
+            [
+              "6. Present perfect (hiện tại hoàn thành)",
+              "S + have/has + Vp2",
+              "S + have/has + been + Vp2"
+            ],
+            [
+              "7. Past perfect (quá khứ hoàn thành)",
+              "S + had + Vp2",
+              "S + had + been + Vp2"
+            ],
+            [
+              "8. Near future (tương lai gần)",
+              "S + am/is/are + going to + V(bare)",
+              "S + am/is/are + going to + be + Vp2"
+            ],
+            [
+              "9. Modal verbs (động từ khuyết thiếu)",
+              "S + modal verb + V(bare)",
+              "S + modal verb + be + Vp2"
+            ]
+          ]
+        },
+        "note": "Ngoại động từ (Transitive verb) diễn tả hành động tác động trực tiếp lên người/vật, luôn cần tân ngữ theo sau (S + V + O). Nội động từ (Intransitive verb) không cần tân ngữ trực tiếp; nếu có thì phải qua giới từ, gọi là tân ngữ của giới từ (S + V...). Cách chuyển chủ động → bị động: S(chủ động) + V(chủ động) + O ⇒ S(bị động, = O cũ) + V(bị động) + by + S(chủ động cũ). Bắt buộc bỏ \"by people/by someone/by somebody/by no one/by nobody\"; có thể bỏ \"by me/by you/by them/by us/by him/by her\".",
+        "summary": [
+          "Chỉ ngoại động từ mới chuyển được sang câu bị động.",
+          "Công thức bị động luôn là be + Vp2, chia be theo đúng thì của câu chủ động."
+        ]
+      },
+      {
+        "code": "7.2",
+        "title": "Các dạng bị động đặc biệt (bổ sung nâng cao, không trùng với câu bị động cơ bản đã có)",
+        "lead_example": {
+          "en": "He suggested that we organize a warm party. → It was suggested that a warm party should be organized.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng",
+            "Công thức",
+            "Ghi chú / Ví dụ"
+          ],
+          "rows": [
+            [
+              "Động từ chỉ quan điểm, ý kiến (believe, think, say, report...)",
+              "S1 + V1 + that + S2 + V2...",
+              "→ It + V1(bị động) + that + S2 + V2...  HOẶC  → S2 + V1(bị động) + to V2(bare) (nếu V1,V2 cùng thì) / to have + V2(pp) (nếu khác thì). VD: People believe that 13 is an unlucky number. → It is believed that 13 is an unlucky number. → 13 is believed to be an unlucky number."
+            ],
+            [
+              "Động từ chỉ giác quan (see, hear, watch...) + O + V(bare)",
+              "Chủ động: S + V + O + V(bare) (chứng kiến trọn vẹn)",
+              "Bị động: S + be + Vp2 + to + V(bare). VD: I saw him pass my house. → He was seen to pass my house."
+            ],
+            [
+              "Động từ chỉ giác quan + O + V-ing",
+              "Chủ động: S + V + O + V-ing (chứng kiến một phần)",
+              "Bị động: S + be + Vp2 + V-ing. VD: I saw him passing my house. → He was seen passing my house."
+            ],
+            [
+              "MAKE (bắt buộc)",
+              "Chủ động: S + make + O + V(bare)",
+              "Bị động: S + be + made + to + V(bare). VD: The teacher made us do all the homework. → We were made to do all the homework by the teacher."
+            ],
+            [
+              "LET (cho phép)",
+              "Chủ động: S + let + O + V(bare)",
+              "Bị động: S + be + allowed/permitted + to + V(bare). VD: My parents don't let us go out at night. → We are not allowed/permitted to go out at night."
+            ],
+            [
+              "Động từ theo sau là \"to V\" (begin, expect...), S = O2",
+              "Chủ động: S + V + to V + O",
+              "Bị động: S + V + to be + Vp2. VD: They began to plant rubber trees long ago. → Rubber trees began to be planted long ago."
+            ],
+            [
+              "Động từ theo sau là \"to V\" (expect...), S ≠ O2",
+              "Chủ động: S + V + O1 + to V + O2",
+              "Nếu S = O2: S + V + to be + Vp2 + by O1. Nếu S ≠ O2: S + V + O2 + to be + Vp2 + by O1. VD: He expected his family to pick him up at the airport. → He expected to be picked up at the airport by his family. He expected someone to repair his computer. → He expected his computer to be repaired."
+            ],
+            [
+              "Động từ theo sau là \"V-ing\" (like, hate...)",
+              "Chủ động: S + V + O1 + V-ing + O2",
+              "Nếu S = O2: S + V + being + Vp2 + by O1. VD: He likes people speaking well of him. → He likes being spoken well of. He hates non-professional people criticizing his work. → He hates his work being criticized by non-professional people."
+            ],
+            [
+              "Thể nhờ bảo (causative)",
+              "Chủ động: S + have/get + sb + V(bare)/to V(bare)",
+              "Bị động: S + have/get + st + Vp2. VD: The painter finished my father's portrait yesterday. → My father had the painter finish his portrait yesterday. → My father had his portrait finished by the painter."
+            ],
+            [
+              "Câu mệnh lệnh",
+              "Khẳng định: V + O → S + should/must + be + Vp2 (hoặc Let + O + be + Vp2). Phủ định: Don't V + O → S + should/must + not + be + Vp2 (hoặc Don't let + O + be + Vp2).",
+              "VD: Turn off the lights before you go to bed. → The lights must/should be turned off before you go to bed."
+            ],
+            [
+              "Cấu trúc \"It's one's duty to V\"",
+              "Chủ động: It's + one's duty + to V",
+              "Bị động: S + be + supposed + to V. VD: It's everyone's duty to keep the environment clean. → Everyone is supposed to keep the environment clean."
+            ],
+            [
+              "Cấu trúc \"It's (im)possible to V\"",
+              "Chủ động: It + is/was + (im)possible + to V + O",
+              "Bị động: S + can/could + (not) + be + Vp2. VD: It is possible to type the letter now. → The letter can be typed now."
+            ],
+            [
+              "7 động từ đặc biệt: suggest, require, request, order, demand, insist (on), recommend",
+              "Chủ động: S + suggest/recommend/order/require... + that + S + V(bare) + O",
+              "Bị động: It + (be) + suggested/recommended/ordered/required... + that + O + should + be + Vp2. VD: He suggested that we organize a warm party. → It was suggested that a warm party should be organized."
+            ],
+            [
+              "NEED",
+              "Chủ động: Sb + need + to V",
+              "Bị động: St + need + V-ing (= St + need + to be + Vp2). VD: She needs to type the report. → The report needs typing/to be typed."
+            ]
+          ]
+        },
+        "note": "Đây là nội dung NÂNG CAO bổ sung cho chủ đề Câu bị động cơ bản đã có trong app — gồm bị động với động từ chỉ quan điểm, động từ giác quan, make/let, thể nhờ bảo (causative), câu mệnh lệnh, các cấu trúc \"it's one's duty\"/\"it's possible\", 7 động từ đặc biệt và NEED.",
+        "summary": [
+          "Mỗi dạng đặc biệt có công thức chuyển đổi riêng, không áp dụng công thức bị động thông thường S+be+Vp2.",
+          "Thể nhờ bảo (have/get sb do st / have/get st done) rất hay xuất hiện ở các bài thi nâng cao."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_08",
+    "part": "Chuyên đề VIII: Câu điều kiện",
+    "title": "Sơ đồ tổng hợp các loại câu điều kiện (bổ sung — xem lý thuyết câu điều kiện cơ bản đã có trong app)",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "8.1",
+        "title": "4 loại câu điều kiện và các dạng đảo ngữ/biến thể",
+        "lead_example": {
+          "en": "If it hadn't been for your help, I would have failed.",
+          "vi": null
+        },
+        "pattern_table": {
+          "columns": [
+            "Loại",
+            "Cấu trúc"
+          ],
+          "rows": [
+            [
+              "Loại 1 (có thật ở hiện tại/tương lai)",
+              "If + S + V(hiện tại đơn), S + will/can/may/might/should/have to + V"
+            ],
+            [
+              "Loại 1 — biến thể mệnh lệnh",
+              "If + S + V(hiện tại đơn), V/Don't V..."
+            ],
+            [
+              "Loại 1 — biến thể sự thật/thói quen",
+              "If + S + V(hiện tại đơn), S + V(hiện tại đơn)"
+            ],
+            [
+              "Loại 1 — đảo ngữ",
+              "Should + S + V(bare), S + will/can/may... + V"
+            ],
+            [
+              "Loại 2 (không có thật ở hiện tại)",
+              "If + S + V(quá khứ đơn), S + would/could/might + V"
+            ],
+            [
+              "Loại 2 — đảo ngữ",
+              "Were + S + (to + V), S + would/could/might + V"
+            ],
+            [
+              "Loại 3 (không có thật trong quá khứ)",
+              "If + S + V(quá khứ hoàn thành), S + would/could/might + have + Vp2"
+            ],
+            [
+              "Loại 3 — đảo ngữ",
+              "Had + S + Vp2, S + would/could/might + have + Vp2"
+            ],
+            [
+              "Loại 3 — biến thể \"If it hadn't been for\"",
+              "If it hadn't been for + N, S + would/could/might + have + Vp2 = Had it not been for + N, ... = But for/Without + N, ..."
+            ],
+            [
+              "Hỗn hợp (quá khứ → hiện tại)",
+              "If + S + V(quá khứ hoàn thành), S + would/could + V"
+            ],
+            [
+              "Hỗn hợp (hiện tại → quá khứ)",
+              "If + S + V(quá khứ đơn), S + would/could/might + have + Vp2"
+            ]
+          ]
+        },
+        "note": "Nội dung này là bổ sung sơ đồ tổng hợp (đảo ngữ và loại hỗn hợp) cho chủ đề Câu điều kiện cơ bản đã có sẵn trong app, không thay thế lý thuyết đã có.",
+        "summary": [
+          "4 loại câu điều kiện ứng với 4 mốc thời gian/mức độ có thật khác nhau.",
+          "Mỗi loại đều có dạng đảo ngữ tương ứng bằng cách bỏ \"if\" và đảo trợ động từ/Were/Had lên đầu câu.",
+          "Loại hỗn hợp dùng khi mệnh đề điều kiện và mệnh đề kết quả không cùng mốc thời gian."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_09",
+    "part": "Chuyên đề IX: Động từ khuyết thiếu",
+    "title": "So sánh cách dùng các cặp động từ khuyết thiếu (modal verbs) dễ nhầm lẫn",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "9.1",
+        "title": "So sánh 8 cặp động từ khuyết thiếu thường gây nhầm lẫn",
+        "lead_example": {
+          "en": "I must phone my sister.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cặp động từ",
+            "Phân biệt cách dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Can vs Be able to",
+              "Can: khả năng/năng khiếu của bản thân (không có dạng tương lai, phải dùng \"will be able to\"). Be able to: khả năng có được do cố gắng, xoay xở mới làm được.",
+              "I can swim (= I have the ability to swim). In spite of his broken leg, he was able to get out of the burning house."
+            ],
+            [
+              "Must vs Have to",
+              "Must: cần thiết do chủ quan (tự bản thân nhận thấy). Have to: cần thiết do khách quan (nội quy, quy định).",
+              "I must phone my sister. Students have to go to school on time (quy định của trường)."
+            ],
+            [
+              "Need: động từ thường vs động từ khuyết thiếu",
+              "Là động từ thường: dùng trợ động từ do/does khi phủ định/nghi vấn, theo sau là to-infinitive. Là động từ khuyết thiếu: chỉ có hình thức hiện tại, theo sau là V(bare), đủ đặc tính của modal verb.",
+              "She needs to see you. She doesn't need to see you. / You needn't go yet, need you?"
+            ],
+            [
+              "Mustn't vs Needn't",
+              "Mustn't (không được phép): mang ý cấm đoán. Needn't (không cần thiết): mang ý không bắt buộc.",
+              "You mustn't drink it. It is poisonous. / You needn't hurry. We still have a lot of time."
+            ],
+            [
+              "Should vs Ought to",
+              "Cả hai đều nghĩa \"nên\", dùng đưa lời khuyên/ý kiến. Should: mức độ nhẹ hơn must. Ought to: mạnh hơn should nhưng chưa bằng must.",
+              "You should send this report by 8th September. / She really ought to apologize."
+            ],
+            [
+              "Shall vs Will",
+              "Cả hai nghĩa \"sẽ\", đưa ra quyết định tại thời điểm nói. Will dùng với mọi ngôi; shall chỉ dùng với I/we. \"Shall I...?\" để đề nghị giúp ai; \"Will you...?\" để nhờ ai giúp mình.",
+              "Where shall we eat tonight? / Will you give me her address?"
+            ],
+            [
+              "May vs Might",
+              "Cả hai nghĩa \"có lẽ\", diễn tả điều có thể xảy ra nhưng không chắc. May: ở hiện tại. Might: không hẳn là quá khứ của may mà chỉ mức độ \"có thể\" thấp hơn.",
+              "He may be at home now. / He might come, but I'm not sure."
+            ],
+            [
+              "Can vs Could",
+              "Dùng trong câu hỏi đề nghị, xin phép, yêu cầu. Can: khả năng ở hiện tại/tương lai. Could: khả năng đã xảy ra trong quá khứ.",
+              "I can swim. It can rain. / My brother could speak English when he was five."
+            ]
+          ]
+        },
+        "summary": [
+          "Must/have to đều là \"phải\" nhưng khác nhau ở tính chủ quan/khách quan.",
+          "Mustn't (cấm) và needn't (không cần) có nghĩa trái ngược nhau dù đều là phủ định.",
+          "Can/could, may/might dùng cho khả năng/suy đoán nhưng khác mốc thời gian hoặc mức độ chắc chắn."
+        ]
+      },
+      {
+        "code": "9.2",
+        "title": "Modal verb + have + Vp2 (suy đoán/đánh giá về quá khứ)",
+        "lead_example": {
+          "en": "You must have stolen my bike.",
+          "vi": null
+        },
+        "pattern_table": {
+          "columns": [
+            "Cấu trúc",
+            "Ý nghĩa"
+          ],
+          "rows": [
+            [
+              "Must + have + Vp2",
+              "chỉ sự suy đoán logic dựa trên những hiện tượng có thật ở quá khứ"
+            ],
+            [
+              "Should + have + Vp2",
+              "chỉ một việc lẽ ra đã phải xảy ra trong quá khứ nhưng vì lí do nào đó lại không xảy ra"
+            ],
+            [
+              "Can't + have + Vp2",
+              "chỉ những việc không thể đã xảy ra vì có căn cứ, cơ sở rõ ràng"
+            ],
+            [
+              "Needn't + have + Vp2",
+              "chỉ những việc lẽ ra đã không cần thiết phải làm nhưng đã làm"
+            ],
+            [
+              "May/Might + have + Vp2",
+              "chỉ những việc có thể đã xảy ra nhưng không chắc chắn"
+            ],
+            [
+              "Could + have + Vp2",
+              "chỉ những việc có lẽ đã xảy ra nhưng trên thực tế là không"
+            ]
+          ]
+        },
+        "summary": [
+          "Cấu trúc modal + have + Vp2 dùng để suy đoán, đánh giá, trách móc về một sự việc đã xảy ra (hoặc không xảy ra) trong quá khứ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_10",
+    "part": "Chuyên đề X: Câu tường thuật",
+    "title": "Những thay đổi khi chuyển câu trực tiếp sang gián tiếp (bổ sung bảng chi tiết)",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "10.1",
+        "title": "Thay đổi về ngôi (đại từ)",
+        "lead_example": {
+          "en": "\"I like your book,\" she said to him. → She told him (that) she liked his book.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trực tiếp",
+            "Gián tiếp"
+          ],
+          "rows": [
+            [
+              "I",
+              "he/she"
+            ],
+            [
+              "you",
+              "I/we/they"
+            ],
+            [
+              "we",
+              "we/they"
+            ],
+            [
+              "me",
+              "him/her"
+            ],
+            [
+              "you",
+              "me/us/them"
+            ],
+            [
+              "us",
+              "us/them"
+            ],
+            [
+              "my",
+              "his/her"
+            ],
+            [
+              "your",
+              "my/our/their"
+            ],
+            [
+              "our",
+              "our/their"
+            ],
+            [
+              "mine",
+              "his/her"
+            ],
+            [
+              "yours",
+              "mine/ours/theirs"
+            ],
+            [
+              "ours",
+              "ours/theirs"
+            ]
+          ]
+        },
+        "note": "Đại từ trong câu trực tiếp phải đổi theo ngôi của người tường thuật và người được tường thuật lại, không đổi máy móc theo bảng mà phải xét ngữ cảnh (ai nói, nói về ai, nói với ai)."
+      },
+      {
+        "code": "10.2",
+        "title": "Thay đổi về trạng từ chỉ thời gian/nơi chốn",
+        "lead_example": {
+          "en": "\"I'll call you tomorrow,\" he said. → He said he would call me the next day.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trực tiếp",
+            "Gián tiếp"
+          ],
+          "rows": [
+            [
+              "today",
+              "that day"
+            ],
+            [
+              "tonight",
+              "that night"
+            ],
+            [
+              "tomorrow",
+              "the next day / the following day"
+            ],
+            [
+              "yesterday",
+              "the day before / the previous day"
+            ],
+            [
+              "ago",
+              "before"
+            ],
+            [
+              "now",
+              "then"
+            ],
+            [
+              "next...",
+              "the next... / the following..."
+            ],
+            [
+              "last...",
+              "the previous... / the ... before"
+            ],
+            [
+              "here",
+              "there"
+            ],
+            [
+              "this",
+              "that"
+            ],
+            [
+              "these",
+              "those"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "10.3",
+        "title": "Thay đổi về thì động từ (lùi một thì)",
+        "lead_example": {
+          "en": "\"I am tired,\" she said. → She said (that) she was tired.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trực tiếp",
+            "Gián tiếp"
+          ],
+          "rows": [
+            [
+              "am/is/are",
+              "was/were"
+            ],
+            [
+              "was/were",
+              "had been"
+            ],
+            [
+              "do/does (trợ động từ)",
+              "bỏ đi"
+            ],
+            [
+              "don't/doesn't",
+              "didn't"
+            ],
+            [
+              "didn't + V",
+              "hadn't + V(pp)"
+            ],
+            [
+              "have/has",
+              "had"
+            ],
+            [
+              "V(bare)/V(s/es)",
+              "V-ed / V(quá khứ)"
+            ],
+            [
+              "V-ed/V(quá khứ)",
+              "had + V(pp)"
+            ],
+            [
+              "can",
+              "could"
+            ],
+            [
+              "will/shall",
+              "would"
+            ],
+            [
+              "may",
+              "might"
+            ],
+            [
+              "must/have to",
+              "had to"
+            ]
+          ]
+        },
+        "note": "KHÔNG đổi thì động từ khi: (1) động từ tường thuật ở thì hiện tại/tương lai; (2) tường thuật một sự thật hiển nhiên/chân lí; (3) động từ trực tiếp đã ở quá khứ tiếp diễn kết hợp quá khứ đơn, hoặc quá khứ đơn với quá khứ hoàn thành, hoặc quá khứ đơn đi kèm mốc thời gian cụ thể; (4) câu có used to, should, would, could, might, ought to, had better, would rather; (5) tường thuật mệnh đề ước muốn với wish/if only; (6) câu điều kiện loại 2 và loại 3.",
+        "summary": [
+          "Quy tắc lùi 1 thì chỉ áp dụng khi động từ tường thuật (said, told...) ở thì quá khứ."
+        ]
+      },
+      {
+        "code": "10.4",
+        "title": "Các dạng câu tường thuật và động từ tường thuật + to V / + V-ing",
+        "lead_example": {
+          "en": "He suggested going to the beach. / She admitted stealing the money.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại câu",
+            "Cấu trúc"
+          ],
+          "rows": [
+            [
+              "Câu kể",
+              "S + say(s)/said/told + (that) + S + V"
+            ],
+            [
+              "Câu hỏi Yes/No",
+              "S + asked/wanted to know/wondered + if/whether + S + V"
+            ],
+            [
+              "Câu hỏi có từ để hỏi",
+              "S + asked (+O)/wanted to know/wondered + Wh-word/how + S + V"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Động từ tường thuật + to V",
+            "Động từ tường thuật + V-ing"
+          ],
+          "rows": [
+            [
+              "tell/ask sb + to V: bảo/yêu cầu ai làm gì",
+              "accuse sb of + V-ing: buộc tội ai vì làm gì"
+            ],
+            [
+              "advise sb + to V: khuyên ai làm gì",
+              "admit + V-ing: thừa nhận làm gì"
+            ],
+            [
+              "promise + to V: hứa làm gì",
+              "deny + V-ing: phủ nhận làm gì"
+            ],
+            [
+              "threaten + to V: đe doạ làm gì",
+              "apologize (to sb) for + V-ing: xin lỗi ai vì làm gì"
+            ],
+            [
+              "warn + sb + not to V: cảnh báo không nên làm gì",
+              "blame sb for + V-ing: đổ lỗi cho ai vì làm gì"
+            ],
+            [
+              "invite sb + to V: mời ai làm gì",
+              "complain (to sb) about + V-ing: phàn nàn về điều gì"
+            ],
+            [
+              "remind + sb + to V: nhắc nhở ai làm gì",
+              "confess to + V-ing: thú nhận làm gì"
+            ],
+            [
+              "encourage sb + to V: khuyến khích ai làm gì",
+              "congratulate sb on + V-ing: chúc mừng vì làm gì"
+            ],
+            [
+              "offer + to V: đề nghị làm gì",
+              "criticize sb for + V-ing: chỉ trích vì làm gì"
+            ],
+            [
+              "agree + to V: đồng ý làm gì",
+              "insist on + V-ing: khăng khăng làm gì"
+            ],
+            [
+              "",
+              "object to + V-ing: phản đối làm gì"
+            ],
+            [
+              "",
+              "suggest + V-ing: gợi ý/đề nghị làm gì"
+            ],
+            [
+              "",
+              "thank sb for + V-ing: cảm ơn ai vì làm gì"
+            ],
+            [
+              "",
+              "warn sb against + V-ing: cảnh báo ai không nên làm gì"
+            ]
+          ]
+        },
+        "summary": [
+          "Ngoài cấu trúc say/tell + that-clause, nhiều động từ tường thuật khác đòi hỏi to-V hoặc V-ing theo sau tuỳ động từ.",
+          "Đây là nội dung bổ sung chi tiết — phân loại động từ tường thuật theo dạng V theo sau — cho chủ đề Câu tường thuật/gián tiếp cơ bản đã có trong app."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_11",
+    "part": "Chuyên đề XI: Câu hỏi đuôi",
+    "title": "Câu hỏi đuôi (Question tags) — công thức chung và các trường hợp đặc biệt",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "11.1",
+        "title": "Công thức chung của câu hỏi đuôi",
+        "lead_example": {
+          "en": "You haven't finished the work, have you?",
+          "vi": null
+        },
+        "pattern_table": {
+          "columns": [
+            "Quy tắc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "S + V..., trợ từ (rút gọn) + S? — Nếu mệnh đề chính là câu khẳng định, câu hỏi đuôi ở thể phủ định (viết tắt)",
+              "You have finished the work, haven't you? (Bạn xong việc rồi phải không?)"
+            ],
+            [
+              "Nếu mệnh đề chính là câu phủ định, câu hỏi đuôi ở thể khẳng định",
+              "You haven't finished the work, have you? (Bạn chưa xong việc phải không?)"
+            ]
+          ]
+        },
+        "summary": [
+          "Câu hỏi đuôi luôn ngược thể (khẳng định ↔ phủ định) so với mệnh đề chính, trừ các trường hợp đặc biệt."
+        ]
+      },
+      {
+        "code": "11.2",
+        "title": "Các trường hợp đặc biệt cần lưu ý khi lập câu hỏi đuôi",
+        "lead_example": {
+          "en": "He must be a very intelligent student, isn't he?",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp",
+            "Cách xử lý câu hỏi đuôi"
+          ],
+          "rows": [
+            [
+              "I am...",
+              "..., aren't I?"
+            ],
+            [
+              "Let's...",
+              "..., shall we?"
+            ],
+            [
+              "Let us/Let me (xin phép)",
+              "..., will you?"
+            ],
+            [
+              "Let me (đề nghị giúp người khác)",
+              "..., may I?"
+            ],
+            [
+              "Chủ ngữ: Everyone/Everybody, Someone/Somebody, Anyone/Anybody, No one/Nobody...",
+              "câu hỏi đuôi dùng \"they\""
+            ],
+            [
+              "Chủ ngữ: nothing, everything, something, anything",
+              "câu hỏi đuôi dùng \"it\""
+            ],
+            [
+              "Câu có trạng từ phủ định/bán phủ định (never, seldom, hardly, scarcely, little...)",
+              "được xem là câu phủ định → câu hỏi đuôi ở dạng khẳng định"
+            ],
+            [
+              "had better",
+              "mượn trợ động từ \"had\" để lập câu hỏi đuôi"
+            ],
+            [
+              "would rather",
+              "mượn trợ động từ \"would\" để lập câu hỏi đuôi"
+            ],
+            [
+              "It seems that + mệnh đề",
+              "lấy mệnh đề đó làm câu hỏi đuôi"
+            ],
+            [
+              "Chủ từ là mệnh đề danh từ",
+              "dùng \"it\" trong câu hỏi đuôi"
+            ],
+            [
+              "Câu mệnh lệnh cách (V/Don't V + O)",
+              "câu hỏi đuôi thường là \"..., will you?\""
+            ],
+            [
+              "Câu đầu là I wish",
+              "dùng \"may\" trong câu hỏi đuôi"
+            ],
+            [
+              "Chủ từ là ONE",
+              "dùng \"you\" hoặc \"one\" trong câu hỏi đuôi"
+            ],
+            [
+              "Câu cảm thán",
+              "lấy danh từ trong câu đổi thành đại từ, dùng is/am/are"
+            ],
+            [
+              "Câu có cấu trúc neither...nor",
+              "câu hỏi đuôi chia ở số nhiều"
+            ],
+            [
+              "Câu có \"ought to\"",
+              "dùng \"shouldn't\" ở phần đuôi"
+            ],
+            [
+              "MUST chỉ sự cần thiết",
+              "dùng \"needn't\" (VD: They must study hard, needn't they?)"
+            ],
+            [
+              "MUST chỉ sự cấm đoán",
+              "dùng \"must\" (VD: You mustn't come late, must you?)"
+            ],
+            [
+              "MUST chỉ sự dự đoán ở hiện tại",
+              "dựa vào động từ theo sau must (VD: He must be a very intelligent student, isn't he?)"
+            ],
+            [
+              "MUST chỉ sự dự đoán ở quá khứ (must + have + Vp2)",
+              "dùng have/has căn cứ theo chủ ngữ (VD: You must have stolen my bike, haven't you?)"
+            ],
+            [
+              "Câu đầu có \"I + think/believe/suppose/figure/assume/fancy/imagine/reckon/expect/seem/feel that\" + mệnh đề phụ, chủ từ là \"I\"",
+              "lấy mệnh đề phụ làm câu hỏi đuôi (VD: I think he will come here, won't he?)"
+            ],
+            [
+              "Cùng mẫu nhưng chủ từ không phải \"I\"",
+              "dùng chính mệnh đề chính để lập câu hỏi đuôi (VD: She thinks he will come, doesn't she?)"
+            ],
+            [
+              "NEED là động từ thường",
+              "mượn trợ động từ do/does/did (VD: She needs to water the flowers in the morning, doesn't she?)"
+            ],
+            [
+              "NEED là động từ khuyết thiếu",
+              "dùng luôn \"need\" (VD: I need do it by myself, needn't I?)"
+            ]
+          ]
+        },
+        "note": "Chủ đề này chưa có trong lý thuyết hiện tại của app — có thể cân nhắc bổ sung thành chủ đề mới \"Câu hỏi đuôi\" trong khu lý thuyết.",
+        "summary": [
+          "MUST có 4 cách lập câu hỏi đuôi khác nhau tuỳ theo nghĩa (cần thiết/cấm đoán/dự đoán hiện tại/dự đoán quá khứ).",
+          "Khi câu đầu là \"I think/believe...\" + mệnh đề phụ, câu hỏi đuôi lấy theo mệnh đề phụ (chỉ khi chủ từ câu chính là I)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_12",
+    "part": "Chuyên đề XII: Mệnh đề quan hệ",
+    "title": "Đại từ quan hệ, trạng từ quan hệ và phân loại mệnh đề quan hệ",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "12.1",
+        "title": "Đại từ quan hệ (who, whom, which, whose, that) và trạng từ quan hệ (where, when, why)",
+        "lead_example": {
+          "en": "The man who is standing there is my teacher.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Đại từ/Trạng từ quan hệ",
+            "Thay thế cho",
+            "Vai trò"
+          ],
+          "rows": [
+            [
+              "WHO",
+              "danh từ chỉ người",
+              "làm chủ ngữ hoặc tân ngữ cho động từ đứng sau nó"
+            ],
+            [
+              "WHOM",
+              "danh từ chỉ người",
+              "làm tân ngữ cho động từ đứng sau nó"
+            ],
+            [
+              "WHICH",
+              "danh từ chỉ vật, sự vật, sự việc",
+              "làm chủ ngữ hoặc tân ngữ cho động từ đứng sau nó"
+            ],
+            [
+              "WHOSE",
+              "tính từ sở hữu trước danh từ",
+              "luôn đi kèm với một danh từ theo sau"
+            ],
+            [
+              "THAT",
+              "danh từ chỉ cả người lẫn vật",
+              "thay thế cho WHO/WHOM/WHICH; không dùng sau dấu phẩy và sau giới từ; bắt buộc dùng sau danh từ chỉ cả người lẫn vật, sau đại từ bất định, sau tính từ so sánh nhất..."
+            ],
+            [
+              "WHERE (trạng từ quan hệ chỉ nơi chốn)",
+              "in/at/on + which",
+              "= when/where"
+            ],
+            [
+              "WHEN (trạng từ quan hệ chỉ thời gian)",
+              "in/at/on + which",
+              "= when/where"
+            ],
+            [
+              "WHY (trạng từ quan hệ chỉ lý do)",
+              "for which",
+              "= why"
+            ]
+          ]
+        },
+        "summary": [
+          "WHO/WHOM dùng cho người; WHICH dùng cho vật/sự việc; WHOSE chỉ sở hữu.",
+          "THAT có thể thay cho who/which nhưng không được đứng sau dấu phẩy hoặc giới từ."
+        ]
+      },
+      {
+        "code": "12.2",
+        "title": "3 loại mệnh đề quan hệ",
+        "lead_example": {
+          "en": "My brother, who lives in Hanoi, is a doctor.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại mệnh đề quan hệ",
+            "Đặc điểm"
+          ],
+          "rows": [
+            [
+              "Mệnh đề quan hệ xác định (defining)",
+              "Bổ nghĩa cho danh từ đứng trước, là bộ phận quan trọng của câu — nếu bỏ đi thì mệnh đề chính không có nghĩa rõ ràng; không dùng dấu phẩy."
+            ],
+            [
+              "Mệnh đề quan hệ không xác định (non-defining)",
+              "Bổ nghĩa cho danh từ đứng trước, chỉ là phần giải thích thêm — nếu bỏ đi thì mệnh đề chính vẫn còn nghĩa rõ ràng; đặt giữa hai dấu phẩy."
+            ],
+            [
+              "Mệnh đề quan hệ nối tiếp (continuous)",
+              "Dùng để giải thích cho cả một mệnh đề/câu đứng trước; chỉ dùng đại từ quan hệ WHICH và dùng dấu phẩy để tách hai mệnh đề."
+            ]
+          ]
+        },
+        "summary": [
+          "Mệnh đề xác định không có dấu phẩy; mệnh đề không xác định và mệnh đề nối tiếp đều có dấu phẩy nhưng khác nhau ở việc bổ nghĩa cho danh từ hay cho cả câu."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_13",
+    "part": "Chuyên đề XII: Mệnh đề quan hệ (tiếp theo)",
+    "title": "Mệnh đề quan hệ rút gọn",
+    "relatedTopic": "Nâng cao · Mệnh đề rút gọn (phân từ)",
+    "usages": [
+      {
+        "code": "13.1",
+        "title": "4 cách rút gọn mệnh đề quan hệ",
+        "lead_example": {
+          "en": "The man standing over there is my father. (rút gọn từ: The man who is standing over there...)",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Dạng rút gọn",
+            "Khi nào dùng"
+          ],
+          "rows": [
+            [
+              "V-ing",
+              "Dùng khi đại từ quan hệ đóng vai trò làm chủ ngữ và động từ trong mệnh đề quan hệ ở thể chủ động."
+            ],
+            [
+              "Vp2 (phân từ quá khứ)",
+              "Dùng khi đại từ quan hệ đóng vai trò làm chủ ngữ và động từ trong mệnh đề quan hệ ở thể bị động."
+            ],
+            [
+              "to V",
+              "Khi đại từ quan hệ thay thế cho các từ có chứa số thứ tự như: first, second, next, third... last, only và dạng so sánh nhất."
+            ],
+            [
+              "Cụm danh từ",
+              "Mệnh đề quan hệ không xác định có thể được rút gọn bằng cách dùng cụm danh từ (đồng vị ngữ) thay thế."
+            ]
+          ]
+        },
+        "summary": [
+          "Mệnh đề quan hệ chủ động → rút gọn thành V-ing; mệnh đề quan hệ bị động → rút gọn thành Vp2.",
+          "Rút gọn bằng to V dùng cho các trường hợp danh từ đi với số thứ tự/so sánh nhất.",
+          "Mệnh đề quan hệ không xác định (có dấu phẩy) có thể rút gọn thành cụm danh từ đồng vị ngữ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_14",
+    "part": "Chuyên đề XIII: Các loại mệnh đề",
+    "title": "Mệnh đề độc lập và mệnh đề phụ thuộc (danh từ, trạng ngữ, quan hệ)",
+    "relatedTopic": "Nâng cao · Mệnh đề danh từ và cấu trúc câu",
+    "usages": [
+      {
+        "code": "14.1",
+        "title": "Phân loại mệnh đề trong câu tiếng Anh",
+        "lead_example": {
+          "en": "What you have said is not true. (mệnh đề danh từ làm chủ ngữ)",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại mệnh đề",
+            "Đặc điểm"
+          ],
+          "rows": [
+            [
+              "Mệnh đề độc lập (Independent clause)",
+              "Là mệnh đề mà ý nghĩa của nó không phụ thuộc vào một mệnh đề khác trong cùng một câu. Một câu có thể có hai hoặc nhiều mệnh đề độc lập, nối với nhau bằng liên từ kết hợp như: AND, BUT, OR, SO, NOR, YET..."
+            ],
+            [
+              "Mệnh đề phụ thuộc (Dependent clause)",
+              "Là mệnh đề không thể đứng riêng một mình, ý nghĩa của nó phụ thuộc vào mệnh đề chính. Gồm 3 loại: mệnh đề danh từ, mệnh đề trạng ngữ, mệnh đề quan hệ."
+            ],
+            [
+              "— Mệnh đề danh từ (Noun clause)",
+              "Đóng vai trò như một danh từ trong câu: làm chủ ngữ, tân ngữ, bổ ngữ (thường bắt đầu bằng that, if/whether, các từ để hỏi what/who/where/when/why/how...)."
+            ],
+            [
+              "— Mệnh đề trạng ngữ (Adverbial clause)",
+              "Bổ nghĩa cho động từ/cả câu, chỉ thời gian, lý do, mục đích, kết quả, điều kiện, sự nhượng bộ... (thường bắt đầu bằng when, because, so that, although, if...)."
+            ],
+            [
+              "— Mệnh đề quan hệ (Relative clause)",
+              "Bổ nghĩa cho một danh từ đứng trước nó (xem Chuyên đề Mệnh đề quan hệ)."
+            ]
+          ]
+        },
+        "summary": [
+          "Một câu phức có ít nhất 1 mệnh đề chính (độc lập) và 1 mệnh đề phụ thuộc.",
+          "Mệnh đề phụ thuộc có 3 loại theo chức năng ngữ pháp: danh từ, trạng ngữ, quan hệ — không thể tự đứng thành câu hoàn chỉnh."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kt_15",
+    "part": "Chuyên đề XIV: Mạo từ",
+    "title": "Cách dùng mạo từ A/AN, THE và trường hợp không dùng mạo từ",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "15.1",
+        "title": "Mạo từ A/AN",
+        "lead_example": {
+          "en": "She is a doctor. He bought an umbrella.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp dùng A/AN"
+          ],
+          "rows": [
+            [
+              "Dùng trước danh từ số ít đếm được, khi được nhắc tới lần đầu tiên (a trước phụ âm, an trước nguyên âm)"
+            ],
+            [
+              "Dùng trước danh từ khi nó mang ý nghĩa là \"một\""
+            ],
+            [
+              "Dùng trước danh từ chỉ nghề nghiệp"
+            ],
+            [
+              "Dùng trong các cụm từ chỉ số lượng"
+            ],
+            [
+              "Ngoại lệ: a uniform, a university, an hour, an honest man, a one-eyed man, a one-way road, a useful way, an SOS, a union, a unit, a European, an M.A, an honorable man"
+            ]
+          ]
+        },
+        "summary": [
+          "Quy tắc a/an dựa trên ÂM đầu của từ theo sau (nguyên âm/phụ âm), không dựa trên chữ cái viết."
+        ]
+      },
+      {
+        "code": "15.2",
+        "title": "Mạo từ THE",
+        "lead_example": {
+          "en": "The sun rises in the east.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp dùng THE"
+          ],
+          "rows": [
+            [
+              "Dùng trước danh từ khi được nhắc tới từ lần thứ hai trở đi"
+            ],
+            [
+              "Dùng trước danh từ khi được xác định bằng một mệnh đề/mệnh đề quan hệ ở phía sau"
+            ],
+            [
+              "Dùng trước danh từ là duy nhất, độc nhất"
+            ],
+            [
+              "Dùng trước số thứ tự"
+            ],
+            [
+              "Dùng trước tính từ để tạo thành danh từ chỉ người ở dạng số nhiều (the rich, the poor...)"
+            ],
+            [
+              "Dùng trước tên quốc gia tận cùng bằng -s và một số quốc gia số ít (the United States, the Philippines)"
+            ],
+            [
+              "Dùng trước tên loại nhạc cụ, nhưng phải đứng sau động từ \"play\""
+            ],
+            [
+              "Dùng trước tên các địa điểm công cộng"
+            ],
+            [
+              "Dùng trước danh từ chỉ tên riêng ở dạng số nhiều để chỉ cả gia đình nhà họ"
+            ],
+            [
+              "Dùng trước tính từ so sánh hơn nhất và so sánh kép"
+            ],
+            [
+              "Dùng trước tên sông, suối, biển, đại dương, sa mạc, dãy núi..."
+            ],
+            [
+              "Dùng trước danh từ mà cả người nói và người nghe đều biết rõ về nó"
+            ],
+            [
+              "Dùng trước các buổi trong ngày"
+            ],
+            [
+              "Dùng trước tên các tờ báo"
+            ],
+            [
+              "Dùng trước tên các tổ chức"
+            ],
+            [
+              "Dùng trước danh từ số ít tượng trưng cho một nhóm động vật, một loài hoặc đồ vật"
+            ],
+            [
+              "Dùng trước danh từ chỉ phương hướng"
+            ],
+            [
+              "Dùng trước cấu trúc: danh từ + of + danh từ"
+            ],
+            [
+              "Dùng trong một số cụm từ cố định"
+            ],
+            [
+              "Dùng trước hospital/church/school/prison khi nó mang ý nghĩa khác (chỉ tòa nhà, không phải mục đích sử dụng)"
+            ]
+          ]
+        },
+        "summary": [
+          "THE dùng cho cái đã được xác định/duy nhất, khác với A/AN dùng cho cái chưa xác định."
+        ]
+      },
+      {
+        "code": "15.3",
+        "title": "Không dùng mạo từ",
+        "lead_example": {
+          "en": "I like Mathematics. We go to school by bus.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Trường hợp không dùng mạo từ"
+          ],
+          "rows": [
+            [
+              "Trước tên các môn học"
+            ],
+            [
+              "Trước tên các môn thể thao"
+            ],
+            [
+              "Trước danh từ số nhiều không xác định"
+            ],
+            [
+              "Trước danh từ không đếm được"
+            ],
+            [
+              "Trước tên các phương tiện giao thông, nhưng phải đứng sau giới từ \"by\""
+            ],
+            [
+              "Trước danh từ chỉ màu sắc"
+            ],
+            [
+              "Sau tính từ sở hữu hoặc sau danh từ ở sở hữu cách"
+            ],
+            [
+              "Trước tên các bữa ăn"
+            ],
+            [
+              "Trước thứ, ngày, tháng, năm, mùa (nếu không xác định)"
+            ],
+            [
+              "Trước tên quốc gia (trừ các quốc gia đã liệt kê ở mục THE), tên châu lục, tên núi, tên hồ, tên đường"
+            ],
+            [
+              "Trước danh từ trừu tượng"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "kt_16",
+    "part": "Chuyên đề XV: Giới từ",
+    "title": "Giới từ chỉ thời gian, vị trí, sự chuyển động, thể cách và cụm giới từ thông dụng",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "16.1",
+        "title": "Giới từ chỉ thời gian",
+        "lead_example": {
+          "en": "I was born on Monday, in June, at 7 a.m.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Giới từ",
+            "Cách sử dụng"
+          ],
+          "rows": [
+            [
+              "On",
+              "thứ trong tuần; ngày trong tháng/năm; on holiday (đi nghỉ), on vacation (nghỉ việc), on business (đi công tác), on duty (đang làm nhiệm vụ), on an excursion (trong một chuyến du ngoạn), on purpose (có chủ định), on time (đúng giờ)"
+            ],
+            [
+              "In",
+              "tháng/năm/mùa; buổi trong ngày; in the future (trong tương lai), in the past (trong quá khứ), in (good) time for (kịp giờ), in good/bad mood (tâm trạng tốt/tệ), in the end (cuối cùng), in the beginning (lúc đầu)"
+            ],
+            [
+              "At",
+              "trước các ngày lễ; cho cuối tuần; trước giờ; at night, at noon, at lunch time, at midday, at the moment/at present, at times (thỉnh thoảng), at dawn, at dusk, at the same time"
+            ],
+            [
+              "Since",
+              "từ khoảng thời gian nhất định trong quá khứ đến hiện tại"
+            ],
+            [
+              "For",
+              "một khoảng thời gian nhất định tính từ quá khứ đến hiện tại"
+            ],
+            [
+              "Before",
+              "trước khoảng thời gian"
+            ],
+            [
+              "After",
+              "sau khoảng thời gian"
+            ],
+            [
+              "From... to",
+              "từ... đến"
+            ],
+            [
+              "Till/Until",
+              "đến, cho đến"
+            ],
+            [
+              "By",
+              "vào, tính tới"
+            ],
+            [
+              "Between...and",
+              "giữa... và"
+            ],
+            [
+              "During",
+              "trong suốt"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "16.2",
+        "title": "Giới từ chỉ vị trí",
+        "lead_example": {
+          "en": "The cat is under the table.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Giới từ",
+            "Cách sử dụng"
+          ],
+          "rows": [
+            [
+              "In",
+              "trong một khu vực/khoảng không (nghĩa \"trong\"); trước địa danh (thị trấn, thành phố, quốc gia); trước danh từ chỉ phương hướng; in the middle, in the back, in the front"
+            ],
+            [
+              "At",
+              "trước các địa điểm cụ thể (ở/tại); at home, at work, at school"
+            ],
+            [
+              "On",
+              "vị trí trên một bề mặt; vị trí trên các tầng nhà; on the left/right (of)"
+            ],
+            [
+              "By/next to/beside",
+              "gần/bên cạnh"
+            ],
+            [
+              "Under",
+              "bên dưới"
+            ],
+            [
+              "Below",
+              "thấp hơn cái khác nhưng cao hơn mặt đất"
+            ],
+            [
+              "Over",
+              "bị bao phủ bởi cái khác; nhiều hơn"
+            ],
+            [
+              "Above",
+              "vị trí cao hơn một cái gì đó"
+            ],
+            [
+              "Among",
+              "ở giữa (hơn 2 người/2 vật)"
+            ],
+            [
+              "Between",
+              "ở giữa (2 người/2 vật)"
+            ],
+            [
+              "Behind",
+              "ở phía sau"
+            ],
+            [
+              "Opposite",
+              "đối diện"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "16.3",
+        "title": "Giới từ chỉ sự chuyển động và thể cách",
+        "lead_example": {
+          "en": "She walked across the street.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Giới từ",
+            "Cách sử dụng"
+          ],
+          "rows": [
+            [
+              "Across",
+              "vượt qua, băng qua về phía bên kia"
+            ],
+            [
+              "Into",
+              "vào trong"
+            ],
+            [
+              "Towards",
+              "di chuyển về hướng"
+            ],
+            [
+              "Along",
+              "dọc theo"
+            ],
+            [
+              "By",
+              "ngang qua"
+            ],
+            [
+              "Over",
+              "vượt qua một cái gì đó"
+            ],
+            [
+              "From... to",
+              "từ... đến"
+            ],
+            [
+              "Round/Around",
+              "quanh"
+            ],
+            [
+              "Through",
+              "xuyên qua"
+            ],
+            [
+              "Out of",
+              "ra khỏi"
+            ],
+            [
+              "Up >< down",
+              "lên >< xuống"
+            ]
+          ]
+        },
+        "pattern_table": {
+          "columns": [
+            "Giới từ chỉ thể cách",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "With",
+              "với"
+            ],
+            [
+              "Without",
+              "không, không có"
+            ],
+            [
+              "According to",
+              "theo như"
+            ],
+            [
+              "In spite of",
+              "mặc dù"
+            ],
+            [
+              "Instead of",
+              "thay vì"
+            ],
+            [
+              "Like",
+              "giống như"
+            ]
+          ]
+        }
+      },
+      {
+        "code": "16.4",
+        "title": "Cụm tính từ/động từ đi với giới từ thông dụng (About, At, For, From, In, Of — phần đầu)",
+        "lead_example": {
+          "en": "I'm interested in learning English.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Giới từ",
+            "Các cụm thông dụng đi kèm"
+          ],
+          "rows": [
+            [
+              "About",
+              "be sorry/curious/careful/careless/confused/doubtful/excited/enthusiastic/sad/serious/reluctant/uneasy/worried + about st"
+            ],
+            [
+              "At",
+              "be amazed/amused/angry/annoyed/bad/brilliant/good/clever/efficient/expert/mad/present/skillful/surprised/quick + at st/sb"
+            ],
+            [
+              "For",
+              "be available/bad/good/convenient/difficult/dangerous/eager/eligible/late/liable/famous/well-known/fit/greedy/grateful/helpful/useful/necessary/perfect/qualified/ready/responsible/suitable + for st; leave for, prepare for"
+            ],
+            [
+              "For (tiếp)",
+              "be sorry for, apologize for st/doing st, thank sb for st/doing st, be useful for"
+            ],
+            [
+              "From",
+              "borrow st from sb/st, demand st from sb, draw st from st, emerge from st, escape from, be free from, prevent st from, protect sb/st from, prohibit sb from doing st, separate st/sb from st/sb, suffer from, be away from, be different from, be far from, be safe from, save sb/st from, result from st"
+            ],
+            [
+              "In",
+              "be absorbed/delight/engaged/experienced/interested/fortunate/rich/successful + in st; believe in st/sb, include st in st, indulge in st, invest st in st, be involved in st, persist in st, be deficient in st, succeed in"
+            ],
+            [
+              "Of",
+              "be ashamed/afraid/aware/capable/confident/certain/doubtful/fond + of st (danh sách còn tiếp ở các ảnh tiếp theo, chưa đọc hết trong lô ảnh này)"
+            ]
+          ]
+        },
+        "note": "Nội dung cụm giới từ (Chuyên đề 15) còn tiếp tục ở các ảnh sau — phần ảnh được giao cho agent này dừng lại ở đây (ảnh cuối bị cắt ở mục \"Of\"); phần tiếp theo do agent xử lý 36 ảnh còn lại phụ trách, cần ghép nối lại khi tổng hợp.",
+        "summary": [
+          "Đây là danh sách rất dài các cụm cố định adj/verb + giới từ — học theo cụm, không học giới từ đơn lẻ."
+        ]
+      },
+      {
+        "code": "16.5",
+        "title": "Bảng collocation tính từ/động từ đi với giới từ (ảnh nối tiếp từ phần trước, không có đầu bảng)",
+        "lead_example": {
+          "en": "He is afraid of spiders.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "To be ashamed of",
+              "xấu hổ về..."
+            ],
+            [
+              "To be afraid of",
+              "sợ, e ngại..."
+            ],
+            [
+              "To be ahead of",
+              "trước"
+            ],
+            [
+              "To be aware of",
+              "nhận thức"
+            ],
+            [
+              "To be capable of",
+              "có khả năng"
+            ],
+            [
+              "To be confident of",
+              "tự tin"
+            ],
+            [
+              "To be certain of",
+              "chắc chắn về"
+            ],
+            [
+              "To be doubtful of",
+              "nghi ngờ"
+            ],
+            [
+              "To be fond of",
+              "thích"
+            ],
+            [
+              "To be full of",
+              "đầy"
+            ],
+            [
+              "To be hopeful of",
+              "hy vọng"
+            ],
+            [
+              "To be independent of",
+              "độc lập"
+            ],
+            [
+              "To be proud of",
+              "tự hào"
+            ],
+            [
+              "To be jealous of",
+              "ganh tỵ với"
+            ],
+            [
+              "To be guilty of",
+              "phạm tội về, có tội"
+            ],
+            [
+              "To be innocent of",
+              "vô tội"
+            ],
+            [
+              "To remind sb of",
+              "gợi cho ai nhớ tới"
+            ],
+            [
+              "To be sick of",
+              "chán nản về"
+            ],
+            [
+              "To be scared of",
+              "sợ hãi"
+            ],
+            [
+              "To be short of",
+              "thiếu"
+            ],
+            [
+              "To be suspicious of",
+              "nghi ngờ về"
+            ],
+            [
+              "To be joyful of",
+              "vui mừng về"
+            ],
+            [
+              "To be typical of",
+              "tiêu biểu, điển hình"
+            ],
+            [
+              "To be tired of",
+              "mệt mỏi"
+            ],
+            [
+              "To be terrified of",
+              "khiếp sợ về"
+            ],
+            [
+              "To be dependent/depend on st/sb",
+              "lệ thuộc vào cái gì /vào ai"
+            ],
+            [
+              "To be keen on st",
+              "mê cái gì"
+            ],
+            [
+              "To be based on st",
+              "dựa trên, dựa vào"
+            ],
+            [
+              "To be able to",
+              "có thể"
+            ],
+            [
+              "To be acceptable to",
+              "có thể chấp nhận"
+            ],
+            [
+              "To be accessible to",
+              "có thể kết nối, tiếp cận"
+            ],
+            [
+              "To be accustomed to",
+              "quen với"
+            ],
+            [
+              "To be agreeable to",
+              "có thể đồng ý"
+            ],
+            [
+              "To be addicted to",
+              "đam mê"
+            ],
+            [
+              "To be available to sb",
+              "sẵn cho ai"
+            ],
+            [
+              "To be clear to",
+              "rõ ràng"
+            ],
+            [
+              "To be contrary to",
+              "trái lại, đối lập"
+            ],
+            [
+              "To be delightful to sb",
+              "thú vị đối với ai"
+            ],
+            [
+              "To be equal to",
+              "tương đương với"
+            ],
+            [
+              "To be exposed to",
+              "phơi bày, để lộ"
+            ],
+            [
+              "To be familiar to sb",
+              "quen thuộc đối với ai"
+            ],
+            [
+              "To be favorable to",
+              "tán thành, ủng hộ"
+            ],
+            [
+              "To be grateful to sb",
+              "biết ơn ai"
+            ],
+            [
+              "To be harmful to sb/st",
+              "có hại cho ai (cho cái gì)"
+            ],
+            [
+              "To be important to",
+              "quan trọng"
+            ],
+            [
+              "To be indifferent to",
+              "bàng quan, thờ ơ"
+            ],
+            [
+              "To be identical to",
+              "giống hệt"
+            ],
+            [
+              "To be kind to sb",
+              "tốt với ai"
+            ],
+            [
+              "To be kind of sb",
+              "lòng tốt của ai"
+            ],
+            [
+              "To be likely to",
+              "có thể"
+            ],
+            [
+              "To be lucky to",
+              "may mắn"
+            ],
+            [
+              "To be loyal to",
+              "chung thủy với"
+            ],
+            [
+              "To be necessary to sth/sb",
+              "cần thiết cho việc gì / cho ai"
+            ],
+            [
+              "To be next to",
+              "kế bên"
+            ],
+            [
+              "To be open to",
+              "cởi mở"
+            ],
+            [
+              "To be opposed to",
+              "phản đối"
+            ],
+            [
+              "To be pleasant to",
+              "hài lòng"
+            ],
+            [
+              "To be preferable to",
+              "đáng thích hơn"
+            ],
+            [
+              "To be profitable to",
+              "có lợi"
+            ],
+            [
+              "To be responsible to sb",
+              "có trách nhiệm với ai"
+            ],
+            [
+              "To be rude to",
+              "thô lỗ, cộc cằn"
+            ],
+            [
+              "To be similar to",
+              "giống, tương tự"
+            ],
+            [
+              "To be useful to sb",
+              "có ích cho ai"
+            ],
+            [
+              "To be willing to",
+              "sẵn lòng"
+            ],
+            [
+              "To be acquainted with",
+              "quen biết, quen thân"
+            ],
+            [
+              "To be angry with sb",
+              "tức giận với ai"
+            ],
+            [
+              "To be busy with st",
+              "bận với cái gì"
+            ],
+            [
+              "To be bored with",
+              "chán ngán, chán ngấy"
+            ],
+            [
+              "To be fed up with",
+              "kiên trì chung thủy với cái gì"
+            ],
+            [
+              "To be consistent with st",
+              "hài lòng với"
+            ],
+            [
+              "To be content with st",
+              "đầy, đông đúc"
+            ],
+            [
+              "To be satisfied with",
+              "bao phủ với"
+            ],
+            [
+              "To be crowded with",
+              "đương đầu với"
+            ],
+            [
+              "To be covered with",
+              "xử lí, giải quyết với"
+            ],
+            [
+              "To cope with",
+              "thất vọng với"
+            ],
+            [
+              "To deal with",
+              "thân thiện với"
+            ],
+            [
+              "To be disappointed with",
+              "kiên trì với cái gì"
+            ],
+            [
+              "To be friendly to",
+              "có ấn tượng /xúc động với"
+            ],
+            [
+              "To be patient with st",
+              "phổ biến quen thuộc"
+            ],
+            [
+              "To be impressed with/by",
+              "có vấn đề"
+            ],
+            [
+              "To be popular with",
+              ""
+            ],
+            [
+              "To be wrong with",
+              ""
+            ]
+          ]
+        },
+        "note": "Đây là phần tiếp nối của một bảng cụm tính từ/động từ đi với giới từ (of, on, to, with) đã bắt đầu từ ảnh trước (do agent khác xử lý) — không có tiêu đề CHUYÊN ĐỀ riêng trong ảnh này. Một vài dòng cuối bảng (to be popular with, to be wrong with) không có nghĩa đi kèm rõ trong ảnh gốc nên để trống.",
+        "summary": [
+          "Ghi nhớ các cụm tính từ/động từ cố định với giới từ of, on, to, with theo từng nhóm.",
+          "Đây là phần nối tiếp — cần ghép với phần đầu (do agent xử lý 36 ảnh đầu) để có bảng đầy đủ."
+        ]
+      }
+    ]
+  }
+]

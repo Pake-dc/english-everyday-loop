@@ -1,0 +1,17 @@
+APTIS MỖI NGÀY — LƯU ĐỒ CÓ DÂY NỐI
+
+Cách nhanh: Kéo Aptis-Connected-Flow.svg trực tiếp vào Figma Design.
+Từng dây nối là vector; nhãn trên dây và các khối nằm thành các nhóm riêng.
+Figma có thể chuyển chữ SVG thành đường vector khi nhập.
+
+Cách chỉnh chữ trực tiếp:
+1. Giải nén ZIP, mở Figma Desktop, tạo file Design mới.
+2. Chọn Plugins → Development → Import plugin from manifest.
+3. Chọn plugin/manifest.json rồi chạy Aptis Connected Flow.
+4. Mở Layers để chọn các khối và nhóm dây nối. Khi di chuyển khối, chỉnh lại đường nối tương ứng. Các dây trong bản Design là vector độc lập.
+
+Mũi tên liền biểu thị đường đi tiếp; nét đứt là đường quay lại/hủy.
+Các hình thoi biểu thị điều kiện rẽ nhánh. Các khối chữ nhật là màn hình hoặc bước xử lý.
+Thanh điều hướng có mặt trên các màn hình chính, ẩn khi học Sổ tay, làm bài hoặc xem chi tiết kết quả.
+
+Bạn có thể nhân đôi frame, sửa trực tiếp rồi xuất SVG/PDF hoặc gửi file Figma.

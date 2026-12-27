@@ -36,7 +36,7 @@ export function Result({ attempt, catalog, onBack, onMarks }: {
   return (
     <>
       <PageHeader title="Kết quả" onBack={onBack} />
-      <div className="vhero">
+      <div className="hero vhero">
         <p className="m">{attempt.name} · {fmtDate(attempt.at)}</p>
         {res.length === 4 ? (
           <>

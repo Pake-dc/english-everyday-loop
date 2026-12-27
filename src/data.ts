@@ -111,20 +111,21 @@ export const MOCK_CONFIGS: MockConfig[] = [
 
 const jsonCache = new Map<string, Promise<unknown>>();
 
-async function fetchJson<T>(file: string): Promise<T> {
-  if (!jsonCache.has(file)) {
+async function fetchJson<T>(file: string, root = './'): Promise<T> {
+  const key = `${root}data/${file}`;
+  if (!jsonCache.has(key)) {
     jsonCache.set(
-      file,
-      fetch(`./data/${file}`).then((res) => {
+      key,
+      fetch(`${root}data/${file}`).then((res) => {
         if (!res.ok) throw new Error(`Không tải được ${file} (${res.status})`);
         return res.json();
       }).catch((error) => {
-        jsonCache.delete(file);
+        jsonCache.delete(key);
         throw error;
       })
     );
   }
-  return jsonCache.get(file) as Promise<T>;
+  return jsonCache.get(key) as Promise<T>;
 }
 
 const W5_PLACEHOLDERS: WritingSpeakingTask[] = [1, 2, 3].map((n) => ({
@@ -176,15 +177,16 @@ export async function loadPartCounts(): Promise<Partial<Record<PartCode, number>
   return fetchJson<Partial<Record<PartCode, number>>>('part_counts.json');
 }
 
-/** Tính năng "Học từ mới" (sổ tay từ vựng, độc lập với v1-v4 luyện thi). */
-export async function loadVocabLearn(): Promise<VocabLearnData> {
-  return fetchJson<VocabLearnData>('vocab_learn.json');
+/** Tính năng "Học từ mới" (sổ tay từ vựng, độc lập với v1-v4 luyện thi). Dùng chung cho cả
+ * Aptis và VSTEP — root là tiền tố đường dẫn tới thư mục gốc chứa "data/" (xem examRoot()). */
+export async function loadVocabLearn(root = './'): Promise<VocabLearnData> {
+  return fetchJson<VocabLearnData>('vocab_learn.json', root);
 }
 
 /** Bảng tra cứu từ đồng nghĩa dựng sẵn từ vocab_v1-v4.json (chỉ đọc, không sửa 4 file đó) —
  * dùng để gợi ý "từ đồng nghĩa hay gặp trong đề" ở màn "Học từ mới". */
-export async function loadVocabSynonymLinks(): Promise<Record<string, string[]>> {
-  return fetchJson<Record<string, string[]>>('vocab_synonym_links.json');
+export async function loadVocabSynonymLinks(root = './'): Promise<Record<string, string[]>> {
+  return fetchJson<Record<string, string[]>>('vocab_synonym_links.json', root);
 }
 
 export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; real: AnyItemData[] }> {
@@ -198,7 +200,8 @@ export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; r
     const raw = await fetchJson<AnyItemData[]>(file);
     const items = t === 'g' ? raw.filter((x) => !(x as GrammarItem).duplicateOf) : raw;
     return {
-      own: items.filter((x) => x.source === 'own'),
+      own: items.filter((x) => x.source === 'own' || (t === 'g' && x.status !== 'draft' &&
+        (x.source === 'ngpgt' || x.source === 'egu' || x.source === 'destination_b2'))),
       real: items.filter((x) => x.source === 'real'),
     };
   }

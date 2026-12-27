@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { PageHeader, Icon } from './Navigation';
+import { PageHeader, Icon, examRoot, type Exam } from './Navigation';
 import { ConfirmDialog } from './Icons';
 import { searchKey } from './TopicList';
 import { loadVocabLearn, loadVocabSynonymLinks, norm, shuf } from '../data';
@@ -148,7 +148,8 @@ function restoreQuiz(pool: VocabLearnEntry[], quiz?: SavedQuiz) {
   return { ...quiz, questions, wrongIds: migrateIds(quiz.wrongIds) };
 }
 
-export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
+export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onClose, exam = 'Aptis' }) => {
+  const root = examRoot(exam);
   const [data, setData] = useState<VocabLearnData | null>(null);
   const [synonyms, setSynonyms] = useState<Record<string, string[]>>({});
   const [err, setErr] = useState<string | null>(null);
@@ -170,7 +171,7 @@ export const VocabLearn: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
   useEffect(() => {
     let alive = true;
-    Promise.all([loadVocabLearn(), loadVocabSynonymLinks()])
+    Promise.all([loadVocabLearn(root), loadVocabSynonymLinks(root)])
       .then(([vl, syn]) => {
         if (!alive) return;
         setData(vl);

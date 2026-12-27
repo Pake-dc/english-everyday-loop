@@ -35,6 +35,25 @@ export function DailyBanner({ onStart }: { onStart: () => void }) {
   );
 }
 
+export function SkillTile({ skill, label, detail, onChoose }: {
+  skill: SkillCode;
+  label: string;
+  detail: string;
+  onChoose: () => void;
+}) {
+  return (
+    <button type="button" className={`skillTile ${skill}`} onClick={onChoose}>
+      <SkillArt k={skill} />
+      <span className="skill-copy">
+        <strong>{label}</strong>
+        <span lang="en">{english[skill]}</span>
+        <small><Icon name="layers" size={15} />{detail}</small>
+      </span>
+      <span className="tile-arrow"><Icon name="arrow" size={18} /></span>
+    </button>
+  );
+}
+
 export function SkillGrid({ counts, rank, onChoose }: {
   counts: Partial<Record<PartCode, number>>;
   rank?: string | null;
@@ -68,15 +87,8 @@ export function SkillGrid({ counts, rank, onChoose }: {
           const parts = partsOf(k);
           const topics = parts.reduce((sum, part) => sum + (counts[part] || 0), 0);
           return (
-            <button key={k} type="button" className={`skillTile ${k}`} onClick={() => onChoose(k)}>
-              <SkillArt k={k} />
-              <span className="skill-copy">
-                <strong>{n}</strong>
-                <span lang="en">{english[k]}</span>
-                <small><Icon name="layers" size={15}/>{topics ? `${topics} chủ đề` : `${parts.length} phần`}</small>
-              </span>
-              <span className="tile-arrow"><Icon name="arrow" size={18}/></span>
-            </button>
+            <SkillTile key={k} skill={k} label={n} onChoose={() => onChoose(k)}
+              detail={topics ? `${topics} chủ đề` : `${parts.length} phần`} />
           );
         })}
       </div>

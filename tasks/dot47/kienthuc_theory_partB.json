@@ -1,0 +1,4307 @@
+[
+  {
+    "id": "ktB_02",
+    "part": "CHUYÊN ĐỀ 16: LIÊN TỪ",
+    "title": "Các loại liên từ trong tiếng Anh",
+    "relatedTopic": "Nâng cao · Từ nối/Liên từ",
+    "usages": [
+      {
+        "code": "16.1",
+        "title": "Liên từ kết hợp (Coordinating conjunctions)",
+        "lead_example": {
+          "en": "I wanted to go, but I was too tired.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại liên từ",
+            "Danh sách"
+          ],
+          "rows": [
+            [
+              "Liên từ kết hợp",
+              "for, and, nor, but, or, yet, so"
+            ]
+          ]
+        },
+        "note": "Sơ đồ gốc là flowchart 3 nhánh (liên từ kết hợp, liên từ tương quan, liên từ phụ thuộc) — chuyển thành bảng để dễ đọc trên điện thoại.",
+        "summary": [
+          "Nhớ 7 liên từ kết hợp: for, and, nor, but, or, yet, so (FANBOYS)."
+        ]
+      },
+      {
+        "code": "16.2",
+        "title": "Liên từ tương quan (Correlative conjunctions)",
+        "lead_example": {
+          "en": "Both the manager and the staff agreed.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cặp liên từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "both... and...",
+              "vừa... vừa..."
+            ],
+            [
+              "not only... but also...",
+              "không những... mà còn..."
+            ],
+            [
+              "either... or",
+              "hoặc ...hoặc..."
+            ],
+            [
+              "neither... nor",
+              "không... cũng không..."
+            ],
+            [
+              "whether... or",
+              "dù... hay..."
+            ],
+            [
+              "as/so... as",
+              "như là, bằng/không bằng, không như"
+            ],
+            [
+              "no sooner... than...",
+              "vừa mới... thì (ngay khi)"
+            ],
+            [
+              "hardly/scarcely/barely... when",
+              "vừa mới... thì..."
+            ],
+            [
+              "so/such... that",
+              "đến mức... đến nỗi"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Liên từ tương quan luôn đi thành cặp, hai vế phải cân nhau về ngữ pháp."
+        ]
+      },
+      {
+        "code": "16.3",
+        "title": "Liên từ phụ thuộc (Subordinating conjunctions)",
+        "lead_example": {
+          "en": "Although it was raining, we went out.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Liên từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "after",
+              "sau khi"
+            ],
+            [
+              "as/when",
+              "khi"
+            ],
+            [
+              "as soon as",
+              "ngay khi"
+            ],
+            [
+              "before",
+              "trước khi"
+            ],
+            [
+              "just as",
+              "vừa lúc"
+            ],
+            [
+              "once",
+              "một khi"
+            ],
+            [
+              "since",
+              "từ khi"
+            ],
+            [
+              "until/till",
+              "cho đến khi"
+            ],
+            [
+              "while",
+              "trong khi"
+            ],
+            [
+              "because/now that/since/as seeing that",
+              "vì"
+            ],
+            [
+              "so",
+              "vì vậy"
+            ],
+            [
+              "therefore/thus/hence/consequently",
+              "do đó, do vậy"
+            ],
+            [
+              "so that/in order that",
+              "để mà"
+            ],
+            [
+              "for fear that/lest",
+              "vì e rằng"
+            ],
+            [
+              "although/even though/though",
+              "mặc dù"
+            ],
+            [
+              "however/nevertheless/nonetheless",
+              "tuy nhiên"
+            ],
+            [
+              "whereas/on the contrary/in contrast/on the other hand",
+              "trái lại, trái với"
+            ],
+            [
+              "in other words",
+              "nói cách khác"
+            ],
+            [
+              "as long as/so long as/providing that/provided that",
+              "với điều kiện là, miễn là"
+            ],
+            [
+              "or else/otherwise",
+              "hoặc là"
+            ],
+            [
+              "in the event that/in case",
+              "phòng khi"
+            ],
+            [
+              "suppose/supposing that",
+              "giả sử"
+            ],
+            [
+              "if",
+              "nếu như"
+            ],
+            [
+              "unless",
+              "trừ khi"
+            ],
+            [
+              "even if",
+              "kể cả khi"
+            ],
+            [
+              "as if/as though",
+              "như thể là"
+            ]
+          ]
+        },
+        "note": "Bảng dài, chia nhỏ theo ý nghĩa gốc (thời gian, nguyên nhân, nhượng bộ, điều kiện...) để tiện tra cứu.",
+        "summary": [
+          "Liên từ phụ thuộc nối mệnh đề phụ với mệnh đề chính, biểu thị thời gian/nguyên nhân/nhượng bộ/điều kiện..."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_03",
+    "part": "CHUYÊN ĐỀ 17: CỤM ĐỘNG TỪ",
+    "title": "Danh sách cụm động từ (phrasal verbs) thông dụng",
+    "relatedTopic": "Cụm động từ",
+    "usages": [
+      {
+        "code": "17.1",
+        "title": "Phrasal verbs #1-20",
+        "lead_example": {
+          "en": "Account for ...",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Account for",
+              "giải thích, chiếm bao nhiêu %"
+            ],
+            [
+              "Ask about",
+              "hỏi về"
+            ],
+            [
+              "Ask after",
+              "hỏi thăm"
+            ],
+            [
+              "Ask for",
+              "xin"
+            ],
+            [
+              "Ask sb out",
+              "mời ai đó đi ăn/đi chơi"
+            ],
+            [
+              "Break away",
+              "trốn thoát, thoát khỏi"
+            ],
+            [
+              "Break down",
+              "hỏng hóc, sụp đổ, ngất xỉu"
+            ],
+            [
+              "Break in",
+              "xông vào, ngắt lời, cắt ngang câu chuyện"
+            ],
+            [
+              "Break off with sb",
+              "cắt đứt quan hệ với ai, tuyệt giao với ai"
+            ],
+            [
+              "Break out",
+              "bùng nổ, bùng phát"
+            ],
+            [
+              "Break up",
+              "chia lìa, chia ly, chia tay"
+            ],
+            [
+              "Break into",
+              "đột nhập vào"
+            ],
+            [
+              "Bring about",
+              "làm xảy ra, dẫn đến, gây ra"
+            ],
+            [
+              "Bring back",
+              "đem trả lại, mang trả lại, gợi nhớ"
+            ],
+            [
+              "Bring down",
+              "hạ xuống, làm tụt xuống"
+            ],
+            [
+              "Bring forward",
+              "đưa ra, nêu ra, đề ra"
+            ],
+            [
+              "Bring in",
+              "đưa vào, mang vào"
+            ],
+            [
+              "Bring off",
+              "thành công"
+            ],
+            [
+              "Bring on",
+              "dẫn đến, gây ra, làm cho phải bàn cãi"
+            ],
+            [
+              "Bring out",
+              "đưa ra, làm nổi bật"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.2",
+        "title": "Phrasal verbs #21-40",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Bring over",
+              "thuyết phục, làm cho thay đổi suy nghĩ"
+            ],
+            [
+              "Bring round",
+              "làm cho tỉnh lại"
+            ],
+            [
+              "Bring round to",
+              "làm cho thay đổi ý kiến theo"
+            ],
+            [
+              "Bring through",
+              "giúp vượt qua khó khăn, hiểm nghèo"
+            ],
+            [
+              "Blow about",
+              "lan truyền, tung ra"
+            ],
+            [
+              "Blow down",
+              "thổi ngã, làm đổ rạp xuống"
+            ],
+            [
+              "Blow in",
+              "thổi vào, đến bất chợt, đến thình lình"
+            ],
+            [
+              "Blow off",
+              "thổi bay đi, làm xì hơi ra, tiêu phí, phung phí"
+            ],
+            [
+              "Blow out",
+              "thổi tắt"
+            ],
+            [
+              "Blow over",
+              "bỏ qua, quên đi"
+            ],
+            [
+              "Blow up",
+              "bơm căng lên"
+            ],
+            [
+              "Catch on",
+              "nổi tiếng, trở thành mốt, được ưa chuộng"
+            ],
+            [
+              "Catch out",
+              "bất chợt bắt được ai đang làm gì"
+            ],
+            [
+              "Catch up",
+              "đuổi kịp, bắt kịp"
+            ],
+            [
+              "Call out",
+              "gọi to"
+            ],
+            [
+              "Call on/upon",
+              "kêu gọi, yêu cầu, tạt qua thăm"
+            ],
+            [
+              "Call for",
+              "gọi, tìm đến ai để lấy cái gì"
+            ],
+            [
+              "Call at",
+              "dừng lại, đỗ lại, ghé thăm"
+            ],
+            [
+              "Call in",
+              "mời đến, triệu đến"
+            ],
+            [
+              "Call off",
+              "hoãn lại, đình lại"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.3",
+        "title": "Phrasal verbs #41-60",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Call up",
+              "gọi tên, gọi điện, gọi dậy, gọi nhập ngũ"
+            ],
+            [
+              "Come about",
+              "xảy ra, xảy đến"
+            ],
+            [
+              "Come across",
+              "tình cờ gặp"
+            ],
+            [
+              "Come after",
+              "theo sau, nối dõi, nối nghiệp, kế tục"
+            ],
+            [
+              "Come against",
+              "đụng phải, va phải"
+            ],
+            [
+              "Come apart",
+              "tách lìa ra, bung ra"
+            ],
+            [
+              "Come at",
+              "nắm được, xông vào"
+            ],
+            [
+              "Come away",
+              "đi xa, đi khỏi"
+            ],
+            [
+              "Come back",
+              "quay trở lại"
+            ],
+            [
+              "Come between",
+              "can thiệp vào, xen vào"
+            ],
+            [
+              "Come by",
+              "đi qua, kiếm được, vớ được"
+            ],
+            [
+              "Come down",
+              "sa sút, xuống dốc"
+            ],
+            [
+              "Come down on/upon",
+              "mắng nhiếc, xỉ vả, trừng phạt"
+            ],
+            [
+              "Come down with",
+              "mắc bệnh"
+            ],
+            [
+              "Come in",
+              "đi vào"
+            ],
+            [
+              "Come in for",
+              "có phần, nhận lấy"
+            ],
+            [
+              "Come into",
+              "được hưởng, thừa kế"
+            ],
+            [
+              "Come off",
+              "được thực hiện, được hoàn thành"
+            ],
+            [
+              "Come on",
+              "đi tiếp, đi tới, tiến lên"
+            ],
+            [
+              "Come out",
+              "lộ ra, xuất bản"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.4",
+        "title": "Phrasal verbs #61-80",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Come over",
+              "trùm lên, bao trùm"
+            ],
+            [
+              "Come round",
+              "hồi phục"
+            ],
+            [
+              "Come up",
+              "xảy ra"
+            ],
+            [
+              "Come up with",
+              "nảy ra, tìm ra ý tưởng"
+            ],
+            [
+              "Come up to",
+              "đạt tới mong đợi"
+            ],
+            [
+              "Cut away",
+              "cắt, chặt đi"
+            ],
+            [
+              "Cut back",
+              "tỉa bớt, cắt bớt"
+            ],
+            [
+              "Cut down",
+              "chặt, đốn"
+            ],
+            [
+              "Cut in",
+              "nói xen vào, chen ngang"
+            ],
+            [
+              "Cut off",
+              "cắt, cúp, ngừng hoạt động"
+            ],
+            [
+              "Cut out",
+              "cắt ra, bớt ra"
+            ],
+            [
+              "Cut up",
+              "chỉ trích gay gắt, phê bình nghiêm khắc"
+            ],
+            [
+              "Cut down on",
+              "cắt giảm"
+            ],
+            [
+              "Carry away",
+              "mang đi, cuốn đi, bị làm cho mê say"
+            ],
+            [
+              "Carry off",
+              "chiếm đoạt, làm cho chấp nhận được, làm cho thông qua được"
+            ],
+            [
+              "Carry on",
+              "tiếp tục"
+            ],
+            [
+              "Carry out",
+              "thực hiện, tiến thành"
+            ],
+            [
+              "Carry over",
+              "mang sang bên kia"
+            ],
+            [
+              "Carry through",
+              "hoàn thành, vượt qua"
+            ],
+            [
+              "Drop across",
+              "tình cờ, ngẫu nhiên gặp"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.5",
+        "title": "Phrasal verbs #81-100",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Drop off",
+              "lần lượt bỏ đi"
+            ],
+            [
+              "Drop in",
+              "tạt vào thăm, nhân tiện đi qua ghé vào thăm"
+            ],
+            [
+              "Drop on",
+              "mắng nhiếc, sỉ vả, trừng phạt"
+            ],
+            [
+              "Drop out",
+              "bỏ cuộc, bỏ giữa chừng"
+            ],
+            [
+              "Die of",
+              "chết vì bệnh gì"
+            ],
+            [
+              "Die for",
+              "hi sinh cho cái gì"
+            ],
+            [
+              "Die down",
+              "chết dần, chết mòn"
+            ],
+            [
+              "Die off",
+              "chết lần lượt"
+            ],
+            [
+              "Die out",
+              "tuyệt chủng"
+            ],
+            [
+              "Do away with",
+              "bãi bỏ, thủ tiêu"
+            ],
+            [
+              "Do by",
+              "xử sự, đối sử"
+            ],
+            [
+              "Do over",
+              "làm lại, bắt đầu lại"
+            ],
+            [
+              "Do up",
+              "trang trí, sửa lại"
+            ],
+            [
+              "Fall out of",
+              "rơi ra khỏi"
+            ],
+            [
+              "Fall back",
+              "ngã ngửa, rút lui"
+            ],
+            [
+              "Fall back on",
+              "phải cần đến, phải dùng đến"
+            ],
+            [
+              "Fall behind",
+              "thụt lùi, tụt lại"
+            ],
+            [
+              "Fall down",
+              "rơi xuống, thất bại"
+            ],
+            [
+              "Fall for",
+              "mê tít, bị bịp, chơi xỏ"
+            ],
+            [
+              "Fall in with",
+              "tán đồng theo quan điểm của ai"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.6",
+        "title": "Phrasal verbs #101-120",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Fall off",
+              "giảm sút, suy đồi"
+            ],
+            [
+              "Fall on",
+              "tấn công"
+            ],
+            [
+              "Fall out",
+              "cãi nhau, bất hòa, xõa tóc"
+            ],
+            [
+              "Fall over",
+              "ngã lộn nhào"
+            ],
+            [
+              "Fall through",
+              "hỏng, dang dở, không đi đến kết quả nào"
+            ],
+            [
+              "Fall to",
+              "bắt đầu"
+            ],
+            [
+              "Fall under",
+              "được liệt vào, chịu ảnh hưởng của"
+            ],
+            [
+              "Fill in",
+              "điền đầy đủ thông tin"
+            ],
+            [
+              "Fill out",
+              "làm căng ra, làm to ra, mập ra"
+            ],
+            [
+              "Fill up",
+              "đổ đầy, lấp đầy"
+            ],
+            [
+              "Get across",
+              "giải thích rõ ràng"
+            ],
+            [
+              "Get around",
+              "đi vòng qua"
+            ],
+            [
+              "Get at",
+              "nắm được"
+            ],
+            [
+              "Get away",
+              "đi khỏi, đi xa"
+            ],
+            [
+              "Get back",
+              "lùi lại, trở lại"
+            ],
+            [
+              "Get behind with st",
+              "chưa hoàn thành một việc gì đó"
+            ],
+            [
+              "Get behind",
+              "ủng hộ"
+            ],
+            [
+              "Get by",
+              "xoay sở để sống/làm một việc gì đó"
+            ],
+            [
+              "Get down",
+              "đi xuống"
+            ],
+            [
+              "Get on",
+              "đi lên, tiến bộ, lên xe"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.7",
+        "title": "Phrasal verbs #121-140",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Get off",
+              "xuống xe"
+            ],
+            [
+              "Get off with sb",
+              "làm thân, ve vãn ai"
+            ],
+            [
+              "Get out",
+              "đi ra ngoài"
+            ],
+            [
+              "Get over",
+              "vượt qua, khắc phục, khỏi"
+            ],
+            [
+              "Get round",
+              "bình phục, khỏi"
+            ],
+            [
+              "Get through",
+              "hoàn thành, làm xong"
+            ],
+            [
+              "Get up",
+              "thức dậy"
+            ],
+            [
+              "Get down to Ving",
+              "bắt đầu nghiêm túc làm gì"
+            ],
+            [
+              "Give away",
+              "cho, trao, phát"
+            ],
+            [
+              "Give back",
+              "hoàn lại, trả lại"
+            ],
+            [
+              "Give in",
+              "nhượng bộ, chịu thua"
+            ],
+            [
+              "Give off",
+              "tỏa ra, phát ra"
+            ],
+            [
+              "Give out",
+              "chia, phân phối, cạn kiệt"
+            ],
+            [
+              "Give over",
+              "thôi, chấm dứt, trao tay"
+            ],
+            [
+              "Give up",
+              "từ bỏ"
+            ],
+            [
+              "Go across",
+              "đi qua, băng qua"
+            ],
+            [
+              "Go after",
+              "theo sau, tán tỉnh"
+            ],
+            [
+              "Go against",
+              "làm trái ý muốn của ai"
+            ],
+            [
+              "Go ahead",
+              "tiến lên, thăng tiến"
+            ],
+            [
+              "Go along",
+              "tiến triển, tiếp tục"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.8",
+        "title": "Phrasal verbs #141-160",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Go along with",
+              "đi cùng"
+            ],
+            [
+              "Go away",
+              "đi xa"
+            ],
+            [
+              "Go back",
+              "trở về"
+            ],
+            [
+              "Go by",
+              "đi qua, trôi qua"
+            ],
+            [
+              "Go in for",
+              "tham gia, ham, mê"
+            ],
+            [
+              "Go into",
+              "xem xét, nghiên cứu"
+            ],
+            [
+              "Go off",
+              "đổ chuông, nổ tung, thiu thối"
+            ],
+            [
+              "Go on",
+              "tiếp tục"
+            ],
+            [
+              "Go out",
+              "mất điện, ra ngoài, đi chơi"
+            ],
+            [
+              "Go over",
+              "ôn lại, xem lại, soát lại"
+            ],
+            [
+              "Go through",
+              "xong, thành công, qua"
+            ],
+            [
+              "Go up",
+              "tăng lên"
+            ],
+            [
+              "Go down",
+              "giảm xuống"
+            ],
+            [
+              "Go with",
+              "đi với"
+            ],
+            [
+              "Hold back",
+              "ngăn lại"
+            ],
+            [
+              "Hold down",
+              "giữ"
+            ],
+            [
+              "Hold forth",
+              "đưa ra, nêu ra"
+            ],
+            [
+              "Hold in",
+              "nén lại, kìm lại"
+            ],
+            [
+              "Hold off",
+              "giữ không cho lại gần, nán lại"
+            ],
+            [
+              "Hold on",
+              "nắm chặt, giữ chặt"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.9",
+        "title": "Phrasal verbs #161-180",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Hold out",
+              "đưa ra"
+            ],
+            [
+              "Hold over",
+              "đình lại, hoãn lại"
+            ],
+            [
+              "Hold up",
+              "tắc nghẽn"
+            ],
+            [
+              "Hang about",
+              "đi lang thang, đi la cà, sắp đến"
+            ],
+            [
+              "Hang back",
+              "do dự, lưỡng lự"
+            ],
+            [
+              "Hang behind",
+              "tụt lại đằng sau"
+            ],
+            [
+              "Hang down",
+              "rủ xuống, xòa xuống"
+            ],
+            [
+              "Hang on",
+              "dựa vào, bám vào"
+            ],
+            [
+              "Hang out",
+              "đi lang thang, la cà"
+            ],
+            [
+              "Hang up",
+              "treo lên"
+            ],
+            [
+              "Keep away",
+              "để ra xa, cất đi"
+            ],
+            [
+              "Keep back",
+              "giữ lại, cản lại, cầm lại"
+            ],
+            [
+              "Keep down",
+              "nén lại"
+            ],
+            [
+              "Keep from",
+              "nhịn, kiêng"
+            ],
+            [
+              "Keep in with",
+              "thân thiện với ai"
+            ],
+            [
+              "Keep up with",
+              "theo kịp, đuổi kịp"
+            ],
+            [
+              "Keep off",
+              "tránh ra"
+            ],
+            [
+              "Keep on",
+              "tiếp tục"
+            ],
+            [
+              "Keep under",
+              "đè nén, thống trị"
+            ],
+            [
+              "Keep up",
+              "giữ vững, giữ không cho đổ"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.10",
+        "title": "Phrasal verbs #181-200",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Look about",
+              "đợi chờ"
+            ],
+            [
+              "Look after",
+              "chăm sóc"
+            ],
+            [
+              "Look at",
+              "ngắm nhìn"
+            ],
+            [
+              "Look away",
+              "quay đi"
+            ],
+            [
+              "Look back",
+              "quay lại, ngoái cổ lại"
+            ],
+            [
+              "Look back upon",
+              "nhìn lại cái gì đã qua"
+            ],
+            [
+              "Look down",
+              "nhìn xuống"
+            ],
+            [
+              "Look down on",
+              "coi thường"
+            ],
+            [
+              "Look up to",
+              "kính trọng"
+            ],
+            [
+              "Look for",
+              "tìm kiếm"
+            ],
+            [
+              "Look forward to",
+              "mong đợi"
+            ],
+            [
+              "Look in",
+              "nhìn vào, ghé qua thăm"
+            ],
+            [
+              "Look into",
+              "xem xét kĩ, nghiên cứu"
+            ],
+            [
+              "Look on",
+              "đứng xem"
+            ],
+            [
+              "Look out",
+              "để ý, coi chừng"
+            ],
+            [
+              "Look out for st",
+              "chông chừng cái gì"
+            ],
+            [
+              "Look over",
+              "xem xét, kiểm tra, tha thứ, bỏ qua"
+            ],
+            [
+              "Look round",
+              "nhìn quanh"
+            ],
+            [
+              "Look through",
+              "lờ đi, xem lướt qua"
+            ],
+            [
+              "Look up",
+              "nhìn lên, tra cứu"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.11",
+        "title": "Phrasal verbs #201-220",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Lay aside",
+              "gác sang một bên, không nghĩ tới"
+            ],
+            [
+              "Lay down",
+              "để xuống, xác lập, đề ra"
+            ],
+            [
+              "Lay for",
+              "nằm đợi"
+            ],
+            [
+              "Lay in",
+              "dự trữ, để dành"
+            ],
+            [
+              "Lay sb off",
+              "cho ai nghỉ việc"
+            ],
+            [
+              "Lay on",
+              "đánh, giáng đòn"
+            ],
+            [
+              "Lay out",
+              "sắp đặt, bố trí, đưa ra"
+            ],
+            [
+              "Lay over",
+              "trải lên, phủ lên"
+            ],
+            [
+              "Let by",
+              "để cho đi qua"
+            ],
+            [
+              "Let down",
+              "làm cho ai đó thất vọng"
+            ],
+            [
+              "Let in",
+              "cho vào"
+            ],
+            [
+              "Let off",
+              "tha thứ"
+            ],
+            [
+              "Let on",
+              "để lộ, tiết lộ"
+            ],
+            [
+              "Let out",
+              "để cho đi ra, để cho chạy thoát"
+            ],
+            [
+              "Let up",
+              "dịu, ngớt"
+            ],
+            [
+              "Make after",
+              "theo đuổi"
+            ],
+            [
+              "Make against",
+              "bất lợi, có hại cho"
+            ],
+            [
+              "Make at",
+              "tiến tới, tấn công ai"
+            ],
+            [
+              "Make away",
+              "vội vàng ra đi"
+            ],
+            [
+              "Make away with",
+              "hủy hoại, thủ tiêu, giết"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.12",
+        "title": "Phrasal verbs #221-240",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Make off",
+              "chuồn, cuốn gói"
+            ],
+            [
+              "Make off with",
+              "ăn cắp"
+            ],
+            [
+              "Make out",
+              "hiểu"
+            ],
+            [
+              "Make over",
+              "chuyển, nhượng"
+            ],
+            [
+              "Make up",
+              "trang điểm, bịa đặt, quyết định, làm hòa"
+            ],
+            [
+              "Make for",
+              "tiến về hướng"
+            ],
+            [
+              "Make up of",
+              "bao gồm"
+            ],
+            [
+              "Make use of",
+              "lợi dụng"
+            ],
+            [
+              "Make up for",
+              "bù lại"
+            ],
+            [
+              "Pass away",
+              "qua đời"
+            ],
+            [
+              "Pass sb/st by",
+              "lờ đi, làm ngơ"
+            ],
+            [
+              "Pass for",
+              "được coi là, có tiếng là"
+            ],
+            [
+              "Pass off",
+              "mất đi, biến mất (cảm giác)"
+            ],
+            [
+              "Pass on",
+              "truyền lại"
+            ],
+            [
+              "Pass out",
+              "mê man, bất tỉnh"
+            ],
+            [
+              "Pass over",
+              "băng qua"
+            ],
+            [
+              "Pass round",
+              "chuyền tay, chuyền theo vòng"
+            ],
+            [
+              "Pass through",
+              "trải qua, kinh qua"
+            ],
+            [
+              "Pass up",
+              "từ bỏ, khước từ"
+            ],
+            [
+              "Pick at",
+              "chế nhạo, chế giễu, rầy la"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.13",
+        "title": "Phrasal verbs #241-260",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Pick off",
+              "nhổ đi"
+            ],
+            [
+              "Pick up",
+              "nhặt, đón"
+            ],
+            [
+              "Put aside",
+              "để dành, gạt sang một bên"
+            ],
+            [
+              "Put back",
+              "để lại (chỗ cũ)"
+            ],
+            [
+              "Put by",
+              "lảng tránh"
+            ],
+            [
+              "Put down",
+              "đặt xuống"
+            ],
+            [
+              "Put in",
+              "đệ đơn"
+            ],
+            [
+              "Put in for",
+              "đòi, yêu sách"
+            ],
+            [
+              "Put off",
+              "hoãn"
+            ],
+            [
+              "Put on",
+              "mặc (quần áo), đội (mũ), đi (giày)...."
+            ],
+            [
+              "Put out",
+              "dập tắt"
+            ],
+            [
+              "Put through",
+              "hoàn thành, xong xuôi"
+            ],
+            [
+              "Put up",
+              "dựng lên"
+            ],
+            [
+              "Put sb up",
+              "cho ai đó ở nhờ"
+            ],
+            [
+              "Put up with",
+              "chịu đựng"
+            ],
+            [
+              "Take after = look like",
+              "giống"
+            ],
+            [
+              "Take along",
+              "mang theo, đem theo"
+            ],
+            [
+              "Take away",
+              "mang đi, lấy đi"
+            ],
+            [
+              "Take back",
+              "lấy lại, mang về"
+            ],
+            [
+              "Take down",
+              "tháo xuống, hạ xuống"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.14",
+        "title": "Phrasal verbs #261-280",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Take in",
+              "hiểu, lừa gạt"
+            ],
+            [
+              "Take off",
+              "cởi, cất cánh"
+            ],
+            [
+              "Take on",
+              "đảm nhiệm, thuê mướn"
+            ],
+            [
+              "Take out",
+              "nhổ (cây, răng), đổ (rác)"
+            ],
+            [
+              "Take over",
+              "tiếp quản, kế tục"
+            ],
+            [
+              "Take to",
+              "thích"
+            ],
+            [
+              "Take up",
+              "tiếp tục một công việc bỏ dở"
+            ],
+            [
+              "Turn away",
+              "ngoảnh mặt đi"
+            ],
+            [
+              "Turn back",
+              "quay lại"
+            ],
+            [
+              "Turn down",
+              "vặn nhỏ, từ chối"
+            ],
+            [
+              "Turn into",
+              "biến thành"
+            ],
+            [
+              "Turn off",
+              "tắt đi"
+            ],
+            [
+              "Turn on",
+              "bật lên"
+            ],
+            [
+              "Turn out",
+              "hóa ra"
+            ],
+            [
+              "Turn over",
+              "lật, dở"
+            ],
+            [
+              "Turn up = show up = arrive",
+              "đến, xuất hiện"
+            ],
+            [
+              "Try on",
+              "thử đồ"
+            ],
+            [
+              "Try out = test",
+              "kiểm tra xem có hoạt động được hay không"
+            ],
+            [
+              "Tell against",
+              "nói điều chống lại"
+            ],
+            [
+              "Tell off",
+              "rầy, la mắng"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.15",
+        "title": "Phrasal verbs #281-300",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Tell on",
+              "mách"
+            ],
+            [
+              "Tell over",
+              "đếm"
+            ],
+            [
+              "See about",
+              "đảm đương"
+            ],
+            [
+              "See after",
+              "săn sóc, để ý tới"
+            ],
+            [
+              "See off",
+              "tiễn"
+            ],
+            [
+              "Set against",
+              "so sánh, đối chiếu"
+            ],
+            [
+              "Set apart",
+              "dành riêng ra"
+            ],
+            [
+              "Set back",
+              "vặn chậm lại"
+            ],
+            [
+              "Set down",
+              "ghi lại, chép lại"
+            ],
+            [
+              "Set off/out",
+              "khởi hành"
+            ],
+            [
+              "Set up",
+              "thành lập"
+            ],
+            [
+              "Stay away",
+              "không đến, vắng mặt"
+            ],
+            [
+              "Stay in",
+              "không ra ngoài"
+            ],
+            [
+              "Stay out",
+              "ở ngoài, không về nhà"
+            ],
+            [
+              "Stay on",
+              "ở lâu hơn dự định"
+            ],
+            [
+              "Stay up",
+              "thức"
+            ],
+            [
+              "Stand by",
+              "đứng cạnh"
+            ],
+            [
+              "Stand for",
+              "viết tắt, tượng trưng cho"
+            ],
+            [
+              "Stand in",
+              "đại diện cho"
+            ],
+            [
+              "Stand in with",
+              "vào hùa, cấu kết với"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.16",
+        "title": "Phrasal verbs #301-320",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Stand off",
+              "tránh xa, lảng xa"
+            ],
+            [
+              "Stand on",
+              "giữ đúng, khăng khăng đòi"
+            ],
+            [
+              "Stand out",
+              "nổi bật"
+            ],
+            [
+              "Stand over",
+              "bị hoãn lại"
+            ],
+            [
+              "Stand up",
+              "đứng dậy"
+            ],
+            [
+              "Stand up for",
+              "về phe, ủng hộ"
+            ],
+            [
+              "Stand up to",
+              "dũng cảm đương đầu"
+            ],
+            [
+              "Run after",
+              "theo đuổi ai"
+            ],
+            [
+              "Run against",
+              "đi ngược lại, chống đối, phản đối"
+            ],
+            [
+              "Run along",
+              "rời đi, tránh ra xa"
+            ],
+            [
+              "Run down",
+              "hao mòn, tiều tụy"
+            ],
+            [
+              "Run out",
+              "cạn kiệt"
+            ],
+            [
+              "Run out of",
+              "hết sạch cái gì"
+            ],
+            [
+              "Run on",
+              "chạy bằng cái gì"
+            ],
+            [
+              "Run over",
+              "cán lên, đè lên"
+            ],
+            [
+              "Run through",
+              "tiêu xài phung phí"
+            ],
+            [
+              "Watch after",
+              "dõi theo, nhìn theo"
+            ],
+            [
+              "Watch for",
+              "chờ, đợi"
+            ],
+            [
+              "Watch out",
+              "đề phòng, coi chừng"
+            ],
+            [
+              "Watch over",
+              "trông nom, canh gác"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "17.17",
+        "title": "Phrasal verbs #321-327",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Wear away",
+              "làm mòn dần, làm mất dần"
+            ],
+            [
+              "Wear down",
+              "làm kiệt sức dần"
+            ],
+            [
+              "Wear off",
+              "làm mòn mất"
+            ],
+            [
+              "Wear out",
+              "làm rách, làm sờn, làm mệt lử"
+            ],
+            [
+              "Wipe at",
+              "quật, giáng cho một đòn"
+            ],
+            [
+              "Wipe away",
+              "tẩy, lau sạch"
+            ],
+            [
+              "Wipe out",
+              "xóa sạch"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      }
+    ]
+  },
+  {
+    "id": "ktB_04",
+    "part": "CHUYÊN ĐỀ 18: ĐẢO NGỮ",
+    "title": "Các loại đảo ngữ (Inversion)",
+    "relatedTopic": "Nâng cao · Đảo ngữ",
+    "usages": [
+      {
+        "code": "18.1",
+        "title": "Đảo ngữ với các cụm từ có từ \"No\"",
+        "lead_example": {
+          "en": "No sooner had she arrived than it started to rain.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "No/Not + N + trợ động từ + S + V",
+              null
+            ],
+            [
+              "At no time = Never = Under/In no circumstances + trợ động từ + S + V",
+              "không bao giờ"
+            ],
+            [
+              "By no means + trợ động từ + S + V",
+              "hoàn toàn không"
+            ],
+            [
+              "For no reason + trợ động từ + S + V",
+              "không vì lí do gì"
+            ],
+            [
+              "In no way + trợ động từ + S + V",
+              "không sao có thể"
+            ],
+            [
+              "On no condition = On no account + trợ động từ + S + V",
+              "dù bất cứ lí do gì cũng không"
+            ],
+            [
+              "No longer + trợ động từ + S + V",
+              "không còn nữa"
+            ],
+            [
+              "Nowhere + trợ động từ + S + V",
+              "không nơi nào, không ở đâu"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Khi câu bắt đầu bằng cụm có từ No mang nghĩa phủ định, phải đảo trợ động từ lên trước chủ ngữ."
+        ]
+      },
+      {
+        "code": "18.2",
+        "title": "Đảo ngữ với \"Only\"",
+        "lead_example": {
+          "en": "Only after the meeting did he explain the plan.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Only after + S + V (hoặc + Ving) + trợ động từ + S + V",
+              "chỉ sau khi"
+            ],
+            [
+              "Only by + Ving + trợ động từ + S + V",
+              "chỉ bằng cách"
+            ],
+            [
+              "Only if + S + V + trợ động từ + S + V",
+              "chỉ nếu"
+            ],
+            [
+              "Only when + S + V + trợ động từ + S + V",
+              "chỉ khi"
+            ],
+            [
+              "Only with + N + trợ động từ + S + V",
+              "chỉ với"
+            ],
+            [
+              "Only later/Only in this way/Only then + trợ động từ + S + V",
+              "chỉ sau đó, chỉ bằng cách này"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Cụm \"Only + trạng ngữ\" đứng đầu câu luôn kéo theo đảo trợ động từ."
+        ]
+      },
+      {
+        "code": "18.3",
+        "title": "Đảo ngữ với \"So/Such... that\"",
+        "lead_example": {
+          "en": "So difficult was the exam that no one finished it.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "So + tính từ + V + chủ ngữ + that + clause",
+              "quá... đến nỗi mà"
+            ],
+            [
+              "Such + be + N + that + clause / N + be + such + that + clause",
+              "quá... đến nỗi mà"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Khi \"So + adj\" đứng đầu câu, động từ \"to be\" đảo lên trước chủ ngữ."
+        ]
+      },
+      {
+        "code": "18.4",
+        "title": "Đảo ngữ của câu điều kiện",
+        "lead_example": {
+          "en": "Were I you, I would accept the offer.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại câu điều kiện",
+            "Cấu trúc đảo ngữ"
+          ],
+          "rows": [
+            [
+              "Câu điều kiện loại 1",
+              "Should + S + V, V + O / S + will, can, may... + V"
+            ],
+            [
+              "Câu điều kiện loại 2",
+              "Were + S + (to V) + ..., S + would/could + V"
+            ],
+            [
+              "Câu điều kiện loại 3",
+              "Had + S + Vp2, S + would/could + have + Vp2"
+            ]
+          ]
+        },
+        "note": "Đảo ngữ câu điều kiện dùng để thay thế If, tạo văn phong trang trọng hơn.",
+        "summary": [
+          "Bỏ If, đảo trợ động từ (Should/Were/Had) lên đầu mệnh đề điều kiện."
+        ]
+      },
+      {
+        "code": "18.5",
+        "title": "Đảo ngữ của các nhóm từ còn lại",
+        "lead_example": {
+          "en": "Hardly had he left when the phone rang.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cấu trúc",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Never, rarely, seldom, little, hardly, scarcely, barely... + trợ động từ + S + V",
+              "các trạng từ phủ định"
+            ],
+            [
+              "Hardly/barely/scarcely + had + S + Vp2 + when + S + V (quá khứ) = No sooner + had + S + Vp2 + than + S + V (quá khứ)",
+              "ngay khi/vừa mới... thì"
+            ],
+            [
+              "Not only + trợ động từ + S + V + but also + S + V",
+              "không những... mà còn"
+            ],
+            [
+              "Not until/till + Time/Time clause + trợ động từ + S + V",
+              "mãi đến khi... thì"
+            ],
+            [
+              "So/Neither + trợ động từ + S / Nor + trợ động từ + S + V",
+              "cũng vậy/cũng không"
+            ],
+            [
+              "Adv of place/giới từ/cụm phân từ + V + S",
+              "đảo ngữ với trạng từ chỉ phương hướng, nơi chốn, giới từ, cụm phân từ"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Các trạng từ phủ định và một số cấu trúc đặc biệt (Not only...but also, Not until, So/Neither) khi đứng đầu câu đều gây đảo ngữ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_05",
+    "part": "CHUYÊN ĐỀ 19: CÁC CẤP SO SÁNH",
+    "title": "Các loại so sánh (Degrees of comparison)",
+    "relatedTopic": null,
+    "usages": [
+      {
+        "code": "19.1",
+        "title": "So sánh bằng và không bằng",
+        "lead_example": {
+          "en": "This bag is as heavy as that one.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại so sánh",
+            "Cấu trúc"
+          ],
+          "rows": [
+            [
+              "So sánh bằng",
+              "S1 + V + as + adj/adv + as + S2 + (trợ từ)"
+            ],
+            [
+              "So sánh không bằng",
+              "S1 + V + not + as/so + adj/adv + as + S2 + (trợ từ)"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "So sánh bằng dùng as...as; phủ định dùng not as/so...as."
+        ]
+      },
+      {
+        "code": "19.2",
+        "title": "So sánh hơn và so sánh nhất",
+        "lead_example": {
+          "en": "She is more intelligent than her brother.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại",
+            "Tính từ/trạng từ ngắn",
+            "Tính từ/trạng từ dài"
+          ],
+          "rows": [
+            [
+              "So sánh hơn",
+              "S1 + V + adj/adv(-er) + than + S2",
+              "S1 + V + more + adj/adv + than + S2"
+            ],
+            [
+              "So sánh nhất",
+              "S + V + the + adj/adv(-est) + …",
+              "S + V + the + most + adj/adv + …"
+            ]
+          ]
+        },
+        "note": "Đây là nội dung mở rộng/bổ sung so với 2 chủ đề \"So sánh hơn\" và \"So sánh nhất\" đã có sẵn trong app — nêu đầy đủ công thức cho cả tính từ ngắn và dài trong cùng 1 bảng.",
+        "summary": [
+          "Tính từ/trạng từ ngắn thêm -er/-est; tính từ/trạng từ dài dùng more/most."
+        ]
+      },
+      {
+        "code": "19.3",
+        "title": "So sánh kép và so sánh gấp bội",
+        "lead_example": {
+          "en": "The more you practice, the better you become.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Loại",
+            "Cấu trúc"
+          ],
+          "rows": [
+            [
+              "So sánh lũy tiến (tính từ ngắn)",
+              "adj(-er) + and + adj(-er)"
+            ],
+            [
+              "So sánh lũy tiến (tính từ dài)",
+              "more and more + adj"
+            ],
+            [
+              "So sánh đồng tiến",
+              "the + adj (so sánh hơn) + S + V, the + adj (so sánh hơn) + S + V"
+            ],
+            [
+              "So sánh gấp bội",
+              "S + V + multiple numbers (half/twice/3,4,5...times) + as + much/many/adj/adv + (N) + as + N/pronoun"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "So sánh lũy tiến diễn tả mức độ tăng dần (càng ngày càng).",
+          "So sánh đồng tiến (the...the...) diễn tả hai sự việc thay đổi cùng lúc.",
+          "So sánh gấp bội dùng để nói gấp bao nhiêu lần."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_06",
+    "part": "CHUYÊN ĐỀ 20: TRẬT TỰ TÍNH TỪ",
+    "title": "Trật tự tính từ — OSASCOMP",
+    "relatedTopic": "Nâng cao · Trật tự tính từ",
+    "usages": [
+      {
+        "code": "20.1",
+        "title": "Thứ tự các loại tính từ đứng trước danh từ (OSASCOMP)",
+        "lead_example": {
+          "en": "A beautiful small old round black Vietnamese silk sitting cushion.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Thứ tự (OSASCOMP)",
+            "Loại",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "O",
+              "Opinion (quan điểm)",
+              "useful (hữu ích), beautiful (đẹp), interesting (thú vị), lovely (đáng yêu), delicious (ngon miệng), handsome (đẹp trai), glorious (lộng lẫy), luxurious (sang trọng)"
+            ],
+            [
+              "S",
+              "Size (kích thước)",
+              "big (to), small (nhỏ), large (lớn), huge (khổng lồ), tiny (bé xíu), long (dài), short (ngắn), tall (cao)..."
+            ],
+            [
+              "A",
+              "Age (tuổi/độ mới)",
+              "old (già, cũ), young (trẻ), new (mới), brand-new (mới toanh), ancient (cổ đại), modern (hiện đại)..."
+            ],
+            [
+              "S",
+              "Shape (hình dáng)",
+              "round (tròn), triangle (tam giác), cubic (hình hộp), heart-shaped (hình trái tim), flat (bằng phẳng), square (hình vuông)..."
+            ],
+            [
+              "C",
+              "Color (màu sắc)",
+              "black (đen), red (đỏ), white (trắng), blue (xanh), yellow (vàng), cream (màu kem), violet (tím), purple (đỏ tía), navy blue (xanh hải quân), magenta (đỏ thẫm), brick red (đỏ gạch)..."
+            ],
+            [
+              "O",
+              "Origin (nguồn gốc)",
+              "Vietnamese, English, Indian, Japanese, German, American..."
+            ],
+            [
+              "M",
+              "Material (chất liệu)",
+              "Silk (lụa), gold (vàng), silver (bạc), wooden (gỗ), metal (kim loại), plastic (nhựa), leather (da), glass (thuỷ tinh), concrete (bê tông), ivory (ngà)..."
+            ],
+            [
+              "P",
+              "Purpose (mục đích)",
+              "sitting, sleeping, wedding, waiting..."
+            ]
+          ]
+        },
+        "note": "OSASCOMP = Opinion, Size, Age, Shape, Color, Origin, Material, Purpose — đây là trật tự chuẩn khi nhiều tính từ cùng đứng trước 1 danh từ.",
+        "summary": [
+          "Thứ tự: Ý kiến → Kích thước → Tuổi/độ mới → Hình dáng → Màu sắc → Nguồn gốc → Chất liệu → Mục đích + Danh từ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_07",
+    "part": "CHUYÊN ĐỀ 21: CẤU TẠO TỪ",
+    "title": "Dấu hiệu nhận biết từ loại qua đuôi từ (hậu tố)",
+    "relatedTopic": "Cấu tạo từ",
+    "usages": [
+      {
+        "code": "21.1",
+        "title": "Các đuôi (hậu tố) nhận biết từ loại",
+        "lead_example": {
+          "en": "Development, educate, useful, quickly.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Từ loại",
+            "Các đuôi thường gặp"
+          ],
+          "rows": [
+            [
+              "Danh từ",
+              "-ment, -ance, -ion/-ation, -age, -al, -ing, -er, -or, -ist, -ress, -ant, -ee, -ledge, -ar, -ence, -ness, -ity, -y, -ty, -age, -cy, -dom, -ism, -th, -hood, -ship"
+            ],
+            [
+              "Động từ",
+              "-en, -ise/-ize, -ate, -fy"
+            ],
+            [
+              "Tính từ",
+              "-ly, -ful, -less, -ic, -able, -ous, -some, -al, -ing/-ed, -ern, -y, -ible, -ent, -ive, -like, -ish, -ary"
+            ],
+            [
+              "Trạng từ",
+              "-ly"
+            ]
+          ]
+        },
+        "note": "Sơ đồ gốc dạng flowchart (1 ô trung tâm 'Dấu hiệu nhận biết TỪ LOẠI' toả ra 4 nhánh danh từ/động từ/tính từ/trạng từ) — chuyển thành bảng để dễ tra cứu.",
+        "summary": [
+          "Nhận diện từ loại nhanh qua đuôi từ giúp làm bài word form hiệu quả hơn."
+        ]
+      },
+      {
+        "code": "21.2",
+        "title": "Trật tự từ trong câu (quy tắc nhận biết vị trí từ loại)",
+        "lead_example": {
+          "en": "The book is so interesting that I can't put it down.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Quy tắc",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "Sau to be (am/is/are/was/were) là tính từ",
+              "The book is so interesting that I can't put it down."
+            ],
+            [
+              "Sau động từ là trạng từ",
+              "He runs more quickly than me."
+            ],
+            [
+              "Sau V (tri giác: hear, see, smell, taste, feel...) + adj",
+              "The food tastes delicious."
+            ],
+            [
+              "Sau look, seem, get, become, find, make... + adj",
+              "She looks happier than yesterday."
+            ],
+            [
+              "Sau mạo từ (a/an/the) + N",
+              "The development of industry causes air pollution."
+            ],
+            [
+              "Sau tính từ sở hữu (my/your/our/his/her/their/its) là danh từ",
+              "He failed the exam because of his laziness."
+            ],
+            [
+              "Sau sở hữu cách là danh từ",
+              "Mai's house is very nice."
+            ],
+            [
+              "Sau đại từ chỉ định this/that/these/those + N",
+              "This machine has been out of order."
+            ],
+            [
+              "Sau some/any/many/much + N",
+              "There are many people waiting for the last bus."
+            ],
+            [
+              "Sau giới từ + N",
+              "My parents are celebrating 30 years of marriage next week."
+            ],
+            [
+              "Trước danh từ là tính từ",
+              "Copperheads are poisonous snakes."
+            ],
+            [
+              "Trước tính từ là trạng từ",
+              "The matter is comparatively complicated and sensitive."
+            ],
+            [
+              "Đứng đầu câu, ngăn cách với phần trong câu bằng dấu phẩy (,) là trạng từ",
+              "Traditionally, the positions of the women were in the kitchen."
+            ],
+            [
+              "Sau danh từ là danh từ",
+              "This firm is known for its high quality products."
+            ],
+            [
+              "Sau bring/take/have/buy/sell... + N",
+              "Money doesn't bring happiness to man."
+            ],
+            [
+              "Giữa hai động từ là trạng từ",
+              "He will certainly die if you don't call a doctor."
+            ],
+            [
+              "Khi có and/or/but thì hai vế cân nhau (cùng chức năng từ loại/ngữ pháp/ngữ nghĩa)",
+              "The International Red Cross helps people in need without any discrimination based on nationality, race, religion, class or political opinions."
+            ]
+          ]
+        },
+        "note": "Bảng 17 quy tắc trật tự từ giúp xác định nhanh cần điền từ loại gì trong bài word form.",
+        "summary": [
+          "Xác định từ loại cần điền dựa vào vị trí của chỗ trống trong câu (trước/sau danh từ, động từ, tính từ, mạo từ, giới từ...)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_08",
+    "part": "CHUYÊN ĐỀ 22: TỪ CHỈ SỐ LƯỢNG",
+    "title": "Quantifiers — Từ chỉ số lượng",
+    "relatedTopic": "Lượng từ",
+    "usages": [
+      {
+        "code": "22.1",
+        "title": "Diễn đạt ý nghĩa \"nhiều\": Many/Much",
+        "lead_example": {
+          "en": "There are many people here, but not much time.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Many",
+            "Much"
+          ],
+          "rows": [
+            [
+              "= a large number of/ a great many/ a majority of/ a wide variety of/ a wide range of. Dùng với danh từ đếm được.",
+              "= a great deal of/ a large amount of... Dùng với danh từ không đếm được."
+            ]
+          ]
+        },
+        "note": "many + much = A lot of/ lots of/ plenty of/ a (large) quantity of (dùng với cả danh từ đếm được và không đếm được).",
+        "summary": [
+          "Many đi với danh từ đếm được, much đi với danh từ không đếm được."
+        ]
+      },
+      {
+        "code": "22.2",
+        "title": "Diễn đạt \"một ít\" và \"hầu như không/rất ít\": A few/A little, Few/Little",
+        "lead_example": {
+          "en": "I have a few friends here. He has little money left.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Cách dùng",
+            "Đếm được",
+            "Không đếm được"
+          ],
+          "rows": [
+            [
+              "Một ít (nghĩa dương tính)",
+              "A few",
+              "A little"
+            ],
+            [
+              "Hầu như không/rất ít (nghĩa âm tính)",
+              "Few",
+              "Little"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "A few/a little mang nghĩa tích cực (có một ít); few/little mang nghĩa tiêu cực (hầu như không có)."
+        ]
+      },
+      {
+        "code": "22.3",
+        "title": "Some/Any, All/Both, None/Neither-Either",
+        "lead_example": {
+          "en": "Would you like some tea? I don't have any.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Ý nghĩa",
+            "Từ 1",
+            "Từ 2"
+          ],
+          "rows": [
+            [
+              "Một vài",
+              "Some: dùng trong câu khẳng định và câu nghi vấn khi mang ý mời/đề nghị",
+              "Any: dùng trong câu phủ định, nghi vấn, và câu khẳng định khi mang nghĩa \"bất cứ\""
+            ],
+            [
+              "Tất cả",
+              "All: chỉ từ ba người/vật (tất cả) trở lên",
+              "Both: chỉ cả hai người/vật (cả hai)"
+            ],
+            [
+              "Không",
+              "None: chỉ từ ba người/vật trở lên đều không",
+              "Neither (câu khẳng định)/Either (câu phủ định): chỉ cả hai người/vật đều không"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": [
+          "Some thường dùng câu khẳng định/mời, any dùng phủ định/nghi vấn. All/none dùng cho ≥3, both/neither-either dùng cho 2."
+        ]
+      },
+      {
+        "code": "22.4",
+        "title": "Most/Most of, Each/Every, Other/Another",
+        "lead_example": {
+          "en": "Most of the students passed. Each student has a book.",
+          "vi": null
+        },
+        "rule_table": {
+          "columns": [
+            "Mục",
+            "Nội dung"
+          ],
+          "rows": [
+            [
+              "Most/Most of",
+              "Most + N = most of + the/tính từ sở hữu + N. Lưu ý: mostly (chủ yếu là) dùng như trạng từ; almost (gần như) dùng như trạng từ bổ trợ cho động từ, tính từ, danh từ."
+            ],
+            [
+              "Each/Every",
+              "Each/every dùng với danh từ đếm được số ít. Every còn dùng với danh từ số nhiều khi có số lượng cụ thể (every three days)."
+            ],
+            [
+              "Other/Another",
+              "Other + danh từ không đếm được/số nhiều/ones; Others dùng như đại từ. Another + danh từ số ít/one/số đếm + N số nhiều; another dùng như đại từ."
+            ]
+          ]
+        },
+        "note": "Phân biệt other và others: theo sau other thường là danh từ/đại từ; others tự nó là đại từ, không có danh từ theo sau. The other: cái/người còn lại trong hai; the others: những cái/người còn lại trong một nhóm nhiều hơn hai.",
+        "summary": [
+          "Most of + the/tính từ sở hữu + N để chỉ \"hầu hết\".",
+          "Each/every dùng với danh từ số ít, every còn dùng với số nhiều khi có số lượng cụ thể.",
+          "Phân biệt other/others và the other/the others."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ktB_09",
+    "part": "CHUYÊN ĐỀ 23: CỤM TỪ CỐ ĐỊNH",
+    "title": "Một số cụm từ cố định thông dụng (Useful collocations)",
+    "relatedTopic": "Nâng cao · Cụm từ cố định",
+    "usages": [
+      {
+        "code": "23.1",
+        "title": "Cụm từ cố định #1-20",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "A recipe for a disaster",
+              "cách dẫn đến sự hỗn loạn, thảm họa"
+            ],
+            [
+              "A roaring success",
+              "một thành công lớn, vang dội"
+            ],
+            [
+              "A stroke of luck",
+              "dịp may bất ngờ"
+            ],
+            [
+              "Above the law",
+              "đứng trên luật pháp"
+            ],
+            [
+              "Alive and kicking",
+              "còn sống và rất khỏe mạnh, tràn đầy sức sống"
+            ],
+            [
+              "Alleviate suffering",
+              "giảm bớt đau đớn, khổ sở"
+            ],
+            [
+              "At a standstill",
+              "bị bế tắc, ngưng lại"
+            ],
+            [
+              "At all hours",
+              "bất cứ khi nào"
+            ],
+            [
+              "At death's door",
+              "bên ngưỡng cửa của tử thần, hấp hối, gần chết"
+            ],
+            [
+              "At odds",
+              "gây sự bất hòa"
+            ],
+            [
+              "At one's disposal",
+              "tùy ý sử dụng"
+            ],
+            [
+              "Back to the drawing board",
+              "quay lại từ đầu để chuẩn bị một kế hoạch mới vì kế hoạch trước đã thất bại"
+            ],
+            [
+              "Bare necessity",
+              "nhu yếu phẩm cơ bản (thức ăn, thuốc men,...)"
+            ],
+            [
+              "Be a big fish in a small pond",
+              "một nhân vật quan trọng và có ảnh hưởng trong một cộng đồng nhỏ hay phạm vi hẹp"
+            ],
+            [
+              "Be a pack of lies",
+              "toàn là lời dối trá"
+            ],
+            [
+              "Be awfully tired",
+              "vô cùng mệt mỏi"
+            ],
+            [
+              "Be deep in something",
+              "ngập sâu vào, mải mê, đắm chìm vào cái gì"
+            ],
+            [
+              "Be in sb's good/bad books",
+              "được yêu thích/bị người nào ghét, có tên trong sổ đen của ai"
+            ],
+            [
+              "Be in the public eye",
+              "trước mắt công chúng, bị dư luận soi xét"
+            ],
+            [
+              "Be in the right frame of mind",
+              "đang trong tâm trạng tốt, thích hợp"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.2",
+        "title": "Cụm từ cố định #21-40",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Be keenly interested in something",
+              "rất thích, quan tâm điều gì"
+            ],
+            [
+              "Be made redundant",
+              "bị sa thải"
+            ],
+            [
+              "Be on the level",
+              "thật thà, chân thật, nói điều thật"
+            ],
+            [
+              "Be part and parcel",
+              "phần cơ bản, quan trọng, thiết yếu"
+            ],
+            [
+              "Be put on probation",
+              "chịu án treo, đang trong thời gian quản chế"
+            ],
+            [
+              "Be terminally ill",
+              "bị bệnh nan y, vô phương cứu chữa"
+            ],
+            [
+              "Be wide awake",
+              "hoàn toàn tỉnh táo"
+            ],
+            [
+              "Begin from scratch",
+              "bắt đầu từ đầu, từ con số không"
+            ],
+            [
+              "Bite your tongue",
+              "giữ im lặng, nhẫn nhịn không nói điều gì"
+            ],
+            [
+              "Box - top",
+              "phòng vé"
+            ],
+            [
+              "Brain drain",
+              "chảy máu chất xám"
+            ],
+            [
+              "Breach of contract",
+              "vi phạm hợp đồng"
+            ],
+            [
+              "Break into the market",
+              "thâm nhập thị trường"
+            ],
+            [
+              "break the ice",
+              "làm cho người chưa gặp bao giờ cảm thấy thoải mái và bắt đầu nói chuyện với nhau."
+            ],
+            [
+              "Brink of collapse",
+              "bờ vực phá sản, sụp đổ"
+            ],
+            [
+              "By the same token",
+              "vì lẽ ấy, đồng thời"
+            ],
+            [
+              "Capacity for something",
+              "năng lực, khả năng làm gì"
+            ],
+            [
+              "Catch a glimpse of something",
+              "nhìn thoáng qua, lướt qua"
+            ],
+            [
+              "Clap/lay/set eyes on sb/sth",
+              "Để ý, để mắt cái gì/ai đó ngay từ lần đầu gặp"
+            ],
+            [
+              "Come to pass",
+              "xảy ra như dự định"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.3",
+        "title": "Cụm từ cố định #41-60",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Con (someone) out of sth",
+              "lừa gạt ai đó"
+            ],
+            [
+              "Continuously throughout the night",
+              "liên tục suốt đêm"
+            ],
+            [
+              "Corporal punishment",
+              "hình phạt về thể xác, hành hạ thê xác"
+            ],
+            [
+              "Cost the earth",
+              "chi phí đắt đỏ, tốn kém"
+            ],
+            [
+              "Count something on (the fingers of) one hand",
+              "điều gì đó mà xảy ra rất hiếm hoặc tồn tại với số lượng rất nhỏ"
+            ],
+            [
+              "Creaking board",
+              "tấm ván kẽo kẹt"
+            ],
+            [
+              "Dead-end job",
+              "một công việc không có thăng tiến, triển vọng"
+            ],
+            [
+              "Do somebody a good/bad turn",
+              "làm điều gì đó giúp đỡ hoặc có hại cho ai"
+            ],
+            [
+              "Do something by the book = to obey the rules while doing something",
+              "tuân thủ luật lệ"
+            ],
+            [
+              "Drive somebody to something",
+              "dồn ai vào thế bí phải làm gì"
+            ],
+            [
+              "Dull ache",
+              "đau âm ỉ"
+            ],
+            [
+              "Excruciating pain",
+              "cực kỳ đau đớn"
+            ],
+            [
+              "Exert oneself to something",
+              "cố gắng, nỗ lực"
+            ],
+            [
+              "Fall prey to somebody/something",
+              "làm con mồi, nạn nhân của ai/ cái gì"
+            ],
+            [
+              "Fizzy drinks",
+              "nước giải khát có ga"
+            ],
+            [
+              "Float through space",
+              "lơ lửng trong không gian"
+            ],
+            [
+              "Fly by the seat of one's pants",
+              "làm việc gì khó mà không có kinh nghiệm, kĩ năng cần thiết, làm theo cảm tính"
+            ],
+            [
+              "Follow/obey something to the letter",
+              "làm chính xác như những gì ai đó bảo"
+            ],
+            [
+              "For the sake of somebody/something",
+              "vì lợi ích của ai/ cái gì"
+            ],
+            [
+              "Forceyour way through/into etc something",
+              "chen lấn, xô đẩy, di chuyển khó khăn để đến nơi nào đấy"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.4",
+        "title": "Cụm từ cố định #61-80",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Frighten/scare sb out of their wits",
+              "làm cho ai vô cùng hoảng sợ"
+            ],
+            [
+              "Gain a competitive edge",
+              "có được lợi thế cạnh tranh"
+            ],
+            [
+              "Garden sparrow",
+              "chim sẻ nhà"
+            ],
+            [
+              "Get a move on",
+              "nhanh lên"
+            ],
+            [
+              "Give an account of sth",
+              "thuật lại chuyện gì"
+            ],
+            [
+              "Give chapter and verse",
+              "nói có sách, mách có chứng (có chứng cớ rõ ràng, xác thực)"
+            ],
+            [
+              "Go grey",
+              "có tóc bạc, bạc đầu"
+            ],
+            [
+              "Go to great lengths",
+              "cố gắng hết sức, làm mọi thứ để đạt được điều gì"
+            ],
+            [
+              "Grasp an opportunity",
+              "nắm bắt/ chộp lấy cơ hội"
+            ],
+            [
+              "Have a thirst for something",
+              "có niềm khao khát, đam mê làm gì"
+            ],
+            [
+              "Have an aversion to something",
+              "không thích cái gì"
+            ],
+            [
+              "Have an enquiring mind",
+              "có tinh thần học hỏi"
+            ],
+            [
+              "Have an outstanding command of a language",
+              "thông thạo vượt trội 1 thứ tiếng"
+            ],
+            [
+              "Have recollection of",
+              "có hồi ức về"
+            ],
+            [
+              "Have time on one's hands",
+              "chẳng có gì để làm, rảnh rỗi"
+            ],
+            [
+              "Heinous crime",
+              "tội ác ghê tởm, tàn bạo"
+            ],
+            [
+              "Hold opinion",
+              "có ý kiến"
+            ],
+            [
+              "In close proximity",
+              "rất gần"
+            ],
+            [
+              "In deadly earnest",
+              "vô cùng nghiêm trọng"
+            ],
+            [
+              "In deep (trouble)",
+              "vô cùng rắc rối"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.5",
+        "title": "Cụm từ cố định #81-100",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "In earnest",
+              "nghiêm túc, đứng đắn"
+            ],
+            [
+              "In mint condition",
+              "trong điều kiện tốt như thể mới tinh"
+            ],
+            [
+              "In no mood for sth/ to do sth",
+              "không có tâm trạng làm gì"
+            ],
+            [
+              "In the balance",
+              "do dự, lưỡng lự"
+            ],
+            [
+              "(In) the middle of nowhere",
+              "cách xa thị trấn và thành phố và là nơi có ít người sinh sống"
+            ],
+            [
+              "In the peak of physical condition",
+              "ở trong tình trạng sức khỏe tốt nhất"
+            ],
+            [
+              "In the realm of",
+              "trong lĩnh vực"
+            ],
+            [
+              "In vain",
+              "thất bại, vô ích"
+            ],
+            [
+              "In/during/over the course of something",
+              "trong suốt quá trình, trong khi"
+            ],
+            [
+              "Innocuous remark",
+              "nhận xét vô hại, vô thưởng vô phạt"
+            ],
+            [
+              "Invariably pain",
+              "lúc nào cũng mưa"
+            ],
+            [
+              "It goes without saying",
+              "chắc chắn, hiển nhiên, khỏi phải nói"
+            ],
+            [
+              "It never crossed my mind",
+              "chưa từng mảy may nghĩ điều gì"
+            ],
+            [
+              "Jump the queue",
+              "vượt lên trước, chen lấn chỗ khi xếp hàng"
+            ],
+            [
+              "Keep somebody company",
+              "ở lại với ai đó để họ không cô đơn"
+            ],
+            [
+              "Keep track (of someone/something)",
+              "tiếp tục theo sát, để mắt đến ai, cái gì"
+            ],
+            [
+              "Kill time",
+              "giết thời gian"
+            ],
+            [
+              "Lay trust in",
+              "đặt niềm tin vào"
+            ],
+            [
+              "Lend itself to something",
+              "thích hợp với, có thể dùng làm"
+            ],
+            [
+              "Let alone do something",
+              "chưa kể đến, nói chi là làm gì"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.6",
+        "title": "Cụm từ cố định #101-120",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Let it announce",
+              "khẳng định, làm cho mọi người biết"
+            ],
+            [
+              "Lethal weapon",
+              "vũ khí giết người"
+            ],
+            [
+              "Make cutbacks",
+              "thực hiện cắt giảm"
+            ],
+            [
+              "Make head or tail of",
+              "hiểu đầu đuôi"
+            ],
+            [
+              "Move up ladder",
+              "chuyển nấc thang (tiến lên, phát triển)"
+            ],
+            [
+              "Narrow something down",
+              "loại bỏ các lựa chọn ít quan trọng hơn để việc lựa chọn dễ dàng hơn"
+            ],
+            [
+              "Nowhere near",
+              "còn lâu"
+            ],
+            [
+              "Odd cough and cold",
+              "ốm vặt"
+            ],
+            [
+              "Of one's own accord",
+              "tự nguyện, tự ý"
+            ],
+            [
+              "Off the record",
+              "không được ghi, không chính thức"
+            ],
+            [
+              "On a par with somebody/something",
+              "bằng, ngang tầm/ chất lượng với ai, cái gì"
+            ],
+            [
+              "Oniocation",
+              "quay ở hiện trường, quay ở trường quay ngoài trời"
+            ],
+            [
+              "On principle",
+              "theo nguyên tắc (đạo đức), niềm tin cố định của mình"
+            ],
+            [
+              "On the pretext",
+              "lấy cớ, viện lý do"
+            ],
+            [
+              "One way or another",
+              "cách này hay cách khác"
+            ],
+            [
+              "Open prison",
+              "án treo"
+            ],
+            [
+              "Out of condition",
+              "không khỏe mạnh (đủ để tập thể dục nặng vì không tham gia thể thao/ các hoạt động thể chất)"
+            ],
+            [
+              "Out of harm's way",
+              "tránh những nơi có thể gây hại, ở nơi an toàn"
+            ],
+            [
+              "Overhead cost",
+              "chi phí chung để hoạt động (phí thuê mặt bằng, điện nước,...)"
+            ],
+            [
+              "Pay in arrears",
+              "trả tiền quá hạn, khất nợ"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.7",
+        "title": "Cụm từ cố định #121-140",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Peer pressure",
+              "áp lực từ bạn bè, người đồng trang lứa"
+            ],
+            [
+              "Pet project/theory/subject",
+              "dự án/ lý thuyết/ chủ đề được chú ý/ yêu thích nhất/ nổi bật nhất"
+            ],
+            [
+              "Pinpoint the problems",
+              "chỉ ra, xác định mọi vấn đề đang gặp phải"
+            ],
+            [
+              "Pit your wits against somebody/something",
+              "có đủ thông minh để đấu lại ai, cái gì"
+            ],
+            [
+              "Poor chance/ slim chance",
+              "cơ hội mong manh"
+            ],
+            [
+              "Pour something into something",
+              "đổ cái gì vào cái gì"
+            ],
+            [
+              "Press conference",
+              "cuộc họp báo"
+            ],
+            [
+              "Provoke somebody into (doing) something",
+              "khiêu khích, xúi giục ai đó làm gì"
+            ],
+            [
+              "Pull yourself together",
+              "bình tĩnh, điều khiển lại được cảm xúc sau khi tức giận/ buồn"
+            ],
+            [
+              "Put yourself in somebody's position",
+              "thử đặt mình vào vị trí/ hoàn cảnh của người khác"
+            ],
+            [
+              "Qualified success",
+              "sự vừa đủ khả năng thành công"
+            ],
+            [
+              "Quench one's thirst",
+              "giải tỏa cơn khát"
+            ],
+            [
+              "Raise (someone's) hopes/expectations",
+              "nhen nhóm niềm tin, hi vọng trong ai đó"
+            ],
+            [
+              "Reach a consensus",
+              "đạt được sự nhất trí, đồng thuận"
+            ],
+            [
+              "Read between the lines",
+              "hiểu được ẩn ý, ngụ ý / tìm ra ngụ ý, hiểu được ẩn ý"
+            ],
+            [
+              "Redeeming feature",
+              "một phẩm chất tốt mà phần nào bù đắp cho những phẩm chất xấu trong một người hay 1 vật"
+            ],
+            [
+              "Run a business",
+              "điều hành kinh doanh"
+            ],
+            [
+              "Sales manager",
+              "quản lý kinh doanh"
+            ],
+            [
+              "Secure in knowledge that",
+              "tự tin, chắc chắn về điều gì"
+            ],
+            [
+              "See red",
+              "bừng bừng nổi giận, nổi xung"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.8",
+        "title": "Cụm từ cố định #141-160",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Set a good pattern",
+              "nêu gương tốt, tấm gương tốt"
+            ],
+            [
+              "Set one's heart on doing sth",
+              "thực sự ham muốn điều gì đó, mơ ước về điều gì đó"
+            ],
+            [
+              "Shed tears",
+              "rơi lệ, nhỏ lệ"
+            ],
+            [
+              "Sheer cost",
+              "giá cả cực kỳ cao"
+            ],
+            [
+              "Sheer pleasure",
+              "chỉ là niềm vui vì / niềm vui tuyệt đối, duy nhất"
+            ],
+            [
+              "Shrink duty",
+              "trốn tránh trách nhiệm, nhiệm vụ, bổn phận"
+            ],
+            [
+              "Slap in the face",
+              "tát vào mặt (sỉ nhục, lăng mạ)"
+            ],
+            [
+              "Slash the prices",
+              "giảm giá"
+            ],
+            [
+              "Slight cold",
+              "cảm lạnh nhẹ"
+            ],
+            [
+              "Snatch of something",
+              "phần nhỏ, đoạn ngắn"
+            ],
+            [
+              "Sole topic",
+              "chủ đề chính, duy nhất"
+            ],
+            [
+              "Splitting headache",
+              "đầu đau như búa bổ"
+            ],
+            [
+              "Squander savings",
+              "lãng phí tiền tiết kiệm"
+            ],
+            [
+              "Stand someone in good stead",
+              "có ích cho ai, có lợi cho ai; sẵn sàng giúp đỡ ai"
+            ],
+            [
+              "State of affairs",
+              "tình trạng (chung) của vụ việc này, sự kiện trong 1 thời điểm nhất định"
+            ],
+            [
+              "Strongly ask",
+              "mạnh mẽ yêu cầu"
+            ],
+            [
+              "Substitute something for something",
+              "dùng cái gì thay thế cho cái gì khác"
+            ],
+            [
+              "Suit somebody down to the ground",
+              "hoàn toàn thích hợp với ai"
+            ],
+            [
+              "Take a (heavy, terrible....) toll of something",
+              "gây tổn hại, gây thiệt hại"
+            ],
+            [
+              "Take a course",
+              "tham gia vào một khóa học"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.9",
+        "title": "Cụm từ cố định #161-180",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Take effect",
+              "có hiệu lực"
+            ],
+            [
+              "Take its course",
+              "phát triển và kết thúc một cách tự nhiên"
+            ],
+            [
+              "Take something as read",
+              "thừa nhận cái gì là đúng mà không bàn cãi"
+            ],
+            [
+              "Take sth as read",
+              "chấp nhận một thứ gì đó là đúng"
+            ],
+            [
+              "Take the initiative in something",
+              "dẫn đầu trong việc gì, khởi xướng việc gì"
+            ],
+            [
+              "Teach (your) grandmother to suck eggs",
+              "trứng đòi khôn hơn vịt (dạy ai đó làm việc gì đó mà họ đã biết và thành thạo từ trước rồi)"
+            ],
+            [
+              "The apple doesn't fall far from the tree",
+              "con nhà tông không giống lông cũng giống cánh, hổ phụ sinh hổ tử"
+            ],
+            [
+              "The big day",
+              "ngày trọng đại"
+            ],
+            [
+              "The death penalty",
+              "hình phạt tử hình"
+            ],
+            [
+              "The length and breadth of somewhere",
+              "đi hết tất cả mọi nơi của địa điểm nào đó"
+            ],
+            [
+              "The letter of the law",
+              "tính xác đáng của thuật ngữ pháp lý"
+            ],
+            [
+              "The quest for a new homeland",
+              "cuộc tìm kiếm vùng đất mới"
+            ],
+            [
+              "The scene of the crime",
+              "hiện trường vụ án"
+            ],
+            [
+              "Thorough examination",
+              "kiểm tra tổng quát"
+            ],
+            [
+              "Thoroughly enjoy yourself",
+              "hoàn toàn vui vẻ"
+            ],
+            [
+              "Throbbing headache",
+              "đau nhói đầu"
+            ],
+            [
+              "Through no fault of one's own",
+              "không phải lỗi của ai"
+            ],
+            [
+              "Throw caution to the winds",
+              "thiếu thận trọng, liều lĩnh khi làm gì"
+            ],
+            [
+              "To do market research",
+              "tiến hành, thực hiện nghiên cứu thị trường"
+            ],
+            [
+              "Tragedy strike",
+              "bi kịch ập đến, giáng xuống"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "23.10",
+        "title": "Cụm từ cố định #181-189",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Cụm từ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Under lock and key",
+              "được cất giấu an toàn, kỹ lưỡng"
+            ],
+            [
+              "Under the counter",
+              "bán chui, bán lậu"
+            ],
+            [
+              "Utmost squalor",
+              "sự dơ bẩn cực kỳ"
+            ],
+            [
+              "Vocation for something",
+              "năng khiếu với việc gì"
+            ],
+            [
+              "Warts and all",
+              "đầy đủ, không che giấu những nét hư, tật xấu"
+            ],
+            [
+              "Win - at -all - costs attitude",
+              "thái độ háo thắng (muốn chiến thắng bằng mọi giá)"
+            ],
+            [
+              "Within reach of",
+              "ở gần, trong tầm tay"
+            ],
+            [
+              "Within/in walking distance",
+              "không xa lắm"
+            ],
+            [
+              "Written all over sb's face",
+              "lộ rõ trên khuôn mặt"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      }
+    ]
+  },
+  {
+    "id": "ktB_10",
+    "part": "CHUYÊN ĐỀ 24: THÀNH NGỮ",
+    "title": "Một số thành ngữ thông dụng (Idioms)",
+    "relatedTopic": "Nâng cao · Thành ngữ",
+    "usages": [
+      {
+        "code": "24.1",
+        "title": "Thành ngữ #1-20",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "A breath for fresh air",
+              "một luồng sinh khí mới"
+            ],
+            [
+              "A month of Sundays",
+              "rất lâu, hiếm khi xảy ra"
+            ],
+            [
+              "A slap on the wrist",
+              "sự khiển trách nhẹ nhàng"
+            ],
+            [
+              "A streak of luck",
+              "một chuỗi may mắn liên tiếp"
+            ],
+            [
+              "A sweet tooth",
+              "một người hảo ngọt, rất thích ăn đồ ngọt"
+            ],
+            [
+              "A whole new ball game",
+              "một tình huống hoàn toàn khác lúc trước, cục diện hoàn toàn mới"
+            ],
+            [
+              "A wolf in sheep's clothing",
+              "cáo già đóng giả cừu non, người có lòng dạ xấu xa bên trong mà vẻ bên ngoài lại đàng hoàng, tử tế"
+            ],
+            [
+              "Absence makes your heart grow fonder",
+              "càng xa càng nhớ"
+            ],
+            [
+              "Apples and oranges",
+              "ý nói hai vật so sánh rất khác nhau, khác nhau một trời một vực"
+            ],
+            [
+              "As drunk as drunk",
+              "uống say mèm"
+            ],
+            [
+              "Bachelor party",
+              "bữa tiệc dành cho những người đàn ông sắp lấy vợ, tiệc độc thân"
+            ],
+            [
+              "Back the wrong horse",
+              "đưa ra quyết định sai, ủng hộ sai người/cái gì"
+            ],
+            [
+              "Bare one's teeth",
+              "nhe răng những lúc giận dữ"
+            ],
+            [
+              "Be back on your feet",
+              "hồi phục, khỏe mạnh trở lại sau một thời gian đau ốm"
+            ],
+            [
+              "Be backing up the wrong tree",
+              "tìm cách giải quyết một vấn đề bằng cách sai lầm"
+            ],
+            [
+              "Be fresh as a daisy",
+              "tràn đầy năng lượng"
+            ],
+            [
+              "Be in knots",
+              "dạ dày cảm thấy căng và khó chịu vì bạn quá lo lắng hoặc phấn khích"
+            ],
+            [
+              "Be in the dark",
+              "không được thông báo về những điều cần biết, mù tịt"
+            ],
+            [
+              "Be off the mark",
+              "không đúng, sai"
+            ],
+            [
+              "Be out of your depth",
+              "trong tình thế khó khăn"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.2",
+        "title": "Thành ngữ #21-40",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Beauty is only skin deep",
+              "tốt gỗ hơn tốt nước sơn"
+            ],
+            [
+              "Bed of nails",
+              "một tình huống khó khăn"
+            ],
+            [
+              "Best thing since sliced bread",
+              "một cái gì/ người nào đó rất tốt, quan trọng hay hữu ích"
+            ],
+            [
+              "Big guns",
+              "người quan trọng hay có quyền lực"
+            ],
+            [
+              "Birds of a feather",
+              "người có tính cách giống nhau"
+            ],
+            [
+              "Bite off more than you can chew",
+              "cố gắng làm điều gì đó mà quá khó với bạn"
+            ],
+            [
+              "Bite the bullet",
+              "nhẫn nhục chịu đựng, ngậm đắng nuốt cay"
+            ],
+            [
+              "Blood is thicker than water",
+              "một giọt máu đào hơn ao nước lã"
+            ],
+            [
+              "Blow someone a kiss",
+              "hôn lên tay"
+            ],
+            [
+              "Blow the whistle on someone/sth",
+              "tự thú, báo cáo"
+            ],
+            [
+              "Boil the ocean",
+              "lãng phí thời gian, không đáng làm, không thể làm được"
+            ],
+            [
+              "Break a new ground",
+              "phát hiện ra cái gì mới"
+            ],
+            [
+              "Break out in a cold sweat",
+              "đột nhiên trở nên lo lắng, sợ hãi"
+            ],
+            [
+              "Bull's eye",
+              "điểm đen (môn bắn súng)"
+            ],
+            [
+              "Buy time",
+              "câu giờ"
+            ],
+            [
+              "Change hands",
+              "đổi chủ, đổi quyền sở hữu"
+            ],
+            [
+              "Child support",
+              "trợ cấp nuôi con"
+            ],
+            [
+              "Close/shut the door on sth",
+              "không xét đến việc gì, làm cho không có khả năng thực hiện được"
+            ],
+            [
+              "Come to a head",
+              "đạt đến đỉnh điểm"
+            ],
+            [
+              "Cook the books",
+              "thay đổi số liệu một cách bất hợp pháp"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.3",
+        "title": "Thành ngữ #41-60",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Cool one's heels",
+              "đứng chờ mỏi chân"
+            ],
+            [
+              "Cut corners",
+              "đi tắt, đốt cháy giai đoạn"
+            ],
+            [
+              "Do (someone) a good turn",
+              "làm điều gì đó giúp đỡ người khác"
+            ],
+            [
+              "Do time",
+              "ngồi tù"
+            ],
+            [
+              "Don't let the fox guard the henhouse",
+              "giao trứng cho ác"
+            ],
+            [
+              "Down - and - out",
+              "sa cơ thất thế"
+            ],
+            [
+              "Down in the dump",
+              "không vui"
+            ],
+            [
+              "Dressed to kill",
+              "ăn mặc rất đẹp, sành điệu"
+            ],
+            [
+              "Drive a hard bargain",
+              "mong đợi nhận lại rất nhiều điều gì từ những gì bạn đã làm"
+            ],
+            [
+              "Drop a ball",
+              "gây ra lỗi, mắc lỗi do làm điều gì ngu ngốc"
+            ],
+            [
+              "Drown your sorrows",
+              "uống rượu để quên đi vấn đề của bạn"
+            ],
+            [
+              "Earlybird",
+              "người luôn thức dậy sớm"
+            ],
+            [
+              "Easy said than done",
+              "nói thì dễ làm thì khó"
+            ],
+            [
+              "Eat like a bird",
+              "ăn ít, ăn như mèo"
+            ],
+            [
+              "Eat your words",
+              "thừa nhận điều gì bạn nói trước đây là sai"
+            ],
+            [
+              "Every cloud has a silver lining",
+              "dù hoàn cảnh khó khắn, tồi tệ như thế nào thì cũng có một điều tốt đẹp hơn, trong cái rủi cũng có cái may"
+            ],
+            [
+              "Explore all avenues",
+              "suy tính đến các hướng/bước để tránh xảy ra vấn đề/ hậu quả xấu"
+            ],
+            [
+              "Face the music",
+              "Chấp nhận những lời chỉ trích hoặc sự trừng phạt cho những gì bạn đã làm (chịu trận)"
+            ],
+            [
+              "Far - fetched",
+              "rất khó có thể là sự thật, khó tin"
+            ],
+            [
+              "Fill in for someone",
+              "làm hết sức có thể để thay thế (lấp chỗ trống) cho ai đó"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.4",
+        "title": "Thành ngữ #61-80",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Flat broke",
+              "rỗng túi, cháy túi"
+            ],
+            [
+              "Flat out",
+              "hoàn toàn, hết sức"
+            ],
+            [
+              "Get a/your foot in the door",
+              "bước vào công việc kinh doanh ở qui mô nhỏ nhưng có cơ hội thành công trong tương lai"
+            ],
+            [
+              "Get cold feet",
+              "lo lắng, sợ hãi"
+            ],
+            [
+              "Get even with someone",
+              "trả thù ai, trả đũa ai"
+            ],
+            [
+              "Get/ have your ducks in a row",
+              "chuẩn bị tốt hoặc tổ chức tốt cho điều gì đó sắp xảy ra"
+            ],
+            [
+              "Get/ start the ball rolling",
+              "bắt đầu điều gì đó"
+            ],
+            [
+              "Give someone a run for his/her/their money",
+              "không cho phép ai đó chiến thắng dễ dàng"
+            ],
+            [
+              "Give someone food for thought",
+              "đưa một ý kiến đáng được xem xét"
+            ],
+            [
+              "Give someone the green light",
+              "cho phép ai hành động, bật đèn xanh cho ai"
+            ],
+            [
+              "Give sth your best shot",
+              "làm điều gì đó tốt nhất có thể"
+            ],
+            [
+              "Gobananas",
+              "trở nên cực kì tức giận hoặc hào hứng"
+            ],
+            [
+              "Go the extra mile",
+              "nỗ lực nhiều hơn mong đợi của bạn"
+            ],
+            [
+              "Grease someone's palm",
+              "bí mật đưa tiền cho ai đó để thuyết phục họ làm điều gì đó cho bạn, hối lộ"
+            ],
+            [
+              "Green thumb",
+              "người giỏi về trồng trọt, trồng vườn"
+            ],
+            [
+              "Have bigger/other fish to fry",
+              "có một điều gì quan trọng hơn để làm"
+            ],
+            [
+              "Have egg on your face",
+              "cảm thấy xấu hổ, ngu ngốc vì những điều đã làm"
+            ],
+            [
+              "Have/ keep your ear to the ground",
+              "lắng nghe hay chú ý đến những xu hướng mới"
+            ],
+            [
+              "Hazard of hearing",
+              "nghe không rõ, nghe không tốt, lãng tai"
+            ],
+            [
+              "He laughs best who laughs last",
+              "cười người chớ vội cười lâu, cười người hôm trước hôm sau người cười."
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.5",
+        "title": "Thành ngữ #81-100",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Head start",
+              "thuận lợi, ưu thế có trước"
+            ],
+            [
+              "Hit the bottle",
+              "uống nhiều rượu, nhậu nhẹt"
+            ],
+            [
+              "Hit the hay",
+              "đi ngủ"
+            ],
+            [
+              "Hit the jackpot",
+              "trúng mánh, trúng số, đột nhiên kiếm được rất nhiều tiền"
+            ],
+            [
+              "Hit the nail on the head",
+              "nói đúng trọng tâm vấn đề"
+            ],
+            [
+              "Hold your tongue",
+              "đừng nói, không nói nữa"
+            ],
+            [
+              "Hornet's nest",
+              "tình huống khó khăn, không dễ chịu"
+            ],
+            [
+              "Hot off the press",
+              "vừa xuất hiện trên báo"
+            ],
+            [
+              "In a nutshell",
+              "nói tóm lại"
+            ],
+            [
+              "In your salad days",
+              "khoảng thời gian còn trẻ, thiếu trải nghiệm"
+            ],
+            [
+              "It strikes someone as strange/ funny/odd (that)",
+              "điều gì đó khiến ai lạ lùng"
+            ],
+            [
+              "Itchy feet",
+              "người thích đi du lịch, đi phượt nhiều nơi"
+            ],
+            [
+              "Jaw - dropped",
+              "ngạc nhiên, sốc"
+            ],
+            [
+              "Keep someone on a short leash",
+              "kiểm soát ai chặt chẽ"
+            ],
+            [
+              "Keep your nose to the grindstone",
+              "làm việc chăm chỉ mà không nghỉ ngơi"
+            ],
+            [
+              "Kickback",
+              "ngưng làm gì và nghỉ ngơi"
+            ],
+            [
+              "Knock on wood",
+              "trộm vía, cầu may mắn (khi sử dụng câu trên, bạn cần gõ tay vào vật gì đó bằng gỗ)"
+            ],
+            [
+              "Lame excuse",
+              "cái cớ"
+            ],
+            [
+              "Leave someone out in the cold",
+              "không cho phép ai trở thành một phần của nhóm, phớt lờ ai"
+            ],
+            [
+              "Let bygones be bygones",
+              "cái gì qua hãy để nó qua, bỏ qua chuyện cũ"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.6",
+        "title": "Thành ngữ #101-120",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Let sleeping dogs lie",
+              "tránh nhắc lại chuyện gì đã qua, chuyện gì qua hãy để nó qua"
+            ],
+            [
+              "Let someone in on a secret",
+              "cho phép ai đó biết điều gì đó mà bạn chưa nói với ai khác"
+            ],
+            [
+              "Let the cat out of the bag",
+              "vô tình tiết lộ bí mật"
+            ],
+            [
+              "Like a cat on a hot tin roof",
+              "dùng để chỉ người hay bồn chồn, lo lắng"
+            ],
+            [
+              "Like water off the duck's back",
+              "không có tác dụng với ai (nước đổ đầu vịt)"
+            ],
+            [
+              "Look for a needle in a haystack",
+              "mò kim đáy biển"
+            ],
+            [
+              "Make a beeline for someone/something",
+              "đi thẳng đến ai đó/ cái gì đó"
+            ],
+            [
+              "Make the mountain out of a mole hill",
+              "làm cho một vấn đề nhỏ có vẻ như là một vấn đề nghiêm trọng, việc bé xé ra to"
+            ],
+            [
+              "Meet the deadline",
+              "hoàn thành một công việc nào đó đúng thời hạn (được giao)"
+            ],
+            [
+              "Miss the boat",
+              "đánh mất cơ hội"
+            ],
+            [
+              "Money laundering",
+              "hoạt động rửa tiền"
+            ],
+            [
+              "Move heaven and earth",
+              "làm mọi thứ bạn có thể để, xoay sở đủ trò"
+            ],
+            [
+              "No hard feelings",
+              "không giận chứ, không buồn chứ"
+            ],
+            [
+              "Occupational hazard",
+              "sự nguy hiểm nghề nghiệp"
+            ],
+            [
+              "Off the hook",
+              "thoát khỏi trở ngại, khó khăn"
+            ],
+            [
+              "Off the top of your head",
+              "nói ngay không cần suy nghĩ, đã biết sẵn"
+            ],
+            [
+              "On tap",
+              "có sẵn để dùng được ngay giống như nước trong vòi chảy ra"
+            ],
+            [
+              "On the ropes",
+              "làm một cách tệ hại và có khả năng thất bại"
+            ],
+            [
+              "Open a can of worms",
+              "gây ra tình huống rắc rối hay khó chịu"
+            ],
+            [
+              "Out of the frying pan into the fire",
+              "tránh vỏ dưa gặp vỏ dừa"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.7",
+        "title": "Thành ngữ #121-140",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Paint the town red",
+              "đi chơi, đến các quán rượu, đi bar"
+            ],
+            [
+              "Party animal",
+              "người rất thích tiệc tùng"
+            ],
+            [
+              "Pass the baton",
+              "trao lại trọng trách hoặc công việc cho người khác."
+            ],
+            [
+              "Peeping Tom",
+              "người hay nhìn trộm phụ nữ thay quần áo"
+            ],
+            [
+              "Pop the question",
+              "cầu hôn"
+            ],
+            [
+              "Pour one's heart out to someone",
+              "dốc bầu tâm sự"
+            ],
+            [
+              "Pour/throw cold water on sth",
+              "chỉ trích ý kiến hoặc ý tưởng của ai đó và ngăn mọi người tin họ hoặc hào hứng với họ"
+            ],
+            [
+              "Pull the rug out (from under someone)",
+              "đột nhiên lấy đi sự hỗ trợ quan trọng từ ai đó"
+            ],
+            [
+              "Put a sock in it!",
+              "im lặng đi!"
+            ],
+            [
+              "Put someone in his/her place",
+              "chỉ ra cho ai thấy họ ít quan trọng hơn họ nghĩ"
+            ],
+            [
+              "Put someone in the picture",
+              "nói với ai về một sự thật"
+            ],
+            [
+              "Put someone to bed",
+              "bắt ai đi ngủ"
+            ],
+            [
+              "Put sth to sleep",
+              "giết động vật bị ốm hoặc quá già"
+            ],
+            [
+              "Put the cart before the horse",
+              "làm những việc không đúng thứ tự, cầm đèn chạy trước ô tô"
+            ],
+            [
+              "Put/ throw a spanner in the works",
+              "làm gì để ngăn cái gì thành công, thọc gậy bánh xe"
+            ],
+            [
+              "Read between the lines",
+              "Hiểu được ẩn ý hay sự thật đằng sau một tài liệu hay hành động nào"
+            ],
+            [
+              "Reap what you have sown",
+              "thắng hay thua do kết quả việc bạn đã làm trong quá khứ"
+            ],
+            [
+              "Rome wasn't built in a day",
+              "thành Rome không được xây dựng trong một ngày, những việc phức tạp cần thời gian và tính kiên nhẫn mới hoàn thành"
+            ],
+            [
+              "Run its course",
+              "phát triển và kết thúc một cách tự nhiên"
+            ],
+            [
+              "Seize the day",
+              "quý trọng ngày tháng, nắm bắt thời cơ"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.8",
+        "title": "Thành ngữ #141-160",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Set someone straight",
+              "nói cho ai đó sự thật về một tình huống mà người đó chưa hiểu"
+            ],
+            [
+              "Shame on you",
+              "thật đáng xấu hổ cho bạn"
+            ],
+            [
+              "Shoot yourself in the foot",
+              "một người có ý làm hại người khác, nhưng rốt cuộc lại làm hại chính mình, gậy ông đập lưng ông"
+            ],
+            [
+              "Shopping spree",
+              "mua sắm giải khoai, mua nhiều thứ một lúc nhưng đa số là những thứ bạn không cần"
+            ],
+            [
+              "Shut one's eyes",
+              "nhắm mắt làm ngơ"
+            ],
+            [
+              "Sick to death",
+              "chán, ngán, ngấy"
+            ],
+            [
+              "Sit on the fence",
+              "trì hoãn đưa ra quyết định, trung lập, không theo phe nào"
+            ],
+            [
+              "Skeleton in the/your closet",
+              "bí mật đáng xấu hổ"
+            ],
+            [
+              "Sleep on it",
+              "suy nghĩ từ từ trước khi đưa ra quyết định"
+            ],
+            [
+              "Slippery slope",
+              "chiều hướng có thể dễ dàng dẫn đến thất bại, tai họa"
+            ],
+            [
+              "Smell a rat",
+              "hoài nghi"
+            ],
+            [
+              "Spill the beans",
+              "tiết lộ bí mật"
+            ],
+            [
+              "Stab someone in the back",
+              "làm điều gì đó có hại cho người đã tin tưởng bạn, đâm sau lưng người nào đó"
+            ],
+            [
+              "Stay the course",
+              "tiếp tục làm một cái gì đó cho đến khi nó kết thúc hoặc cho đến khi bạn đạt được một cái gì đó"
+            ],
+            [
+              "Storm in a teacup",
+              "việc bé xé ra to, phóng đại sự việc"
+            ],
+            [
+              "Strike while the iron is hot",
+              "tận dụng cơ hội đang có"
+            ],
+            [
+              "Swallow your pride",
+              "kìm nén tự ái, nén sự kiêu hãnh"
+            ],
+            [
+              "Sweep someone off their feet",
+              "làm cho ai cực kỳ xúc động"
+            ],
+            [
+              "Take a back seat",
+              "chỉ tham gia một phần ít nổi bật trong việc gì"
+            ],
+            [
+              "Take someone for a ride",
+              "nừa gạt, chơi xỏ ai đó"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.9",
+        "title": "Thành ngữ #161-180",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Take someone under your wing",
+              "che chở và bảo bọc ai đó"
+            ],
+            [
+              "Take sth amiss",
+              "không hiểu/hiểu nhầm cái gì đó"
+            ],
+            [
+              "Take with a grain of salt",
+              "Không hoàn toàn tin tưởng cái gì đó"
+            ],
+            [
+              "Tear your hair out",
+              "vò đầu bứt tóc"
+            ],
+            [
+              "Temper tantrum",
+              "cơn la hét giận dự, khóc mếu, ăn vạ (trẻ em)"
+            ],
+            [
+              "Tempt fate",
+              "liều mạng, hành động liều lĩnh"
+            ],
+            [
+              "The apple doesn't fall far from the tree",
+              "con nhà tông không giống lông cũng giống cánh, hổ phụ sinh hổ tử"
+            ],
+            [
+              "The big picture",
+              "toàn cảnh, bức tranh toàn cảnh"
+            ],
+            [
+              "The blind leading the blind",
+              "người mù dẫn đường người mù đi, chỉ kẻ không biết gì mà lại bảo người khác làm theo mình"
+            ],
+            [
+              "The dust settles",
+              "mọi chuyện dịu lại, bình tĩnh lại, lắng xuống"
+            ],
+            [
+              "The in thing",
+              "thứ thịnh hành, thời thượng, đang được ưa chuộng, đang là mốt"
+            ],
+            [
+              "The light at the end of the tunnel",
+              "dấu hiệu cho biết việc gì sẽ sớm thoát khỏi hoàn cảnh khó khăn"
+            ],
+            [
+              "The more the merrier",
+              "càng đông càng vui"
+            ],
+            [
+              "The night's young",
+              "vẫn còn sớm mà"
+            ],
+            [
+              "The pros and cons",
+              "ưu điểm và khuyết điểm, lợi ích và tác hại"
+            ],
+            [
+              "The time is ripe",
+              "thời điểm thích hợp"
+            ],
+            [
+              "The whole nine yards",
+              "toàn bộ một cái gì đó, bao gồm tất cả mọi thứ có liên quan đến nó"
+            ],
+            [
+              "Think outside the box",
+              "suy nghĩ một cách sáng tạo. không đi theo lối cũ"
+            ],
+            [
+              "Third time is a charm",
+              "lần thứ ba sẽ thành công, quá tam ba bận"
+            ],
+            [
+              "Through thick and thin",
+              "bất chấp mọi hoàn cảnh khó khăn"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      },
+      {
+        "code": "24.10",
+        "title": "Thành ngữ #181-200",
+        "lead_example": null,
+        "rule_table": {
+          "columns": [
+            "Thành ngữ",
+            "Nghĩa"
+          ],
+          "rows": [
+            [
+              "Throw a caution to the wind/winds",
+              "làm cái gì mà không lo lắng về hậu quả, liều lĩnh làm một điều gì đó"
+            ],
+            [
+              "Throw in the towel",
+              "thừa nhận thất bại"
+            ],
+            [
+              "Throw someone under the bus",
+              "làm điều gì đó có hại cho người khác để giành lợi thế cho mình"
+            ],
+            [
+              "Time bomb",
+              "bom hẹn giờ, bom nổ chậm"
+            ],
+            [
+              "Time is money",
+              "thời gian là vàng"
+            ],
+            [
+              "Toss a coin",
+              "tung đồng xu, lấy hên xui"
+            ],
+            [
+              "Turn a blind eye",
+              "vờ như không thấy, nhắm mắt làm ngơ"
+            ],
+            [
+              "Turn the tables on someone",
+              "giành lại ưu thế so với ai, làm đảo lộn lại tình thế đối với ai"
+            ],
+            [
+              "Twenty-four seven",
+              "24 trên 7, mọi lúc"
+            ],
+            [
+              "Twist someone's arm",
+              "thuyết phục ai làm việc gì đó"
+            ],
+            [
+              "Under oath",
+              "thề nói thật trước tòa"
+            ],
+            [
+              "Under the table",
+              "bí mật"
+            ],
+            [
+              "Walk/tread a tightrope",
+              "xem xét cẩn thận các quyết định hoặc rủi ro mà bạn thực hiện để giải quyết thành công một tình huống khó khăn"
+            ],
+            [
+              "Walking on thin ice",
+              "hoàn cảnh khó khăn dễ dẫn đến thất bại"
+            ],
+            [
+              "Wee hours",
+              "nửa đêm"
+            ],
+            [
+              "While there's life, there's hope",
+              "còn nước còn tát"
+            ],
+            [
+              "White elephant",
+              "một cái gì đó tốn rất nhiều tiền nhưng không hữu ích"
+            ],
+            [
+              "With flying colors",
+              "rất dễ dàng, kết quả mĩ mãn"
+            ],
+            [
+              "Work like a beaver",
+              "làm việc đầu tắt mặt tối"
+            ],
+            [
+              "Your mind is a blank/ goes blank",
+              "đầu óc trống rỗng, không nhớ được điều gì đặc biệt"
+            ]
+          ]
+        },
+        "note": null,
+        "summary": null
+      }
+    ]
+  }
+]

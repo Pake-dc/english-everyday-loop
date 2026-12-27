@@ -1,6 +1,9 @@
+import { useEffect, useRef } from 'react';
 import { FontSizeControl, ThemeToggle } from './Icons';
 
 const paths = {
+  knowledge: 'M12 6C9 3 5 3 2 4V19C5 18 9 18 12 21C15 18 19 18 22 19V4C19 3 15 3 12 6ZM12 6V21',
+  down: 'M6 9L12 15L18 9',
   home: 'M3 4Q3 3 4 3H9Q10 3 10 4V9Q10 10 9 10H4Q3 10 3 9ZM14 4Q14 3 15 3H20Q21 3 21 4V9Q21 10 20 10H15Q14 10 14 9ZM3 15Q3 14 4 14H9Q10 14 10 15V20Q10 21 9 21H4Q3 21 3 20ZM14 15Q14 14 15 14H20Q21 14 21 15V20Q21 21 20 21H15Q14 21 14 20Z',
   mock: 'M8 5H6Q4 5 4 7V20Q4 22 6 22H18Q20 22 20 20V7Q20 5 18 5H16M8 3Q8 2 9 2H15Q16 2 16 3V6H8ZM8 11H16M8 15H13',
   res: 'M9 21H3V12H9M9 21V7H15V21M15 21H21V3H15V7M9 21H15',
@@ -31,27 +34,60 @@ export function Icon({ name, size = 20 }: { name: keyof typeof paths; size?: num
   );
 }
 
-const tabs = [['home', 'Kỹ năng'], ['mock', 'Thi thử'], ['res', 'CEFR Level']] as const;
-export type Tab = typeof tabs[number][0];
+export type Tab = 'knowledge' | 'home' | 'mock' | 'res';
 
-type Exam = 'Aptis' | 'VSTEP';
+const EXAMS = [
+  { label: 'Aptis', path: '' },
+  { label: 'VSTEP', path: 'vstep/' },
+] as const;
+
+export type Exam = typeof EXAMS[number]['label'];
+
+export function examRoot(exam: Exam) {
+  return exam === 'Aptis' ? './' : '../';
+}
 
 export function ExamSwitch({ exam }: { exam: Exam }) {
+  const details = useRef<HTMLDetailsElement>(null);
+  const summary = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const closeOutside = (event: PointerEvent) => {
+      if (!details.current?.contains(event.target as Node)) details.current?.removeAttribute('open');
+    };
+    document.addEventListener('pointerdown', closeOutside);
+    return () => document.removeEventListener('pointerdown', closeOutside);
+  }, []);
+
   return (
-    <nav className="exam-switch" aria-label="Chế độ ôn luyện">
-      {(['Aptis', 'VSTEP'] as const).map((label) => label === exam ? (
-        <span key={label} aria-current="page">{label}</span>
-      ) : (
-        <a key={label} href={label === 'Aptis' ? '../' : './vstep/'} aria-label={`Chuyển sang ${label}`}>{label}</a>
-      ))}
-    </nav>
+    <details ref={details} className="exam-switch" onKeyDown={(event) => {
+      if (event.key === 'Escape' && details.current?.open) {
+        details.current.open = false;
+        summary.current?.focus();
+      }
+    }}>
+      <summary ref={summary} aria-label={`Chọn hệ thi · ${exam}`}>
+        {exam} <Icon name="down" size={15} />
+      </summary>
+      <nav aria-label="Các hệ thi" className="exam-options">
+        {EXAMS.map(({ label, path }) => (
+          <a key={label} href={examRoot(exam) + path} aria-current={label === exam ? 'page' : undefined}
+            onClick={label === exam ? (event) => {
+              event.preventDefault();
+              details.current?.removeAttribute('open');
+              summary.current?.focus();
+            } : undefined}>
+            {label}
+          </a>
+        ))}
+      </nav>
+    </details>
   );
 }
 
 export function AppBrand({ exam, onHome }: { exam: Exam; onHome?: () => void }) {
   const logo = (
     <>
-      <img src={exam === 'Aptis' ? './book.svg' : '../book.svg'} width="42" height="42" alt="" />
+      <img src={`${examRoot(exam)}book.svg`} width="42" height="42" alt="" />
       <span className="brand-label">English Everyday</span>
     </>
   );
@@ -62,12 +98,15 @@ export function AppBrand({ exam, onHome }: { exam: Exam; onHome?: () => void }) 
   ) : <div className="brand">{logo}</div>;
 }
 
-export function AppHeader({ tab, onNavigate }: { tab: Tab; onNavigate?: (id: Tab) => void }) {
+export function AppHeader({ exam, tab, onNavigate }: { exam: Exam; tab: Tab; onNavigate?: (id: Tab) => void }) {
+  const tabs = [
+    ['knowledge', 'Kiến thức'], ['home', 'Luyện tập'], ['mock', 'Thi thử'],
+    ['res', exam === 'Aptis' ? 'CEFR Level' : 'Bậc'],
+  ] as const;
   return (
     <header className="site-header">
       <div className="shell">
-        <AppBrand exam="Aptis" onHome={onNavigate && (() => onNavigate('home'))} />
-        <ExamSwitch exam="Aptis" />
+        <AppBrand exam={exam} onHome={onNavigate && (() => onNavigate('home'))} />
         {onNavigate && (
           <nav className="main-nav" aria-label="Điều hướng chính">
             {tabs.map(([id, label]) => (
@@ -78,6 +117,7 @@ export function AppHeader({ tab, onNavigate }: { tab: Tab; onNavigate?: (id: Tab
             ))}
           </nav>
         )}
+        <ExamSwitch exam={exam} />
         <div className="headerUtils">
           <FontSizeControl />
           <ThemeToggle />
@@ -87,10 +127,12 @@ export function AppHeader({ tab, onNavigate }: { tab: Tab; onNavigate?: (id: Tab
   );
 }
 
-export function PageHeader({ title, onBack }: { title: string; onBack: () => void }) {
+export function PageHeader({ title, onBack, backDisabled }: {
+  title: string; onBack: () => void; backDisabled?: boolean;
+}) {
   return (
     <div className="top row">
-      <button type="button" aria-label="Quay lại" onClick={onBack}><Icon name="back" /></button>
+      <button type="button" aria-label="Quay lại" disabled={backDisabled} onClick={onBack}><Icon name="back" /></button>
       <h1 className="grow">{title}</h1>
     </div>
   );

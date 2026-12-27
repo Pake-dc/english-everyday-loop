@@ -14,18 +14,72 @@ def load(name: str):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
-def check_meta(item: dict, ctx: str):
+GRAMMAR_BOOK_SOURCES = ("ngpgt", "egu", "destination_b2")
+
+
+def check_meta(item: dict, ctx: str, extra_sources: tuple[str, ...] = ()):
     assert isinstance(item.get("id"), str) and item["id"], f"{ctx}: thiếu id"
-    assert item.get("source") in ("own", "real"), f"{ctx}: source không hợp lệ"
+    assert item.get("source") in ("own", "real", *extra_sources), f"{ctx}: source không hợp lệ"
     assert item.get("status") in ("ready", "provisional", "draft"), f"{ctx}: status không hợp lệ"
     all_ids.append(item["id"])
+
+
+def check_grammar_theory(grammar: list[dict]):
+    if not (DATA / "grammar_theory.json").is_file():
+        return
+    lessons = load("grammar_theory.json")
+    assert isinstance(lessons, list), "grammar_theory: cần danh sách bài học"
+    topics = {
+        q["t"] for q in grammar if not q.get("duplicateOf") and
+        (q["source"] not in GRAMMAR_BOOK_SOURCES or q["status"] != "draft")
+    }
+
+    def has_text(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    for idx, lesson in enumerate(lessons):
+        ctx = f"grammar_theory[{idx}]"
+        assert isinstance(lesson, dict), f"{ctx}: bài học không hợp lệ"
+        for field in ("id", "part", "title"):
+            assert has_text(lesson.get(field)), f"{ctx}: thiếu {field}"
+        all_ids.append(lesson["id"])
+        assert lesson.get("relatedTopic") is None or (
+            has_text(lesson["relatedTopic"]) and lesson["relatedTopic"] in topics
+        ), f"{ctx}: chủ đề luyện tập không tồn tại"
+        usages = lesson.get("usages")
+        assert isinstance(usages, list) and usages, f"{ctx}: thiếu cách dùng"
+        codes = set()
+        for usage in usages:
+            assert isinstance(usage, dict), f"{ctx}: cách dùng không hợp lệ"
+            code = usage.get("code")
+            assert has_text(code) and code not in codes, f"{ctx}: mã cách dùng thiếu hoặc trùng"
+            codes.add(code)
+            assert has_text(usage.get("title")), f"{ctx}/{code}: thiếu tiêu đề"
+            example = usage.get("lead_example")
+            if example is not None:
+                assert isinstance(example, dict) and has_text(example.get("en")), f"{ctx}/{code}: ví dụ không hợp lệ"
+                assert example.get("vi") is None or has_text(example["vi"]), f"{ctx}/{code}: bản dịch không hợp lệ"
+            for table_key in ("rule_table", "pattern_table"):
+                table = usage.get(table_key)
+                if table is None:
+                    continue
+                assert isinstance(table, dict), f"{ctx}/{code}: bảng không hợp lệ"
+                columns, rows = table.get("columns"), table.get("rows")
+                assert isinstance(columns, list) and columns and all(map(has_text, columns)), f"{ctx}/{code}: cột không hợp lệ"
+                assert isinstance(rows, list) and rows and all(
+                    isinstance(row, list) and len(row) == len(columns) and all(isinstance(cell, str) for cell in row)
+                    for row in rows
+                ), f"{ctx}/{code}: số ô không khớp với cột hoặc ô không phải văn bản"
+            assert usage.get("note") is None or isinstance(usage["note"], str), f"{ctx}/{code}: ghi chú không hợp lệ"
+            summary = usage.get("summary", [])
+            assert isinstance(summary, list) and all(map(has_text, summary)), f"{ctx}/{code}: tóm tắt không hợp lệ"
 
 
 def main():
     g = load("grammar.json")
     grammar_by_id = {q["id"]: q for q in g}
     for idx, q in enumerate(g):
-        check_meta(q, f"grammar[{idx}]")
+        check_meta(q, f"grammar[{idx}]", GRAMMAR_BOOK_SOURCES)
         assert q.get("t") and q.get("q"), f"{q['id']}: thiếu t hoặc q"
         assert isinstance(q.get("o"), list) and len(q["o"]) in (3, 4), f"{q['id']}: cần 3 hoặc 4 lựa chọn"
         assert all(isinstance(v, str) and v.strip() for v in q["o"]), f"{q['id']}: lựa chọn trống"
@@ -53,6 +107,8 @@ def main():
             normalize = lambda text: re.sub(r"[\W_]+", "", text.casefold())
             assert normalize(q["q"]) == normalize(original["q"]), f"{q['id']}: câu gốc khác nội dung"
             assert normalize(q["o"][q["a"]]) == normalize(original["o"][original["a"]]), f"{q['id']}: câu gốc khác đáp án"
+
+    check_grammar_theory(g)
 
     r1 = load("reading_p1.json")
     for idx, item in enumerate(r1):

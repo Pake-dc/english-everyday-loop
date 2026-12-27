@@ -30,46 +30,43 @@
 .brand img { flex: none; }
 .brand-label { line-height: 1.12; color: var(--accent); }
 .exam-switch {
-  display: inline-flex;
-  justify-self: start;
+  position: relative;
   flex: none;
-  gap: 3px;
-  padding: 3px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--bg);
+  z-index: 11;
 }
-.exam-switch > * {
-  display: grid;
-  place-items: center;
+.exam-switch summary, .exam-options a {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
   min-height: 44px;
-  padding-inline: .9em;
-  border-radius: 14px;
+  padding-inline: .75rem;
+  border-radius: .8rem;
   font-size: .88rem;
-  font-weight: 800;
-  text-decoration: none;
+  font-weight: 700;
   color: var(--softink);
 }
-.exam-switch [aria-current] {
-  background: var(--brand);
-  color: #fff;
+.exam-switch summary {
+  list-style: none;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--bg);
 }
-.exam-switch a:hover, .exam-switch a:focus-visible { background: var(--soft); }
-@media (max-width: 1140px) {
-  .site-header .shell {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    gap: 6px 12px;
-    padding-block: 9px;
-  }
-  .site-header .brand { grid-area: 1 / 1 / 2 / 3; justify-self: start; }
-  .site-header .headerUtils { grid-area: 1 / 3; }
-  .site-header .main-nav { grid-area: 2 / 2 / 3 / 4; justify-self: end; }
-  .site-header .exam-switch { grid-area: 2 / 1; }
+.exam-switch summary::-webkit-details-marker { display: none; }
+.exam-switch[open] summary, .exam-options a:is([aria-current], :hover) {
+  background: var(--soft);
 }
-@media (max-width: 899px) {
-  .site-header .main-nav { grid-area: auto; justify-self: stretch; }
+.exam-options {
+  position: absolute;
+  top: calc(100% + .35rem);
+  right: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: .3rem;
+  min-width: max(100%, 8rem);
+  box-shadow: 0 12px 32px #101e4920;
 }
+.exam-options a { text-decoration: none; }
 .main-nav {
   display: flex;
   align-self: stretch;
@@ -88,7 +85,7 @@
   white-space: nowrap;
 }
 .main-nav button[aria-current], .main-nav button:hover { color: var(--accent); }
-.main-nav button:first-child[aria-current] svg { fill: currentColor; stroke-width: 1; }
+.main-nav button:nth-child(2)[aria-current] svg { fill: currentColor; stroke-width: 1; }
 .main-nav button[aria-current]::after {
   content: '';
   position: absolute;
@@ -294,34 +291,40 @@
   .plane { width: 10%; top: 7%; left: 44%; }
   .fox { right: 2%; width: 46%; bottom: 10%; }
 }
-@media (max-width: 899px) {
-  .shell { min-height: 68px; }
-  .main-nav {
-    background: var(--card);
-    position: fixed;
-    z-index: 10;
-    inset: auto 0 0;
+@media (max-width: 1020px) {
+  .site-header .shell {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 6px 8px;
+    padding-block: 8px;
+  }
+  .site-header .main-nav { grid-column: 2 / -1; }
+  .site-header .exam-switch { grid-column: 2; justify-self: end; }
+  .site-header .headerUtils { grid-column: 3; }
+  .site-header .shell:not(:has(.main-nav)) .exam-switch { grid-row: 1; }
+  .main-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0;
-    padding: 0 max(var(--gutter), calc((100% - 600px) / 2)) var(--sb);
-    border-top: 1px solid var(--line);
-    box-shadow: 0 -5px 20px #12255106;
   }
   .main-nav button {
     font-size: .76rem;
     flex-direction: column;
     gap: 3px;
-    height: var(--nav-height);
-    padding: 0;
+    min-height: 52px;
+    padding: 3px 0;
+    line-height: 1.2;
+    white-space: normal;
   }
-  .main-nav button[aria-current]::after { top: -1px; width: 38px; border-radius: 0 0 4px 4px; }
+  .main-nav button[aria-current]::after { bottom: 0; width: 38px; }
+}
+@media (max-width: 899px) {
   #app { padding-top: 18px; }
-  #app.with-footer { padding-bottom: calc(var(--nav-height) + var(--sb) + 22px); }
   .skillGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .section-heading { margin: 22px 0 12px; }
 }
 @media (max-width: 690px) {
+  .site-header .shell:has(.main-nav) .brand-label { display: none; }
   .brand { font-size: min(1.12rem, 4.65vw); }
   .wide-copy { display: none; }
   .compact-copy { display: block; }
@@ -384,3 +387,25 @@
   .skillGrid:not(.list) .tile-arrow { right: 10px; }
   .skillGrid { gap: 9px; }
 }
+
+/* Lý thuyết ngữ pháp dùng chung cho Aptis và VSTEP. */
+.theory-lesson .exam-icon { width: 44px; height: 44px; border-radius: 13px; }
+.theory-usage { margin-top: 1rem; }
+.theory-usage h2 { margin-top: 0; }
+.theory-usage h3 { font-size: 1rem; margin: 1rem 0 .35rem; }
+.theory-usage ul { padding-inline-start: 1.35rem; }
+.theory-example, .theory-note {
+  padding: .75rem 1rem;
+  border-radius: .75rem;
+  background: var(--soft);
+  color: var(--softink);
+}
+.theory-table { margin: 1rem 0; }
+.theory-table .score-table { min-width: 19rem; font-size: .9rem; }
+.theory-table .score-table :is(th, td) {
+  vertical-align: top;
+  text-align: start;
+  white-space: normal;
+}
+.theory-note strong { display: block; }
+.theory-practice { text-decoration: none; }
