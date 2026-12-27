@@ -9,6 +9,7 @@ export type PartCode =
   | 'l2'
   | 'l3'
   | 'l4'
+  | 'l5'
   | 'v1'
   | 'v2'
   | 'v3'
@@ -147,6 +148,21 @@ export interface ListeningP4Item extends BaseMeta {
   q: ListeningP4Sub[];
 }
 
+export interface ListeningP5Sub {
+  q: string;
+  o: string[];
+  a: number;
+  e?: string;
+}
+
+export interface ListeningP5Item extends BaseMeta {
+  t: string;
+  script: string;
+  script_vi?: string;
+  audio?: string;
+  q: ListeningP5Sub[];
+}
+
 export interface VocabSub {
   q: string;
   a: number;
@@ -267,6 +283,7 @@ export type AnyItemData =
   | ListeningP2Item
   | ListeningP3Item
   | ListeningP4Item
+  | ListeningP5Item
   | VocabItem
   | SpeakingTopicItem
   | WritingSpeakingTask

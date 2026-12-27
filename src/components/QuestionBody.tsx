@@ -1008,7 +1008,7 @@ export const QuestionBody: React.FC<{
     );
   }
 
-  if (t === 'l4') {
+  if (t === 'l4' || t === 'l5') {
     const d = it.d as ListeningP4Item;
     return (
       <>
