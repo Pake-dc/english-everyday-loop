@@ -20165,7 +20165,7 @@
       },
       {
         "code": "16.4",
-        "title": "Cụm tính từ/động từ đi với giới từ thông dụng (About, At, For, From, In, Of — phần đầu)",
+        "title": "Cụm tính từ/động từ đi với giới từ thông dụng (About, At, For, From, In)",
         "lead_example": {
           "en": "I'm interested in learning English.",
           "vi": null
@@ -20178,386 +20178,63 @@
           "rows": [
             [
               "About",
-              "be sorry/curious/careful/careless/confused/doubtful/excited/enthusiastic/sad/serious/reluctant/uneasy/worried + about st"
+              "be sorry about st (lấy làm tiếc, hối tiếc về cái gì); be curious about st (tò mò về cái gì); be careful about st (cẩn thận về cái gì); be careless about st (bất cẩn về cái gì); be confused about st (nhầm lẫn về cái gì); be doubtful about st (hoài nghi về cái gì); be excited about st (hứng thú về cái gì); be enthusiastic about st (nhiệt tình, hào hứng về cái gì); be sad about st (buồn về cái gì); be serious about (nghiêm túc về); be reluctant about st (or to do st) (ngần ngại, hững hờ với cái gì); be uneasy about st (không thoải mái); be worried about st (lo lắng về cái gì)"
             ],
             [
               "At",
-              "be amazed/amused/angry/annoyed/bad/brilliant/good/clever/efficient/expert/mad/present/skillful/surprised/quick + at st/sb"
+              "be amazed at st (kinh ngạc, sửng sốt vì cái gì); be amused at st (thích thú với cái gì); be angry at sb (tức giận với ai); be annoyed at sb (bực mình với ai); be bad at st (yếu kém về cái gì); be brilliant at (thông minh, có tài); be good/clever at st (giỏi/sắc sảo về cái gì); be efficient at st (có năng lực về cái gì); be expert at st (thành thạo về cái gì); be mad at sb (tức điên lên với ai); be present at (có mặt); be skillful at st (khéo léo về cái gì); be surprised at st (ngạc nhiên với cái gì); be quick at st (nhạy bén về cái gì / nhanh chóng làm gì)"
             ],
             [
               "For",
-              "be available/bad/good/convenient/difficult/dangerous/eager/eligible/late/liable/famous/well-known/fit/greedy/grateful/helpful/useful/necessary/perfect/qualified/ready/responsible/suitable + for st; leave for, prepare for"
-            ],
-            [
-              "For (tiếp)",
-              "be sorry for, apologize for st/doing st, thank sb for st/doing st, be useful for"
+              "be available for sth (có sẵn (cái gì)); be bad for (xấu cho); be good for (tốt cho); be convenient for (thuận lợi cho); be difficult for (khó (đối với)); be dangerous for (nguy hiểm (đối với)); be eager for (háo hức cho); be eligible for (đủ tư cách cho); be late for (trễ); be liable for sth (có trách nhiệm về pháp lý); leave for (rời đi đến); be famous/well-known for (nổi tiếng về); be fit for (thích hợp với); be greedy for (tham lam về); be grateful for sth (biết ơn về việc gì); be helpful/useful for (có ích/có lợi cho); be necessary for (cần thiết cho); be perfect for (hoàn hảo cho); be qualified for (có phẩm chất cho); be ready for sth (sẵn sàng cho việc gì); be responsible for sth (có trách nhiệm về việc gì); be suitable for (thích hợp với); be sorry for (xin lỗi / lấy làm tiếc cho); apologize for st/doing st (xin lỗi vì cái gì / vì đã làm gì); thank sb for st/doing st (cảm ơn ai vì cái gì / vì đã làm gì)"
             ],
             [
               "From",
-              "borrow st from sb/st, demand st from sb, draw st from st, emerge from st, escape from, be free from, prevent st from, protect sb/st from, prohibit sb from doing st, separate st/sb from st/sb, suffer from, be away from, be different from, be far from, be safe from, save sb/st from, result from st"
+              "borrow st from sb/st (vay mượn cái gì của ai/từ đâu); demand st from sb (đòi hỏi cái gì ở ai); draw st from st (rút cái gì ra); emerge from st (nhú lên, hiện ra từ cái gì); escape from (thoát khỏi); be free from (không bị, không phải chịu); prevent st from (ngăn cản cái gì); protect sb/st from (bảo vệ ai/cái gì khỏi); prohibit sb from doing st (cấm ai làm việc gì); separate st/sb from st/sb (tách cái gì/ai ra khỏi cái gì/ai); suffer from (chịu đựng, chịu khổ vì); be away from st/sb (xa cách cái gì/ai); be different from st (khác với cái gì); be far from sb/st (xa cách ai/cái gì); be safe from st (an toàn trước cái gì); save sb/st from (cứu ai/cái gì khỏi); result from st (là kết quả từ cái gì)"
             ],
             [
               "In",
-              "be absorbed/delight/engaged/experienced/interested/fortunate/rich/successful + in st; believe in st/sb, include st in st, indulge in st, invest st in st, be involved in st, persist in st, be deficient in st, succeed in"
-            ],
-            [
-              "Of",
-              "be ashamed/afraid/aware/capable/confident/certain/doubtful/fond + of st (danh sách còn tiếp ở các ảnh tiếp theo, chưa đọc hết trong lô ảnh này)"
+              "be absorbed in (say mê, say sưa với); believe in st/sb (tin tưởng vào cái gì/ai); delight in st (hồ hởi, thích thú về cái gì); be engaged in st (tham dự, lao vào việc gì); be experienced in st (có kinh nghiệm về cái gì); include st in st (gộp cái gì vào cái gì); indulge in st (chìm đắm, buông thả trong cái gì); be interested in st/doing st (quan tâm đến cái gì/việc gì); invest st in st (đầu tư cái gì vào cái gì); be involved in st (dính líu, tham gia vào cái gì); persist in st (kiên trì trong cái gì); be deficient in st (thiếu hụt cái gì); be fortunate in st (may mắn trong cái gì); be rich in st (dồi dào, phong phú về cái gì); be successful/succeed in (thành công trong)"
             ]
           ]
         },
-        "note": "Nội dung cụm giới từ (Chuyên đề 15) còn tiếp tục ở các ảnh sau — phần ảnh được giao cho agent này dừng lại ở đây (ảnh cuối bị cắt ở mục \"Of\"); phần tiếp theo do agent xử lý 36 ảnh còn lại phụ trách, cần ghép nối lại khi tổng hợp.",
         "summary": [
           "Đây là danh sách rất dài các cụm cố định adj/verb + giới từ — học theo cụm, không học giới từ đơn lẻ."
         ]
       },
       {
         "code": "16.5",
-        "title": "Bảng collocation tính từ/động từ đi với giới từ (ảnh nối tiếp từ phần trước, không có đầu bảng)",
+        "title": "Cụm tính từ/động từ đi với giới từ thông dụng (Of, On, To, With)",
         "lead_example": {
-          "en": "He is afraid of spiders.",
+          "en": "He is afraid of spiders. She copes with stress well.",
           "vi": null
         },
         "rule_table": {
           "columns": [
-            "Cụm từ",
-            "Nghĩa"
+            "Giới từ",
+            "Các cụm thông dụng đi kèm"
           ],
           "rows": [
             [
-              "To be ashamed of",
-              "xấu hổ về..."
+              "Of",
+              "be ashamed of (xấu hổ về); be afraid of (sợ, e ngại); be ahead of (trước, dẫn trước); be aware of (nhận thức được); be capable of (có khả năng); be confident of (tự tin về); be certain of (chắc chắn về); be doubtful of (nghi ngờ về); be fond of (thích); be full of (đầy); be hopeful of (hy vọng về); be independent of (độc lập với); be proud of (tự hào về); be jealous of (ganh tỵ với); be guilty of (phạm tội về, có tội); be innocent of (vô tội); remind sb of (gợi cho ai nhớ tới); be sick of (chán nản về); be scared of (sợ hãi); be short of (thiếu); be suspicious of (nghi ngờ về); be joyful of (vui mừng về); be typical of (tiêu biểu, điển hình cho); be tired of (mệt mỏi, chán với); be terrified of (khiếp sợ về)"
             ],
             [
-              "To be afraid of",
-              "sợ, e ngại..."
+              "On",
+              "be dependent on / depend on st/sb (lệ thuộc vào cái gì/ai); be keen on st (mê cái gì); be based on st (dựa trên, dựa vào)"
             ],
             [
-              "To be ahead of",
-              "trước"
+              "To",
+              "be able to (có thể); be acceptable to (có thể chấp nhận được); be accessible to (có thể tiếp cận được); be accustomed to (quen với); be agreeable to (có thể đồng ý); be addicted to (đam mê, nghiện); be available to sb (sẵn có cho ai); be clear to (rõ ràng đối với); be contrary to (trái ngược, đối lập với); be delightful to sb (thú vị đối với ai); be equal to (tương đương với); be exposed to (bị phơi bày, để lộ trước); be familiar to sb (quen thuộc đối với ai); be favorable to (tán thành, ủng hộ); be grateful to sb (biết ơn ai); be harmful to sb/st (có hại cho ai/cái gì); be important to (quan trọng đối với); be indifferent to (bàng quan, thờ ơ với); be identical to (giống hệt); be kind to sb (tốt bụng với ai); be kind of sb (là lòng tốt của ai (khi khen hành động)); be likely to (có khả năng, có thể); be lucky to (may mắn); be loyal to (chung thủy, trung thành với); be necessary to sth/sb (cần thiết cho việc gì/cho ai); be next to (kế bên, cạnh); be open to (cởi mở với); be opposed to (phản đối); be pleasant to (dễ chịu, hài lòng đối với); be preferable to (đáng thích hơn so với); be profitable to (có lợi cho); be responsible to sb (có trách nhiệm với ai); be rude to (thô lỗ, cộc cằn với); be similar to (giống, tương tự); be useful to sb (có ích cho ai); be willing to (sẵn lòng)"
             ],
             [
-              "To be aware of",
-              "nhận thức"
-            ],
-            [
-              "To be capable of",
-              "có khả năng"
-            ],
-            [
-              "To be confident of",
-              "tự tin"
-            ],
-            [
-              "To be certain of",
-              "chắc chắn về"
-            ],
-            [
-              "To be doubtful of",
-              "nghi ngờ"
-            ],
-            [
-              "To be fond of",
-              "thích"
-            ],
-            [
-              "To be full of",
-              "đầy"
-            ],
-            [
-              "To be hopeful of",
-              "hy vọng"
-            ],
-            [
-              "To be independent of",
-              "độc lập"
-            ],
-            [
-              "To be proud of",
-              "tự hào"
-            ],
-            [
-              "To be jealous of",
-              "ganh tỵ với"
-            ],
-            [
-              "To be guilty of",
-              "phạm tội về, có tội"
-            ],
-            [
-              "To be innocent of",
-              "vô tội"
-            ],
-            [
-              "To remind sb of",
-              "gợi cho ai nhớ tới"
-            ],
-            [
-              "To be sick of",
-              "chán nản về"
-            ],
-            [
-              "To be scared of",
-              "sợ hãi"
-            ],
-            [
-              "To be short of",
-              "thiếu"
-            ],
-            [
-              "To be suspicious of",
-              "nghi ngờ về"
-            ],
-            [
-              "To be joyful of",
-              "vui mừng về"
-            ],
-            [
-              "To be typical of",
-              "tiêu biểu, điển hình"
-            ],
-            [
-              "To be tired of",
-              "mệt mỏi"
-            ],
-            [
-              "To be terrified of",
-              "khiếp sợ về"
-            ],
-            [
-              "To be dependent/depend on st/sb",
-              "lệ thuộc vào cái gì /vào ai"
-            ],
-            [
-              "To be keen on st",
-              "mê cái gì"
-            ],
-            [
-              "To be based on st",
-              "dựa trên, dựa vào"
-            ],
-            [
-              "To be able to",
-              "có thể"
-            ],
-            [
-              "To be acceptable to",
-              "có thể chấp nhận"
-            ],
-            [
-              "To be accessible to",
-              "có thể kết nối, tiếp cận"
-            ],
-            [
-              "To be accustomed to",
-              "quen với"
-            ],
-            [
-              "To be agreeable to",
-              "có thể đồng ý"
-            ],
-            [
-              "To be addicted to",
-              "đam mê"
-            ],
-            [
-              "To be available to sb",
-              "sẵn cho ai"
-            ],
-            [
-              "To be clear to",
-              "rõ ràng"
-            ],
-            [
-              "To be contrary to",
-              "trái lại, đối lập"
-            ],
-            [
-              "To be delightful to sb",
-              "thú vị đối với ai"
-            ],
-            [
-              "To be equal to",
-              "tương đương với"
-            ],
-            [
-              "To be exposed to",
-              "phơi bày, để lộ"
-            ],
-            [
-              "To be familiar to sb",
-              "quen thuộc đối với ai"
-            ],
-            [
-              "To be favorable to",
-              "tán thành, ủng hộ"
-            ],
-            [
-              "To be grateful to sb",
-              "biết ơn ai"
-            ],
-            [
-              "To be harmful to sb/st",
-              "có hại cho ai (cho cái gì)"
-            ],
-            [
-              "To be important to",
-              "quan trọng"
-            ],
-            [
-              "To be indifferent to",
-              "bàng quan, thờ ơ"
-            ],
-            [
-              "To be identical to",
-              "giống hệt"
-            ],
-            [
-              "To be kind to sb",
-              "tốt với ai"
-            ],
-            [
-              "To be kind of sb",
-              "lòng tốt của ai"
-            ],
-            [
-              "To be likely to",
-              "có thể"
-            ],
-            [
-              "To be lucky to",
-              "may mắn"
-            ],
-            [
-              "To be loyal to",
-              "chung thủy với"
-            ],
-            [
-              "To be necessary to sth/sb",
-              "cần thiết cho việc gì / cho ai"
-            ],
-            [
-              "To be next to",
-              "kế bên"
-            ],
-            [
-              "To be open to",
-              "cởi mở"
-            ],
-            [
-              "To be opposed to",
-              "phản đối"
-            ],
-            [
-              "To be pleasant to",
-              "hài lòng"
-            ],
-            [
-              "To be preferable to",
-              "đáng thích hơn"
-            ],
-            [
-              "To be profitable to",
-              "có lợi"
-            ],
-            [
-              "To be responsible to sb",
-              "có trách nhiệm với ai"
-            ],
-            [
-              "To be rude to",
-              "thô lỗ, cộc cằn"
-            ],
-            [
-              "To be similar to",
-              "giống, tương tự"
-            ],
-            [
-              "To be useful to sb",
-              "có ích cho ai"
-            ],
-            [
-              "To be willing to",
-              "sẵn lòng"
-            ],
-            [
-              "To be acquainted with",
-              "quen biết, quen thân"
-            ],
-            [
-              "To be angry with sb",
-              "tức giận với ai"
-            ],
-            [
-              "To be busy with st",
-              "bận với cái gì"
-            ],
-            [
-              "To be bored with",
-              "chán ngán, chán ngấy"
-            ],
-            [
-              "To be fed up with",
-              "kiên trì chung thủy với cái gì"
-            ],
-            [
-              "To be consistent with st",
-              "hài lòng với"
-            ],
-            [
-              "To be content with st",
-              "đầy, đông đúc"
-            ],
-            [
-              "To be satisfied with",
-              "bao phủ với"
-            ],
-            [
-              "To be crowded with",
-              "đương đầu với"
-            ],
-            [
-              "To be covered with",
-              "xử lí, giải quyết với"
-            ],
-            [
-              "To cope with",
-              "thất vọng với"
-            ],
-            [
-              "To deal with",
-              "thân thiện với"
-            ],
-            [
-              "To be disappointed with",
-              "kiên trì với cái gì"
-            ],
-            [
-              "To be friendly to",
-              "có ấn tượng /xúc động với"
-            ],
-            [
-              "To be patient with st",
-              "phổ biến quen thuộc"
-            ],
-            [
-              "To be impressed with/by",
-              "có vấn đề"
-            ],
-            [
-              "To be popular with",
-              ""
-            ],
-            [
-              "To be wrong with",
-              ""
+              "With",
+              "be acquainted with (quen biết, quen thân); be angry with sb (tức giận với ai); be busy with st (bận với cái gì); be bored with (chán ngán, chán ngấy); be fed up with (chán ngấy, ngán đến tận cổ); be consistent with st (nhất quán, phù hợp với cái gì); be content with st (hài lòng, bằng lòng với cái gì); be satisfied with (hài lòng, thỏa mãn với); be crowded with (đông đúc, chật ních); be covered with (được bao phủ bởi); cope with (đối phó, đương đầu với); deal with (giải quyết, xử lý); be disappointed with (thất vọng về); be friendly to/towards sb (thân thiện, gần gũi với ai); be patient with st (kiên nhẫn với); be impressed with/by (ấn tượng với); be popular with (được yêu thích, phổ biến với); be wrong with (có vấn đề, trục trặc với)"
             ]
           ]
         },
-        "note": "Đây là phần tiếp nối của một bảng cụm tính từ/động từ đi với giới từ (of, on, to, with) đã bắt đầu từ ảnh trước (do agent khác xử lý) — không có tiêu đề CHUYÊN ĐỀ riêng trong ảnh này. Một vài dòng cuối bảng (to be popular with, to be wrong with) không có nghĩa đi kèm rõ trong ảnh gốc nên để trống.",
         "summary": [
-          "Ghi nhớ các cụm tính từ/động từ cố định với giới từ of, on, to, with theo từng nhóm.",
-          "Đây là phần nối tiếp — cần ghép với phần đầu (do agent xử lý 36 ảnh đầu) để có bảng đầy đủ."
+          "Tiếp nối bảng cụm từ cố định với giới từ — phần Of, On, To, With."
         ]
       }
     ],

@@ -47,7 +47,7 @@ export const PART_META: Record<PartCode, PartMeta> = {
   l2: { k: 'l', n: 'Part 2 · Ghép thông tin', def: 2, min: 3, hasOwn: true },
   l3: { k: 'l', n: 'Part 3 · Ghép ý kiến', def: 1, min: 4, hasOwn: true },
   l4: { k: 'l', n: 'Part 4 · Nghe hiểu độc thoại', def: 1, min: 5, hasOwn: true },
-  l5: { k: 'l', n: 'Mở rộng · Nghe nâng cao B2-C1 (sưu tầm Chuyên Anh, HSG)', def: 1, min: 5, hasOwn: true },
+  l5: { k: 'l', n: 'Mở rộng · Nghe nâng cao', def: 1, min: 5, hasOwn: true },
   v1: { k: 'v', n: 'Phần 1 · Ghép từ', def: 1, min: 3, hasOwn: true },
   v2: { k: 'v', n: 'Phần 2 · Hoàn thành định nghĩa', def: 1, min: 3, hasOwn: true },
   v3: { k: 'v', n: 'Phần 3 · Hoàn thành câu', def: 1, min: 3, hasOwn: true },
