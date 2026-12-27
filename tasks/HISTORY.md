@@ -7,6 +7,31 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-27** — Đợt 49b (áp dụng bản thiết kế lại mục Kiến thức do chủ dự án gửi,
+  `english-everyday-kien-thuc.zip`):
+  - Chủ dự án gửi 1 bản zip chứa `grammar_theory.json` + `GrammarTheory.tsx/css` đã được biên tập lại
+    thủ công cho 94/183 bài: gộp các bài gần giống nhau (vd gt_01+gt_02 "Đại từ chủ ngữ"+"Đại từ tân
+    ngữ" → 1 bài 2 tab "Làm chủ ngữ/Làm tân ngữ"), đổi tên lại 11 "Phần" gộp thành 4 "Chặng" học
+    (Lấy gốc → Diễn đạt rõ hơn → Câu dài và ôn thi → Tra cứu), thêm field mới `desc` (mô tả ngắn),
+    `level` (A1-A2/B1/B2), `focus` (nhãn "Trọng tâm"), `moreTopics` (nối nhiều chủ đề luyện tập), và
+    component mới có bộ lọc theo cấp độ + khung "Dùng khi thi" cho mỗi Phần.
+  - 89 bài còn lại (chưa được chủ dự án biên tập trong zip, thuộc 3 nguồn sách + ảnh "kien thuc" cũ)
+    được tôi **tự remap `part`** sang đúng 1 trong 11 Phần mới theo nội dung (không đổi `id`/`usages`/
+    `relatedTopic`, không tự thêm `desc/level/focus` vì cần biên tập thủ công như 94 bài kia — việc đó
+    để lại cho đợt sau nếu chủ dự án muốn). Nhờ `GrammarTheory.tsx` có cơ chế "Phần khác" tự động cho
+    `part` lạ, đã xác nhận với mapping này **không bài nào rơi vào "Phần khác"** — cả 183 bài đều có vị
+    trí rõ ràng trong 11 Phần mới.
+  - Phát hiện và sửa lỗi: 30 giá trị `moreTopics` trong file zip ghi sai thứ tự tiền tố ("X · Nâng
+    cao" thay vì đúng quy ước "Nâng cao · X"), khiến nút "Luyện tập: ..." sẽ không mở được chủ đề nào;
+    đã map lại đúng theo tên chủ đề thật trong `grammar.json`, bỏ đúng 1 trường hợp không có bản tên
+    chủ đề khớp hoàn toàn (`kt_02`, "Nâng cao · Phối thì" chỉ tồn tại dạng "· Bộ 1/2/3").
+  - QC: `tools/check_data.py`, `tsc`, `build`, `test:regression`, `test:vstep` đều PASS; chụp ảnh thật
+    qua CDP (390×844) xác nhận: danh sách theo Chặng hiển thị đúng, bài gộp có tab chuyển dạng hoạt
+    động, bài không có `desc/level` (thuộc nhóm remap) không vỡ giao diện, bộ lọc theo cấp độ hoạt
+    động đúng kể cả khi nhiều bài không có `level`.
+
+---
+
 - **2026-12-27** — Đợt 48 (3 agent song song + QC trực tiếp, theo phản hồi chủ dự án kèm ảnh chụp
   "nhiều nội dung trùng nhau và trình bày lộn xộn, khó biết đang học gì, học từ đâu"):
   - **Gộp 20 cụm bài lý thuyết bị tách nhỏ** (nguồn English Grammar in Use chia 1 chủ đề thành

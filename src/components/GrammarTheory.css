@@ -1,0 +1,68 @@
+/* Màn Kiến thức: lộ trình học ngữ pháp dùng chung cho Aptis và VSTEP. */
+.theory-guide { margin: 0 0 1rem; padding-inline-start: 1.2rem; color: var(--mute); font-size: .92rem; }
+.theory-guide li { margin: .25rem 0; }
+.theory-stage > h2 { margin-bottom: .15rem; }
+.theory-stage > .m { margin: 0 0 .75rem; }
+
+.card.theory-part { padding: 0; overflow: hidden; }
+.theory-part-head {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: .9rem 1.1rem;
+  text-align: start;
+}
+.theory-part-head strong, .theory-row strong { display: block; line-height: 1.35; }
+.theory-part-head svg { flex: none; transition: transform .2s; }
+.theory-part-head[aria-expanded='true'] svg { transform: rotate(90deg); }
+.theory-exam {
+  margin: 0;
+  padding: .65rem 1.1rem;
+  background: var(--soft);
+  color: var(--softink);
+  font-size: .86rem;
+}
+
+.theory-row {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  width: 100%;
+  min-height: 44px;
+  padding: .8rem 1.1rem;
+  border-top: 1px solid var(--line);
+  text-align: start;
+  scroll-margin-top: 6rem;
+}
+.theory-num {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 2.1rem;
+  height: 2.1rem;
+  border-radius: .7rem;
+  background: var(--soft);
+  color: var(--softink);
+  font-size: .86rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.theory-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .4rem; }
+.theory-tags .tag { padding: .15rem .55rem; font-size: .74rem; }
+
+.theory-legend summary { min-height: 1.6rem; font-weight: 700; cursor: pointer; }
+.theory-legend dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem .9rem; margin: .75rem 0 0; }
+.theory-legend dt { font-weight: 700; }
+.theory-legend dd { margin: 0; }
+
+.theory-table .score-table :is(th, td) { overflow-wrap: break-word; }
+.theory-desc { margin: .35rem 0 1rem; }
+.theory-next { display: grid; gap: .6rem; margin-top: 1rem; }
+.theory-next .card { margin: 0; }
+.theory-next .m { display: block; }
+
+@media (prefers-reduced-motion: reduce) {
+  .theory-part-head svg { transition: none; }
+}
