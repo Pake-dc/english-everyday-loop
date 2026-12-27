@@ -409,3 +409,31 @@
 }
 .theory-note strong { display: block; }
 .theory-practice { text-decoration: none; }
+.usage-group-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  background: color-mix(in srgb, var(--line) 70%, var(--bg));
+  border-radius: 1rem;
+  padding: .35rem;
+  margin: .4rem 0 .9rem;
+}
+.usage-group-tabs button {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: max(40px, 2.5rem);
+  font-weight: 700;
+  font-size: .8rem;
+  color: var(--mute);
+  border-radius: .75rem;
+  padding: .3rem .7rem;
+  white-space: normal;
+  line-height: 1.3;
+  text-align: center;
+  transition: color .25s var(--ease), background-color .25s var(--ease), box-shadow .25s var(--ease);
+}
+.usage-group-tabs button.sel {
+  color: var(--ink);
+  background: var(--card);
+  box-shadow: var(--sh), inset 0 1px 0 rgba(255, 255, 255, .4);
+}

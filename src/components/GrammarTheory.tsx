@@ -19,6 +19,7 @@ interface Lesson {
     pattern_table?: RuleTable | null;
     note?: string | null;
     summary?: string[];
+    group?: string;
   }[];
 }
 
@@ -48,6 +49,7 @@ export function GrammarTheory({ exam, onPractice }: {
   const [retry, setRetry] = useState(0);
   const [opening, setOpening] = useState(false);
   const [practiceError, setPracticeError] = useState('');
+  const [activeGroup, setActiveGroup] = useState<string | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -69,15 +71,40 @@ export function GrammarTheory({ exam, onPractice }: {
 
   if (lesson) {
     const topic = lesson.relatedTopic;
+    const groups: string[] = [];
+    for (const usage of lesson.usages) {
+      if (usage.group && !groups.includes(usage.group)) groups.push(usage.group);
+    }
+    const hasGroups = groups.length >= 2;
+    const selectedGroup = hasGroups ? (activeGroup && groups.includes(activeGroup) ? activeGroup : groups[0]) : null;
+    const visibleUsages = hasGroups
+      ? lesson.usages.filter((usage) => usage.group === selectedGroup)
+      : lesson.usages;
     return (
       <article className="grammar-theory">
         <PageHeader title={lesson.title} backDisabled={opening} onBack={() => {
           setLesson(null);
           setPracticeError('');
+          setActiveGroup(null);
           window.scrollTo(0, 0);
         }} />
         <p className="m">{lesson.part}</p>
-        {lesson.usages.map((usage) => (
+        {hasGroups && (
+          <div className="usage-group-tabs" role="group" aria-label="Chọn dạng">
+            {groups.map((group) => (
+              <button
+                key={group}
+                type="button"
+                className={group === selectedGroup ? 'sel' : ''}
+                aria-pressed={group === selectedGroup}
+                onClick={() => setActiveGroup(group)}
+              >
+                {group}
+              </button>
+            ))}
+          </div>
+        )}
+        {visibleUsages.map((usage) => (
           <section key={usage.code} className="card theory-usage">
             <h2>{usage.title}</h2>
             {usage.lead_example && (
@@ -143,6 +170,7 @@ export function GrammarTheory({ exam, onPractice }: {
             <button key={item.id} type="button" className="card theory-lesson" onClick={() => {
               setOpening(false);
               setLesson(item);
+              setActiveGroup(null);
               window.scrollTo(0, 0);
             }}>
               <span className="exam-icon"><Icon name="knowledge" /></span>

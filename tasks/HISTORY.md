@@ -7,6 +7,23 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-27** — Đợt 48 (3 agent song song + QC trực tiếp, theo phản hồi chủ dự án kèm ảnh chụp
+  "nhiều nội dung trùng nhau và trình bày lộn xộn, khó biết đang học gì, học từ đâu"):
+  - **Gộp 20 cụm bài lý thuyết bị tách nhỏ** (nguồn English Grammar in Use chia 1 chủ đề thành
+    nhiều Unit đánh số "The (1)/(2)/(3)/(4)", "Present Perfect (1)/(2)", "Should (1)/(2)"...) —
+    214 bài → 183 bài, không mất nội dung (chỉ nối usages, không xoá).
+  - **Thêm nút chuyển "Dạng"**: khi 1 bài có nhiều nhóm nội dung (field `usage.group` mới, optional),
+    `GrammarTheory.tsx` hiện thanh tab để bấm chuyển qua lại thay vì xem hết 1 trang dài. Bài không
+    chia nhóm giữ nguyên behavior cũ. `tools/check_data.py` validate thêm field `group`.
+  - QC phát hiện lỗi thật: CSS `.usage-group-tabs button` dùng `white-space: nowrap` khiến nhãn
+    nhóm dài (ví dụ "School/prison/hospital/church/bed/work/home: khái niệm chung...") tràn ra
+    ngoài khung ở màn hình hẹp — tự sửa thành `white-space: normal` + `min-width: 0` để chữ xuống
+    dòng trong nút, xác nhận lại bằng ảnh chụp thật (CDP mobile emulation 390px).
+  - **Khảo sát sách "Sách 166 đề Listening.pdf"** (398 trang, 166 đề thi Chuyên Anh/HSG B2-C1):
+    xác nhận sách **không có transcript và không có file audio** đi kèm (chỉ ghi tên file mp3 gốc,
+    không tồn tại trên máy) — không trích xuất nội dung để tránh bịa transcript, báo cáo đầy đủ ở
+    `tasks/dot48-sach-166-de-listening-khao-sat.md`, chờ chủ dự án quyết định hướng xử lý.
+
 - **2026-12-27** — Đợt 47 (Claude Code, trực tiếp theo yêu cầu chủ dự án). Gộp toàn bộ nội dung
   nháp của đợt 47 vào dữ liệu thật và deploy:
   - `public/data/grammar_theory.json` (mới): gộp 214 bài lý thuyết từ 5 nguồn (gt_ 41 bài sách

@@ -73,6 +73,8 @@ def check_grammar_theory(grammar: list[dict]):
             assert usage.get("note") is None or isinstance(usage["note"], str), f"{ctx}/{code}: ghi chú không hợp lệ"
             summary = usage.get("summary", [])
             assert isinstance(summary, list) and all(map(has_text, summary)), f"{ctx}/{code}: tóm tắt không hợp lệ"
+            group = usage.get("group")
+            assert group is None or has_text(group), f"{ctx}/{code}: nhãn nhóm (group) không hợp lệ"
 
 
 def main():

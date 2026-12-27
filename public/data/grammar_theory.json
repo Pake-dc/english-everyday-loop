@@ -1979,7 +1979,7 @@
   {
     "id": "egu_68",
     "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "Countable and uncountable nouns (1)",
+    "title": "Danh từ đếm được và không đếm được",
     "relatedTopic": null,
     "usages": [
       {
@@ -2012,7 +2012,8 @@
         "note": null,
         "summary": [
           "Danh từ đếm được: có số ít/số nhiều, đếm được. Danh từ không đếm được: chỉ một dạng, không đếm trực tiếp."
-        ]
+        ],
+        "group": "Đếm được và không đếm được: khái niệm cơ bản"
       },
       {
         "code": "68.2",
@@ -2039,7 +2040,8 @@
         "summary": [
           "Danh từ đếm được số ít luôn cần a/an/the/my... đi kèm.",
           "Danh từ không đếm được không dùng với a/an, có thể đứng một mình hoặc với a... of."
-        ]
+        ],
+        "group": "Đếm được và không đếm được: khái niệm cơ bản"
       },
       {
         "code": "68.3",
@@ -2068,16 +2070,9 @@
         "note": null,
         "summary": [
           "many/few đi với danh từ đếm được số nhiều; much/little đi với danh từ không đếm được."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_69",
-    "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "Countable and uncountable nouns (2)",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Đếm được và không đếm được: khái niệm cơ bản"
+      },
       {
         "code": "69.1",
         "title": "Một từ có thể vừa đếm được vừa không đếm được, với nghĩa khác nhau",
@@ -2113,7 +2108,8 @@
         "note": null,
         "summary": [
           "Nhiều danh từ có cả dạng đếm được và không đếm được với nghĩa khác nhau tùy ngữ cảnh."
-        ]
+        ],
+        "group": "Một từ vừa đếm được vừa không đếm được, đồ uống và ngoại lệ"
       },
       {
         "code": "69.2",
@@ -2127,7 +2123,8 @@
         "note": null,
         "summary": [
           "Đồ uống thường không đếm được, nhưng khi gọi theo cốc/ly có thể dùng như danh từ đếm được."
-        ]
+        ],
+        "group": "Một từ vừa đếm được vừa không đếm được, đồ uống và ngoại lệ"
       },
       {
         "code": "69.3",
@@ -2165,7 +2162,8 @@
         "note": "Không dùng a/an, không có dạng số nhiều với các danh từ này.",
         "summary": [
           "Một số danh từ luôn không đếm được trong tiếng Anh dù có vẻ đếm được trong tiếng Việt: advice, news, furniture, luggage, weather, information..."
-        ]
+        ],
+        "group": "Một từ vừa đếm được vừa không đếm được, đồ uống và ngoại lệ"
       }
     ]
   },
@@ -2406,7 +2404,7 @@
   {
     "id": "egu_72",
     "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "The (1) — The với vật duy nhất, the same, the cinema",
+    "title": "Mạo từ THE (the xác định)",
     "relatedTopic": "Mạo từ",
     "usages": [
       {
@@ -2439,7 +2437,8 @@
         "note": "The dùng khi vật được nói đến là duy nhất (the sun, the world, the capital...). So sánh với a/an khi nói vật đó thuộc loại gì: The sun is a star.",
         "summary": [
           "Vật duy nhất: the. Nói vật đó thuộc loại nào: a/an."
-        ]
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
       },
       {
         "code": "72.2",
@@ -2475,7 +2474,8 @@
         "summary": [
           "the sky/the sea/the ground/the country/the environment: luôn có the.",
           "space (vũ trụ): không the. the space (khoảng trống cụ thể): có the."
-        ]
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
       },
       {
         "code": "72.3",
@@ -2501,7 +2501,8 @@
         "note": null,
         "summary": [
           "the same: luôn có the."
-        ]
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
       },
       {
         "code": "72.4",
@@ -2540,7 +2541,8 @@
         "summary": [
           "(go to) the cinema/the theatre: luôn có the.",
           "the radio (phương tiện): có the. television (phương tiện): không the. Máy cụ thể: a/the như vật thể."
-        ]
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
       },
       {
         "code": "72.5",
@@ -2572,7 +2574,8 @@
         "note": "Tên các bữa ăn không dùng the, trừ khi có tính từ mô tả đứng trước (a very nice lunch).",
         "summary": [
           "breakfast/lunch/dinner: không the. Có tính từ trước: dùng a."
-        ]
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
       },
       {
         "code": "72.6",
@@ -2601,16 +2604,9 @@
         "note": null,
         "summary": [
           "Danh từ + số (Platform/Room/page/Section...): không dùng the."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_73",
-    "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "The (2) — School/prison/hospital/church/bed/work/home: khái niệm chung và địa điểm cụ thể",
-    "relatedTopic": "Mạo từ",
-    "usages": [
+        ],
+        "group": "The với vật duy nhất, the same, the cinema"
+      },
       {
         "code": "73.1",
         "title": "School: không the khi nói đến việc học, có the khi nói đến tòa nhà/trường cụ thể",
@@ -2639,7 +2635,8 @@
         "summary": [
           "go to school/at school: khái niệm học hành (không the).",
           "go to the school/at the school: tòa nhà trường cụ thể (có the)."
-        ]
+        ],
+        "group": "School/prison/hospital/church/bed/work/home: khái niệm chung và địa điểm cụ thể"
       },
       {
         "code": "73.2",
@@ -2684,7 +2681,8 @@
         "summary": [
           "Không the: đúng chức năng thông thường của nơi đó (tù nhân/bệnh nhân/sinh viên/giáo dân).",
           "Có the: chỉ tòa nhà/nơi chốn cụ thể, không đúng vai trò thông thường."
-        ]
+        ],
+        "group": "School/prison/hospital/church/bed/work/home: khái niệm chung và địa điểm cụ thể"
       },
       {
         "code": "73.3",
@@ -2725,7 +2723,8 @@
         "note": "Go to bed/at work/go home... không dùng the vì đây là cách diễn đạt cố định về hoạt động, không chỉ vật thể cụ thể. Chỉ dùng the cho bed khi nói đến chính cái giường như một đồ vật (sat down on the bed).",
         "summary": [
           "go to bed/go to work/go home/at home: không dùng the."
-        ]
+        ],
+        "group": "School/prison/hospital/church/bed/work/home: khái niệm chung và địa điểm cụ thể"
       },
       {
         "code": "73.4",
@@ -2755,16 +2754,9 @@
         "summary": [
           "at sea/go to sea: đang/đi một chuyến hải trình (không the).",
           "the sea: biển như địa điểm (có the)."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_74",
-    "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "The (3) — Nói chung chung (không the) và nói cụ thể (có the)",
-    "relatedTopic": "Mạo từ",
-    "usages": [
+        ],
+        "group": "School/prison/hospital/church/bed/work/home: khái niệm chung và địa điểm cụ thể"
+      },
       {
         "code": "74.1",
         "title": "Không dùng the khi nói về vật/việc/người một cách chung chung",
@@ -2813,7 +2805,8 @@
         "note": "Khi nói về một sự vật, sự việc hoặc con người theo nghĩa chung chung (toàn bộ loại đó, không chỉ riêng cái nào), không dùng the. Áp dụng với danh từ số nhiều, danh từ không đếm được, tên môn học/môn thể thao/ngôn ngữ/đồ ăn theo quốc gia.",
         "summary": [
           "Nói chung chung về cả loại/khái niệm: không dùng the."
-        ]
+        ],
+        "group": "Nói chung chung (không the) và nói cụ thể (có the)"
       },
       {
         "code": "74.2",
@@ -2857,7 +2850,8 @@
         "note": "So sánh cùng một danh từ ở hai cách dùng: không the khi nói chung chung, có the khi chỉ rõ một nhóm/vật cụ thể đã được xác định trong ngữ cảnh.",
         "summary": [
           "Cùng một danh từ: không the (nghĩa chung) ↔ có the (chỉ rõ đối tượng cụ thể)."
-        ]
+        ],
+        "group": "Nói chung chung (không the) và nói cụ thể (có the)"
       },
       {
         "code": "74.3",
@@ -2892,16 +2886,9 @@
         "note": "Ngay cả khi thêm tính từ mô tả hoặc mệnh đề bổ nghĩa, danh từ vẫn có thể mang nghĩa khái quát (không the) nếu ý người nói vẫn là nói chung về một loại/nhóm; chỉ dùng the khi thực sự chỉ đến một đối tượng cụ thể, xác định.",
         "summary": [
           "Thêm tính từ/mệnh đề bổ nghĩa chưa chắc đã cần the — vẫn xét ý người nói là khái quát hay cụ thể."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_75",
-    "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "The (4) — The + danh từ số ít chỉ cả loài/loại, the + tính từ, the + quốc tịch",
-    "relatedTopic": "Mạo từ",
-    "usages": [
+        ],
+        "group": "Nói chung chung (không the) và nói cụ thể (có the)"
+      },
       {
         "code": "75.1",
         "title": "The + danh từ số ít để nói về cả một loài/loại (động vật, máy móc, nhạc cụ)",
@@ -2939,7 +2926,8 @@
         "summary": [
           "The + danh từ số ít: nói về cả một loài/loại (động vật, máy móc, nhạc cụ).",
           "Man (loài người): không dùng the."
-        ]
+        ],
+        "group": "The + danh từ số ít chỉ cả loài/loại, the + tính từ, the + quốc tịch"
       },
       {
         "code": "75.2",
@@ -2988,7 +2976,8 @@
         "note": "The + tính từ (không kèm danh từ) luôn mang nghĩa số nhiều, chỉ một nhóm người có đặc điểm đó. Không nói 'a young' hay 'the youngs' — phải nói 'a young man', và vẫn giữ 'the young' (không thêm -s).",
         "summary": [
           "The + tính từ = nhóm người có đặc điểm đó, luôn số nhiều, không thêm -s."
-        ]
+        ],
+        "group": "The + danh từ số ít chỉ cả loài/loại, the + tính từ, the + quốc tịch"
       },
       {
         "code": "75.3",
@@ -3036,14 +3025,15 @@
         "note": "The + tính từ quốc tịch (the French, the English...) mang nghĩa số nhiều, chỉ người dân cả nước; không nói 'a French' mà phải nói 'a French man'.",
         "summary": [
           "The + tính từ quốc tịch: toàn thể người dân nước đó, số nhiều, không thêm -s."
-        ]
+        ],
+        "group": "The + danh từ số ít chỉ cả loài/loại, the + tính từ, the + quốc tịch"
       }
     ]
   },
   {
     "id": "egu_76",
     "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "Names with and without the (1) — Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu",
+    "title": "Tên riêng: dùng và không dùng THE",
     "relatedTopic": "Mạo từ",
     "usages": [
       {
@@ -3099,7 +3089,8 @@
         "summary": [
           "Tên người, lục địa, quốc gia, bang, đảo, thành phố, núi: không the.",
           "Tên có Republic/Kingdom/States: có the (the USA, the UK)."
-        ]
+        ],
+        "group": "Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu"
       },
       {
         "code": "76.2",
@@ -3134,7 +3125,8 @@
         "note": "Chức danh + tên riêng (Doctor Johnson), hoặc Mount/Lake + tên riêng ngọn núi/hồ không dùng the; nhưng danh từ chung (the doctor, the lake) vẫn dùng the bình thường.",
         "summary": [
           "Chức danh/Mount/Lake + tên riêng: không the. Danh từ chung tương ứng: có the."
-        ]
+        ],
+        "group": "Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu"
       },
       {
         "code": "76.3",
@@ -3180,7 +3172,8 @@
         "note": null,
         "summary": [
           "Tên riêng đại dương/biển/sông/kênh đào: luôn có the."
-        ]
+        ],
+        "group": "Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu"
       },
       {
         "code": "76.4",
@@ -3222,7 +3215,8 @@
         "note": "Chú ý: đỉnh núi cụ thể (Mont Blanc) không có the dù nằm trong dãy núi (the Alps) có the.",
         "summary": [
           "Tên gia đình/quốc gia quần đảo/dãy núi ở dạng số nhiều: có the."
-        ]
+        ],
+        "group": "Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu"
       },
       {
         "code": "76.5",
@@ -3267,16 +3261,9 @@
         "note": "Trên bản đồ, tên địa danh không đi kèm the.",
         "summary": [
           "the north/south (of...): có the. northern/southern + địa danh, hoặc north/south + tên riêng: không the."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_77",
-    "part": "Phần 2: Danh từ, mạo từ và lượng từ",
-    "title": "Names with and without the (2) — Tên đường phố, công trình, tổ chức, công ty",
-    "relatedTopic": "Mạo từ",
-    "usages": [
+        ],
+        "group": "Tên riêng địa lý: lục địa, quốc gia, núi, sông, quốc hiệu"
+      },
       {
         "code": "77.1",
         "title": "Không dùng the với hầu hết tên đường phố, công viên, và công trình hai từ kiểu Tên riêng + danh từ",
@@ -3307,7 +3294,8 @@
         "note": "Công trình có tên dạng [Tên riêng người/địa điểm] + [danh từ loại công trình] thường không dùng the. Đây chỉ là quy tắc chung, vẫn có ngoại lệ.",
         "summary": [
           "Hầu hết tên đường phố, công viên, công trình [Tên riêng + danh từ]: không the."
-        ]
+        ],
+        "group": "Tên đường phố, công trình, tổ chức, công ty"
       },
       {
         "code": "77.2",
@@ -3368,7 +3356,8 @@
         "note": "Phần lớn tên công trình nổi tiếng, báo, tổ chức và mọi tên riêng có cấu trúc \"... of ...\" đều dùng the.",
         "summary": [
           "Khách sạn/bảo tàng/nhà hát/báo/tổ chức nổi tiếng, tên có \"of\": có the."
-        ]
+        ],
+        "group": "Tên đường phố, công trình, tổ chức, công ty"
       },
       {
         "code": "77.3",
@@ -3394,7 +3383,8 @@
         "note": "Tên cửa hiệu/ngân hàng mang tên người sáng lập (tận cùng -'s/-s) và tên nhà thờ mang tên thánh không dùng the.",
         "summary": [
           "Tên riêng -'s/-s (cửa hiệu, ngân hàng, nhà thờ mang tên thánh): không the."
-        ]
+        ],
+        "group": "Tên đường phố, công trình, tổ chức, công ty"
       },
       {
         "code": "77.4",
@@ -3417,7 +3407,8 @@
         "note": null,
         "summary": [
           "Tên công ty/hãng hàng không: thường không dùng the."
-        ]
+        ],
+        "group": "Tên đường phố, công trình, tổ chức, công ty"
       }
     ]
   },
@@ -6756,7 +6747,7 @@
   {
     "id": "egu_03",
     "part": "Phần 3: Các thì động từ",
-    "title": "Present Continuous và Present Simple (1) — So sánh cách dùng",
+    "title": "Thì hiện tại tiếp diễn và hiện tại đơn (so sánh)",
     "relatedTopic": null,
     "usages": [
       {
@@ -6801,7 +6792,8 @@
         "note": "Present continuous dùng cho việc đang xảy ra ngay lúc nói hoặc xung quanh thời điểm đó (hành động chưa kết thúc), và cho tình huống/trạng thái mang tính tạm thời.",
         "summary": [
           "Việc đang xảy ra lúc nói hoặc tình huống tạm thời: am/is/are + V-ing."
-        ]
+        ],
+        "group": "So sánh cách dùng"
       },
       {
         "code": "3.2",
@@ -6845,7 +6837,8 @@
         "note": "Present simple dùng cho sự việc nói chung chung, lặp đi lặp lại, hoặc tình trạng/đặc điểm ổn định lâu dài — không chỉ riêng việc đang xảy ra lúc nói.",
         "summary": [
           "Sự việc chung chung, lặp lại hoặc tình trạng ổn định lâu dài: present simple."
-        ]
+        ],
+        "group": "So sánh cách dùng"
       },
       {
         "code": "3.3",
@@ -6872,16 +6865,9 @@
         "summary": [
           "I always do: thói quen bình thường.",
           "I'm always doing: than phiền việc xảy ra quá thường xuyên."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_04",
-    "part": "Phần 3: Các thì động từ",
-    "title": "Present Continuous và Present Simple (2) — Động từ không dùng ở dạng tiếp diễn",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "So sánh cách dùng"
+      },
       {
         "code": "4.1",
         "title": "Động từ chỉ trạng thái không dùng ở thì tiếp diễn",
@@ -6924,7 +6910,8 @@
         "note": "Các động từ chỉ trạng thái/cảm xúc/nhận thức này không phải động từ hành động nên không chia ở dạng tiếp diễn, dù đang nói về hiện tại.",
         "summary": [
           "like/love/hate/want/need/know/believe/understand/seem/belong... không dùng ở dạng tiếp diễn."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       },
       {
         "code": "4.2",
@@ -6954,7 +6941,8 @@
         "summary": [
           "Think = believe (tin rằng): không dùng tiếp diễn.",
           "Think = đang suy nghĩ/cân nhắc: có thể dùng tiếp diễn."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       },
       {
         "code": "4.3",
@@ -6980,7 +6968,8 @@
         "note": "Have mang nghĩa sở hữu (possess) thì không dùng tiếp diễn; have trong cụm chỉ hoạt động/trải nghiệm (have a great time, have breakfast...) thì dùng tiếp diễn bình thường.",
         "summary": [
           "Have (sở hữu): không tiếp diễn. Have (hoạt động/trải nghiệm): tiếp diễn bình thường."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       },
       {
         "code": "4.4",
@@ -7012,7 +7001,8 @@
         "note": "See/hear/smell/taste chỉ giác quan thường dùng ở present simple hoặc với can. Riêng \"see\" mang nghĩa \"gặp gỡ, hẹn gặp\" (đặc biệt ở thì tương lai gần) thì dùng được tiếp diễn.",
         "summary": [
           "Động từ giác quan (see/hear/smell/taste): thường dùng present simple hoặc can + V."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       },
       {
         "code": "4.5",
@@ -7044,7 +7034,8 @@
         "note": "Am/is/are being chỉ dùng để nói về hành vi/cách cư xử của một người tại thời điểm cụ thể, không dùng cho tính từ chỉ thời tiết, cảm giác, tình trạng cơ thể...",
         "summary": [
           "He is selfish: tính cách nói chung. He is being selfish: hành vi lúc này."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       },
       {
         "code": "4.6",
@@ -7073,7 +7064,8 @@
         "note": "Khi tả vẻ ngoài/cảm giác tại thời điểm nói, look và feel có thể dùng cả hai thì. Khi nói về thói quen (usually), chỉ dùng present simple.",
         "summary": [
           "Look/feel tại thời điểm nói: dùng được cả hai thì. Thói quen: chỉ present simple."
-        ]
+        ],
+        "group": "Động từ không dùng ở dạng tiếp diễn"
       }
     ]
   },
@@ -7441,7 +7433,7 @@
   {
     "id": "egu_07",
     "part": "Phần 3: Các thì động từ",
-    "title": "Present Perfect (1) — Thì hiện tại hoàn thành",
+    "title": "Thì hiện tại hoàn thành",
     "relatedTopic": "Thì hiện tại hoàn thành",
     "usages": [
       {
@@ -7474,7 +7466,8 @@
         "note": "Have/has + past participle (thường thêm -ed, nhưng nhiều động từ quan trọng là bất quy tắc: lost, done, been, written...). Thì này luôn có liên hệ tới hiện tại: hành động xảy ra ở quá khứ nhưng kết quả còn ở hiện tại.",
         "summary": [
           "Việc xảy ra ở quá khứ nhưng kết quả còn ảnh hưởng đến hiện tại: have/has + past participle."
-        ]
+        ],
+        "group": "Thì hiện tại hoàn thành"
       },
       {
         "code": "7.2",
@@ -7503,7 +7496,8 @@
         "note": null,
         "summary": [
           "Thông báo tin mới hoặc sự việc vừa xảy ra: present perfect."
-        ]
+        ],
+        "group": "Thì hiện tại hoàn thành"
       },
       {
         "code": "7.3",
@@ -7564,7 +7558,8 @@
         "note": "Just và already dùng trong câu khẳng định; yet chỉ dùng trong câu hỏi và câu phủ định, mang ý người nói mong chờ việc đó xảy ra.",
         "summary": [
           "just: vừa mới xảy ra. already: đã xảy ra sớm hơn dự đoán. yet: cho đến giờ (câu hỏi/phủ định)."
-        ]
+        ],
+        "group": "Thì hiện tại hoàn thành"
       },
       {
         "code": "7.4",
@@ -7605,16 +7600,9 @@
         "note": null,
         "summary": [
           "has gone to: còn đang ở đó/trên đường tới. has been to: đã đi và đã về."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_08",
-    "part": "Phần 3: Các thì động từ",
-    "title": "Present Perfect (2) — Hiện tại hoàn thành với khoảng thời gian đến hiện tại",
-    "relatedTopic": "Thì hiện tại hoàn thành",
-    "usages": [
+        ],
+        "group": "Thì hiện tại hoàn thành"
+      },
       {
         "code": "8.1",
         "title": "Nói về khoảng thời gian liên tục từ quá khứ đến hiện tại (ever, never)",
@@ -7654,7 +7642,8 @@
         "note": "Khi nói về một khoảng thời gian liên tục kéo dài từ quá khứ đến hiện tại (vd toàn bộ cuộc đời tính đến giờ), dùng present perfect, thường kèm ever/never để hỏi/khẳng định về trải nghiệm.",
         "summary": [
           "Khoảng thời gian liên tục đến hiện tại (toàn bộ cuộc đời): present perfect, có thể kèm ever/never."
-        ]
+        ],
+        "group": "Hiện tại hoàn thành với khoảng thời gian đến hiện tại"
       },
       {
         "code": "8.2",
@@ -7689,7 +7678,8 @@
         "note": null,
         "summary": [
           "Khoảng thời gian tính đến hiện tại (recently, so far, since...): present perfect."
-        ]
+        ],
+        "group": "Hiện tại hoàn thành với khoảng thời gian đến hiện tại"
       },
       {
         "code": "8.3",
@@ -7721,7 +7711,8 @@
         "note": "Chỉ dùng present perfect với today/this morning... khi khoảng thời gian đó (ngày hôm nay, buổi sáng này...) vẫn chưa kết thúc tại thời điểm nói.",
         "summary": [
           "today/this morning/this evening... (khoảng thời gian chưa kết thúc): present perfect."
-        ]
+        ],
+        "group": "Hiện tại hoàn thành với khoảng thời gian đến hiện tại"
       },
       {
         "code": "8.4",
@@ -7756,7 +7747,8 @@
         "note": "Cấu trúc \"It's the first/second/third... time + chủ ngữ + has/have + past participle\" luôn dùng present perfect, không dùng present simple.",
         "summary": [
           "It's the first time + chủ ngữ + has/have + V3: luôn dùng present perfect."
-        ]
+        ],
+        "group": "Hiện tại hoàn thành với khoảng thời gian đến hiện tại"
       }
     ]
   },
@@ -8269,7 +8261,7 @@
   {
     "id": "egu_13",
     "part": "Phần 3: Các thì động từ",
-    "title": "Present Perfect và Past (1)",
+    "title": "Hiện tại hoàn thành và quá khứ đơn (so sánh)",
     "relatedTopic": null,
     "usages": [
       {
@@ -8308,7 +8300,8 @@
         "summary": [
           "has/have + V3: nhấn mạnh kết quả còn đúng ở hiện tại.",
           "V-ed (quá khứ đơn): chỉ kể sự việc đã xảy ra, không nói tình trạng hiện tại."
-        ]
+        ],
+        "group": "Present perfect và past simple: khi nào dùng cái nào"
       },
       {
         "code": "13.2",
@@ -8340,7 +8333,8 @@
         "note": "Sự khác biệt nằm ở việc chủ thể/bối cảnh còn liên quan đến hiện tại hay không, không chỉ ở thời điểm xảy ra.",
         "summary": [
           "Sự kiện lịch sử, người đã mất, việc hoàn toàn thuộc về quá khứ → dùng quá khứ đơn, không dùng present perfect."
-        ]
+        ],
+        "group": "Present perfect và past simple: khi nào dùng cái nào"
       },
       {
         "code": "13.3",
@@ -8373,16 +8367,9 @@
         "summary": [
           "Câu đầu tiên thông báo tin mới: present perfect.",
           "Các câu kể chi tiết tiếp theo: past simple."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_14",
-    "part": "Phần 3: Các thì động từ",
-    "title": "Present Perfect và Past (2)",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Present perfect và past simple: khi nào dùng cái nào"
+      },
       {
         "code": "14.1",
         "title": "Không dùng present perfect với mốc thời gian đã kết thúc (yesterday, ago, in 1985...)",
@@ -8416,7 +8403,8 @@
         "note": "When...? và What time...? khi hỏi về mốc thời gian cụ thể trong quá khứ luôn đi với quá khứ đơn.",
         "summary": [
           "yesterday, ... ago, in 1985, when I was a child, When...?/What time...? → bắt buộc quá khứ đơn."
-        ]
+        ],
+        "group": "Mốc thời gian đã kết thúc: không dùng present perfect"
       },
       {
         "code": "14.2",
@@ -8458,7 +8446,8 @@
         "summary": [
           "Khoảng thời gian còn tiếp diễn/liên quan hiện tại (today, this week) → present perfect.",
           "Khoảng thời gian đã khép lại (yesterday, last week) → quá khứ đơn."
-        ]
+        ],
+        "group": "Mốc thời gian đã kết thúc: không dùng present perfect"
       }
     ]
   },
@@ -8905,7 +8894,7 @@
   {
     "id": "egu_21",
     "part": "Phần 3: Các thì động từ",
-    "title": "Will/shall (1)",
+    "title": "Will/Shall (thì tương lai đơn)",
     "relatedTopic": "Thì tương lai đơn",
     "usages": [
       {
@@ -8935,7 +8924,8 @@
         "note": "Phủ định thường dùng won't (= will not): I won't stay long.",
         "summary": [
           "will: quyết định được đưa ra ngay tại thời điểm nói, chưa có kế hoạch từ trước."
-        ]
+        ],
+        "group": "Will: quyết định tức thời, đề nghị, hứa hẹn; Shall hỏi ý kiến"
       },
       {
         "code": "21.2",
@@ -8958,7 +8948,8 @@
         "note": "Việc đã sắp xếp/quyết định trước dùng present continuous hoặc going to (Unit 19, 20), không dùng will.",
         "summary": [
           "will chỉ dùng cho quyết định tức thời, không dùng cho việc đã lên kế hoạch từ trước."
-        ]
+        ],
+        "group": "Will: quyết định tức thời, đề nghị, hứa hẹn; Shall hỏi ý kiến"
       },
       {
         "code": "21.3",
@@ -8995,7 +8986,8 @@
         "note": "won't có thể diễn tả ai đó từ chối làm gì: She won't listen. / The car won't start.",
         "summary": [
           "will/won't: giúp đỡ, đồng ý, hứa hẹn, nhờ vả, hoặc từ chối làm gì."
-        ]
+        ],
+        "group": "Will: quyết định tức thời, đề nghị, hứa hẹn; Shall hỏi ý kiến"
       },
       {
         "code": "21.4",
@@ -9043,16 +9035,9 @@
         "note": "Shall chỉ dùng với I/we trong tiếng Anh thông thường.",
         "summary": [
           "Shall I/we...? dùng để hỏi ý kiến, đề nghị; Will you...? dùng để nhờ người khác làm."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_22",
-    "part": "Phần 3: Các thì động từ",
-    "title": "Will/shall (2)",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Will: quyết định tức thời, đề nghị, hứa hẹn; Shall hỏi ý kiến"
+      },
       {
         "code": "22.1",
         "title": "will dùng để dự đoán tương lai (không phải quyết định của ai)",
@@ -9080,7 +9065,8 @@
         "note": "\"She'll pass\" không có nghĩa là cô ấy quyết định đỗ — người nói chỉ đang dự đoán điều sẽ xảy ra, không liên quan đến quyết định đã sắp xếp (xem Unit 19, 20).",
         "summary": [
           "will cũng dùng để dự đoán việc sẽ xảy ra trong tương lai, không hàm ý quyết định của chủ ngữ."
-        ]
+        ],
+        "group": "Will: dự đoán tương lai và hiện tại; I shall/we shall"
       },
       {
         "code": "22.2",
@@ -9121,7 +9107,8 @@
         "note": "Sau I hope, thường dùng thì hiện tại thay vì will: I hope Carol phones this evening.",
         "summary": [
           "probably/I expect/I'm sure/I think/I wonder + will: diễn tả dự đoán, suy đoán về tương lai."
-        ]
+        ],
+        "group": "Will: dự đoán tương lai và hiện tại; I shall/we shall"
       },
       {
         "code": "22.3",
@@ -9135,7 +9122,8 @@
         "note": null,
         "summary": [
           "will đôi khi dùng để suy đoán về một điều đang đúng ở hiện tại."
-        ]
+        ],
+        "group": "Will: dự đoán tương lai và hiện tại; I shall/we shall"
       },
       {
         "code": "22.4",
@@ -9168,7 +9156,8 @@
         "note": null,
         "summary": [
           "shall chỉ đi với I/we, có thể thay bằng will; không dùng shall với các ngôi khác."
-        ]
+        ],
+        "group": "Will: dự đoán tương lai và hiện tại; I shall/we shall"
       }
     ]
   },
@@ -10440,7 +10429,7 @@
   {
     "id": "egu_29",
     "part": "Phần 4: Động từ khuyết thiếu (modal verbs)",
-    "title": "May and Might (1)",
+    "title": "May và Might (động từ khuyết thiếu)",
     "relatedTopic": "Động từ khuyết thiếu",
     "usages": [
       {
@@ -10470,7 +10459,8 @@
         "note": "Dùng may hay might đều được, ý nghĩa gần như nhau, chỉ khả năng xảy ra (không chắc chắn bằng must).",
         "summary": [
           "may/might + V: điều có thể đúng/có thể xảy ra ở hiện tại, không chắc chắn."
-        ]
+        ],
+        "group": "May/might ở hiện tại và quá khứ (may have/might have)"
       },
       {
         "code": "29.2",
@@ -10499,7 +10489,8 @@
         "note": null,
         "summary": [
           "may/might have + V3: suy đoán không chắc chắn về điều có thể đã xảy ra trong quá khứ."
-        ]
+        ],
+        "group": "May/might ở hiện tại và quá khứ (may have/might have)"
       },
       {
         "code": "29.3",
@@ -10544,16 +10535,9 @@
         "note": null,
         "summary": [
           "could ≈ may/might ở thể khẳng định, nhưng couldn't nghĩa mạnh hơn (chắc chắn không thể), khác may not/might not (có thể là không)."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_30",
-    "part": "Phần 4: Động từ khuyết thiếu (modal verbs)",
-    "title": "May and Might (2)",
-    "relatedTopic": "Động từ khuyết thiếu",
-    "usages": [
+        ],
+        "group": "May/might ở hiện tại và quá khứ (may have/might have)"
+      },
       {
         "code": "30.1",
         "title": "may/might cho việc có thể xảy ra ở tương lai",
@@ -10582,7 +10566,8 @@
         "summary": [
           "may/might + V: dự đoán việc có thể xảy ra ở tương lai.",
           "Tình huống giả định không có thật: chỉ dùng might."
-        ]
+        ],
+        "group": "May/might ở tương lai; may/might as well"
       },
       {
         "code": "30.2",
@@ -10608,7 +10593,8 @@
         "note": null,
         "summary": [
           "may/might be + V-ing: điều có thể đang/sẽ diễn ra, kém chắc chắn hơn will be + V-ing."
-        ]
+        ],
+        "group": "May/might ở tương lai; may/might as well"
       },
       {
         "code": "30.3",
@@ -10634,7 +10620,8 @@
         "note": null,
         "summary": [
           "might/may as well do something: nên làm vì không có giải pháp nào tốt hơn hay lý do gì để không làm."
-        ]
+        ],
+        "group": "May/might ở tương lai; may/might as well"
       }
     ]
   },
@@ -10866,7 +10853,7 @@
   {
     "id": "egu_33",
     "part": "Phần 4: Động từ khuyết thiếu (modal verbs)",
-    "title": "Should (1)",
+    "title": "Should (động từ khuyết thiếu)",
     "relatedTopic": "Động từ khuyết thiếu",
     "usages": [
       {
@@ -10912,7 +10899,8 @@
         "note": "Thường dùng với I think/I don't think/Do you think...?",
         "summary": [
           "should/shouldn't: đưa ra lời khuyên, ý kiến — nhẹ hơn must/mustn't."
-        ]
+        ],
+        "group": "Should: lời khuyên, dự đoán, should have (lẽ ra nên)"
       },
       {
         "code": "33.2",
@@ -10938,7 +10926,8 @@
         "note": null,
         "summary": [
           "should cũng dùng để nói điều lẽ ra phải đúng/phải xảy ra, hoặc kỳ vọng một kết quả."
-        ]
+        ],
+        "group": "Should: lời khuyên, dự đoán, should have (lẽ ra nên)"
       },
       {
         "code": "33.3",
@@ -10964,16 +10953,9 @@
         "note": "ought to có thể thay should trong các ví dụ trên: Jack ought not to go to bed so late. / You ought to have come.",
         "summary": [
           "should have + V3: lẽ ra nên làm (nhưng đã không làm) — tiếc nuối/phê phán việc đã qua."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_34",
-    "part": "Phần 4: Động từ khuyết thiếu (modal verbs)",
-    "title": "Should (2)",
-    "relatedTopic": "Động từ khuyết thiếu",
-    "usages": [
+        ],
+        "group": "Should: lời khuyên, dự đoán, should have (lẽ ra nên)"
+      },
       {
         "code": "34.1",
         "title": "should sau suggest/propose/recommend/insist/demand",
@@ -11001,7 +10983,8 @@
         "note": "Có thể bỏ should: It's essential that you be here on time. (subjunctive) hoặc dùng thì hiện tại thường: It's essential that you are here on time.",
         "summary": [
           "should dùng sau các động từ/cụm từ chỉ đề nghị, yêu cầu, cần thiết — có thể bỏ should, dùng dạng giả định hoặc thì thường."
-        ]
+        ],
+        "group": "Should sau suggest/tính từ cảm xúc; if...should; I should (lời khuyên)"
       },
       {
         "code": "34.2",
@@ -11024,7 +11007,8 @@
         "note": null,
         "summary": [
           "should dùng sau các tính từ như strange, odd, funny, surprised... để diễn tả phản ứng, đánh giá."
-        ]
+        ],
+        "group": "Should sau suggest/tính từ cảm xúc; if...should; I should (lời khuyên)"
       },
       {
         "code": "34.3",
@@ -11050,7 +11034,8 @@
         "note": null,
         "summary": [
           "If... should...: điều kiện mà người nói cho là ít khả năng xảy ra hơn if thường."
-        ]
+        ],
+        "group": "Should sau suggest/tính từ cảm xúc; if...should; I should (lời khuyên)"
       },
       {
         "code": "34.4",
@@ -11076,7 +11061,8 @@
         "note": null,
         "summary": [
           "I should/shouldn't...: cách đưa lời khuyên, ngụ ý 'nếu tôi là bạn, tôi sẽ...'."
-        ]
+        ],
+        "group": "Should sau suggest/tính từ cảm xúc; if...should; I should (lời khuyên)"
       }
     ]
   },
@@ -12545,7 +12531,7 @@
   {
     "id": "egu_55",
     "part": "Phần 5: Danh động từ và động từ nguyên mẫu",
-    "title": "Verb + -ing hoặc to... (1)",
+    "title": "Động từ + V-ing hoặc to-V",
     "relatedTopic": null,
     "usages": [
       {
@@ -12575,7 +12561,8 @@
         "note": null,
         "summary": [
           "V-ing thường chỉ hành động đã/đang xảy ra; to + V thường chỉ hành động sẽ xảy ra sau."
-        ]
+        ],
+        "group": "Verb + -ing/to...: thời điểm hành động, remember/regret/go on"
       },
       {
         "code": "55.2",
@@ -12616,7 +12603,8 @@
         "note": null,
         "summary": [
           "remember doing: nhớ lại việc đã làm. remember to do: nhớ để làm việc chưa làm."
-        ]
+        ],
+        "group": "Verb + -ing/to...: thời điểm hành động, remember/regret/go on"
       },
       {
         "code": "55.3",
@@ -12645,7 +12633,8 @@
         "note": null,
         "summary": [
           "regret doing: hối tiếc việc đã làm. regret to say/inform: tiếc phải nói/báo tin (formal)."
-        ]
+        ],
+        "group": "Verb + -ing/to...: thời điểm hành động, remember/regret/go on"
       },
       {
         "code": "55.4",
@@ -12687,16 +12676,9 @@
         "summary": [
           "go on doing: tiếp tục cùng việc. go on to do: chuyển việc khác.",
           "begin/start/intend/continue/bother: V-ing hay to đều được, trừ khi chính nó đã ở dạng -ing."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_56",
-    "part": "Phần 5: Danh động từ và động từ nguyên mẫu",
-    "title": "Verb + -ing hoặc to... (2)",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Verb + -ing/to...: thời điểm hành động, remember/regret/go on"
+      },
       {
         "code": "56.1",
         "title": "try to do ≠ try doing",
@@ -12736,7 +12718,8 @@
         "note": null,
         "summary": [
           "try to do: cố gắng làm. try doing: thử một cách làm để xem có hiệu quả không."
-        ]
+        ],
+        "group": "Verb + -ing/to...: try, need, help"
       },
       {
         "code": "56.2",
@@ -12777,7 +12760,8 @@
         "note": null,
         "summary": [
           "need to do: chủ ngữ cần làm gì. need + V-ing: chủ ngữ (vật) cần được làm gì (nghĩa bị động)."
-        ]
+        ],
+        "group": "Verb + -ing/to...: try, need, help"
       },
       {
         "code": "56.3",
@@ -12804,7 +12788,8 @@
         "summary": [
           "help (to) do: giúp làm (to có hay không đều được).",
           "can't help doing: không nhịn được/không thể ngăn mình làm gì."
-        ]
+        ],
+        "group": "Verb + -ing/to...: try, need, help"
       }
     ]
   },
@@ -14015,7 +14000,7 @@
   {
     "id": "egu_48",
     "part": "Phần 6: Câu hỏi và trợ động từ",
-    "title": "Question (1)",
+    "title": "Câu hỏi và trợ động từ",
     "relatedTopic": null,
     "usages": [
       {
@@ -14057,7 +14042,8 @@
         "note": null,
         "summary": [
           "Câu hỏi: đưa trợ động từ đầu tiên lên trước chủ ngữ."
-        ]
+        ],
+        "group": "Đảo trợ động từ, do/does/did, giới từ trong câu hỏi, câu hỏi phủ định"
       },
       {
         "code": "48.2",
@@ -14084,7 +14070,8 @@
         "summary": [
           "Hiện tại đơn/quá khứ đơn (không có trợ động từ khác): dùng do/does/did + chủ ngữ + V nguyên mẫu.",
           "who/what/which làm chủ ngữ: không dùng do/does/did."
-        ]
+        ],
+        "group": "Đảo trợ động từ, do/does/did, giới từ trong câu hỏi, câu hỏi phủ định"
       },
       {
         "code": "48.3",
@@ -14110,7 +14097,8 @@
         "note": null,
         "summary": [
           "Giới từ thường đặt cuối câu hỏi khi câu hỏi bắt đầu bằng who/what/which/where..."
-        ]
+        ],
+        "group": "Đảo trợ động từ, do/does/did, giới từ trong câu hỏi, câu hỏi phủ định"
       },
       {
         "code": "48.4",
@@ -14136,16 +14124,9 @@
         "note": "Yes/No trong câu trả lời câu hỏi phủ định vẫn theo đúng sự thật: Don't you want to go? — Yes (= tôi có muốn đi) / No (= tôi không muốn đi).",
         "summary": [
           "Câu hỏi phủ định dùng để bày tỏ ngạc nhiên hoặc mong người nghe đồng tình."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_49",
-    "part": "Phần 6: Câu hỏi và trợ động từ",
-    "title": "Question (2)",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Đảo trợ động từ, do/does/did, giới từ trong câu hỏi, câu hỏi phủ định"
+      },
       {
         "code": "49.1",
         "title": "Câu hỏi nhúng (embedded questions): trật tự từ như câu khẳng định",
@@ -14177,7 +14158,8 @@
         "note": "Đặc biệt lưu ý với do/does/did: Do you know what time the film begins? (không nói \"does the film begin\")",
         "summary": [
           "Khi câu hỏi nằm trong một câu lớn hơn (Do you know.../I wonder.../Can you tell me...?), trật tự từ giữ như câu khẳng định, không đảo trợ động từ."
-        ]
+        ],
+        "group": "Câu hỏi nhúng, if/whether, câu hỏi tường thuật"
       },
       {
         "code": "49.2",
@@ -14191,7 +14173,8 @@
         "note": null,
         "summary": [
           "Câu hỏi Yes/No (không có who/what/why...) khi nhúng vào câu khác, dùng if/whether để nối."
-        ]
+        ],
+        "group": "Câu hỏi nhúng, if/whether, câu hỏi tường thuật"
       },
       {
         "code": "49.3",
@@ -14223,7 +14206,8 @@
         "note": "Câu hỏi tường thuật cũng tuân theo trật tự từ như câu khẳng định (không đảo trợ động từ), và thường cũng lùi thì như reported speech (Unit 46).",
         "summary": [
           "Câu hỏi tường thuật: ask/want to know + (whether/if) + từ hỏi + S + V (trật tự khẳng định, có thể lùi thì)."
-        ]
+        ],
+        "group": "Câu hỏi nhúng, if/whether, câu hỏi tường thuật"
       }
     ]
   },
@@ -14749,7 +14733,7 @@
   {
     "id": "egu_41",
     "part": "Phần 7: Câu bị động",
-    "title": "Passive (1)",
+    "title": "Câu bị động",
     "relatedTopic": "Câu bị động",
     "usages": [
       {
@@ -14781,7 +14765,8 @@
           "Chủ động: chủ ngữ thực hiện hành động.",
           "Bị động: chủ ngữ là đối tượng chịu tác động của hành động.",
           "Dùng by + tác nhân nếu cần nói rõ ai/cái gì gây ra hành động."
-        ]
+        ],
+        "group": "Khái niệm và công thức bị động cơ bản"
       },
       {
         "code": "41.2",
@@ -14828,16 +14813,9 @@
         "note": null,
         "summary": [
           "Bị động = be (chia theo thì) + quá khứ phân từ (V3)."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_42",
-    "part": "Phần 7: Câu bị động",
-    "title": "Passive (2)",
-    "relatedTopic": "Câu bị động",
-    "usages": [
+        ],
+        "group": "Khái niệm và công thức bị động cơ bản"
+      },
       {
         "code": "42.1",
         "title": "Bị động với động từ nguyên mẫu, modal, và perfect infinitive",
@@ -14883,7 +14861,8 @@
         "note": null,
         "summary": [
           "Bị động với modal/infinitive: modal + be + V3; perfect infinitive bị động: have been + V3."
-        ]
+        ],
+        "group": "Bị động với nguyên mẫu, modal, perfect, continuous"
       },
       {
         "code": "42.2",
@@ -14935,16 +14914,9 @@
         "note": null,
         "summary": [
           "Bị động continuous: be + being + V3. Bị động perfect: have/has/had + been + V3."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_43",
-    "part": "Phần 7: Câu bị động",
-    "title": "Passive (3)",
-    "relatedTopic": "Câu bị động",
-    "usages": [
+        ],
+        "group": "Bị động với nguyên mẫu, modal, perfect, continuous"
+      },
       {
         "code": "43.1",
         "title": "I was born... (luôn dùng bị động)",
@@ -14969,7 +14941,8 @@
         "note": "born luôn dùng ở dạng bị động trong tiếng Anh (was/were born), không dùng am/is born cho nghĩa 'sinh ra' theo cách chủ động.",
         "summary": [
           "I was born... luôn ở dạng bị động, kể cả khi nói về hiện tại chung (babies are born...)."
-        ]
+        ],
+        "group": "I was born, bị động với hai tân ngữ, being done, get thay be"
       },
       {
         "code": "43.2",
@@ -14998,7 +14971,8 @@
         "note": "Với động từ có 2 tân ngữ, có thể chọn tân ngữ nào làm chủ ngữ bị động.",
         "summary": [
           "Động từ có 2 tân ngữ (give/offer/pay/show/teach/tell...) có thể lấy người nhận làm chủ ngữ ở câu bị động."
-        ]
+        ],
+        "group": "I was born, bị động với hai tân ngữ, being done, get thay be"
       },
       {
         "code": "43.3",
@@ -15027,7 +15001,8 @@
         "note": null,
         "summary": [
           "being + V3: dạng bị động của V-ing, dùng sau các động từ như like, remember, hate, without..."
-        ]
+        ],
+        "group": "I was born, bị động với hai tân ngữ, being done, get thay be"
       },
       {
         "code": "43.4",
@@ -15056,7 +15031,8 @@
         "note": "get chỉ dùng cho việc xảy ra/thay đổi, không dùng cho trạng thái: Jill is liked by everybody. (không nói \"gets liked\")",
         "summary": [
           "get + V3: cách nói bị động thân mật, nhấn mạnh việc bất ngờ/thay đổi xảy ra; không dùng cho trạng thái tĩnh."
-        ]
+        ],
+        "group": "I was born, bị động với hai tân ngữ, being done, get thay be"
       }
     ]
   },
@@ -16793,7 +16769,7 @@
   {
     "id": "egu_46",
     "part": "Phần 9: Câu tường thuật",
-    "title": "Reported Speech (1)",
+    "title": "Câu tường thuật (reported speech)",
     "relatedTopic": "Câu gián tiếp",
     "usages": [
       {
@@ -16808,7 +16784,8 @@
         "note": "Có thể bỏ that: Tom said (that) he was feeling ill.",
         "summary": [
           "Direct speech: nhắc lại nguyên văn lời nói. Reported speech: thuật lại gián tiếp, có biến đổi về đại từ, thì."
-        ]
+        ],
+        "group": "Lùi thì (backshift) khi tường thuật"
       },
       {
         "code": "46.2",
@@ -16865,7 +16842,8 @@
         "note": null,
         "summary": [
           "Khi động từ tường thuật (said/told) ở quá khứ, thì của câu nói gốc thường lùi lại một bậc."
-        ]
+        ],
+        "group": "Lùi thì (backshift) khi tường thuật"
       },
       {
         "code": "46.3",
@@ -16879,16 +16857,9 @@
         "note": null,
         "summary": [
           "Past simple trong câu trực tiếp có thể giữ nguyên hoặc đổi thành past perfect trong câu gián tiếp — cả hai đều đúng."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_47",
-    "part": "Phần 9: Câu tường thuật",
-    "title": "Reported Speech (2)",
-    "relatedTopic": "Câu gián tiếp",
-    "usages": [
+        ],
+        "group": "Lùi thì (backshift) khi tường thuật"
+      },
       {
         "code": "47.1",
         "title": "Không cần lùi thì nếu sự việc vẫn còn đúng ở hiện tại",
@@ -16913,7 +16884,8 @@
         "note": "Nếu có sự khác biệt rõ giữa điều đã được nói và thực tế hiện tại, bắt buộc phải dùng thì quá khứ.",
         "summary": [
           "Không bắt buộc lùi thì nếu sự việc vẫn đúng ở hiện tại; phải lùi thì nếu thực tế đã thay đổi."
-        ]
+        ],
+        "group": "Không lùi thì khi vẫn đúng hiện tại; say/tell; tell/ask to do"
       },
       {
         "code": "47.2",
@@ -16954,7 +16926,8 @@
         "note": null,
         "summary": [
           "tell + người nghe; say (+ to + người nghe) — không nói \"say somebody\"."
-        ]
+        ],
+        "group": "Không lùi thì khi vẫn đúng hiện tại; say/tell; tell/ask to do"
       },
       {
         "code": "47.3",
@@ -16983,7 +16956,8 @@
         "note": null,
         "summary": [
           "tell/ask + O + (not) to + V: tường thuật mệnh lệnh hoặc yêu cầu."
-        ]
+        ],
+        "group": "Không lùi thì khi vẫn đúng hiện tại; say/tell; tell/ask to do"
       }
     ]
   },
@@ -17246,7 +17220,7 @@
   {
     "id": "egu_91",
     "part": "Phần 10: Mệnh đề quan hệ và mệnh đề rút gọn",
-    "title": "Relative clauses (1) — Who, that, which làm rõ danh từ",
+    "title": "Mệnh đề quan hệ",
     "relatedTopic": "Mệnh đề quan hệ",
     "usages": [
       {
@@ -17282,7 +17256,8 @@
         "note": "Mệnh đề quan hệ cho biết cụ thể hơn người/vật/nhóm người nào đang được nhắc đến.",
         "summary": [
           "Mệnh đề quan hệ bổ nghĩa cho danh từ đứng trước, cho biết rõ hơn đó là ai/cái gì."
-        ]
+        ],
+        "group": "Who, that, which làm rõ danh từ"
       },
       {
         "code": "91.2",
@@ -17308,7 +17283,8 @@
         "note": "Who dùng trong mệnh đề quan hệ khi nói về người, thay cho he/she/they. That cũng dùng được thay cho who, nhưng đôi khi bắt buộc phải dùng who (xem Unit 94).",
         "summary": [
           "Who (và cũng dùng được that) thay cho he/she/they khi mệnh đề quan hệ nói về người."
-        ]
+        ],
+        "group": "Who, that, which làm rõ danh từ"
       },
       {
         "code": "91.3",
@@ -17340,7 +17316,8 @@
         "note": "That thường được dùng hơn which trong văn nói; đôi khi bắt buộc phải dùng which (xem Unit 94).",
         "summary": [
           "That/which thay cho it khi mệnh đề quan hệ nói về vật. That thường dùng hơn which."
-        ]
+        ],
+        "group": "Who, that, which làm rõ danh từ"
       },
       {
         "code": "91.4",
@@ -17367,16 +17344,9 @@
         "summary": [
           "Không dùng what thay cho who/that/which trong mệnh đề quan hệ.",
           "What = \"the thing(s) that\" — tự nó đã chứa nghĩa quan hệ."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_92",
-    "part": "Phần 10: Mệnh đề quan hệ và mệnh đề rút gọn",
-    "title": "Relative clauses (2) — Chủ ngữ, tân ngữ và lược bỏ who/that/which",
-    "relatedTopic": "Mệnh đề quan hệ",
-    "usages": [
+        ],
+        "group": "Who, that, which làm rõ danh từ"
+      },
       {
         "code": "92.1",
         "title": "Who/that/which là chủ ngữ của mệnh đề quan hệ — không được lược bỏ",
@@ -17404,7 +17374,8 @@
         "note": "Khi who/that/which làm chủ ngữ của động từ trong mệnh đề quan hệ, không thể lược bỏ nó.",
         "summary": [
           "Who/that/which làm chủ ngữ của mệnh đề quan hệ: bắt buộc phải có, không lược bỏ."
-        ]
+        ],
+        "group": "Chủ ngữ, tân ngữ và lược bỏ who/that/which"
       },
       {
         "code": "92.2",
@@ -17442,7 +17413,8 @@
         "note": "Khi who/that/which là tân ngữ của động từ trong mệnh đề quan hệ, có thể lược bỏ. Lưu ý không lặp lại đại từ tân ngữ (không nói 'the keys you lost them').",
         "summary": [
           "Who/that/which làm tân ngữ: có thể lược bỏ hoàn toàn."
-        ]
+        ],
+        "group": "Chủ ngữ, tân ngữ và lược bỏ who/that/which"
       },
       {
         "code": "92.3",
@@ -17474,7 +17446,8 @@
         "note": "Trong văn nói thông thường, giới từ (in/at/with/to...) thường đứng ở cuối mệnh đề quan hệ, và who/that/which vẫn có thể lược bỏ.",
         "summary": [
           "Giới từ (in/at/with/to...) thường đứng cuối mệnh đề quan hệ, who/that/which vẫn lược bỏ được."
-        ]
+        ],
+        "group": "Chủ ngữ, tân ngữ và lược bỏ who/that/which"
       },
       {
         "code": "92.4",
@@ -17503,16 +17476,9 @@
         "note": null,
         "summary": [
           "What tự nó mang nghĩa \"điều mà\" — không ghép thêm that, không dùng thay cho that trong mệnh đề quan hệ bình thường."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_93",
-    "part": "Phần 10: Mệnh đề quan hệ và mệnh đề rút gọn",
-    "title": "Relative clauses (3) — Whose, whom, where",
-    "relatedTopic": "Mệnh đề quan hệ",
-    "usages": [
+        ],
+        "group": "Chủ ngữ, tân ngữ và lược bỏ who/that/which"
+      },
       {
         "code": "93.1",
         "title": "Whose thay cho his/her/their — thường dùng cho người",
@@ -17546,7 +17512,8 @@
         "note": "So sánh who (thay cho he/she/they làm chủ ngữ chính) và whose (thay cho tính từ sở hữu his/her/their, dẫn vào một danh từ khác).",
         "summary": [
           "Whose thay cho his/her/their, thường dùng cho người."
-        ]
+        ],
+        "group": "Whose, whom, where"
       },
       {
         "code": "93.2",
@@ -17575,7 +17542,8 @@
         "note": "Whom có thể đi sau giới từ (to whom/with whom...). Trong văn nói, người Anh thường dùng who/that hoặc lược bỏ hẳn, ít dùng whom.",
         "summary": [
           "Whom = who (tân ngữ), trang trọng. Văn nói thường dùng who/that hoặc lược bỏ."
-        ]
+        ],
+        "group": "Whose, whom, where"
       },
       {
         "code": "93.3",
@@ -17604,7 +17572,8 @@
         "note": null,
         "summary": [
           "Where thay cho in/at + địa điểm trong mệnh đề quan hệ."
-        ]
+        ],
+        "group": "Whose, whom, where"
       },
       {
         "code": "93.4",
@@ -17636,16 +17605,9 @@
         "note": null,
         "summary": [
           "the day/the year/the time/the reason + (that) + mệnh đề: that có thể lược bỏ."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_94",
-    "part": "Phần 10: Mệnh đề quan hệ và mệnh đề rút gọn",
-    "title": "Relative clauses (4) — Mệnh đề xác định và mệnh đề không xác định (có dấu phẩy)",
-    "relatedTopic": "Mệnh đề quan hệ",
-    "usages": [
+        ],
+        "group": "Whose, whom, where"
+      },
       {
         "code": "94.1",
         "title": "Kiểu 1 (không dấu phẩy): mệnh đề giúp xác định người/vật đang nói đến",
@@ -17676,7 +17638,8 @@
         "note": "Kiểu mệnh đề này cho biết rõ người/vật nào đang được nhắc đến (nếu bỏ đi, câu sẽ mất thông tin cần thiết để xác định đối tượng). Không dùng dấu phẩy.",
         "summary": [
           "Mệnh đề xác định (kiểu 1): không dấu phẩy, cần thiết để biết rõ đối tượng nào."
-        ]
+        ],
+        "group": "Mệnh đề xác định và mệnh đề không xác định (có dấu phẩy)"
       },
       {
         "code": "94.2",
@@ -17705,7 +17668,8 @@
         "note": "Đối tượng (My brother Jim, Colin's new job, the Grand Hotel) đã rõ ràng, mệnh đề quan hệ chỉ thêm thông tin phụ, không dùng để xác định. Luôn dùng dấu phẩy.",
         "summary": [
           "Mệnh đề không xác định (kiểu 2): có dấu phẩy, chỉ thêm thông tin phụ, đối tượng đã rõ."
-        ]
+        ],
+        "group": "Mệnh đề xác định và mệnh đề không xác định (có dấu phẩy)"
       },
       {
         "code": "94.3",
@@ -17737,7 +17701,8 @@
         "note": "Trong mệnh đề kiểu 1 ít khi dùng whom.",
         "summary": [
           "Kiểu 1: dùng được that thay who/which; lược bỏ được who/that/which khi làm tân ngữ."
-        ]
+        ],
+        "group": "Mệnh đề xác định và mệnh đề không xác định (có dấu phẩy)"
       },
       {
         "code": "94.4",
@@ -17779,16 +17744,9 @@
         "summary": [
           "Kiểu 2: không dùng that, không lược bỏ who/which.",
           "Whose/where: dùng được ở cả hai kiểu."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_95",
-    "part": "Phần 10: Mệnh đề quan hệ và mệnh đề rút gọn",
-    "title": "Relative clauses (5) — Giới từ + whom/which, all of whom, which thay cho cả mệnh đề",
-    "relatedTopic": "Mệnh đề quan hệ",
-    "usages": [
+        ],
+        "group": "Mệnh đề xác định và mệnh đề không xác định (có dấu phẩy)"
+      },
       {
         "code": "95.1",
         "title": "Giới từ + whom/which trong mệnh đề kiểu 2 (thông tin phụ)",
@@ -17819,7 +17777,8 @@
         "note": "Trong mệnh đề kiểu 2 (có dấu phẩy), giới từ có thể đứng trước whom (chỉ người)/which (chỉ vật) ở văn phong trang trọng. Trong văn nói, giới từ thường đứng cuối câu, và dùng who (không dùng whom).",
         "summary": [
           "Giới từ + whom/which: văn trang trọng. Văn nói: giới từ cuối câu + who."
-        ]
+        ],
+        "group": "Giới từ + whom/which, all of whom, which thay cho cả mệnh đề"
       },
       {
         "code": "95.2",
@@ -17872,7 +17831,8 @@
         "note": "Cấu trúc này giúp gộp hai câu riêng biệt thành một câu, với mệnh đề quan hệ kiểu 2 (có dấu phẩy).",
         "summary": [
           "Lượng từ + of + whom (người)/which (vật): gộp hai câu, mệnh đề thông tin phụ."
-        ]
+        ],
+        "group": "Giới từ + whom/which, all of whom, which thay cho cả mệnh đề"
       },
       {
         "code": "95.3",
@@ -17901,7 +17861,8 @@
         "note": "Which ở đây thay cho cả sự việc/mệnh đề đứng trước (không phải một danh từ cụ thể); luôn dùng which, không dùng what.",
         "summary": [
           "Which (không dùng what) có thể thay cho cả một mệnh đề/sự việc đứng trước, kèm dấu phẩy."
-        ]
+        ],
+        "group": "Giới từ + whom/which, all of whom, which thay cho cả mệnh đề"
       }
     ]
   },
@@ -19508,7 +19469,7 @@
   {
     "id": "egu_99",
     "part": "Phần 12: Tính từ, trạng từ và so sánh",
-    "title": "Adjectives and adverbs (1) — Tính từ và trạng từ (1)",
+    "title": "Tính từ và trạng từ",
     "relatedTopic": "Trạng từ",
     "usages": [
       {
@@ -19554,7 +19515,8 @@
         "note": "Không phải mọi từ đuôi -ly đều là trạng từ; một số từ đuôi -ly là tính từ: friendly, lonely, lively, silly, elderly, lovely.",
         "summary": [
           "Đa số trạng từ được tạo bằng tính từ + đuôi -ly, nhưng một số từ đuôi -ly lại là tính từ."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (1)"
       },
       {
         "code": "99.2",
@@ -19595,7 +19557,8 @@
         "note": "Tính từ đặt trước danh từ hoặc sau một số động từ (nhất là be). Trạng từ cho biết cách thức ai đó làm việc gì hay một điều gì đó xảy ra như thế nào.",
         "summary": [
           "Tính từ bổ nghĩa cho danh từ; trạng từ bổ nghĩa cho động từ, trả lời câu hỏi 'làm như thế nào'."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (1)"
       },
       {
         "code": "99.3",
@@ -19640,7 +19603,8 @@
         "note": null,
         "summary": [
           "look/feel/sound + tính từ: mô tả trạng thái, vẻ ngoài; look at + trạng từ: mô tả cách thức hành động."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (1)"
       },
       {
         "code": "99.4",
@@ -19678,16 +19642,9 @@
         "note": null,
         "summary": [
           "Trạng từ có thể đứng trước tính từ, trước trạng từ khác, hoặc trước quá khứ phân từ để bổ nghĩa cho nó."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_100",
-    "part": "Phần 12: Tính từ, trạng từ và so sánh",
-    "title": "Adjectives and adverbs (2) — Tính từ và trạng từ (2): good/well, fast/hard/late, hardly",
-    "relatedTopic": "Trạng từ",
-    "usages": [
+        ],
+        "group": "Tính từ và trạng từ (1)"
+      },
       {
         "code": "100.1",
         "title": "Good (tính từ) — well (trạng từ)",
@@ -19718,7 +19675,8 @@
         "note": "Good là tính từ, well là trạng từ của nó. Dùng well (không dùng good) trước quá khứ phân từ như dressed/known/paid. Well còn là tính từ riêng mang nghĩa 'khỏe mạnh'.",
         "summary": [
           "Good = tính từ; well = trạng từ tương ứng, và well còn là tính từ nghĩa 'khỏe'."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (2): good/well, fast/hard/late, hardly"
       },
       {
         "code": "100.2",
@@ -19755,7 +19713,8 @@
         "note": "Lately (khác hardly/hard) = recently: Have you seen Tom lately?",
         "summary": [
           "Fast, hard, late có cùng một dạng cho cả tính từ và trạng từ; lately = gần đây (recently)."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (2): good/well, fast/hard/late, hardly"
       },
       {
         "code": "100.3",
@@ -19821,7 +19780,8 @@
         "summary": [
           "Hardly = hầu như không/rất ít, khác hẳn hard (= chăm chỉ, cố gắng nhiều).",
           "Hardly any/anybody/anything/ever: diễn tả gần như không có gì/không ai/không bao giờ."
-        ]
+        ],
+        "group": "Tính từ và trạng từ (2): good/well, fast/hard/late, hardly"
       }
     ]
   },
@@ -20277,7 +20237,7 @@
   {
     "id": "egu_104",
     "part": "Phần 12: Tính từ, trạng từ và so sánh",
-    "title": "Comparison (1) — So sánh hơn (1): -er và more...",
+    "title": "So sánh hơn (comparison)",
     "relatedTopic": "So sánh hơn",
     "usages": [
       {
@@ -20341,7 +20301,8 @@
         "note": "Dạng so sánh hơn thường đi với than.",
         "summary": [
           "Từ ngắn (1 âm tiết, hoặc 2 âm tiết tận -y): thêm -er/-ier; từ dài (≥2 âm tiết) và trạng từ -ly: dùng more."
-        ]
+        ],
+        "group": "So sánh hơn (1): -er và more..."
       },
       {
         "code": "104.2",
@@ -20392,16 +20353,9 @@
         "note": null,
         "summary": [
           "good/well→better, bad/badly→worse, far→further/farther; further còn có nghĩa 'thêm nữa'."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_105",
-    "part": "Phần 12: Tính từ, trạng từ và so sánh",
-    "title": "Comparison (2) — So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder",
-    "relatedTopic": "So sánh hơn",
-    "usages": [
+        ],
+        "group": "So sánh hơn (1): -er và more..."
+      },
       {
         "code": "105.1",
         "title": "Much/a lot/far (= nhiều hơn nhiều); a bit/a little/slightly (= hơn một chút) trước dạng so sánh",
@@ -20435,7 +20389,8 @@
         "note": null,
         "summary": [
           "Much/a lot/far: hơn nhiều; a bit/a little/slightly: hơn một chút — đứng trước dạng so sánh hơn."
-        ]
+        ],
+        "group": "So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder"
       },
       {
         "code": "105.2",
@@ -20467,7 +20422,8 @@
         "note": null,
         "summary": [
           "'Any' đi với câu phủ định/câu hỏi trước dạng so sánh; 'no' + so sánh = 'không hơn chút nào'."
-        ]
+        ],
+        "group": "So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder"
       },
       {
         "code": "105.3",
@@ -20499,7 +20455,8 @@
         "note": null,
         "summary": [
           "Lặp hai lần dạng so sánh hơn (nối bằng 'and') diễn tả một sự việc đang tiếp tục thay đổi."
-        ]
+        ],
+        "group": "So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder"
       },
       {
         "code": "105.4",
@@ -20540,7 +20497,8 @@
         "note": null,
         "summary": [
           "Cấu trúc the + so sánh hơn, the + so sánh hơn: diễn tả hai việc thay đổi phụ thuộc lẫn nhau (càng... càng...)."
-        ]
+        ],
+        "group": "So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder"
       },
       {
         "code": "105.5",
@@ -20569,16 +20527,9 @@
         "note": "Elder chỉ dùng trước danh từ (my elder brother/sister/son/daughter), không dùng sau động từ (không nói 'somebody is elder than...'). Về eldest, xem Unit 107D.",
         "summary": [
           "Older dùng chung cho mọi trường hợp; elder chỉ dùng trước danh từ chỉ người thân trong gia đình."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_106",
-    "part": "Phần 12: Tính từ, trạng từ và so sánh",
-    "title": "Comparison (3) — So sánh hơn (3): as...as, not as...as, the same as, than me",
-    "relatedTopic": "So sánh hơn",
-    "usages": [
+        ],
+        "group": "So sánh hơn (2): much/a lot/a bit, any/no, the...the, elder"
+      },
       {
         "code": "106.1",
         "title": "Not as...as / not so...as (không bằng); less...than",
@@ -20618,7 +20569,8 @@
         "note": null,
         "summary": [
           "Not as...as (hoặc not so...as) = không bằng; less...than cũng mang nghĩa tương tự not as...as."
-        ]
+        ],
+        "group": "So sánh hơn (3): as...as, not as...as, the same as, than me"
       },
       {
         "code": "106.2",
@@ -20665,7 +20617,8 @@
         "note": "Dùng as...as (không dùng 'so...as') trong câu khẳng định và câu hỏi.",
         "summary": [
           "As...as dùng trong câu khẳng định/câu hỏi; twice/three times as...as = gấp 2/3 lần; the same as = giống như."
-        ]
+        ],
+        "group": "So sánh hơn (3): as...as, not as...as, the same as, than me"
       },
       {
         "code": "106.3",
@@ -20700,7 +20653,8 @@
         "note": "Sau than/as, dùng me/him/her/them/us khi không có động từ theo sau; có thể dùng I am/he can... khi có động từ đầy đủ.",
         "summary": [
           "Sau than/as: dùng đại từ tân ngữ (me/him/her/us/them) nếu không có động từ theo sau, hoặc đại từ chủ ngữ + động từ đầy đủ."
-        ]
+        ],
+        "group": "So sánh hơn (3): as...as, not as...as, the same as, than me"
       }
     ]
   },
@@ -22480,7 +22434,7 @@
   {
     "id": "egu_122",
     "part": "Phần 13: Giới từ",
-    "title": "In/at/on (place) (1) — In/at/on (chỉ nơi chốn) (1)",
+    "title": "Giới từ chỉ nơi chốn: in/at/on",
     "relatedTopic": "Giới từ",
     "usages": [
       {
@@ -22516,7 +22470,8 @@
         "note": null,
         "summary": [
           "In dùng cho không gian khép kín hoặc khu vực: phòng, tòa nhà, hộp, thị trấn/thành phố, nước, biển, hồ bơi..."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (1)"
       },
       {
         "code": "122.2",
@@ -22551,7 +22506,8 @@
         "note": null,
         "summary": [
           "At dùng cho một điểm/vị trí cụ thể (trạm xe buýt, cửa, cửa sổ, đèn giao thông, cuối đường...)."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (1)"
       },
       {
         "code": "122.3",
@@ -22583,7 +22539,8 @@
         "note": null,
         "summary": [
           "On dùng cho bề mặt tiếp xúc: sàn, tường, trần nhà, bãi cỏ, trang giấy, bảng thông báo..."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (1)"
       },
       {
         "code": "122.4",
@@ -22615,16 +22572,9 @@
         "note": null,
         "summary": [
           "Cùng một địa điểm có thể dùng in (bên trong), at (như một điểm mốc) hoặc on (bề mặt) tùy ngữ cảnh."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_123",
-    "part": "Phần 13: Giới từ",
-    "title": "In/at/on (place) (2) — In/at/on (chỉ nơi chốn) (2)",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (1)"
+      },
       {
         "code": "123.1",
         "title": "In: hàng/dãy, ảnh, bầu trời, sách báo (nhưng on a page)",
@@ -22664,7 +22614,8 @@
         "note": null,
         "summary": [
           "In dùng cho hàng/dãy, ảnh, gương, bầu trời, và sách/báo/tạp chí/thư (nhưng trang giấy thì dùng on a page)."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (2)"
       },
       {
         "code": "123.2",
@@ -22705,7 +22656,8 @@
         "note": null,
         "summary": [
           "On dùng cho: trái/phải, tầng nhà, bản đồ/thực đơn/danh sách, nông trại, vị trí ven sông/bờ biển, và 'on the way to'."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (2)"
       },
       {
         "code": "123.3",
@@ -22731,7 +22683,8 @@
         "note": null,
         "summary": [
           "In the corner of a room; at/on the corner of a street — hai giới từ khác nhau cho 'góc' tùy ngữ cảnh."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (2)"
       },
       {
         "code": "123.4",
@@ -22766,16 +22719,9 @@
         "note": null,
         "summary": [
           "In the front/back của xe hơi; at the front/back của tòa nhà/nhóm người; on the front/back của thư/giấy."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_124",
-    "part": "Phần 13: Giới từ",
-    "title": "In/at/on (place) (3) — In/at/on (chỉ nơi chốn) (3)",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (2)"
+      },
       {
         "code": "124.1",
         "title": "In bed/in hospital/in prison; at home/at work/at school",
@@ -22809,7 +22755,8 @@
         "note": null,
         "summary": [
           "In bed/in hospital/in prison; at home/at work/at school/at university; at sea (đi biển dài ngày) khác in the sea (bơi ở biển)."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (3)"
       },
       {
         "code": "124.2",
@@ -22847,7 +22794,8 @@
         "note": "Có thể dùng in hoặc at với một số tòa nhà (in/at a restaurant), nhưng thường dùng at khi nhấn mạnh sự kiện hơn là bản thân vị trí.",
         "summary": [
           "At dùng cho sự kiện (party, concert, meeting, match...) và các địa điểm như ga, sân bay."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (3)"
       },
       {
         "code": "124.3",
@@ -22879,7 +22827,8 @@
         "note": null,
         "summary": [
           "At + nhà của ai đó/at the doctor's: nói đến sự kiện/việc ghé thăm; in: nói đến chính không gian bên trong."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (3)"
       },
       {
         "code": "124.4",
@@ -22911,7 +22860,8 @@
         "note": null,
         "summary": [
           "Thành phố/thị trấn/làng: dùng in; nhưng khi coi nơi đó là một điểm dừng/chặng trên hành trình, có thể dùng at."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (3)"
       },
       {
         "code": "124.5",
@@ -22940,7 +22890,8 @@
         "note": "Xem thêm Unit 127 về by bus/by car/by bicycle.",
         "summary": [
           "On + phương tiện công cộng/xe đạp/xe máy; in + xe hơi/taxi."
-        ]
+        ],
+        "group": "In/at/on (chỉ nơi chốn) (3)"
       }
     ]
   },
@@ -23608,7 +23559,7 @@
   {
     "id": "egu_129",
     "part": "Phần 13: Giới từ",
-    "title": "Adjective + preposition (1) — Tính từ + giới từ (1)",
+    "title": "Tính từ + giới từ",
     "relatedTopic": "Giới từ",
     "usages": [
       {
@@ -23641,7 +23592,8 @@
         "note": null,
         "summary": [
           "Nice/kind/good/stupid... OF somebody (to do something) đánh giá hành động; nhưng nice/kind/friendly TO somebody đánh giá cách đối xử."
-        ]
+        ],
+        "group": "Tính từ + giới từ (1)"
       },
       {
         "code": "129.2",
@@ -23679,7 +23631,8 @@
         "note": "Angry/annoyed/furious WITH somebody FOR doing something (khi nói về người gây ra).",
         "summary": [
           "Angry/excited/worried + about something; delighted/pleased/disappointed + with something/somebody."
-        ]
+        ],
+        "group": "Tính từ + giới từ (1)"
       },
       {
         "code": "129.3",
@@ -23711,7 +23664,8 @@
         "note": null,
         "summary": [
           "Surprised/shocked/amazed + at/by (hai giới từ đều dùng được); impressed + with/by; fed up/bored + with."
-        ]
+        ],
+        "group": "Tính từ + giới từ (1)"
       },
       {
         "code": "129.4",
@@ -23743,16 +23697,9 @@
         "note": null,
         "summary": [
           "Sorry about + sự việc; sorry for + doing something (lỗi của mình); (feel/be) sorry for somebody = thấy tội nghiệp ai đó."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_130",
-    "part": "Phần 13: Giới từ",
-    "title": "Adjective + preposition (2) — Tính từ + giới từ (2)",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "Tính từ + giới từ (1)"
+      },
       {
         "code": "130.1",
         "title": "Tính từ + of (1): afraid/frightened of, fond/proud/ashamed/jealous of, suspicious/critical/tolerant of",
@@ -23780,7 +23727,8 @@
         "note": null,
         "summary": [
           "Afraid/frightened/terrified, fond/proud/ashamed/jealous/envious, suspicious/critical/tolerant: đều đi với 'of'."
-        ]
+        ],
+        "group": "Tính từ + giới từ (2)"
       },
       {
         "code": "130.2",
@@ -23821,7 +23769,8 @@
         "note": null,
         "summary": [
           "Aware/conscious, capable/incapable, full, short, typical, tired: đi với 'of'; sure/certain dùng được cả of và about."
-        ]
+        ],
+        "group": "Tính từ + giới từ (2)"
       },
       {
         "code": "130.3",
@@ -23921,14 +23870,15 @@
         "note": "Chú ý: 'married with three children' là cách dùng khác, mang nghĩa 'đã có 3 con', không phải đối tượng kết hôn.",
         "summary": [
           "Nhiều tính từ có giới từ cố định riêng: at, to, from/to, in, on, with, for — cần học thuộc từng cặp."
-        ]
+        ],
+        "group": "Tính từ + giới từ (2)"
       }
     ]
   },
   {
     "id": "egu_131",
     "part": "Phần 13: Giới từ",
-    "title": "Verb + preposition (1) — Động từ + giới từ (1): at, to",
+    "title": "Động từ + giới từ",
     "relatedTopic": "Giới từ",
     "usages": [
       {
@@ -23961,7 +23911,8 @@
         "note": null,
         "summary": [
           "Look/stare/glance, laugh/smile, aim/point/shoot: đi với 'at'."
-        ]
+        ],
+        "group": "Động từ + giới từ (1): at, to"
       },
       {
         "code": "131.2",
@@ -23999,7 +23950,8 @@
         "note": null,
         "summary": [
           "Talk/speak, listen, write, invite: đi với 'to'; nhưng phone/telephone KHÔNG có giới từ."
-        ]
+        ],
+        "group": "Động từ + giới từ (1): at, to"
       },
       {
         "code": "131.3",
@@ -24036,7 +23988,8 @@
         "note": null,
         "summary": [
           "Shout/throw AT = nhằm vào (có ý xấu/để trúng); shout/throw TO = để người kia nghe thấy/bắt được."
-        ]
+        ],
+        "group": "Động từ + giới từ (1): at, to"
       },
       {
         "code": "131.4",
@@ -24071,16 +24024,9 @@
         "note": null,
         "summary": [
           "Explain/describe + to somebody; apologise + to somebody; nhưng thank/ask somebody KHÔNG dùng giới từ trước tân ngữ chỉ người."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_132",
-    "part": "Phần 13: Giới từ",
-    "title": "Verb + preposition (2) — Động từ + giới từ (2): about, for, care/look",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "Động từ + giới từ (1): at, to"
+      },
       {
         "code": "132.1",
         "title": "Talk/read/tell about; nhưng discuss something (không giới từ)",
@@ -24108,7 +24054,8 @@
         "note": null,
         "summary": [
           "Talk/read/tell + about; nhưng discuss something KHÔNG có giới từ."
-        ]
+        ],
+        "group": "Động từ + giới từ (2): about, for, care/look"
       },
       {
         "code": "132.2",
@@ -24153,7 +24100,8 @@
         "note": null,
         "summary": [
           "Care about = quan tâm là quan trọng; care for = thích, hoặc chăm sóc; take care of = chăm sóc."
-        ]
+        ],
+        "group": "Động từ + giới từ (2): about, for, care/look"
       },
       {
         "code": "132.3",
@@ -24188,7 +24136,8 @@
         "note": null,
         "summary": [
           "Ask for, apply for, wait for, search for, leave for: đi với 'for'; nhưng 'ask somebody a question' không giới từ."
-        ]
+        ],
+        "group": "Động từ + giới từ (2): about, for, care/look"
       },
       {
         "code": "132.4",
@@ -24217,16 +24166,9 @@
         "note": null,
         "summary": [
           "Look for = tìm kiếm; look after = chăm sóc, trông nom — hai nghĩa hoàn toàn khác nhau."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_133",
-    "part": "Phần 13: Giới từ",
-    "title": "Verb + preposition (3) — Động từ + giới từ (3): dream, hear, think, remind, complain, warn",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "Động từ + giới từ (2): about, for, care/look"
+      },
       {
         "code": "133.1",
         "title": "Dream about (mơ thấy khi ngủ) khác dream of (mơ ước/tưởng tượng)",
@@ -24258,7 +24200,8 @@
         "note": null,
         "summary": [
           "Dream about = nằm mơ thấy; dream of = mơ ước/tưởng tượng (muốn trở thành/làm gì)."
-        ]
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
       },
       {
         "code": "133.2",
@@ -24291,7 +24234,8 @@
         "note": null,
         "summary": [
           "Hear about = được kể lại; hear of = biết đến (sự tồn tại); hear from = nhận tin/thư từ ai đó."
-        ]
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
       },
       {
         "code": "133.3",
@@ -24336,7 +24280,8 @@
         "note": "Đôi khi khác biệt rất nhỏ, có thể dùng cả of/about; với 'thinking of/about doing something' (hành động tương lai) dùng được cả hai.",
         "summary": [
           "Think about = suy nghĩ, cân nhắc; think of = nghĩ ra/nhớ ra/đánh giá về."
-        ]
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
       },
       {
         "code": "133.4",
@@ -24369,7 +24314,8 @@
         "note": null,
         "summary": [
           "Remind somebody about = nhắc nhở đừng quên việc gì; remind somebody of = gợi nhớ đến người/vật khác."
-        ]
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
       },
       {
         "code": "133.5",
@@ -24395,7 +24341,8 @@
         "note": null,
         "summary": [
           "Complain (to somebody) about = phàn nàn về điều gì không hài lòng; complain of a pain = than đau, kêu bị bệnh gì."
-        ]
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
       },
       {
         "code": "133.6",
@@ -24424,16 +24371,9 @@
         "note": null,
         "summary": [
           "Warn somebody of/about a danger (cả hai đều dùng); warn somebody about a person/thing cụ thể: chỉ dùng 'about'."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_134",
-    "part": "Phần 13: Giới từ",
-    "title": "Verb + preposition (4) — Động từ + giới từ (4): of, for, from, on",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "Động từ + giới từ (3): dream, hear, think, remind, complain, warn"
+      },
       {
         "code": "134.1",
         "title": "Động từ + of: accuse/suspect of, approve of, die of, consist of",
@@ -24467,7 +24407,8 @@
         "note": null,
         "summary": [
           "Accuse/suspect, approve, die, consist: đi với 'of'."
-        ]
+        ],
+        "group": "Động từ + giới từ (4): of, for, from, on"
       },
       {
         "code": "134.2",
@@ -24505,7 +24446,8 @@
         "note": null,
         "summary": [
           "Pay/thank/forgive/apologise/blame somebody + for; nhưng blame something ON somebody (đảo ngược thứ tự tân ngữ-giới từ)."
-        ]
+        ],
+        "group": "Động từ + giới từ (4): of, for, from, on"
       },
       {
         "code": "134.3",
@@ -24531,7 +24473,8 @@
         "note": null,
         "summary": [
           "Suffer + from; protect + from (hoặc against)."
-        ]
+        ],
+        "group": "Động từ + giới từ (4): of, for, from, on"
       },
       {
         "code": "134.4",
@@ -24566,16 +24509,9 @@
         "note": null,
         "summary": [
           "Depend/rely, live, congratulate/compliment: đi với 'on'."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_135",
-    "part": "Phần 13: Giới từ",
-    "title": "Verb + preposition (5) — Động từ + giới từ (5): in, into, with, to, on",
-    "relatedTopic": "Giới từ",
-    "usages": [
+        ],
+        "group": "Động từ + giới từ (4): of, for, from, on"
+      },
       {
         "code": "135.1",
         "title": "Động từ + in: believe in, specialise in, succeed in",
@@ -24606,7 +24542,8 @@
         "note": null,
         "summary": [
           "Believe, specialise, succeed: đi với 'in'."
-        ]
+        ],
+        "group": "Động từ + giới từ (5): in, into, with, to, on"
       },
       {
         "code": "135.2",
@@ -24641,7 +24578,8 @@
         "note": null,
         "summary": [
           "Break into, crash/drive/bump/run into, divide/cut/split into, translate (from...) into: đi với 'into'."
-        ]
+        ],
+        "group": "Động từ + giới từ (5): in, into, with, to, on"
       },
       {
         "code": "135.3",
@@ -24670,7 +24608,8 @@
         "note": null,
         "summary": [
           "Collide, fill, provide/supply: đi với 'with' (fill something with... khác full of... ở Unit 130)."
-        ]
+        ],
+        "group": "Động từ + giới từ (5): in, into, with, to, on"
       },
       {
         "code": "135.4",
@@ -24696,7 +24635,8 @@
         "note": null,
         "summary": [
           "Happen to = xảy ra với (ai/cái gì); prefer A to B = thích A hơn B."
-        ]
+        ],
+        "group": "Động từ + giới từ (5): in, into, with, to, on"
       },
       {
         "code": "135.5",
@@ -24725,7 +24665,8 @@
         "note": null,
         "summary": [
           "Concentrate, insist, spend (money): đi với 'on'."
-        ]
+        ],
+        "group": "Động từ + giới từ (5): in, into, with, to, on"
       }
     ]
   },
@@ -25296,7 +25237,7 @@
   {
     "id": "egu_108",
     "part": "Phần 14: Liên từ và trật tự từ trong câu",
-    "title": "Word order (1) — Trật tự từ (1): động từ + tân ngữ, nơi chốn và thời gian",
+    "title": "Trật tự từ trong câu",
     "relatedTopic": null,
     "usages": [
       {
@@ -25332,7 +25273,8 @@
         "note": null,
         "summary": [
           "Không chen trạng từ hay cụm từ khác vào giữa động từ và tân ngữ."
-        ]
+        ],
+        "group": "Trật tự từ (1): động từ + tân ngữ, nơi chốn và thời gian"
       },
       {
         "code": "108.2",
@@ -25370,16 +25312,9 @@
         "note": "Động từ và từ chỉ nơi chốn (where) thường đi liền nhau; nếu động từ có tân ngữ, từ chỉ nơi chốn đứng sau cấu trúc động từ+tân ngữ. Từ chỉ thời gian (when/how often/how long) thường đứng sau từ chỉ nơi chốn.",
         "summary": [
           "Trật tự thông thường: động từ (+ tân ngữ) + nơi chốn + thời gian; thời gian cũng có thể đặt ở đầu câu."
-        ]
-      }
-    ]
-  },
-  {
-    "id": "egu_109",
-    "part": "Phần 14: Liên từ và trật tự từ trong câu",
-    "title": "Word order (2) — Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu",
-    "relatedTopic": null,
-    "usages": [
+        ],
+        "group": "Trật tự từ (1): động từ + tân ngữ, nơi chốn và thời gian"
+      },
       {
         "code": "109.1",
         "title": "Trạng từ đứng trước động từ thường (khi câu chỉ có một động từ)",
@@ -25407,7 +25342,8 @@
         "note": null,
         "summary": [
           "Trạng từ (always/often/also...) đứng TRƯỚC động từ thường, kể cả trước 'have to'."
-        ]
+        ],
+        "group": "Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu"
       },
       {
         "code": "109.2",
@@ -25436,7 +25372,8 @@
         "note": null,
         "summary": [
           "Trạng từ đứng SAU động từ to be (am/is/are/was/were)."
-        ]
+        ],
+        "group": "Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu"
       },
       {
         "code": "109.3",
@@ -25468,7 +25405,8 @@
         "note": "Probably thường đứng trước mệnh đề phủ định.",
         "summary": [
           "Với hai động từ (can/doesn't/has...+ động từ chính): trạng từ đứng ngay sau động từ đầu tiên (trợ động từ)."
-        ]
+        ],
+        "group": "Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu"
       },
       {
         "code": "109.4",
@@ -25500,7 +25438,8 @@
         "note": null,
         "summary": [
           "All/both được đặt ở cùng vị trí như trạng từ giữa câu (sau chủ ngữ/trước động từ thường, sau be/trợ động từ)."
-        ]
+        ],
+        "group": "Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu"
       },
       {
         "code": "109.5",
@@ -25526,7 +25465,8 @@
         "note": null,
         "summary": [
           "Always/never thường đặt trước động từ được rút gọn lặp lại trong câu."
-        ]
+        ],
+        "group": "Trật tự từ (2): vị trí trạng từ always/also/probably ở giữa câu"
       }
     ]
   },
