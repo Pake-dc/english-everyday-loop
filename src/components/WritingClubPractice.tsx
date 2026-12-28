@@ -70,29 +70,49 @@ export const ScoreInput: React.FC<{
   rev: boolean;
   value: number | string | undefined;
   onAnswer: (key: string, val: number | string | undefined) => void;
-}> = ({ rev, value, onAnswer }) => (
-  <label className="row" style={{ marginTop: 10 }}>
-    <b className="grow">Nhập điểm AI chấm (0–50)<span className="m" style={{ display: 'block' }}>Điểm ước tính để ôn tập, không phải điểm Aptis chính thức.</span></b>
-    <input
-      type="number"
-      inputMode="numeric"
-      min={0}
-      max={50}
-      disabled={rev}
-      style={{ width: 88 }}
-      placeholder="0–50"
-      value={typeof value === 'number' ? value : ''}
-      onChange={(e) => {
-        if (e.target.value === '') {
-          onAnswer('score', undefined);
-          return;
-        }
-        const v = Math.min(50, Math.max(0, Math.round(Number(e.target.value))));
-        onAnswer('score', v);
-      }}
-    />
-  </label>
-);
+}> = ({ rev, value, onAnswer }) => {
+  const raw = value === undefined ? '' : String(value);
+  const isValid = typeof value === 'number';
+  // Gõ xong vẫn chưa hợp lệ (ngoài 0-50, không phải số nguyên...) nhưng ô không rỗng
+  // -> báo lỗi rõ ràng thay vì tự kẹp về 50, tránh trường hợp gõ nhầm 51 lại lặng lẽ
+  // thành điểm tuyệt đối mà người dùng không nhận ra.
+  const invalid = raw.trim() !== '' && !isValid;
+  return (
+    <label className="row" style={{ marginTop: 10, alignItems: 'flex-start' }}>
+      <b className="grow">Nhập điểm AI chấm (0–50)<span className="m" style={{ display: 'block' }}>Điểm ước tính để ôn tập, không phải điểm Aptis chính thức.</span></b>
+      <span style={{ display: 'grid', justifyItems: 'end', gap: 4 }}>
+        <input
+          type="number"
+          inputMode="numeric"
+          min={0}
+          max={50}
+          disabled={rev}
+          style={{ width: 88 }}
+          placeholder="0–50"
+          value={raw}
+          onChange={(e) => {
+            const txt = e.target.value;
+            if (txt.trim() === '') {
+              onAnswer('score', undefined);
+              return;
+            }
+            const n = Number(txt);
+            if (Number.isInteger(n) && n >= 0 && n <= 50) {
+              onAnswer('score', n);
+            } else {
+              // Giữ nguyên chuỗi vừa gõ (vd "51", "-1", "500") để người dùng thấy đúng
+              // số mình nhập, không tự sửa/kẹp giá trị thay họ.
+              onAnswer('score', txt);
+            }
+          }}
+        />
+        {invalid ? (
+          <span className="m" style={{ color: 'var(--danger)' }}>Điểm phải từ 0 đến 50</span>
+        ) : null}
+      </span>
+    </label>
+  );
+};
 
 interface Draft {
   answers: RunItem['a'];

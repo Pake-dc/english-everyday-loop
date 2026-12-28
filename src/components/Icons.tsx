@@ -66,10 +66,16 @@ export const ConfirmDialog: React.FC<{
         </p>
         <br />
         <button type="button" className={`btn ${danger ? 'danger' : ''}`} onClick={onConfirm}>
-          {message?.startsWith('Xoá') ? 'Xóa lịch sử' : message?.startsWith('Thoát') ? 'Thoát bài' : 'Đồng ý'}
+          {message?.startsWith('Xoá')
+            ? 'Xóa lịch sử'
+            : message?.startsWith('Thoát')
+              ? 'Thoát bài'
+              : message?.startsWith('Bỏ qua câu này')
+                ? 'Bỏ qua'
+                : 'Đồng ý'}
         </button>
         <button type="button" className="btn ghost" onClick={onCancel}>
-          {danger && message?.startsWith('Thoát') ? 'Ở lại' : 'Hủy'}
+          {danger && (message?.startsWith('Thoát') || message?.startsWith('Bỏ qua câu này')) ? 'Ở lại' : 'Hủy'}
         </button>
       </div>
     </dialog>

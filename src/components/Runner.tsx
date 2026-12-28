@@ -1,8 +1,8 @@
 import { study } from '../activity';
 import React, { useEffect, useState } from 'react';
 import { audioCtrl, mmss } from '../audio';
-import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
-import { answerProgress } from '../scoring';
+import { PART_META, SKILL_NAMES } from '../data';
+import { answerProgress, grade } from '../scoring';
 import { secondsLeft, displayedSectionLeft } from '../timing';
 import type { RunState } from '../types';
 import { ConfirmDialog } from './Icons';
@@ -29,7 +29,7 @@ export const Runner: React.FC<{
   const [leftSec, setLeftSec] = useState<number>(calcLeft);
   const [totalLeftSec, setTotalLeftSec] = useState<number>(calcTotalLeft);
   const [confirmMsg, setConfirmMsg] = useState<string | null>(null);
-  const [confirmAction, setConfirmAction] = useState<'quit' | 'nextSec' | 'previousTopic' | null>(null);
+  const [confirmAction, setConfirmAction] = useState<'quit' | 'nextSec' | 'previousTopic' | 'skip' | null>(null);
   // Xem lại câu đã làm trong phần hiện tại (chỉ xem, không sửa được) — khác với
   // "Câu trước" cũ, không còn chuyển hẳn vị trí làm bài (run.i) nữa.
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
@@ -112,9 +112,24 @@ export const Runner: React.FC<{
     updateItem({ placed });
   };
 
+  // Thi thử mô phỏng đề thật: không cho quay lại sửa câu đã lướt qua trong cùng
+  // phần. Nếu câu hiện tại còn bỏ trống, cần hỏi trước khi khoá luôn — trước đây
+  // bấm "Tiếp theo" là khoá ngay, không có cảnh báo nào khác thông báo ở đầu bài thi.
+  const itemAnswered = (() => {
+    const k = PART_META[it.t].k;
+    if (k === 'w' || k === 's') return true;
+    if (it.t === 'r2') return (it.placed ?? it.ord ?? []).some((v) => v != null);
+    return Object.values(it.a).some((v) => typeof v === 'number' || (typeof v === 'string' && v.trim()));
+  })();
+
   const handleNext = () => {
     audioCtrl.stop();
     if (!last) {
+      if (run.mock && !itemAnswered) {
+        setConfirmAction('skip');
+        setConfirmMsg('Bỏ qua câu này? Bạn sẽ không thể trả lời lại.');
+        return;
+      }
       onUpdate({ ...run, i: run.i + 1 });
       window.scrollTo(0, 0);
       return;
@@ -132,15 +147,34 @@ export const Runner: React.FC<{
   };
 
   const { answered, count } = answerProgress(sec.items);
+  // Luyện theo 1 chủ đề: trước khi chấm hiện "Đã trả lời X/Y" như cũ; sau khi bấm
+  // "Kiểm tra đáp án" (it.checked), đổi sang "Đúng/Sai/Bỏ trống" để không nhầm số
+  // câu đã trả lời với số câu làm đúng (2 con số này khác nhau rõ khi có câu sai).
+  const singleTopicStatus = (() => {
+    const only = sec.items.length === 1 ? sec.items[0] : null;
+    const g = only && only.checked ? grade(only) : null;
+    if (!g) return count ? `Đã trả lời ${answered}/${count}` : 'Luyện theo chủ đề';
+    const [correct, total] = g;
+    const blank = Math.max(0, total - answered);
+    const wrong = Math.max(0, answered - correct);
+    const parts = [`Đúng ${correct}/${total}`];
+    if (wrong > 0) parts.push(`Sai ${wrong}`);
+    if (blank > 0) parts.push(`Bỏ trống ${blank}`);
+    return parts.join(' · ');
+  })();
   const current = sec.items[reviewIdx ?? run.i];
   const partKind = PART_META[current.t].k;
   const topicTitle = !run.mock && run.nav && (partKind === 'r' || partKind === 'l')
     ? `${run.nav.topicN.replace(/^🔊 /, '')}${it.t === 'l1' ? '' : ' · Phiên bản ' + ((run.nav.verIdx ?? 0) + 1)}`
     : undefined;
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
-  const isExamTask = PART_FILE[it.t] === undefined && (partKind === 'w' || partKind === 's');
   const hasScore = typeof it.a.score === 'number';
-  const blockNext = isExamTask && !hasScore && !run.mock;
+  // Mọi đề Viết/Nói (đề thi thật w1-w4/s1-4, w5/s5 luyện theo chủ đề, và cả
+  // wc1-wc4 Thư viện Club) đều dùng chung ô "Nhập điểm AI chấm" + khoá gợi ý
+  // theo điểm — nên cũng khoá nút "Tiếp theo" cho tới khi có điểm hợp lệ,
+  // tránh bấm lướt qua mà chưa thực sự viết/nói và nhờ AI chấm.
+  const isScoredTask = partKind === 'w' || partKind === 's';
+  const blockNext = isScoredTask && !hasScore && !run.mock;
 
   return (
     <>
@@ -166,7 +200,7 @@ export const Runner: React.FC<{
               {reviewIdx === null ? (
                 <>
                   {sec.items.length === 1 && !run.mock
-                    ? count ? `Đã trả lời ${answered}/${count}` : 'Luyện theo chủ đề'
+                    ? singleTopicStatus
                     : `Mục ${run.i + 1}/${sec.items.length}`}
                 </>
               ) : (
@@ -310,7 +344,7 @@ export const Runner: React.FC<{
 
       <ConfirmDialog
         message={confirmMsg}
-        danger={confirmAction === 'quit'}
+        danger={confirmAction === 'quit' || confirmAction === 'skip'}
         onCancel={() => {
           setConfirmMsg(null);
           setConfirmAction(null);
@@ -327,6 +361,9 @@ export const Runner: React.FC<{
             onNextSection();
           } else if (action === 'previousTopic') {
             onPreviousTopic?.();
+          } else if (action === 'skip') {
+            onUpdate({ ...run, i: run.i + 1 });
+            window.scrollTo(0, 0);
           }
         }}
       />

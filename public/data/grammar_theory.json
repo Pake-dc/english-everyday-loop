@@ -9429,9 +9429,11 @@
             ]
           ]
         },
-        "note": "Áp dụng cho các liên từ chỉ thời gian: when, while, before, after, as soon as, until/till.",
+        "note": "Áp dụng cho các liên từ chỉ thời gian: when, while, before, after, as soon as, until/till. Phân biệt với câu hỏi gián tiếp dùng when (\"I don't know when she will arrive.\") và if mang nghĩa \"liệu\" (\"I wonder if she will come.\") — hai trường hợp này vẫn dùng will bình thường, không áp dụng quy tắc trên.",
         "summary": [
-          "Mệnh đề chỉ thời gian nói về tương lai: dùng thì hiện tại đơn, không dùng will."
+          "Mệnh đề thời gian (when/while/before/after/until...) chỉ tương lai: thường dùng hiện tại đơn, không dùng will.",
+          "Mệnh đề if chỉ điều kiện có thể xảy ra ở tương lai: cũng thường dùng hiện tại đơn, không dùng will.",
+          "Chỉ áp dụng cho mệnh đề thời gian/điều kiện thật sự — câu hỏi gián tiếp (vd \"I don't know when she will arrive\") và if mang nghĩa \"liệu có... không\" (vd \"I wonder if she will come\") vẫn dùng will bình thường."
         ],
         "group": "Sau when, if không dùng will"
       },

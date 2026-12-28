@@ -12560,7 +12560,7 @@
     "t": "Nâng cao · Phối thì · Bộ 1",
     "q": "The manager ___ the store before I arrived.",
     "o": [
-      "closed",
+      "closes",
       "had closed",
       "has closed",
       "was closed"
@@ -12569,7 +12569,7 @@
     "id": "g_adv_1a1587b376b1",
     "source": "own",
     "status": "ready",
-    "e": "Đáp án đúng: “had closed”. Giải thích: Đóng cửa trước lúc “I arrived” trong quá khứ dùng “had closed”.\n\nPhân tích từng lựa chọn: “closed” và “was closed”: dùng quá khứ đơn, đặt sự việc trong quá khứ. “had closed”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “has closed”: dùng hiện tại hoàn thành, liên hệ sự việc quá khứ với hiện tại.\n\nDịch: Người quản lý đã đóng cửa cửa hàng trước khi tôi đến."
+    "e": "Đáp án đúng: “had closed”. Giải thích: “Before” đã xác định rõ thứ tự hai việc, nhưng “had closed” (quá khứ hoàn thành) được dùng để nhấn mạnh việc đóng cửa đã hoàn tất xong xuôi trước khi “I arrived” xảy ra.\n\nPhân tích từng lựa chọn: “closes”: chia hiện tại đơn, không hợp vì cả câu đang kể chuyện ở quá khứ. “had closed”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “has closed”: dùng hiện tại hoàn thành, liên hệ sự việc quá khứ với hiện tại, không hợp khi mốc so sánh (“I arrived”) cũng đã ở quá khứ. “was closed”: dạng bị động, trong khi chủ ngữ “the manager” là người thực hiện hành động đóng cửa, không phải đối tượng chịu tác động.\n\nDịch: Người quản lý đã đóng cửa cửa hàng xong trước khi tôi đến."
   },
   {
     "t": "Nâng cao · Phối thì · Bộ 1",

@@ -934,8 +934,11 @@ export const App: React.FC = () => {
           <div className="empty">
             <span className="exam-icon"><Icon name="full" size={34} /></span>
             <h2>Chưa có kết quả thi thử</h2>
-            <p className="m">Làm bài thi thử để xem điểm và theo dõi tiến bộ. Bài luyện theo kỹ năng được lưu riêng.</p>
-            <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn bài thi </button>
+            <p className="m">Làm bài thi thử để xem điểm và theo dõi tiến bộ. Trang này chỉ ghi điểm thi thử, không lưu lại từng lượt luyện theo kỹ năng.</p>
+            <div className="seg">
+              <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn bài thi</button>
+              <button type="button" className="btn alt" onClick={() => goTab('home')}>Luyện tập ngay</button>
+            </div>
           </div>
         ) : (
           <button className="card" type="button" onClick={() => openHistory(last)}>

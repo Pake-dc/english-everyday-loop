@@ -472,6 +472,13 @@ export function GrammarTheory({ exam, mode, position, onPosition, onMode, onBack
 
   const matches = matchingGrammarClusters(query, knowledge ? theoryLevel : null, knowledge ? undefined : practiceLevel);
   const countsByGroup = new Map(grammarGroups.map((group) => [group.id, matches.filter((match) => match.group.id === group.id)]));
+  // Khi đang lọc theo 1 trình độ (vd B2), dòng tổng số đầu trang phải đổi theo đúng
+  // số nhóm/cụm/bài còn hiển thị — trước đây luôn ghi cứng tổng toàn kho (8 nhóm ·
+  // 32 cụm) dù đã lọc chỉ còn vài nhóm, khiến con số đầu trang và danh sách bên dưới
+  // lệch nhau.
+  const catalogCounts = knowledge && theoryLevel
+    ? `${theoryLevel} · ${new Set(matches.map((m) => m.group.id)).size} nhóm · ${matches.length} cụm · ${matches.reduce((sum, m) => sum + m.cluster.lessons.filter((l) => l.level === theoryLevel).length, 0)} bài`
+    : grammarCounts;
   const unknownMatch = knowledge
     ? unknownLessons.some((item) => matchesGrammarSearch(query, [item.id, item.title]))
     : unknownTopics.some((topic) => matchesGrammarSearch(query, [topic.n]));
@@ -535,7 +542,7 @@ export function GrammarTheory({ exam, mode, position, onPosition, onMode, onBack
       {(!clusterId || inRoadmap) && !lesson && (
         <>
           {onBack && !knowledge ? <PageHeader title="Ngữ pháp" onBack={onBack} /> : <h1>Kiến thức ngữ pháp</h1>}
-          <p className="m grammar-catalog-count">{grammarCounts}</p>
+          <p className="m grammar-catalog-count">{catalogCounts}</p>
         </>
       )}
       {(!lesson && (!clusterId || inRoadmap)) && (
