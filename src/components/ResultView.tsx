@@ -203,7 +203,7 @@ export const ResultView: React.FC<{
         <div className="card m">Không có câu sai nào trong phần đã chấm tự động 🎉</div>
       ) : null}
 
-      {speakingTasks.length ? (
+      {speakingTasks.length && h.sc.s != null ? (
         <>
           <h2>Gợi ý câu trả lời — Nói</h2>
           {speakingTasks.map((it, i) => {

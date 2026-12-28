@@ -411,8 +411,14 @@ async function getTopicsRaw(t: PartCode): Promise<TopicGroup[]> {
     if (PART_META[t].k === 's' && t !== 's5') n = `${n} (đề ${(d as WritingSpeakingTask).n})`;
     if (!PART_FILE[t] && t !== 'w5') {
       const exam = exams.find(e => e.n === (d as WritingSpeakingTask).n);
-      const missing = exam ? ['1','2','3','4'].filter(p => !exam.w[p]) : [];
-      if (missing.length) n += ` · Đề ${(d as WritingSpeakingTask).n} thiếu Viết P${missing.join(', P')}`;
+      // Mỗi kỹ năng kiểm tra đúng ngân hàng của mình (exam.w cho Viết, exam.s cho
+      // Nói) — trước đây luôn tra exam.w kể cả khi đang liệt kê đề Nói, nên 1 đề
+      // thiếu Viết P1 bị gắn nhãn "thiếu Viết P1" nhầm sang cả danh sách Nói dù
+      // phần Nói của đề đó đầy đủ.
+      const bank = PART_META[t].k === 's' ? exam?.s : exam?.w;
+      const missing = bank ? ['1','2','3','4'].filter(p => !bank[p]) : [];
+      const skillLabel = PART_META[t].k === 's' ? 'Nói' : 'Viết';
+      if (missing.length) n += ` · Đề ${(d as WritingSpeakingTask).n} thiếu ${skillLabel} P${missing.join(', P')}`;
     }
     const key = norm(n);
     if (!map.has(key)) map.set(key, { n, items: [], t });
