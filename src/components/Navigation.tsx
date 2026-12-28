@@ -103,7 +103,7 @@ function SettingsMenu({ dark, toggle }: { dark: boolean; toggle: () => void }) {
         <div className="settings-group" role="group" aria-label="Chọn cỡ chữ">
           {FONT_STEPS.map((px, i) => (
             <button key={px} type="button" aria-pressed={i === fontIdx} onClick={() => setFontIdx(i)}>
-              <span>A{i > 0 ? '+'.repeat(i) : ''} · {FONT_LABELS[i]}</span>
+              <span>{FONT_LABELS[i]}</span>
               {i === fontIdx ? <CheckIcon /> : null}
             </button>
           ))}
