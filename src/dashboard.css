@@ -295,7 +295,7 @@
   .site-header .shell {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
-    gap: 6px 8px;
+    gap: 16px 10px;
     padding-block: 8px;
   }
   .site-header .main-nav { grid-column: 2 / -1; }
@@ -329,7 +329,7 @@
   .wide-copy { display: none; }
   .compact-copy { display: block; }
   .brand img { width: 34px; height: 34px; }
-  .headerUtils { gap: 6px; }
+  .headerUtils { gap: 8px; }
   .fontctl summary { padding-inline: 10px; }
   .daily-banner { padding: 20px; min-height: 214px; border-radius: 21px; }
   .banner-copy { width: 54%; }
@@ -374,7 +374,7 @@
 @media (max-width: 380px) {
   .brand { font-size: min(.96rem, 4.5vw); }
   .brand img { width: 28px; height: 28px; margin: 0; }
-  .headerUtils { gap: 3px; }
+  .headerUtils { gap: 6px; }
   .fontctl summary { padding-inline: 6px; }
   .section-heading h2 { font-size: 1.06rem; }
   .list .skill-copy { display: flex; align-items: flex-start; }
