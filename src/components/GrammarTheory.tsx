@@ -502,7 +502,11 @@ export function GrammarTheory({ exam, mode, position, onPosition, onMode, onBack
         const count = knowledge && theoryLevel ? entries.reduce((sum, { cluster }) => sum + cluster.lessons.filter((l) => l.level === theoryLevel).length, 0) : null;
         return <div key={group.id}>
           <button type="button" className="grammar-directory-row" aria-expanded={open} onClick={() => {
-            onPosition({ group: open ? null : group.id, ...(open || !entries.some(({ cluster }) => cluster.id === clusterId) ? { cluster: null, lesson: null, card: null } : {}) });
+            // Mở rộng 1 nhóm KHÁC để xem danh sách cụm của nó không được xoá cụm đang xem —
+            // nếu không, màn 2 cột (sidebar + nội dung) bị sập về danh sách phẳng ngay khi bấm
+            // sang nhóm khác, dù người dùng chỉ muốn duyệt thêm chứ chưa chọn cụm mới. Chỉ xoá
+            // khi đóng đúng nhóm đang mở (coi như bấm "quay lại").
+            onPosition({ group: open ? null : group.id, ...(open ? { cluster: null, lesson: null, card: null } : {}) });
           }}>
             <span><strong>{group.title}</strong><span className="m grammar-meta">{entries.length} cụm{count !== null && ` · ${count} bài`}</span></span>
             <Icon name="chevron" />
