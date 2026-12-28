@@ -38,19 +38,23 @@
   "q": [
    {
     "q": "Continuity is important when planning a career",
-    "a": 0
+    "a": 0,
+    "e": "“I always want to stay long-term with a company that suits me” (Man) = Man muốn gắn bó lâu dài với một công ty phù hợp, cho thấy anh coi trọng sự liên tục trong công việc."
    },
    {
     "q": "Job security cannot be guaranteed",
-    "a": 1
+    "a": 1,
+    "e": "“many jobs have been replaced by machines... people are losing their jobs” (Woman) = Woman cho rằng công việc không còn đảm bảo an toàn vì máy móc dần thay thế con người."
    },
    {
     "q": "Job satisfaction is important for motivator",
-    "a": 2
+    "a": 2,
+    "e": "“We also need to consider job satisfaction... need to be encouraged and motivated” (Man) và “You're absolutely right, I couldn't agree more” (Woman) = Cả hai đều đồng ý rằng sự hài lòng trong công việc là động lực quan trọng."
    },
    {
     "q": "Technological improvement is good for the economy",
-    "a": 0
+    "a": 0,
+    "e": "“productivity will increase significantly, which in turn helps develop the economy and society” (Man) = Man cho rằng công nghệ giúp tăng năng suất, từ đó thúc đẩy kinh tế phát triển."
    }
   ],
   "id": "l3_0001",
@@ -108,19 +112,23 @@
   "q": [
    {
     "q": "People share the very similar ideas about beauty",
-    "a": 0
+    "a": 0,
+    "e": "“people have quite similar perspectives on beauty” (Man) = Man cho rằng mọi người có quan điểm khá giống nhau về cái đẹp."
    },
    {
     "q": "Views of beauty change over time",
-    "a": 1
+    "a": 1,
+    "e": "“Beauty in the past and now is very different... the definition of beauty is constantly changing” (Woman) = Woman cho rằng quan niệm về cái đẹp thay đổi theo thời gian."
    },
    {
     "q": "Beauty can be found in unlikely places",
-    "a": 2
+    "a": 2,
+    "e": "“Beauty can be found in many places we wouldn't expect” (Man) và “Exactly” (Woman) = Cả hai đồng ý rằng cái đẹp có thể xuất hiện ở những nơi không ngờ tới."
    },
    {
     "q": "Traditional ideas of beauty are going to change",
-    "a": 1
+    "a": 1,
+    "e": "“In a few decades, people might find things beautiful that we once considered ugly” (Woman) = Woman cho rằng quan niệm thẩm mỹ truyền thống rồi sẽ thay đổi trong tương lai."
    }
   ],
   "id": "l3_0002",
@@ -182,19 +190,23 @@
   "q": [
    {
     "q": "Auditions are the most important of casting",
-    "a": 0
+    "a": 0,
+    "e": "“it's absolutely necessary and the most important thing” (Man) = Man cho rằng việc thử vai là quan trọng nhất khi chọn diễn viên."
    },
    {
     "q": "Actors respond best to a strong script",
-    "a": 1
+    "a": 1,
+    "e": "“actors often respond best to a good script” (Woman) = Woman cho rằng diễn viên thể hiện tốt nhất khi có kịch bản hay."
    },
    {
     "q": "Theatre acting and movie acting require different skills",
-    "a": 2
+    "a": 2,
+    "e": "“They require different skills and qualities from the actor” (Woman) và “they require different skills from the actor” (Man) = Cả hai đồng ý diễn xuất sân khấu và điện ảnh đòi hỏi kỹ năng khác nhau."
    },
    {
     "q": "Actors need to be praised",
-    "a": 2
+    "a": 2,
+    "e": "“we all need encouragement and support from the audience” (Man) và “Actors need praise and feedback to feel recognized” (Woman) = Cả hai đồng ý diễn viên cần được khen ngợi, công nhận."
    }
   ],
   "id": "l3_0003",
@@ -253,19 +265,23 @@
   "q": [
    {
     "q": "The future generation will fail to cope with new information",
-    "a": 0
+    "a": 0,
+    "e": "“humans won't be able to keep up with the pace of information technology development” (Man) = Man lo ngại thế hệ tương lai sẽ không theo kịp tốc độ phát triển thông tin."
    },
    {
     "q": "The information revolution will be good for the economy",
-    "a": 1
+    "a": 1,
+    "e": "“This, in turn, will drive continuous economic and social development” (Woman) = Woman cho rằng cuộc cách mạng thông tin sẽ có lợi cho kinh tế."
    },
    {
     "q": "No computer is superior to the human brain",
-    "a": 1
+    "a": 1,
+    "e": "“they can't replace us or be smarter than us” (Woman) = Woman khẳng định máy móc không thể thông minh hơn con người."
    },
    {
     "q": "More should be done to protect individual privacy",
-    "a": 2
+    "a": 2,
+    "e": "“We should have more policies to protect personal information” (Man) và “I agree with you... If we can improve this, it would be fantastic” (Woman) = Cả hai đồng ý cần làm nhiều hơn để bảo vệ quyền riêng tư cá nhân."
    }
   ],
   "id": "l3_0004",
@@ -311,19 +327,23 @@
   "q": [
    {
     "q": "There is too much information on the internet",
-    "a": 2
+    "a": 2,
+    "e": "“there's so much information on the internet that I feel overwhelmed” (Woman) và “That's true. A lot of people feel the same way” (Man) = Cả hai đồng ý rằng có quá nhiều thông tin trên internet."
    },
    {
     "q": "Using internet requires skills",
-    "a": 1
+    "a": 1,
+    "e": "“using the internet requires both knowledge and skills” (Woman) = Woman cho rằng sử dụng internet đòi hỏi kỹ năng."
    },
    {
     "q": "The internet is changing the way we think",
-    "a": 1
+    "a": 1,
+    "e": "“people are gradually changing how they perceive the information they encounter online” (Woman) = Woman cho rằng internet đang thay đổi cách con người suy nghĩ, nhìn nhận thông tin."
    },
    {
     "q": "Internet has made people less patient",
-    "a": 2
+    "a": 2,
+    "e": "“the internet has made people much more impatient than before” (Man) và “leading to a decline in patience and tolerance” (Woman) = Cả hai đồng ý internet khiến con người bớt kiên nhẫn hơn."
    }
   ],
   "id": "l3_0005",
@@ -382,19 +402,23 @@
   "q": [
    {
     "q": "Art is only suitable for the privileged few",
-    "a": 1
+    "a": 1,
+    "e": "“I think art is only for the wealthy” (Woman) = Woman cho rằng nghệ thuật chỉ dành cho một số ít người có đặc quyền."
    },
    {
     "q": "The government should invest more in arts",
-    "a": 0
+    "a": 0,
+    "e": "“I hope that the authorities and the government will invest more in the arts” (Man) = Man mong chính phủ đầu tư nhiều hơn vào nghệ thuật."
    },
    {
     "q": "Children should be exposed to art early",
-    "a": 2
+    "a": 2,
+    "e": "“students can be exposed to art early on” (Man) và “Children should be introduced to the arts early” (Woman) = Cả hai đồng ý trẻ em nên được tiếp xúc nghệ thuật từ sớm."
    },
    {
     "q": "In the future, art will become more accessible",
-    "a": 0
+    "a": 0,
+    "e": "“art is becoming more accessible than ever” (Man) = Man cho rằng nghệ thuật sẽ ngày càng dễ tiếp cận hơn trong tương lai."
    }
   ],
   "id": "l3_0006",
@@ -453,19 +477,23 @@
   "q": [
    {
     "q": "Young people are becoming more interested in politics",
-    "a": 2
+    "a": 2,
+    "e": "“A lot of young people have already voted, which shows that they're becoming more interested in politics” (Man) và “Yes, it's very different from our time” (Woman) = Cả hai đồng ý giới trẻ ngày càng quan tâm chính trị hơn."
    },
    {
     "q": "Social media has changed political activism",
-    "a": 0
+    "a": 0,
+    "e": "“Politicians often post their political activities on social media much more than they did in the past” (Man) = Man cho rằng mạng xã hội đã thay đổi cách hoạt động chính trị diễn ra."
    },
    {
     "q": "People are better informed political issues",
-    "a": 1
+    "a": 1,
+    "e": "“it becomes easier for us to stay updated on the news” (Woman) = Woman cho rằng con người được cập nhật thông tin chính trị tốt hơn."
    },
    {
     "q": "More women are likely to participate in politics",
-    "a": 2
+    "a": 2,
+    "e": "“There are also more women involved in politics now than before” (Man) và “more and more women will be participating in political activities” (Woman) = Cả hai đồng ý ngày càng có nhiều phụ nữ tham gia chính trị."
    }
   ],
   "id": "l3_0007",
@@ -515,19 +543,23 @@
   "q": [
    {
     "q": "Living space is more important than farming space",
-    "a": 1
+    "a": 1,
+    "e": "“people don't even have enough land for housing” (Woman) = Woman cho rằng không gian sống quan trọng hơn không gian canh tác."
    },
    {
     "q": "Urban farming sites can be visually appealing",
-    "a": 2
+    "a": 2,
+    "e": "“These farming areas would make the city more beautiful” (Man) và “farming areas would make the landscape greener and more attractive” (Woman) = Cả hai đồng ý khu canh tác đô thị có thể đẹp mắt."
    },
    {
     "q": "Urban farming can benefit local economics",
-    "a": 0
+    "a": 0,
+    "e": "“it would benefit the local economy since the city could become more self-sufficient” (Man) = Man cho rằng canh tác đô thị có lợi cho kinh tế địa phương."
    },
    {
     "q": "Urban farming cannot meet food needs",
-    "a": 2
+    "a": 2,
+    "e": "“it wouldn't be enough to meet the food demands of city residents” (Man) và “A few small farming spaces won't fulfill the food demand” (Woman) = Cả hai đồng ý canh tác đô thị không thể đáp ứng đủ nhu cầu lương thực."
    }
   ],
   "id": "l3_0008",
@@ -587,19 +619,23 @@
   "q": [
    {
     "q": "Building design can influence people's behavior",
-    "a": 2
+    "a": 2,
+    "e": "“building design can shape people's behaviors and interactions from the start” (Man) và “Of course, design matters” (Woman) = Cả hai đồng ý thiết kế công trình có thể ảnh hưởng đến hành vi con người."
    },
    {
     "q": "Creating community can take time",
-    "a": 1
+    "a": 1,
+    "e": "“Creating community takes time and consistency” (Woman) = Woman cho rằng xây dựng cộng đồng cần thời gian."
    },
    {
     "q": "Work communities and social communities are the same",
-    "a": 0
+    "a": 0,
+    "e": "“work communities and social communities aren't as different as we might think” (Man) = Man cho rằng cộng đồng công việc và cộng đồng xã hội không khác nhau nhiều."
    },
    {
     "q": "Technology has changed how community forms",
-    "a": 2
+    "a": 2,
+    "e": "“people can now connect for both work and social reasons” (Woman) và “technology has really changed how communities form” (Man) = Cả hai đồng ý công nghệ đã thay đổi cách cộng đồng hình thành."
    }
   ],
   "id": "l3_0009",
@@ -650,19 +686,23 @@
   "q": [
    {
     "q": "Children are interested in technology-based learning",
-    "a": 2
+    "a": 2,
+    "e": "“very interested in learning through computers, tablets, and educational apps” (Man) và “Technology-based lessons can make learning more enjoyable” (Woman) = Cả hai đồng ý trẻ em hứng thú với học tập qua công nghệ."
    },
    {
     "q": "Children have trouble communicating offline",
-    "a": 2
+    "a": 2,
+    "e": "“they find it difficult to communicate with people face to face” (Man) và “they sometimes struggle to have conversations without using a device” (Woman) = Cả hai đồng ý trẻ em gặp khó khăn khi giao tiếp ngoài đời thực."
    },
    {
     "q": "Families need help managing technology",
-    "a": 0
+    "a": 0,
+    "e": "“parents need more support and guidance to set appropriate rules at home” (Man) = Man cho rằng các gia đình cần được hỗ trợ để quản lý việc dùng công nghệ."
    },
    {
     "q": "Children can learn to regulate their online interactions",
-    "a": 1
+    "a": 1,
+    "e": "“children can learn to control their own online behaviour” (Woman) = Woman cho rằng trẻ em có thể học cách tự điều chỉnh hành vi trực tuyến."
    }
   ],
   "id": "l3_0010",
@@ -722,19 +762,23 @@
   "q": [
    {
     "q": "The media exaggerates the benefits of the program",
-    "a": 2
+    "a": 2,
+    "e": "“the media made it sound much more successful than it really was” (Man) và “The benefits of the program were clearly exaggerated” (Woman) = Cả hai đồng ý truyền thông đã thổi phồng lợi ích của chương trình."
    },
    {
     "q": "Littering will always be a problem",
-    "a": 0
+    "a": 0,
+    "e": "“I still think littering will always be a problem” (Man) = Man cho rằng xả rác sẽ luôn là vấn đề tồn tại."
    },
    {
     "q": "The motivation of volunteers does not affect the outcome of the program",
-    "a": 1
+    "a": 1,
+    "e": "“the reason why volunteers join is not very important... the result can still be the same” (Woman) = Woman cho rằng động cơ của tình nguyện viên không ảnh hưởng đến kết quả chương trình."
    },
    {
     "q": "Punishment is the most effective way to prevent littering",
-    "a": 0
+    "a": 0,
+    "e": "“punishment is the most effective way to stop people from littering” (Man) = Man cho rằng hình phạt là cách hiệu quả nhất để ngăn xả rác."
    }
   ],
   "id": "l3_0011",
@@ -797,19 +841,23 @@
   "q": [
    {
     "q": "Language is the main barrier to experiencing a local culture",
-    "a": 0
+    "a": 0,
+    "e": "“language is the biggest barrier to experiencing a different local culture” (Man) = Man cho rằng ngôn ngữ là rào cản lớn nhất khi trải nghiệm văn hóa địa phương."
    },
    {
     "q": "Globalization is having an impact on local cultures",
-    "a": 2
+    "a": 2,
+    "e": "“globalisation is affecting local cultures... replacing traditional customs” (Woman) và “Globalisation is clearly changing the way people live” (Man) = Cả hai đồng ý toàn cầu hóa đang tác động đến văn hóa địa phương."
    },
    {
     "q": "Young people are less interested in their own local heritage",
-    "a": 1
+    "a": 1,
+    "e": "“younger people seem less motivated to learn about their own heritage” (Woman) = Woman cho rằng giới trẻ ít quan tâm đến di sản văn hóa của chính mình hơn."
    },
    {
     "q": "Travel is the best way to understand cultural differences",
-    "a": 1
+    "a": 1,
+    "e": "“travel is really the most effective way to truly understand and appreciate cultural differences” (Woman) = Woman cho rằng du lịch là cách tốt nhất để hiểu sự khác biệt văn hóa."
    }
   ],
   "id": "l3_0012",
@@ -872,19 +920,23 @@
   "q": [
    {
     "q": "Singers play a good role for young people",
-    "a": 0
+    "a": 0,
+    "e": "“young singers today are very talented... young people look up to them and follow their example” (Man) = Man cho rằng các ca sĩ trẻ có ảnh hưởng tốt đến giới trẻ."
    },
    {
     "q": "Taste in music is a highly personal thing",
-    "a": 1
+    "a": 1,
+    "e": "“music preferences are very personal and each generation has its own unique taste in music” (Woman) = Woman cho rằng sở thích âm nhạc mang tính cá nhân cao."
    },
    {
     "q": "Music is a universal language",
-    "a": 2
+    "a": 2,
+    "e": "“music is always a universal language that conveys emotions everyone can understand” (Woman) và “that's why films always try to include at least one piece of music” (Man) = Cả hai đồng ý âm nhạc là ngôn ngữ chung của cảm xúc."
    },
    {
     "q": "Music can manipulate people's feelings",
-    "a": 2
+    "a": 2,
+    "e": "“why you cry during a sad movie scene when the music plays... why you feel energized when you hear a happy song” (Woman) và “that's why films always try to include at least one piece of music” (Man) = Cả hai đồng ý âm nhạc có thể tác động, chi phối cảm xúc con người."
    }
   ],
   "id": "l3_0013",
@@ -955,19 +1007,23 @@
   "q": [
    {
     "q": "Technology helps make education more accessible",
-    "a": 2
+    "a": 2,
+    "e": "“Technology has truly made education much more accessible” (Woman) và “Now, when we want to read a book, we just type the title online and have it immediately” (Man) = Cả hai đồng ý công nghệ giúp giáo dục dễ tiếp cận hơn."
    },
    {
     "q": "Social interaction is important",
-    "a": 1
+    "a": 1,
+    "e": "“meeting friends and socializing helps us gain more soft skills” (Woman) = Woman cho rằng tương tác xã hội trực tiếp quan trọng."
    },
    {
     "q": "The diverse curriculum is not an advantage",
-    "a": 0
+    "a": 0,
+    "e": "“Offering too many diverse courses can make traditional and core subjects seem less important and neglected” (Man) = Man cho rằng chương trình học đa dạng không phải là lợi thế."
    },
    {
     "q": "University competition should be encouraged",
-    "a": 1
+    "a": 1,
+    "e": "“It's essential for universities to continuously improve their programs and attract more funding” (Woman) = Woman cho rằng nên khuyến khích cạnh tranh giữa các trường đại học."
    }
   ],
   "id": "l3_0014",

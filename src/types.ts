@@ -109,6 +109,7 @@ export interface ListeningP1Item extends BaseMeta {
 export interface ListeningP2Sub {
   q: string;
   a: 0 | 1 | 2 | 3;
+  e?: string;
 }
 
 export interface ListeningP2Item extends BaseMeta {
@@ -122,6 +123,7 @@ export interface ListeningP2Item extends BaseMeta {
 export interface ListeningP3Sub {
   q: string;
   a: 0 | 1 | 2;
+  e?: string;
 }
 
 export interface ListeningP3Item extends BaseMeta {

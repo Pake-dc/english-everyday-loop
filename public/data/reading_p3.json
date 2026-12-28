@@ -109,37 +109,37 @@
       {
         "q": "Who loved drawing as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“could spend hours sketching animals, trees, and landscapes with crayons and pencils” = say mê vẽ tranh từ nhỏ."
       },
       {
         "q": "Who enjoys storytelling with family?",
         "a": 3,
-        "e": "—"
+        "e": "“I spend time with my nieces, reading interactive storybooks on tablets” = đọc truyện cho cháu nghe."
       },
       {
         "q": "Who finds modern books more engaging?",
         "a": 3,
-        "e": "—"
+        "e": "“Digital books with animations and sounds make the stories more vivid” = sách điện tử có hình ảnh động sinh động hơn."
       },
       {
         "q": "Who now enjoys graphic design?",
         "a": 0,
-        "e": "—"
+        "e": "“Today, I work as a graphic designer, creating digital art for different clients” = hiện làm thiết kế đồ họa."
       },
       {
         "q": "Who loved bike riding as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I rode my bike through the village with my friends almost every afternoon” = thích đạp xe cùng bạn bè."
       },
       {
         "q": "Who loved camping as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I loved camping trips in the countryside with my family” = thích đi cắm trại cùng gia đình."
       },
       {
         "q": "Who now prefers museum visits?",
         "a": 1,
-        "e": "—"
+        "e": "“I enjoy visiting museums and exhibitions” = giờ thích đi bảo tàng, triển lãm."
       }
     ],
     "id": "r3_0003",
@@ -158,37 +158,37 @@
       {
         "q": "Who loved camping as a child?",
         "a": 3,
-        "e": "—"
+        "e": "“I loved going on camping trips with my family in the countryside” = thích đi cắm trại cùng gia đình."
       },
       {
         "q": "Who loved drawing as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“I could spend hours drawing animals, trees, and landscapes with my box of crayons and pencils” = say mê vẽ tranh từ nhỏ."
       },
       {
         "q": "Who enjoys storytelling with family?",
         "a": 1,
-        "e": "—"
+        "e": "“I share that same joy with my nieces by reading interactive storybooks on tablets” = đọc truyện cho cháu nghe."
       },
       {
         "q": "Who now prefers museum visits?",
         "a": 3,
-        "e": "—"
+        "e": "“I enjoy visiting museums and exhibitions instead” = giờ thích đi bảo tàng, triển lãm."
       },
       {
         "q": "Who now enjoys graphic design?",
         "a": 0,
-        "e": "—"
+        "e": "“Now, I'm a graphic designer, creating digital art for various clients” = hiện làm thiết kế đồ họa."
       },
       {
         "q": "Who loved bike riding as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I used to ride my bike around the village with my friends almost every afternoon” = thích đạp xe cùng bạn bè."
       },
       {
         "q": "Who finds modern books more engaging?",
         "a": 1,
-        "e": "—"
+        "e": "“The animations and sounds make the stories more vivid and exciting for them” = sách điện tử có hình ảnh, âm thanh sinh động hơn."
       }
     ],
     "id": "r3_0004",
@@ -207,37 +207,37 @@
       {
         "q": "Who thinks seeing an exhibition is boring?",
         "a": 2,
-        "e": "—"
+        "e": "“I find that seeing exhibitions is often boring” = thấy xem triển lãm nhàm chán."
       },
       {
         "q": "Who prefers seeing art by themselves?",
         "a": 0,
-        "e": "—"
+        "e": "“I much prefer to see art on my own” = thích xem tranh một mình."
       },
       {
         "q": "Who likes seeing art with others?",
         "a": 3,
-        "e": "—"
+        "e": "“Seeing art with people close to me adds a special dimension to the experience” = thích xem tranh cùng người thân."
       },
       {
         "q": "Who has some artistic skills?",
         "a": 2,
-        "e": "—"
+        "e": "“I do have some artistic techniques myself; I enjoy painting in my free time” = có kỹ năng vẽ, thích vẽ tranh."
       },
       {
         "q": "Who has been going to art exhibitions all their life?",
         "a": 3,
-        "e": "—"
+        "e": "“I have been going to numerous art exhibitions in my whole life” = đi xem triển lãm nghệ thuật cả đời."
       },
       {
         "q": "Who has a good knowledge about art?",
         "a": 1,
-        "e": "—"
+        "e": "“I have developed a good knowledge about various art movements and techniques” = có kiến thức sâu về nghệ thuật."
       },
       {
         "q": "Who thinks visitors to the galleries should focus more on the art?",
         "a": 0,
-        "e": "—"
+        "e": "“visitors to galleries should focus more on the art itself rather than chatting or using their phones” = cho rằng khách tham quan nên tập trung vào tác phẩm."
       }
     ],
     "id": "r3_0005",
@@ -256,37 +256,37 @@
       {
         "q": "Who prefers seeing exhibitions by themselves?",
         "a": 1,
-        "e": "—"
+        "e": "“You must look and read before discussing” = muốn tự ngắm tranh trước khi bàn luận."
       },
       {
         "q": "Who has been going to art exhibitions all their life?",
         "a": 2,
-        "e": "—"
+        "e": "“My parents often took me to see art exhibitions when I was a child, and I think that habit remains” = đi xem triển lãm từ nhỏ đến giờ."
       },
       {
         "q": "Who has a good knowledge of art?",
         "a": 3,
-        "e": "—"
+        "e": "“I have gone to many foreign art exhibitions and artists' houses” = có hiểu biết sâu, từng đi nhiều triển lãm nước ngoài."
       },
       {
         "q": "Who has some artistic skills?",
         "a": 0,
-        "e": "—"
+        "e": "“I like to draw, and I have been drawing ever since I can remember” = có kỹ năng vẽ từ nhỏ."
       },
       {
         "q": "Who prefers going to art exhibitions with other people?",
         "a": 2,
-        "e": "—"
+        "e": "“I often take my children to the exhibition, which is a lovely activity for me” = thích đi triển lãm cùng con cái."
       },
       {
         "q": "Who thinks seeing exhibitions is a boring activity?",
         "a": 0,
-        "e": "—"
+        "e": "“painting exhibitions seem too quiet to me” = thấy triển lãm tranh tẻ nhạt."
       },
       {
         "q": "Who thinks visitors should focus on the art?",
         "a": 1,
-        "e": "—"
+        "e": "“what they talk about isn't even about the painting, that annoys me” = khó chịu vì người xem không tập trung vào tranh."
       }
     ],
     "id": "r3_0006",
@@ -311,37 +311,37 @@
       {
         "q": "Who did manual work?",
         "a": 2,
-        "e": "—"
+        "e": "“He had worked for years as a manual laborer, mainly as a plumber” = từng làm thợ ống nước, lao động chân tay."
       },
       {
         "q": "Who stayed in the same career path she had chosen before?",
         "a": 1,
-        "e": "—"
+        "e": "“she had always planned to become a teacher... decided to follow this career path without hesitation” = kiên định theo đuổi nghề giáo như dự định ban đầu."
       },
       {
         "q": "Who worked in a flexible environment?",
         "a": 0,
-        "e": "—"
+        "e": "“She could complete her tasks from home in the evenings, which gave her a lot of flexibility” = làm việc tự do, linh hoạt tại nhà."
       },
       {
         "q": "Who struggled to find a job after graduation?",
         "a": 0,
-        "e": "—"
+        "e": "“she faced many difficulties in finding a job because her work experience was very limited” = khó xin việc sau khi tốt nghiệp."
       },
       {
         "q": "Who wanted to finish his training earlier?",
         "a": 2,
-        "e": "—"
+        "e": "“he was very eager to finish it earlier so that he could start working as soon as possible” = muốn hoàn thành khóa học sớm hơn."
       },
       {
         "q": "Who worked without pay?",
         "a": 3,
-        "e": "—"
+        "e": "“she chose to volunteer for several charity organizations” = làm tình nguyện không lương."
       },
       {
         "q": "Who was enthusiastic throughout her training?",
         "a": 1,
-        "e": "—"
+        "e": "“she enjoyed every single moment of her training... described the whole process as exciting and truly rewarding” = hào hứng suốt quá trình đào tạo."
       }
     ],
     "id": "r3_0007",
@@ -360,37 +360,37 @@
       {
         "q": "Who enjoyed doing things with their hands?",
         "a": 0,
-        "e": "—"
+        "e": "“She asked me to do easy jobs like checking for pipe leaks or fastening the nails with a screw” = thích làm việc chân tay, thao tác bằng tay."
       },
       {
         "q": "Who thinks it was hard to get the first job?",
         "a": 3,
-        "e": "—"
+        "e": "“it was difficult to find one because most companies didn't accept people without experience” = khó xin được việc đầu tiên."
       },
       {
         "q": "Who thinks their training was too long?",
         "a": 0,
-        "e": "—"
+        "e": "“it felt quite natural for me to study at university... Now, however, I can see that there are short online electrical courses available. I wish I had chosen that instead” = tiếc vì khóa học đại học quá dài so với khóa ngắn hạn hiện có."
       },
       {
         "q": "Who enjoys working in a flexible work environment?",
         "a": 3,
-        "e": "—"
+        "e": "“The job was hybrid, so sometimes I worked in the evenings, but that was fine for me” = công việc linh hoạt, có thể làm vào buổi tối."
       },
       {
         "q": "Who did not want to change to other careers?",
         "a": 1,
-        "e": "—"
+        "e": "“I had always wanted to become a teacher, so there was no need to look at other careers” = không muốn đổi sang nghề khác."
       },
       {
         "q": "Who enjoyed working when training?",
         "a": 1,
-        "e": "—"
+        "e": "“It was really an eye-opening experience... I believe it was very worthwhile for me” = thích thú trong quá trình thực tập."
       },
       {
         "q": "Who thinks they benefited from working for free?",
         "a": 2,
-        "e": "—"
+        "e": "“Even though I didn't earn any money, I was able to try different kinds of work... I'm happy with my decision because of the useful knowledge I gained” = được lợi nhiều kiến thức dù làm không lương."
       }
     ],
     "id": "r3_0008",
@@ -415,37 +415,37 @@
       {
         "q": "Who enjoys working in a flexible working environment?",
         "a": 0,
-        "e": "—"
+        "e": "“I worked at night while my colleagues worked in the day... I was perfectly fine with it” = giờ giấc làm việc linh hoạt, trái ngược đồng nghiệp nhưng vẫn ổn."
       },
       {
         "q": "Who thinks their training was too long?",
         "a": 2,
-        "e": "—"
+        "e": "“I studied for two years at university... I know that there are some short courses available... I regret not choosing them instead” = tiếc vì học đại học quá lâu so với khóa ngắn hạn."
       },
       {
         "q": "Who enjoys working during their training?",
         "a": 1,
-        "e": "—"
+        "e": "“I did practical training in some schools, and it was very useful for my future job” = thấy việc thực tập rất bổ ích."
       },
       {
         "q": "Who likes working with their hands?",
         "a": 2,
-        "e": "—"
+        "e": "“I often helped my neighbor, a plumber, with jobs like measuring pipes, opening screws, and working with tools” = thích làm việc chân tay với dụng cụ."
       },
       {
         "q": "Who thinks they benefited from working for free?",
         "a": 3,
-        "e": "—"
+        "e": "“I liked volunteering because it helped me to choose a career. It also gave me many valuable experiences” = được lợi nhiều kinh nghiệm dù làm tình nguyện không lương."
       },
       {
         "q": "Who thinks it is very hard to get your first job?",
         "a": 0,
-        "e": "—"
+        "e": "“it was very hard to find a job. I applied to many different companies, but I was not accepted by any of them because I had no experience” = khó xin được việc đầu tiên vì thiếu kinh nghiệm."
       },
       {
         "q": "Who did not want to choose another job?",
         "a": 1,
-        "e": "—"
+        "e": "“I already knew that I wanted to become a teacher. For that reason, I didn't need experience in another field” = không có ý định chọn nghề khác."
       }
     ],
     "id": "r3_0009",
@@ -464,37 +464,37 @@
       {
         "q": "Who is taking a cookery course?",
         "a": 2,
-        "e": "—"
+        "e": "“I'm also taking a cookery course to improve my skills” = đang học một khóa nấu ăn."
       },
       {
         "q": "Who needs to save money on eating?",
         "a": 1,
-        "e": "—"
+        "e": "“I realized I needed to save money on eating” = cần tiết kiệm tiền ăn uống."
       },
       {
         "q": "Who only eats a few types of food?",
         "a": 0,
-        "e": "—"
+        "e": "“I just eat a few types of food, sticking to simple, familiar dishes” = chỉ ăn vài món quen thuộc."
       },
       {
         "q": "Who prefers to eat alone?",
         "a": 1,
-        "e": "—"
+        "e": "“I prefer to eat alone, where I can enjoy my meal in peace without distractions” = thích ăn một mình."
       },
       {
         "q": "Who enjoys eating with friends?",
         "a": 3,
-        "e": "—"
+        "e": "“I always enjoyed eating with friends, whether it was at family gatherings or simple meals after school” = thích ăn cùng bạn bè."
       },
       {
         "q": "Who likes a wide variety of food?",
         "a": 2,
-        "e": "—"
+        "e": "“I like a wide variety of food, and I'm always eager to try new dishes from different cultures” = thích đa dạng món ăn, muốn thử món mới."
       },
       {
         "q": "Who prefers to eat home-cooked food?",
         "a": 0,
-        "e": "—"
+        "e": "“I prefer to eat home-cooked food because it feels healthier and more comforting than eating out” = thích đồ ăn tự nấu ở nhà hơn."
       }
     ],
     "id": "r3_0010",
@@ -542,11 +542,6 @@
         "e": "Person A biết rõ mình thích gì, chỉ ăn đúng những món ấy và không thích khá nhiều nguyên liệu, nên chỉ muốn ăn một số món quen."
       },
       {
-        "q": "Who prefers to eat alone?",
-        "a": 3,
-        "e": "Đáp án nguồn chọn Person D. Tuy nhiên đoạn D chỉ nói tự nấu để tiết kiệm và tập trung học, không khẳng định thích ăn một mình. Person B nói không ngại ăn một mình nhưng cũng chưa có nghĩa là thích hơn. Câu này có căn cứ chưa đủ rõ, cần đọc với ghi chú này."
-      },
-      {
         "q": "Who needs to save money?",
         "a": 3,
         "e": "Person D nói “my finances won’t stretch that far”, nghĩa là tài chính không đủ chi cho nhà hàng sang trọng, nên tự nấu để tiết kiệm."
@@ -575,37 +570,37 @@
       {
         "q": "Who thinks you should get a job immediately after leaving school?",
         "a": 0,
-        "e": "—"
+        "e": "“the most important thing is to start working as soon as you can” = nên đi làm càng sớm càng tốt."
       },
       {
         "q": "Who thinks you should combine a job with studying?",
         "a": 0,
-        "e": "—"
+        "e": "“your studies do not have to stop just because you are working. Colleges and universities offer options for people who want to do both” = vừa học vừa làm."
       },
       {
         "q": "Who thinks you should study independently?",
         "a": 3,
-        "e": "—"
+        "e": "“you don't need a piece of paper from an institution to prove it... With the resources available online these days, you can take control” = tự học không cần bằng cấp chính quy."
       },
       {
         "q": "Who thinks you should choose a course that is practical?",
         "a": 1,
-        "e": "—"
+        "e": "“Spending unpaid time in a company is a great way to get that experience. Any course that can give you an opportunity to do that is worth considering” = nên chọn khóa học có tính thực tiễn."
       },
       {
         "q": "Who thinks formal qualifications are too expensive?",
         "a": 3,
-        "e": "—"
+        "e": "“A lot of young people get into debt because they have to pay for their studies” = bằng cấp chính quy tốn kém, dễ nợ nần."
       },
       {
         "q": "Who thinks you should study when you are older?",
         "a": 2,
-        "e": "—"
+        "e": "“It's only as you approach your thirties that you need to get serious about your career. That's the time to start thinking about further education” = nên học tiếp khi lớn tuổi hơn."
       },
       {
         "q": "Who thinks you should go to university when you are young?",
         "a": 1,
-        "e": "—"
+        "e": "“Studying at university is demanding. So you should do it at an age when you are independent and carefree” = nên học đại học khi còn trẻ."
       }
     ],
     "id": "r3_0012",
@@ -624,37 +619,37 @@
       {
         "q": "Who thinks eating proper food is very important?",
         "a": 0,
-        "e": "—"
+        "e": "“it is a good time to share a healthy meal. This also plays a role in restoring lost energy to our bodies” = ăn uống lành mạnh giúp hồi phục năng lượng."
       },
       {
         "q": "Who thinks experiencing pain is not necessary?",
         "a": 2,
-        "e": "—"
+        "e": "“it's better to listen to what the body is telling you and to stop if you think it is appropriate” = không cần chịu đau, nên dừng khi cơ thể báo hiệu."
       },
       {
         "q": "Who thinks a routine can help us do more sport?",
         "a": 3,
-        "e": "—"
+        "e": "“they need to be done regularly, and preferably at the same time every day. In this way, it becomes an enjoyable and healthy routine” = tập đều đặn theo thói quen."
       },
       {
         "q": "Who thinks at times we should seek expert advice?",
         "a": 2,
-        "e": "—"
+        "e": "“If you have any doubts speak to a trainer at the local fitness centre” = nên hỏi ý kiến huấn luyện viên khi cần."
       },
       {
         "q": "Who thinks exercise is for both the young and the elderly?",
         "a": 1,
-        "e": "—"
+        "e": "“this doesn't mean that people should just stop exercising” (dù so với thời đi học) = tập thể dục phù hợp cho cả người trẻ và người già."
       },
       {
         "q": "Who thinks working out with a friend is a good idea?",
         "a": 0,
-        "e": "—"
+        "e": "“Having someone by our side can help us when we just don't feel motivated to exercise. We just require that extra push from someone who knows us well” = tập cùng bạn giúp có động lực."
       },
       {
         "q": "Who thinks competitions are not useful for everybody?",
         "a": 1,
-        "e": "—"
+        "e": "“Older people simply have no need to beat opponents or to get rid of all the excess energy that school-children possess” = người già không cần thi đấu hơn thua."
       }
     ],
     "id": "r3_0013",
@@ -673,37 +668,37 @@
       {
         "q": "Who thinks working out with friends is a good idea?",
         "a": 3,
-        "e": "—"
+        "e": "“Having someone by our side can help us when we just don't feel motivated to exercise... We just need a little extra encouragement from someone who knows us” = tập cùng bạn giúp có động lực."
       },
       {
         "q": "Who thinks experiencing pain is not necessary?",
         "a": 1,
-        "e": "—"
+        "e": "“it's better to pay attention to what your body is telling you and take a break if needed” = không cần chịu đau, nên nghỉ khi cần."
       },
       {
         "q": "Who thinks exercise is for both the young and the elderly?",
         "a": 0,
-        "e": "—"
+        "e": "“this doesn't mean that people should stop being active... Older adults simply don't need to compete” = tập thể dục phù hợp cho cả người trẻ và người già."
       },
       {
         "q": "Who thinks a routine can help us do more sport?",
         "a": 2,
-        "e": "—"
+        "e": "“they need to be done frequently, and ideally at the same time each day. In this way, it becomes an enjoyable and healthy routine” = tập đều đặn theo thói quen."
       },
       {
         "q": "Who thinks competitions are not useful for everybody?",
         "a": 0,
-        "e": "—"
+        "e": "“Older adults simply don't need to compete or burn off the extra energy that young people often have” = người lớn tuổi không cần thi đấu hơn thua."
       },
       {
         "q": "Who thinks a proper meal is important?",
         "a": 3,
-        "e": "—"
+        "e": "“It's a great opportunity to enjoy a nutritious meal together. This also plays a role in restoring energy to our bodies” = ăn uống đủ chất giúp hồi phục năng lượng."
       },
       {
         "q": "Who thinks at times we should seek expert advice?",
         "a": 1,
-        "e": "—"
+        "e": "“If you're uncertain, consult a trainer at the local fitness center” = nên hỏi ý kiến huấn luyện viên khi cần."
       }
     ],
     "id": "r3_0014",
@@ -722,37 +717,37 @@
       {
         "q": "Who enjoys nature while doing sports?",
         "a": 1,
-        "e": "—"
+        "e": "“Once I am in the water, I feel at home. I am surrounded by various types of fish and can almost touch them” = thích hòa mình vào thiên nhiên dưới nước."
       },
       {
         "q": "Who always avoids extreme sports?",
         "a": 3,
-        "e": "—"
+        "e": "“I have never understood why people would throw themselves into such danger... Now, I prefer something more casual, such as baseball or volleyball” = luôn tránh thể thao mạo hiểm."
       },
       {
         "q": "Who thinks training is important before doing extreme sports?",
         "a": 2,
-        "e": "—"
+        "e": "“I made sure that I fully understood all the guidance from my expert trainers, who have years of experience” = coi trọng việc huấn luyện trước khi chơi."
       },
       {
         "q": "Who wishes they were able to do extreme sports more often?",
         "a": 1,
-        "e": "—"
+        "e": "“I can only do it a few times a year, which is never enough to satisfy my passion” = ước có thể chơi thường xuyên hơn."
       },
       {
         "q": "Who avoids doing any sports?",
         "a": 0,
-        "e": "—"
+        "e": "“I have never enjoyed those activities... these lessons were rather a waste of time, as I preferred staying indoors and reading books” = tránh chơi thể thao nói chung."
       },
       {
         "q": "Who enjoys doing extreme sports after the first attempt?",
         "a": 2,
-        "e": "—"
+        "e": "“I fell in love with this sport on my very first attempt” = thích ngay từ lần đầu chơi."
       },
       {
         "q": "Who prefers traditional sports?",
         "a": 3,
-        "e": "—"
+        "e": "“Now, I prefer something more casual, such as baseball or volleyball” = thích môn thể thao truyền thống hơn."
       }
     ],
     "id": "r3_0015",
@@ -771,37 +766,37 @@
       {
         "q": "Who wishes to do more extreme sports in the future?",
         "a": 2,
-        "e": "—"
+        "e": "“I sometimes wish I had more time and money to do these activities more often” = ước có thể chơi thể thao mạo hiểm thường xuyên hơn."
       },
       {
         "q": "Who always avoids extreme sports?",
         "a": 0,
-        "e": "—"
+        "e": "“I've never tried one and don't intend to... I stay away from them whenever I can” = luôn tránh thể thao mạo hiểm."
       },
       {
         "q": "Who once tried an extreme sport and enjoyed it?",
         "a": 3,
-        "e": "—"
+        "e": "“I tried bungee jumping during a holiday last year. At first, I was nervous, but once I jumped, the feeling was incredible” = từng thử một lần và thấy thích."
       },
       {
         "q": "Who believes extreme sports are not important?",
         "a": 0,
-        "e": "—"
+        "e": "“extreme sports aren't essential for happiness” = cho rằng thể thao mạo hiểm không quan trọng."
       },
       {
         "q": "Who usually does ordinary sports?",
         "a": 3,
-        "e": "—"
+        "e": "“I've always preferred traditional sports like swimming and running... I still swim every week” = thường chơi thể thao thông thường."
       },
       {
         "q": "Who enjoys being outdoors when doing extreme sports?",
         "a": 2,
-        "e": "—"
+        "e": "“being surrounded by mountains and trees... They give me energy and make me feel close to nature” = thích hòa mình thiên nhiên khi chơi thể thao mạo hiểm."
       },
       {
         "q": "Who thinks preparation is necessary before doing extreme sports?",
         "a": 1,
-        "e": "—"
+        "e": "“Without proper training, it's easy to get hurt... training not only keeps you safe but makes the experience relaxed and rewarding” = coi trọng việc chuẩn bị, huấn luyện trước."
       }
     ],
     "id": "r3_0016",
@@ -820,37 +815,37 @@
       {
         "q": "Who still likes extreme sports after playing once?",
         "a": 0,
-        "e": "—"
+        "e": "“After finishing my first skydiving experience, I realized I truly liked extreme sports. I would be very happy to do them again” = thích luôn sau lần chơi đầu tiên."
       },
       {
         "q": "Who finds extreme sports unimportant?",
         "a": 1,
-        "e": "—"
+        "e": "“I feel extreme sports are not necessary for me” = cho rằng thể thao mạo hiểm không cần thiết."
       },
       {
         "q": "Who finds training before participating important?",
         "a": 0,
-        "e": "—"
+        "e": "“It is crucial to perfect these skills again and again until we feel completely confident” = coi trọng việc luyện tập kỹ năng trước khi chơi."
       },
       {
         "q": "Who always avoids playing extreme sports?",
         "a": 2,
-        "e": "—"
+        "e": "“I have never been interested in playing extreme sports. I don't like the idea of putting myself in danger for fun” = luôn tránh thể thao mạo hiểm."
       },
       {
         "q": "Who likes traditional sports?",
         "a": 1,
-        "e": "—"
+        "e": "“I decided to try swimming and basketball instead. Both traditional sports turned out to be fantastic choices” = thích môn thể thao truyền thống."
       },
       {
         "q": "Who enjoys nature?",
         "a": 3,
-        "e": "—"
+        "e": "“I felt completely amazed by the beauty of nature under the sea... how relaxing it was to watch sea creatures in their own environment” = yêu thiên nhiên."
       },
       {
         "q": "Who wants to play more extreme sports?",
         "a": 3,
-        "e": "—"
+        "e": "“I believe underwater sports are truly great and we should take part in them more often” = muốn chơi thể thao mạo hiểm nhiều hơn."
       }
     ],
     "id": "r3_0017",
@@ -869,37 +864,37 @@
       {
         "q": "Who still likes extreme sports after playing once?",
         "a": 0,
-        "e": "—"
+        "e": "“I went bungee jumping during a holiday, and it was an incredible experience. I didn't expect to enjoy it so much!” = thích luôn sau lần chơi đầu tiên."
       },
       {
         "q": "Who wants to play more extreme sports?",
         "a": 1,
-        "e": "—"
+        "e": "“If I had more time and money, I'd love to do these kinds of sports more often” = muốn chơi thể thao mạo hiểm nhiều hơn."
       },
       {
         "q": "Who finds training before participating important?",
         "a": 3,
-        "e": "—"
+        "e": "“I believe it's absolutely essential to train properly... I always make sure to take a training course and understand the safety rules” = coi trọng việc huấn luyện trước khi chơi."
       },
       {
         "q": "Who enjoys nature?",
         "a": 1,
-        "e": "—"
+        "e": "“they let me enjoy nature in a different way... in wild, remote areas” = yêu thiên nhiên."
       },
       {
         "q": "Who likes traditional sports like swimming?",
         "a": 0,
-        "e": "—"
+        "e": "“I've always been more into traditional sports like swimming, running, or playing tennis” = thích môn thể thao truyền thống như bơi lội."
       },
       {
         "q": "Who finds extreme sports unimportant?",
         "a": 2,
-        "e": "—"
+        "e": "“for me, they've never been important” = cho rằng thể thao mạo hiểm không quan trọng."
       },
       {
         "q": "Who always avoids playing extreme sports?",
         "a": 2,
-        "e": "—"
+        "e": "“I actually avoid them as much as possible” = luôn tránh thể thao mạo hiểm."
       }
     ],
     "id": "r3_0018",
@@ -918,37 +913,37 @@
       {
         "q": "Who found the film scary?",
         "a": 3,
-        "e": "—"
+        "e": "“it still makes me restless and anxious... the feeling of tension never really goes away” = thấy phim đáng sợ."
       },
       {
         "q": "Who saw the film at home?",
         "a": 0,
-        "e": "—"
+        "e": "“I watched this movie at home with my family” = xem phim tại nhà."
       },
       {
         "q": "Who read the book of the film?",
         "a": 2,
-        "e": "—"
+        "e": "“I read the book for the movie, and to be fair, the movie wasn't as good as the book” = đã đọc sách gốc của bộ phim."
       },
       {
         "q": "Who thought the film was too long?",
         "a": 2,
-        "e": "—"
+        "e": "“The movie lasts over 3 hours. In my view, only half the time is needed for all that content” = thấy phim quá dài."
       },
       {
         "q": "Who saw the movie with friends?",
         "a": 1,
-        "e": "—"
+        "e": "“my college friends and I had planned to go see this movie at the cinema” = xem phim cùng bạn bè."
       },
       {
         "q": "Who saw the film previously?",
         "a": 3,
-        "e": "—"
+        "e": "“This is the second time I've watched this movie” = đã xem phim này trước đó."
       },
       {
         "q": "Who enjoyed the story of the film?",
         "a": 0,
-        "e": "—"
+        "e": "“The story lines are cleverly and skillfully arranged... That's one thing I like most about this movie” = thích cốt truyện của phim."
       }
     ],
     "id": "r3_0019",
@@ -973,37 +968,37 @@
       {
         "q": "Who wants to work in other countries?",
         "a": 0,
-        "e": "—"
+        "e": "“I want to work as a tour guide in other countries to share my love for travel with others” = muốn làm việc ở nước ngoài."
       },
       {
         "q": "Who thinks that flying is a bad experience?",
         "a": 3,
-        "e": "—"
+        "e": "“I think that flying is a bad experience overall, with long security lines and cramped seats” = thấy đi máy bay là trải nghiệm tệ."
       },
       {
         "q": "Who tries to protect the environment?",
         "a": 1,
-        "e": "—"
+        "e": "“I usually walk or cycle to local grocery stores instead of driving, and I limit my use of plastic as much as possible” = cố gắng bảo vệ môi trường."
       },
       {
         "q": "Who suggests increasing the flight ticket price?",
         "a": 0,
-        "e": "—"
+        "e": "“I even suggest increasing the flight ticket price to reduce the number of flights” = đề xuất tăng giá vé máy bay."
       },
       {
         "q": "Who needs to fly for their work?",
         "a": 3,
-        "e": "—"
+        "e": "“especially as a travel blogger who frequently needs to fly for my work” = cần bay thường xuyên vì công việc."
       },
       {
         "q": "Who likes relaxing while traveling?",
         "a": 2,
-        "e": "—"
+        "e": "“I enjoyed relaxing while traveling and tasting some of the finest wines” = thích thư giãn khi đi du lịch."
       },
       {
         "q": "Who visits relatives regularly?",
         "a": 1,
-        "e": "—"
+        "e": "“My son and his family live far from me, so I visit relatives regularly by plane” = thường xuyên thăm người thân."
       }
     ],
     "id": "r3_0020",
@@ -1022,37 +1017,37 @@
       {
         "q": "Who tries to protect the environment?",
         "a": 2,
-        "e": "—"
+        "e": "“I shop online, go to work by bike instead of car, or I reuse plastic bags and paper bags” = cố gắng bảo vệ môi trường."
       },
       {
         "q": "Who visits relatives regularly?",
         "a": 2,
-        "e": "—"
+        "e": "“My family and siblings live quite far from me. So I often have to fly to visit them every month” = thường xuyên thăm người thân."
       },
       {
         "q": "Who suggests making flights more expensive?",
         "a": 1,
-        "e": "—"
+        "e": "“I believe we should add taxes to airline ticket prices” = đề xuất tăng giá vé máy bay."
       },
       {
         "q": "Who wants to work in other countries?",
         "a": 1,
-        "e": "—"
+        "e": "“I have a dream that I work as a tour guide. So I understand I will have to fly to other countries” = muốn làm việc ở nước ngoài."
       },
       {
         "q": "Who finds flying tiring?",
         "a": 3,
-        "e": "—"
+        "e": "“Every time I go on a plane I feel extremely tired” = thấy đi máy bay mệt mỏi."
       },
       {
         "q": "Who likes relaxing while they travel?",
         "a": 0,
-        "e": "—"
+        "e": "“I can travel while sightseeing and relax without any stress” = thích thư giãn khi đi lại."
       },
       {
         "q": "Who needs to fly for their work?",
         "a": 3,
-        "e": "—"
+        "e": "“due to the specific nature of my job, I have to film in many different locations... cannot avoid having to take this public transportation” = cần bay vì tính chất công việc."
       }
     ],
     "id": "r3_0021",
@@ -1071,37 +1066,37 @@
       {
         "q": "Who enjoys podcasting with friends?",
         "a": 3,
-        "e": "—"
+        "e": "“we create podcasts using modern apps... Podcasting has become a creative way to share ideas and connect with others” = thích làm podcast cùng bạn."
       },
       {
         "q": "Who loved swimming as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I used to go swimming almost every day with my friends. It was my favourite way to spend time outdoors” = thích bơi lội từ nhỏ."
       },
       {
         "q": "Who now prefers yoga?",
         "a": 2,
-        "e": "—"
+        "e": "“Nowadays, I practice yoga at home as a way to relax and recharge” = giờ thích tập yoga."
       },
       {
         "q": "Who now enjoys video games?",
         "a": 0,
-        "e": "—"
+        "e": "“Now that I am older, I find myself playing strategy-based video games” = giờ thích chơi game điện tử."
       },
       {
         "q": "Who loved kite flying as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I spent many sunny afternoons flying kites in the park with my siblings” = thích thả diều từ nhỏ."
       },
       {
         "q": "Who loved puzzles as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“I was completely fascinated by solving jigsaw puzzles with my family” = say mê ghép hình từ nhỏ."
       },
       {
         "q": "Who finds modern apps easier to use?",
         "a": 3,
-        "e": "—"
+        "e": "“we create podcasts using modern apps that simplify editing and publishing” = thấy ứng dụng hiện đại dễ dùng hơn."
       }
     ],
     "id": "r3_0022",
@@ -1120,37 +1115,37 @@
       {
         "q": "Who never eats out?",
         "a": 0,
-        "e": "—"
+        "e": "“I usually have a packed lunch. Every meal I eat is something I have prepared myself” = không bao giờ ăn ngoài."
       },
       {
         "q": "Who often gives others tips on eating healthily?",
         "a": 0,
-        "e": "—"
+        "e": "“I often suggest simple swaps, like keeping frozen vegetables on hand or adding beans to soup” = thường chia sẻ mẹo ăn uống lành mạnh."
       },
       {
         "q": "Who refuses to follow anyone’s advice about what to eat?",
         "a": 1,
-        "e": "—"
+        "e": "“I never take their suggestions on board. I would make my own choices even if the advice came from a professional” = không nghe theo lời khuyên của ai."
       },
       {
         "q": "Who always has the same number of meals a day?",
         "a": 3,
-        "e": "—"
+        "e": "“Even on different shifts, I stick to three meals a day, though the times sometimes change” = luôn ăn đủ 3 bữa mỗi ngày."
       },
       {
         "q": "Who eats whatever appeals to them?",
         "a": 1,
-        "e": "—"
+        "e": "“I order whatever I fancy, even if I had exactly the same yesterday” = ăn theo sở thích nhất thời."
       },
       {
         "q": "Who thinks pupils should learn about healthy meals at school?",
         "a": 2,
-        "e": "—"
+        "e": "“I wish schools would teach pupils how to put together a balanced meal with the money they have” = muốn trường học dạy về bữa ăn lành mạnh."
       },
       {
         "q": "Who takes dietary advice only from experts?",
         "a": 3,
-        "e": "—"
+        "e": "“the only advice I put into practice comes from qualified dietitians” = chỉ nghe lời khuyên từ chuyên gia dinh dưỡng."
       }
     ],
     "id": "r3_0023",
@@ -1169,37 +1164,37 @@
       {
         "q": "Who likes to go for a walk?",
         "a": 2,
-        "e": "—"
+        "e": "“I used to enjoy walking a lot, going on trails and exploring nature whenever I had the chance” = thích đi bộ đường dài."
       },
       {
         "q": "Who has never been abroad?",
         "a": 3,
-        "e": "—"
+        "e": "“I haven't had the opportunity to travel abroad yet... That will be my first time traveling overseas” = chưa từng đi nước ngoài."
       },
       {
         "q": "Who wants to go on a mountaineering trip?",
         "a": 0,
-        "e": "—"
+        "e": "“now I'm planning to go hiking in the near future” = dự định đi leo núi."
       },
       {
         "q": "Who likes seeing tourist attractions?",
         "a": 1,
-        "e": "—"
+        "e": "“I prefer researching tourist attractions ahead of time and visiting those interesting spots” = thích tham quan các điểm du lịch."
       },
       {
         "q": "Whose holiday requires good weather?",
         "a": 0,
-        "e": "—"
+        "e": "“I'll closely follow the weather to ensure it doesn't spoil the trip” = chuyến đi cần thời tiết tốt."
       },
       {
         "q": "Who prefers to stay home on holidays?",
         "a": 2,
-        "e": "—"
+        "e": "“I find more comfort in staying at home, reading, or spending time with family” = thích ở nhà nghỉ dưỡng hơn."
       },
       {
         "q": "Who finds going to the beach boring?",
         "a": 1,
-        "e": "—"
+        "e": "“I find beach trips boring and always avoid them” = thấy đi biển nhàm chán."
       }
     ],
     "id": "r3_0024",
@@ -1280,37 +1275,37 @@
       {
         "q": "Who lives in a popular holiday destination?",
         "a": 0,
-        "e": "—"
+        "e": "“I already live in a popular tourist town. Every summer, thousands of visitors arrive here” = sống ở nơi du lịch nổi tiếng."
       },
       {
         "q": "Who lives in a mountainous area?",
         "a": 3,
-        "e": "—"
+        "e": "“I have lived in a quiet mountain region for most of my life” = sống ở vùng núi."
       },
       {
         "q": "Who has a family member who works as a volunteer?",
         "a": 0,
-        "e": "—"
+        "e": "“My teenage son spends those busy months working as a volunteer” = có con làm tình nguyện viên."
       },
       {
         "q": "Who prefers resting at home to travelling during time off?",
         "a": 1,
-        "e": "—"
+        "e": "“Staying at home to catch up on sleep, cook properly and read a novel feels far more restful than rushing around a foreign city” = thích nghỉ ở nhà hơn đi du lịch."
       },
       {
         "q": "Who gets very little holiday because of a busy job?",
         "a": 1,
-        "e": "—"
+        "e": "“my job leaves me with hardly any time for holidays... I rarely manage to take more than two or three consecutive days off” = ít thời gian nghỉ vì công việc bận."
       },
       {
         "q": "Who arrived at attractions early to avoid crowds?",
         "a": 2,
-        "e": "—"
+        "e": "“I arrived as soon as the doors opened, before the large tour groups turned up” = đến sớm để tránh đông người."
       },
       {
         "q": "Who spent much of their holiday visiting museums?",
         "a": 2,
-        "e": "—"
+        "e": "“I spent almost every afternoon exploring museums and historic art galleries” = dành nhiều thời gian đi bảo tàng."
       }
     ],
     "id": "r3_0026",
@@ -1329,37 +1324,37 @@
       {
         "q": "Who has little time to travel because of work?",
         "a": 1,
-        "e": "—"
+        "e": "“my busy work schedule means that I rarely have the opportunity to go away” = ít thời gian du lịch vì công việc bận."
       },
       {
         "q": "Who lives in a popular holiday destination?",
         "a": 0,
-        "e": "—"
+        "e": "“I live in a seaside town that attracts thousands of holidaymakers every summer” = sống ở nơi du lịch nổi tiếng."
       },
       {
         "q": "Who wants to take a longer holiday in the future?",
         "a": 1,
-        "e": "—"
+        "e": "“I hope to arrange my work better next year so that I can spend several weeks travelling abroad” = muốn đi nghỉ dài ngày hơn trong tương lai."
       },
       {
         "q": "Who spent time visiting museums on holiday?",
         "a": 3,
-        "e": "—"
+        "e": "“there were so many interesting museums that we ended up spending several days exploring them” = dành nhiều thời gian tham quan bảo tàng."
       },
       {
         "q": "Who prefers spending holidays in a different environment from home?",
         "a": 2,
-        "e": "—"
+        "e": "“I prefer going somewhere completely new... a holiday is an opportunity to experience a way of life that is different from my own” = thích đổi môi trường khi đi nghỉ."
       },
       {
         "q": "Who has a family member who does voluntary work?",
         "a": 0,
-        "e": "—"
+        "e": "“My son spends his summer holidays helping a local organisation without receiving any payment” = có con làm tình nguyện viên."
       },
       {
         "q": "Who lives in an area with mountains?",
         "a": 2,
-        "e": "—"
+        "e": "“I live in a small village surrounded by mountains” = sống ở vùng núi."
       }
     ],
     "id": "r3_0027",
@@ -1378,37 +1373,37 @@
       {
         "q": "Who prepared the space the interviewer would see on screen?",
         "a": 3,
-        "e": "—"
+        "e": "“I also tidied the room and cleared the shelves behind my chair so that the background would look neat on camera” = chuẩn bị không gian xuất hiện trên màn hình."
       },
       {
         "q": "Who solved a technical problem in time for the interview?",
         "a": 3,
-        "e": "—"
+        "e": "“the laptop started again on my second attempt. I managed to open the meeting link just before the interviewer joined” = xử lý được sự cố kỹ thuật kịp lúc."
       },
       {
         "q": "Who believes their appearance cost them the job?",
         "a": 2,
-        "e": "—"
+        "e": "“I was convinced that my choice of clothes had cost me the offer” = tin rằng trang phục khiến mất việc."
       },
       {
         "q": "Who could not answer a question about their past work?",
         "a": 0,
-        "e": "—"
+        "e": "“I could not think of a single example on the spot. I just sat there in silence” = không trả lời được câu hỏi về kinh nghiệm cũ."
       },
       {
         "q": "Who says the interviewer made no comment about their clothes?",
         "a": 2,
-        "e": "—"
+        "e": "“The HR manager never mentioned what I was wearing” = người phỏng vấn không nhận xét gì về trang phục."
       },
       {
         "q": "Who would have preferred an interviewer they did not know?",
         "a": 1,
-        "e": "—"
+        "e": "“I would have been much more comfortable explaining my experience to a complete stranger” = muốn phỏng vấn với người lạ hơn."
       },
       {
         "q": "Who assumed that their experience and qualifications were enough?",
         "a": 0,
-        "e": "—"
+        "e": "“I had the right qualifications and several years of experience, so I presumed my CV would speak for itself” = cho rằng bằng cấp và kinh nghiệm là đủ."
       }
     ],
     "id": "r3_0028",
@@ -1427,37 +1422,37 @@
       {
         "q": "Who liked reading books when being a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I chose reading books as a form of entertainment” = chọn đọc sách giải trí."
       },
       {
         "q": "Who finds the games nowadays much more difficult?",
         "a": 0,
-        "e": "—"
+        "e": "“The games nowadays have more characters and rules, making us think a lot every time we play” = trò chơi hiện nay phức tạp hơn."
       },
       {
         "q": "Who likes modern games when growing up?",
         "a": 1,
-        "e": "—"
+        "e": "“when I grew up, I liked playing modern games with eye-catching interfaces” = thích trò chơi hiện đại."
       },
       {
         "q": "Who likes to play with friends?",
         "a": 3,
-        "e": "—"
+        "e": "“I often played soccer with other children of the same age” = chơi cùng bạn đồng trang lứa."
       },
       {
         "q": "Who looked forward to going out to play?",
         "a": 2,
-        "e": "—"
+        "e": "“praying for the rain to stop” = mong trời tạnh để ra ngoài chơi."
       },
       {
         "q": "Who liked the arts when being a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I really liked that drawing activity” = yêu thích vẽ."
       },
       {
         "q": "Who likes to play with children?",
         "a": 0,
-        "e": "—"
+        "e": "“I often spend time playing with them” (children) = dành thời gian chơi với con."
       }
     ],
     "id": "r3_0029",
@@ -1476,37 +1471,37 @@
       {
         "q": "Who preferred reading books as a child?",
         "a": 3,
-        "e": "—"
+        "e": "“I was captivated by books and often preferred reading” = thích đọc sách."
       },
       {
         "q": "Who thought traditional games were much simpler?",
         "a": 2,
-        "e": "—"
+        "e": "“The rules were simple and easy to grasp... However, modern games have become far more complex” = thấy trò chơi truyền thống đơn giản hơn."
       },
       {
         "q": "Who wished they could spend more time outdoors?",
         "a": 1,
-        "e": "—"
+        "e": "“I would stare sadly out of the window, wishing I could be outside” = ước được ra ngoài chơi nhiều hơn."
       },
       {
         "q": "Who enjoyed playing modern games?",
         "a": 3,
-        "e": "—"
+        "e": "“I especially enjoy interactive games, as they allow me to socialise and connect with people online” = thích trò chơi hiện đại."
       },
       {
         "q": "Who enjoyed playing with their friends as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“I preferred playing outdoors with my friends when I was small” = thích chơi cùng bạn bè từ nhỏ."
       },
       {
         "q": "Who enjoyed doing arts as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“That was the moment I discovered another passion: painting” = yêu thích vẽ tranh."
       },
       {
         "q": "Who enjoyed playing games with their children?",
         "a": 2,
-        "e": "—"
+        "e": "“I truly enjoyed playing with my two boys and we often laughed together” = thích chơi game cùng con."
       }
     ],
     "id": "r3_0030",
@@ -1525,37 +1520,37 @@
       {
         "q": "Who likes the wide range of designs and products online?",
         "a": 0,
-        "e": "—"
+        "e": "“I can find curtains and cushions in so many colours, patterns and styles” = thích sự đa dạng mẫu mã."
       },
       {
         "q": "Who sometimes buys things they had not intended to buy?",
         "a": 2,
-        "e": "—"
+        "e": "“I sometimes buy things simply because they are on special offer, even though they were never on my shopping list” = mua đồ ngoài dự định vì khuyến mãi."
       },
       {
         "q": "Who prefers shopping in physical stores?",
         "a": 1,
-        "e": "—"
+        "e": "“I would rather visit a shop. I can check the size and quality properly” = thích mua sắm trực tiếp tại cửa hàng."
       },
       {
         "q": "Who spends a long time browsing shopping websites?",
         "a": 2,
-        "e": "—"
+        "e": "“I have spent a couple of hours moving between shopping websites, reading reviews and comparing prices” = dành nhiều thời gian lướt web mua sắm."
       },
       {
         "q": "Who dislikes waiting at home for deliveries?",
         "a": 1,
-        "e": "—"
+        "e": "“I find it frustrating to stay at home waiting for a parcel” = ghét phải chờ ở nhà nhận hàng."
       },
       {
         "q": "Who was unhappy with a replacement item?",
         "a": 3,
-        "e": "—"
+        "e": "“the replacement was disappointing too: it worked, but the light was weaker than the website had suggested” = không hài lòng với sản phẩm đổi lại."
       },
       {
         "q": "Who has received good customer service?",
         "a": 0,
-        "e": "—"
+        "e": "“A member of their team sorted it out immediately” = được chăm sóc khách hàng tốt."
       }
     ],
     "id": "r3_0031",
@@ -1574,37 +1569,37 @@
       {
         "q": "Who was pleased with the customer service?",
         "a": 0,
-        "e": "—"
+        "e": "“The staff were friendly, responded quickly... I was really impressed by the way they dealt with my problem” = hài lòng với dịch vụ chăm sóc khách hàng."
       },
       {
         "q": "Who thinks the shop offers a wide range of products?",
         "a": 1,
-        "e": "—"
+        "e": "“the number of choices available. There are products in many different colours, sizes and styles” = cho rằng cửa hàng có nhiều lựa chọn."
       },
       {
         "q": "Who often reads customer reviews before buying something?",
         "a": 2,
-        "e": "—"
+        "e": "“I always check what other customers have written about the product” = thường đọc đánh giá trước khi mua."
       },
       {
         "q": "Who spends a lot of time shopping online?",
         "a": 2,
-        "e": "—"
+        "e": "“I spend several hours a week looking for products on different websites” = dành nhiều thời gian mua sắm online."
       },
       {
         "q": "Who was unhappy with a replacement item?",
         "a": 0,
-        "e": "—"
+        "e": "“its colour was different from the one shown on the website. I was quite disappointed with the item they sent me in exchange” = không hài lòng với sản phẩm đổi lại."
       },
       {
         "q": "Who prefers shopping in physical stores?",
         "a": 3,
-        "e": "—"
+        "e": "“I would rather go to a shop myself. I enjoy looking at products, touching them and trying them on” = thích mua sắm trực tiếp."
       },
       {
         "q": "Who does not like waiting for items to be delivered?",
         "a": 3,
-        "e": "—"
+        "e": "“I hate having to wait several days for something to arrive at my door” = ghét phải chờ giao hàng."
       }
     ],
     "id": "r3_0032",
@@ -1623,37 +1618,37 @@
       {
         "q": "Who believes that people depend too much on technology?",
         "a": 0,
-        "e": "—"
+        "e": "“I rely on technology a lot for this reason, and I believe many people nowadays depend on it too” = thừa nhận bản thân và nhiều người phụ thuộc nhiều vào công nghệ."
       },
       {
         "q": "Who buys the latest technology products?",
         "a": 2,
-        "e": "—"
+        "e": "“My friends always have the most updated games, which puts pressure on me to buy the latest as soon as I can” = mua công nghệ mới nhất."
       },
       {
         "q": "Who uses technology for work purposes?",
         "a": 3,
-        "e": "—"
+        "e": "“it is normal for me to use technology to update international banking information every day” = dùng công nghệ cho công việc."
       },
       {
         "q": "Who uses technology for entertainment?",
         "a": 2,
-        "e": "—"
+        "e": "“I find it convenient to watch movies and listen to music. I also use it to play games with friends” = dùng công nghệ để giải trí."
       },
       {
         "q": "Who uses technology to communicate with family?",
         "a": 0,
-        "e": "—"
+        "e": "“thanks to technology, I can now easily contact my family” = dùng công nghệ liên lạc với gia đình."
       },
       {
         "q": "Who thinks children shouldn't use technology?",
         "a": 1,
-        "e": "—"
+        "e": "“I think it would affect their brain development in a negative way” = cho rằng trẻ em không nên dùng công nghệ."
       },
       {
         "q": "Who advises against using technology before going to bed?",
         "a": 3,
-        "e": "—"
+        "e": "“using my phone for extended periods before bedtime affects my sleep, so I avoid it after 9 p.m.” = khuyên không nên dùng công nghệ trước khi ngủ."
       }
     ],
     "id": "r3_0033",
@@ -1672,37 +1667,37 @@
       {
         "q": "Who was impressed by the range of the appetizers?",
         "a": 2,
-        "e": "—"
+        "e": "“My favorite part is the starters – there are so many things that I don't know what to choose from” = ấn tượng với món khai vị đa dạng."
       },
       {
         "q": "Who enjoyed the atmosphere of the restaurant?",
         "a": 0,
-        "e": "—"
+        "e": "“The background music was just right, and the decor matched the atmosphere perfectly” = thích không khí nhà hàng."
       },
       {
         "q": "Who thinks the music was too quiet?",
         "a": 2,
-        "e": "—"
+        "e": "“the volume was a bit low; they should turn it up next time” = thấy âm thanh biểu diễn quá nhỏ."
       },
       {
         "q": "Who thinks their bad experience was probably unusual?",
         "a": 1,
-        "e": "—"
+        "e": "“People said this restaurant was excellent, but my experience might be an exception” = nghĩ trải nghiệm xấu của mình có thể là ngoại lệ."
       },
       {
         "q": "Who thinks the quality of the food is average?",
         "a": 1,
-        "e": "—"
+        "e": "“It is not bad but not good either” = thấy món ăn chất lượng tầm trung."
       },
       {
         "q": "Who definitely will not come back to the restaurant again?",
         "a": 3,
-        "e": "—"
+        "e": "“my first visit left me certain that I won't come back” = chắc chắn không quay lại."
       },
       {
         "q": "Who didn't eat anything?",
         "a": 0,
-        "e": "—"
+        "e": "“unfortunately, I arrived late, so I couldn't order dinner” = không ăn được gì vì đến muộn."
       }
     ],
     "id": "r3_0034",
@@ -1727,37 +1722,37 @@
       {
         "q": "Who experienced bad weather?",
         "a": 0,
-        "e": "—"
+        "e": "“it started raining heavily. The muddy ground made things even worse” = gặp thời tiết xấu."
       },
       {
         "q": "Who thought it was too expensive?",
         "a": 2,
-        "e": "—"
+        "e": "“everything was quite expensive. The tickets were pricey, and the food and drinks were ridiculously overcharged” = thấy giá quá đắt."
       },
       {
         "q": "Who loved one of the performances?",
         "a": 2,
-        "e": "—"
+        "e": "“One of the bands on the opening night was so amazing that I couldn't help but sing along” = thích một tiết mục biểu diễn."
       },
       {
         "q": "Who liked the final performance of the show?",
         "a": 3,
-        "e": "—"
+        "e": "“I absolutely loved the grand finale. The stage suddenly lit up with dazzling lights and fireworks” = thích tiết mục cuối cùng."
       },
       {
         "q": "Who didn't like the festival overall?",
         "a": 0,
-        "e": "—"
+        "e": "“Honestly, I didn't think it was worth the trouble” = không thích lễ hội nói chung."
       },
       {
         "q": "Who liked the location?",
         "a": 1,
-        "e": "—"
+        "e": "“the most memorable part of the festival was its location. The park by the river was vast and picturesque” = thích địa điểm tổ chức."
       },
       {
         "q": "Who found the traffic difficult?",
         "a": 3,
-        "e": "—"
+        "e": "“Getting there was quite a hassle due to the heavy traffic and packed buses” = gặp khó khăn vì giao thông."
       }
     ],
     "id": "r3_0035",
@@ -1776,37 +1771,37 @@
       {
         "q": "Who liked meeting old friends?",
         "a": 2,
-        "e": "—"
+        "e": "“I met some of my old band members. It was great to perform together with them again” = thích gặp lại bạn cũ."
       },
       {
         "q": "Who is not impressed by the event overall?",
         "a": 3,
-        "e": "—"
+        "e": "“the whole event felt poorly organised from beginning to end... I don't think I'll come back next year” = không ấn tượng với sự kiện nói chung."
       },
       {
         "q": "Who was disappointed about the weather?",
         "a": 0,
-        "e": "—"
+        "e": "“It rained a lot, and everything was wet, which made it a bit uncomfortable” = thất vọng về thời tiết."
       },
       {
         "q": "Who thought the fees were expensive?",
         "a": 1,
-        "e": "—"
+        "e": "“I think the ticket price was too expensive” = thấy vé quá đắt."
       },
       {
         "q": "Who enjoyed the final day?",
         "a": 0,
-        "e": "—"
+        "e": "“on the final day, everything completely changed. The performances were amazing... I really enjoyed myself” = thích ngày cuối cùng."
       },
       {
         "q": "Who didn't like the location?",
         "a": 2,
-        "e": "—"
+        "e": "“I didn't really like the location, as it was far away and difficult to get to” = không thích địa điểm."
       },
       {
         "q": "Who liked all the music of the event?",
         "a": 1,
-        "e": "—"
+        "e": "“Every single performance was full of energy, and I loved all the music from start to finish” = thích tất cả các tiết mục âm nhạc."
       }
     ],
     "id": "r3_0036",
@@ -1825,37 +1820,37 @@
       {
         "q": "Liked to meet old friends",
         "a": 3,
-        "e": "—"
+        "e": "“I stayed on at the festival to meet up with some old band mates. We talked a lot” = thích gặp lại bạn cũ."
       },
       {
         "q": "Disliked the bad weather",
         "a": 1,
-        "e": "—"
+        "e": "“the weather really didn't cooperate. It rained heavily the first two days” = không thích thời tiết xấu."
       },
       {
         "q": "Enjoyed the music at the event",
         "a": 2,
-        "e": "—"
+        "e": "“I really enjoyed the music of this festival and danced to it... I absolutely loved the energy of the performances” = thích âm nhạc của sự kiện."
       },
       {
         "q": "Found the ticket prices expensive",
         "a": 2,
-        "e": "—"
+        "e": "“the ticket prices were far too high, especially for students” = thấy giá vé đắt."
       },
       {
         "q": "Didn't like the venue",
         "a": 3,
-        "e": "—"
+        "e": "“I didn't like the venue. It was far too crowded and not well organised” = không thích địa điểm tổ chức."
       },
       {
         "q": "Enjoyed the last day",
         "a": 1,
-        "e": "—"
+        "e": "“On the final day, the skies cleared and the performances were truly amazing — especially the final evening act” = thích ngày cuối cùng."
       },
       {
         "q": "Disappointed with the festival",
         "a": 0,
-        "e": "—"
+        "e": "“The sound quality wasn't great, and the whole event just felt disorganised... I don't think I'll be coming back next year” = thất vọng về lễ hội."
       }
     ],
     "id": "r3_0037",
@@ -1874,32 +1869,32 @@
       {
         "q": "Who enjoyed the final day of the music event?",
         "a": 1,
-        "e": "—"
+        "e": "“the last day completely changed my impression, as I finally got to see my favorite singers” = thích ngày cuối cùng."
       },
       {
         "q": "Who enjoyed all the music at the music event?",
         "a": 3,
-        "e": "—"
+        "e": "“this event truly lived up to what I was hoping for. The songs and melodies were absolutely impressive” = thích tất cả các bài hát."
       },
       {
         "q": "Who thought the event was expensive?",
         "a": 3,
-        "e": "—"
+        "e": "“the ticket price was quite high, which many students, including me, found difficult to afford” = thấy sự kiện đắt đỏ."
       },
       {
         "q": "Who is disappointed with the weather?",
         "a": 1,
-        "e": "—"
+        "e": "“The event would have been far more enjoyable if there had been just a little sunshine to brighten things up” = thất vọng về thời tiết."
       },
       {
         "q": "Who thought the location was not good?",
         "a": 2,
-        "e": "—"
+        "e": "“the venue was located quite far from the main road, which made moving our instruments and equipment rather inconvenient” = thấy địa điểm không thuận tiện."
       },
       {
         "q": "Who likes meeting old friends?",
         "a": 2,
-        "e": "—"
+        "e": "“some of our former members and past collaborators were present. It felt great to reconnect with them” = thích gặp lại bạn cũ."
       }
     ],
     "id": "r3_0038",
@@ -1918,37 +1913,37 @@
       {
         "q": "Who thinks the music was too quiet?",
         "a": 3,
-        "e": "—"
+        "e": "“the volume was a bit low; they should turn it up next time” = thấy âm thanh biểu diễn quá nhỏ."
       },
       {
         "q": "Who thinks their bad experience was probably unusual?",
         "a": 1,
-        "e": "—"
+        "e": "“People said this restaurant was excellent, but my experience might be an exception” = nghĩ trải nghiệm xấu của mình có thể là ngoại lệ."
       },
       {
         "q": "Who was impressed by the range of appetizers?",
         "a": 3,
-        "e": "—"
+        "e": "“My favorite part is the starters – there are so many things that I don't know what to choose from” = ấn tượng với món khai vị đa dạng."
       },
       {
         "q": "Who didn't eat anything?",
         "a": 2,
-        "e": "—"
+        "e": "“unfortunately, I arrived late, so I couldn't order dinner” = không ăn được gì vì đến muộn."
       },
       {
         "q": "Who thinks the quality of the food is average?",
         "a": 1,
-        "e": "—"
+        "e": "“It is not bad but not good either” = thấy món ăn chất lượng tầm trung."
       },
       {
         "q": "Who enjoyed the atmosphere of the restaurant?",
         "a": 2,
-        "e": "—"
+        "e": "“The background music was just right, and the decor matched the atmosphere perfectly” = thích không khí nhà hàng."
       },
       {
         "q": "Who definitely will not come back to the restaurant again?",
         "a": 0,
-        "e": "—"
+        "e": "“my first visit left me certain that I won't come back” = chắc chắn không quay lại."
       }
     ],
     "id": "r3_0039",
@@ -1973,37 +1968,37 @@
       {
         "q": "Who thinks that better medical facilities are needed?",
         "a": 3,
-        "e": "—"
+        "e": "“I believe it's better to invest in health services instead” = cho rằng cần đầu tư y tế hơn."
       },
       {
         "q": "Who thinks that the station will cost too much to build?",
         "a": 3,
-        "e": "—"
+        "e": "“it will require the city's budget every year. Therefore, we won't have money left to build a hospital” = lo ngại chi phí xây ga quá tốn kém."
       },
       {
         "q": "Who thinks that the public transport is too busy?",
         "a": 0,
-        "e": "—"
+        "e": "“I am tired of the overcrowded buses that I have to ride on” = thấy phương tiện công cộng quá tải."
       },
       {
         "q": "Who thinks that people should plan their journey better?",
         "a": 2,
-        "e": "—"
+        "e": "“I think everyone should work on their personal schedule. People often blame traffic for being late, but I manage to avoid that” = cho rằng nên tự sắp xếp lịch trình tốt hơn."
       },
       {
         "q": "Who thinks that the transport doesn't need to be improved?",
         "a": 1,
-        "e": "—"
+        "e": "“I don't see a pressing need to spend money on a new station at this time” = cho rằng không cần cải thiện giao thông."
       },
       {
         "q": "Who thinks that the bus has a good service?",
         "a": 1,
-        "e": "—"
+        "e": "“both the current station and the bus services appear to work well” = cho rằng dịch vụ xe buýt tốt."
       },
       {
         "q": "Who thinks that the station will improve train travel?",
         "a": 0,
-        "e": "—"
+        "e": "“It could greatly enhance the whole transportation system... this would improve train travel” = cho rằng ga mới sẽ giúp việc đi tàu tốt hơn."
       }
     ],
     "id": "r3_0040",
@@ -2022,37 +2017,37 @@
       {
         "q": "Who thinks the bus service is good?",
         "a": 1,
-        "e": "—"
+        "e": "“the bus is very clean and comfortable to travel... it has a lot of space for everyone on board” = cho rằng dịch vụ xe buýt tốt."
       },
       {
         "q": "Who thinks the public transport plan will reduce crowding?",
         "a": 0,
-        "e": "—"
+        "e": "“If it goes ahead, it will improve the above situation a lot” = tin kế hoạch giao thông sẽ giảm tình trạng chen chúc."
       },
       {
         "q": "Who thinks people should plan their journeys better?",
         "a": 3,
-        "e": "—"
+        "e": "“I always think in advance about what time I will get to work tomorrow and what means of transport I will use” = cho rằng nên tự lên kế hoạch di chuyển."
       },
       {
         "q": "Who thinks better medical facilities are needed?",
         "a": 2,
-        "e": "—"
+        "e": "“we should use that money for something more beneficial, which is building more hospitals” = cho rằng cần cơ sở y tế tốt hơn."
       },
       {
         "q": "Who thinks the transport system doesn't need improving?",
         "a": 1,
-        "e": "—"
+        "e": "“I think improving the public transport system is unnecessary, while the old system is still good” = cho rằng không cần cải thiện giao thông."
       },
       {
         "q": "Who thinks the new station will cost too much to build?",
         "a": 2,
-        "e": "—"
+        "e": "“Building a new public transportation system will be very costly” = cho rằng ga mới tốn kém."
       },
       {
         "q": "Who thinks the bus is too busy?",
         "a": 0,
-        "e": "—"
+        "e": "“Buses are often full of people, especially during rush hour. This makes me feel very uncomfortable” = cho rằng xe buýt quá đông đúc."
       }
     ],
     "id": "r3_0041",
@@ -2071,37 +2066,37 @@
       {
         "q": "Who can't help because of busy life?",
         "a": 2,
-        "e": "—"
+        "e": "“I just have too much work that I don't have much free time... This tight schedule makes it impossible for me to join in the park cleaning” = không thể tham gia vì bận rộn."
       },
       {
         "q": "Who will ask other people to help?",
         "a": 0,
-        "e": "—"
+        "e": "“I will ask my husband to help out” = sẽ nhờ người khác giúp."
       },
       {
         "q": "Who thinks cleaning should happen regularly?",
         "a": 3,
-        "e": "—"
+        "e": "“The community should work together to organize cleaning events more often” = cho rằng nên dọn dẹp thường xuyên."
       },
       {
         "q": "Who thinks the park is a beautiful place to relax?",
         "a": 0,
-        "e": "—"
+        "e": "“I adore the gorgeous scenery and fresh air at the park” = cho rằng công viên là nơi đẹp để thư giãn."
       },
       {
         "q": "Who thinks volunteering can help with future employment?",
         "a": 2,
-        "e": "—"
+        "e": "“I believe these experiences will benefit them in the future, helping them sharpen skills needed for their future careers” = cho rằng tình nguyện giúp ích cho sự nghiệp sau này."
       },
       {
         "q": "Who thinks volunteering is important for children?",
         "a": 1,
-        "e": "—"
+        "e": "“The park plays an important role in teaching children about responsibility through volunteering” = cho rằng tình nguyện quan trọng với trẻ em."
       },
       {
         "q": "Who thinks other local areas need cleaning?",
         "a": 3,
-        "e": "—"
+        "e": "“not just the park, but other areas in our town also need regular cleaning” = cho rằng khu vực khác cũng cần dọn dẹp."
       }
     ],
     "id": "r3_0042",
@@ -2120,37 +2115,37 @@
       {
         "q": "Who thinks volunteering will help with future employment?",
         "a": 2,
-        "e": "—"
+        "e": "“I think this volunteering will be very helpful for students' future careers” = cho rằng tình nguyện tốt cho sự nghiệp tương lai."
       },
       {
         "q": "Who thinks the cleaning needs to be done regularly?",
         "a": 3,
-        "e": "—"
+        "e": "“I think we should clean this park regularly about once a month” = cho rằng cần dọn dẹp thường xuyên."
       },
       {
         "q": "Who thinks local areas need cleaning?",
         "a": 3,
-        "e": "—"
+        "e": "“Surrounding areas such as the lake and local forest should also be cleaned up” = cho rằng khu vực khác cũng cần dọn dẹp."
       },
       {
         "q": "Who will ask for others to help?",
         "a": 0,
-        "e": "—"
+        "e": "“I will ask them if they can help” (anh trai và bạn bè) = sẽ nhờ người khác giúp."
       },
       {
         "q": "Who thinks volunteering is important for students?",
         "a": 1,
-        "e": "—"
+        "e": "“I think cleaning up this park will be very helpful for my son... I think we should pique children's interest in cleaning” = cho rằng tình nguyện quan trọng với học sinh."
       },
       {
         "q": "Who can't clean the park because of their busy work?",
         "a": 2,
-        "e": "—"
+        "e": "“Because the weekend is really my only free time in the week, I have to spend this weekend with my family” = không thể dọn dẹp vì bận công việc."
       },
       {
         "q": "Who thinks the park is a beautiful place to relax?",
         "a": 0,
-        "e": "—"
+        "e": "“My family and I often go to the park because of the natural landscape here” = cho rằng công viên là nơi đẹp để thư giãn."
       }
     ],
     "id": "r3_0043",
@@ -2169,37 +2164,32 @@
       {
         "q": "Who visits one part of the city?",
         "a": 0,
-        "e": "—"
-      },
-      {
-        "q": "Who usually spends a lot of money on shopping?",
-        "a": 3,
-        "e": "—"
+        "e": "“There is an area outside the city... I really like coming to this place to rest” = chỉ ghé một khu vực (ngoại ô) của thành phố."
       },
       {
         "q": "Who paid a lot for their meal?",
         "a": 2,
-        "e": "—"
+        "e": "“I especially liked the lunch I had in this city... I guess it's a bit expensive” = trả khá nhiều tiền cho bữa ăn."
       },
       {
         "q": "Who thought walking too much causes a problem?",
         "a": 1,
-        "e": "—"
+        "e": "“I feel very lucky to not have to put pressure on my sore feet” = cho rằng đi bộ nhiều gây đau chân."
       },
       {
         "q": "Who thought the public transport system was good?",
         "a": 1,
-        "e": "—"
+        "e": "“we already had the bus route... Buses are very cheap and very convenient” = cho rằng phương tiện công cộng tốt."
       },
       {
         "q": "Who liked the public theatre that the city puts on?",
         "a": 3,
-        "e": "—"
+        "e": "“it has a lot of public performances” = thích các buổi biểu diễn công cộng."
       },
       {
         "q": "Who likes the natural resort here?",
         "a": 0,
-        "e": "—"
+        "e": "“There is a lot of water, a natural area, a small forest and a special camping area. I really like coming to this place to rest” = thích khu nghỉ dưỡng thiên nhiên."
       }
     ],
     "id": "r3_0044",
@@ -2224,37 +2214,37 @@
       {
         "q": "Who enjoys coding with family?",
         "a": 0,
-        "e": "—"
+        "e": "“Today, I teach my children to code using easy-to-use platforms like Scratch... working together on coding like this fosters both creativity and teamwork” = thích lập trình cùng con."
       },
       {
         "q": "Who now enjoys app development?",
         "a": 3,
-        "e": "—"
+        "e": "“Now, I develop mobile apps, creating tools that help people in their daily life” = giờ làm phát triển ứng dụng."
       },
       {
         "q": "Who now prefers online learning?",
         "a": 2,
-        "e": "—"
+        "e": "“Today, I prefer taking online courses to stay up-to-date with AI and blockchain” = giờ thích học trực tuyến."
       },
       {
         "q": "Who loved watching tech shows as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“As a kid, I spent rainy days with my siblings watching TV shows about gadgets and inventions” = thích xem chương trình công nghệ từ nhỏ."
       },
       {
         "q": "Who finds modern tools more accessible?",
         "a": 0,
-        "e": "—"
+        "e": "“These tools make learning programming enjoyable for them” (nền tảng dễ dùng như Scratch) = thấy công cụ hiện đại dễ tiếp cận hơn."
       },
       {
         "q": "Who loved science magazines as a child?",
         "a": 3,
-        "e": "—"
+        "e": "“I was fascinated by science magazines about robots and computers” = thích đọc tạp chí khoa học từ nhỏ."
       },
       {
         "q": "Who loved playing with toy robots as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“As a child, I loved spending time with my friends, building and controlling toy robots” = thích chơi robot đồ chơi từ nhỏ."
       }
     ],
     "id": "r3_0045",
@@ -2273,37 +2263,37 @@
       {
         "q": "Who enjoys creating tech projects with family?",
         "a": 3,
-        "e": "—"
+        "e": "“Today, I collaborate on tech projects with my cousins using drag-and-drop coding platforms” = thích làm dự án công nghệ cùng người thân."
       },
       {
         "q": "Who now prefers tech podcasts?",
         "a": 0,
-        "e": "—"
+        "e": "“Today, I try to keep up with the latest innovations by listening to tech podcasts” = giờ thích nghe podcast công nghệ."
       },
       {
         "q": "Who loved reading about inventions as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I was fascinated by books about inventors and their innovative creations” = thích đọc sách về nhà phát minh từ nhỏ."
       },
       {
         "q": "Who loved playing with programmable toys as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“As a kid, I played with programmable toys like robotic pets alongside my friends” = thích chơi đồ chơi lập trình được từ nhỏ."
       },
       {
         "q": "Who loved exploring early computers as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“I spent many hours as a child exploring my family's old computer, learning basic commands” = thích khám phá máy tính từ nhỏ."
       },
       {
         "q": "Who finds modern platforms user-friendly?",
         "a": 3,
-        "e": "—"
+        "e": "“These tools make the development process much easier for us” = thấy nền tảng hiện đại dễ dùng."
       },
       {
         "q": "Who now enjoys 3D modeling?",
         "a": 1,
-        "e": "—"
+        "e": "“Today, as part of my job, I design prototypes using 3D modeling software” = giờ làm mô hình 3D."
       }
     ],
     "id": "r3_0046",
@@ -2322,37 +2312,37 @@
       {
         "q": "Who depends on computers in daily life?",
         "a": 3,
-        "e": "—"
+        "e": "“I rely on computers for almost everything I do nowadays” = phụ thuộc vào máy tính trong cuộc sống hàng ngày."
       },
       {
         "q": "Who has a computer but hardly ever uses it now?",
         "a": 2,
-        "e": "—"
+        "e": "“Although I still own a computer, I rarely turn it on these days” = có máy tính nhưng hiếm khi dùng."
       },
       {
         "q": "Who thinks computers may be bad for children's brains?",
         "a": 0,
-        "e": "—"
+        "e": "“I am concerned that spending too much time on computers could have a negative effect on the development of their brains” = lo ngại máy tính ảnh hưởng xấu đến não trẻ em."
       },
       {
         "q": "Who used to spend much time reading news online?",
         "a": 2,
-        "e": "—"
+        "e": "“I spent several hours a day reading articles and catching up on the latest news” = từng đọc tin tức trực tuyến nhiều giờ."
       },
       {
         "q": "Who thinks computers help them save time?",
         "a": 3,
-        "e": "—"
+        "e": "“Before I had a computer, it took me hours to complete some simple tasks. Now, I can get the same things done in just a few minutes” = cho rằng máy tính giúp tiết kiệm thời gian."
       },
       {
         "q": "Who wants their children to spend more time outside?",
         "a": 0,
-        "e": "—"
+        "e": "“My children used to play outside with their friends every afternoon, but now they spend most of their free time indoors. I would like them to return to their old habits” = muốn con cái ra ngoài chơi nhiều hơn."
       },
       {
         "q": "Who uses the Internet mainly to contact their family?",
         "a": 1,
-        "e": "—"
+        "e": "“keeping in touch with my family is the main reason I go online” = dùng Internet chủ yếu để liên lạc gia đình."
       }
     ],
     "id": "r3_0047",
@@ -2371,37 +2361,37 @@
       {
         "q": "Who thinks volunteering helps improve physical health?",
         "a": 3,
-        "e": "—"
+        "e": "“The job involves manual labour, so we're able to improve our physical health” = cho rằng tình nguyện giúp cải thiện sức khỏe thể chất."
       },
       {
         "q": "Who helps support charity work with money?",
         "a": 2,
-        "e": "—"
+        "e": "“Making monthly donations is not a problem for me – it's how I show my support and contribution” = giúp đỡ bằng tiền quyên góp."
       },
       {
         "q": "Who thinks it should help local community?",
         "a": 1,
-        "e": "—"
+        "e": "“I believe we should use our time meaningfully. Each town has many people in need” = cho rằng nên giúp đỡ cộng đồng địa phương."
       },
       {
         "q": "Who thinks it can improve knowledge about culture?",
         "a": 1,
-        "e": "—"
+        "e": "“We can broaden our knowledge about local history, traditions, and culture through their experiences” = cho rằng tình nguyện giúp hiểu biết văn hóa."
       },
       {
         "q": "Who wants to enhance future career?",
         "a": 0,
-        "e": "—"
+        "e": "“I much prefer volunteering abroad, mainly because I can develop soft skills – something that will benefit my future career” = muốn phát triển sự nghiệp tương lai."
       },
       {
         "q": "Who thinks it is a way to travel?",
         "a": 3,
-        "e": "—"
+        "e": "“we're often sent to various countries to carry out these projects, so it's also a great way to travel while doing something meaningful” = cho rằng tình nguyện là cách để đi du lịch."
       },
       {
         "q": "Who wants to make new friends?",
         "a": 0,
-        "e": "—"
+        "e": "“meeting new people helps me expand my network” = muốn kết bạn, mở rộng quan hệ."
       }
     ],
     "id": "r3_0048",
@@ -2420,37 +2410,37 @@
       {
         "q": "Who thinks volunteering can be helped by giving money?",
         "a": 0,
-        "e": "—"
+        "e": "“I believe people can still help by donating money to reliable organizations... financial support allows charities to continue their projects” = giúp đỡ bằng tiền quyên góp."
       },
       {
         "q": "Who thinks volunteering has physical benefits?",
         "a": 1,
-        "e": "—"
+        "e": "“Many volunteer activities also involve physical work, which is good for my health” = tình nguyện tốt cho sức khỏe thể chất."
       },
       {
         "q": "Who thinks volunteering is a good way to make friends?",
         "a": 2,
-        "e": "—"
+        "e": "“it is a great way to make new friends, as volunteers often work closely together and share similar values” = cách tốt để kết bạn mới."
       },
       {
         "q": "Who thinks volunteering should help local communities?",
         "a": 3,
-        "e": "—"
+        "e": "“It should also focus on supporting local communities by meeting real needs, such as education or environmental projects” = cho rằng nên giúp đỡ cộng đồng địa phương."
       },
       {
         "q": "Who thinks volunteering is a good reason to travel?",
         "a": 1,
-        "e": "—"
+        "e": "“Volunteering gives me a good reason to travel and explore new places while helping others as well” = lý do để đi du lịch."
       },
       {
         "q": "Who thinks volunteering can help advance a career?",
         "a": 2,
-        "e": "—"
+        "e": "“volunteering helps people to develop useful skills like communication and teamwork, which can be helpful for future careers” = giúp ích cho sự nghiệp tương lai."
       },
       {
         "q": "Who thinks volunteering is good for culture?",
         "a": 3,
-        "e": "—"
+        "e": "“it gives them the chance to experience different cultures in real life. Working with local people helps volunteers understand their traditions and daily habits much better” = tốt cho việc hiểu biết văn hóa."
       }
     ],
     "id": "r3_0049",
@@ -2469,37 +2459,37 @@
       {
         "q": "Who isn't a very selective viewer?",
         "a": 1,
-        "e": "—"
+        "e": "“I just turn on the TV and it doesn't matter what program it is” = không kén chọn chương trình xem."
       },
       {
         "q": "Who avoids watching reality TV programs?",
         "a": 2,
-        "e": "—"
+        "e": "“Nowadays there are too many reality TV shows being shown on TV. Every time I see these shows, I turn them off” = tránh xem chương trình truyền hình thực tế."
       },
       {
         "q": "Who keeps up to date on cinema and music?",
         "a": 1,
-        "e": "—"
+        "e": "“I also want to update news about movies. Not just movies, but also songs” = cập nhật tin tức phim ảnh, âm nhạc."
       },
       {
         "q": "Who likes TV programs which continue over several weeks?",
         "a": 3,
-        "e": "—"
+        "e": "“these TV shows often last for many weeks. So once I have started one of these series, it takes up many weeks of my evenings” = thích chương trình kéo dài nhiều tuần."
       },
       {
         "q": "Who gets a lot of knowledge by watching TV?",
         "a": 0,
-        "e": "—"
+        "e": "“I now watch nature documentaries and TV shows about science, history, and business... This helps me expand my knowledge a lot” = học được nhiều kiến thức từ TV."
       },
       {
         "q": "Who watches TV instead of studying?",
         "a": 3,
-        "e": "—"
+        "e": "“I know I have to spend time studying but there are so many great TV shows... it takes up many weeks of my evenings” = xem TV thay vì học bài."
       },
       {
         "q": "Who has lost interest in watching football on TV?",
         "a": 2,
-        "e": "—"
+        "e": "“I often watched the soccer team I like on TV, but they often lost, so I gave up watching them” = mất hứng thú xem bóng đá."
       }
     ],
     "id": "r3_0050",
@@ -2524,37 +2514,37 @@
       {
         "q": "Who finds modern schedules more flexible?",
         "a": 3,
-        "e": "—"
+        "e": "“my four-day workweek gives us even more time together. Having a flexible schedule certainly helps” = thấy lịch làm việc hiện giờ linh hoạt hơn."
       },
       {
         "q": "Who now enjoys productivity apps?",
         "a": 2,
-        "e": "—"
+        "e": "“I use productivity apps to manage my work during a four-day work week” = giờ thích dùng ứng dụng quản lý công việc."
       },
       {
         "q": "Who now prefers mindfulness practices?",
         "a": 0,
-        "e": "—"
+        "e": "“I practice mindfulness to relax after work” = giờ thích thiền định."
       },
       {
         "q": "Who enjoys family time with board games?",
         "a": 3,
-        "e": "—"
+        "e": "“I do exactly the same with my own children” (chơi board game) = thích chơi board game cùng gia đình."
       },
       {
         "q": "Who loved outdoor play as a child?",
         "a": 0,
-        "e": "—"
+        "e": "“As a child, I spent my evenings playing tag with neighbourhood friends outside” = thích chơi ngoài trời từ nhỏ."
       },
       {
         "q": "Who loved organizing pretend offices as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I used to play pretend offices with my friends... I always liked being the 'boss' and organizing tasks” = thích chơi trò văn phòng giả vờ từ nhỏ."
       },
       {
         "q": "Who loved reading about careers as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I really loved reading books about different professions and imagining what I'd be when I grew up” = thích đọc sách về nghề nghiệp từ nhỏ."
       }
     ],
     "id": "r3_0051",
@@ -2573,37 +2563,37 @@
       {
         "q": "Who loved organizing pretend offices as a child?",
         "a": 2,
-        "e": "—"
+        "e": "“I would set up pretend offices with my friends... I loved taking on the role of 'boss'” = thích chơi trò văn phòng giả vờ từ nhỏ."
       },
       {
         "q": "Who now enjoys productivity apps?",
         "a": 3,
-        "e": "—"
+        "e": "“I rely on productivity apps to keep track of my tasks in my four-day workweek” = giờ thích dùng ứng dụng quản lý công việc."
       },
       {
         "q": "Who loved reading about careers as a child?",
         "a": 3,
-        "e": "—"
+        "e": "“I devoured books about different professions, dreaming about what my future career might be” = thích đọc sách về nghề nghiệp từ nhỏ."
       },
       {
         "q": "Who now prefers mindfulness practices?",
         "a": 1,
-        "e": "—"
+        "e": "“Now, after work, I practice mindfulness to help me relax and recharge” = giờ thích thiền định."
       },
       {
         "q": "Who finds modern schedules more flexible?",
         "a": 0,
-        "e": "—"
+        "e": "“having a four-day workweek gives us more time together. Flexible schedules are a big help” = thấy lịch làm việc hiện giờ linh hoạt hơn."
       },
       {
         "q": "Who enjoys family time with board games?",
         "a": 0,
-        "e": "—"
+        "e": "“I enjoyed playing board games with my parents after their busy workdays. Now, I get to share that experience with my own kids” = thích chơi board game cùng gia đình."
       },
       {
         "q": "Who loved outdoor play as a child?",
         "a": 1,
-        "e": "—"
+        "e": "“I spent countless evenings playing tag with my friends in the neighborhood” = thích chơi ngoài trời từ nhỏ."
       }
     ],
     "id": "r3_0052",

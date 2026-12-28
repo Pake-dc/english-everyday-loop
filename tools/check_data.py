@@ -135,6 +135,7 @@ def main():
         assert isinstance(item.get("q"), list) and len(item["q"]) >= 6, f"{item['id']}: thiếu câu hỏi"
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2, 3), f"{item['id']}[{j}]: đáp án không hợp lệ"
+            assert (sub.get("e") or "").strip() not in ("", "—", "-"), f"{item['id']}[{j}]: thiếu giải thích"
 
     r4 = load("reading_p4.json")
     for idx, item in enumerate(r4):
@@ -167,6 +168,7 @@ def main():
         assert isinstance(item.get("q"), list) and len(item["q"]) >= 4, f"{item['id']}: thiếu câu hỏi"
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2, 3), f"{item['id']}[{j}]: đáp án không hợp lệ"
+            assert (sub.get("e") or "").strip() not in ("", "—", "-"), f"{item['id']}[{j}]: thiếu giải thích"
 
     l3 = load("listening_p3.json")
     for idx, item in enumerate(l3):
@@ -186,6 +188,7 @@ def main():
         assert isinstance(item.get("q"), list) and len(item["q"]) >= 3, f"{item['id']}: thiếu câu hỏi"
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"
+            assert (sub.get("e") or "").strip() not in ("", "—", "-"), f"{item['id']}[{j}]: thiếu giải thích"
 
     l4 = load("listening_p4.json")
     for idx, item in enumerate(l4):

@@ -10,19 +10,23 @@
   "q": [
    {
     "q": "Give away used items",
-    "a": 1
+    "a": 1,
+    "e": "“donate them to charity organizations or give them to others” = quyên góp/cho đi đồ cũ cho người khác."
    },
    {
     "q": "Buy environmentally friendly products",
-    "a": 2
+    "a": 2,
+    "e": "“I have a principle of only buying eco-friendly products” = chỉ mua sản phẩm thân thiện môi trường."
    },
    {
     "q": "Does not use commercial cleaning products",
-    "a": 0
+    "a": 0,
+    "e": "“not purchasing chemical cleaning solutions” = không mua dung dịch tẩy rửa hóa học."
    },
    {
     "q": "Reuse containers for storing food",
-    "a": 3
+    "a": 3,
+    "e": "“reuse them to store food” = tái sử dụng hộp đựng để trữ thức ăn."
    }
   ],
   "id": "l2_0001",
@@ -47,19 +51,23 @@
   "q": [
    {
     "q": "Using less electricity",
-    "a": 2
+    "a": 2,
+    "e": "“I’ll have to manage my electricity use more efficiently” = quản lý việc dùng điện hiệu quả hơn."
    },
    {
     "q": "Not driving to work",
-    "a": 1
+    "a": 1,
+    "e": "“I chose to ride a bicycle to work” = chọn đạp xe đi làm thay vì lái xe."
    },
    {
     "q": "Shopping online",
-    "a": 0
+    "a": 0,
+    "e": "“I usually shop online to reduce the need to drive to the supermarket” = mua sắm trực tuyến để giảm lái xe."
    },
    {
     "q": "Using less water",
-    "a": 3
+    "a": 3,
+    "e": "“turning off the water while brushing our teeth” = tắt vòi nước khi đánh răng."
    }
   ],
   "id": "l2_0002",
@@ -84,19 +92,23 @@
   "q": [
    {
     "q": "The products are delivered",
-    "a": 0
+    "a": 0,
+    "e": "“the delivery person brings the package right to my door” = hàng được giao tận cửa."
    },
    {
     "q": "It saves time",
-    "a": 2
+    "a": 2,
+    "e": "“I always shop online to save time” = mua trực tuyến để tiết kiệm thời gian."
    },
    {
     "q": "There are more choices",
-    "a": 3
+    "a": 3,
+    "e": "“I have a wide range of choices” = có nhiều lựa chọn khi mua online."
    },
    {
     "q": "It is cheaper",
-    "a": 1
+    "a": 1,
+    "e": "“Shopping online has helped me save quite a bit of money” = mua online giúp tiết kiệm tiền (rẻ hơn)."
    }
   ],
   "id": "l2_0003",
@@ -121,19 +133,23 @@
   "q": [
    {
     "q": "Listen to music while singing",
-    "a": 2
+    "a": 2,
+    "e": "“I often sing when I meet them” = hay hát cùng bạn bè/anh em."
    },
    {
     "q": "Listen to music while studying",
-    "a": 3
+    "a": 3,
+    "e": "“I have a habit of listening to music while studying” = nghe nhạc trong lúc học."
    },
    {
     "q": "Listen to music to relax",
-    "a": 0
+    "a": 0,
+    "e": "“I just listen to music to relax when I’m feeling comfortable” = nghe nhạc để thư giãn."
    },
    {
     "q": "Listen to music after waking up",
-    "a": 1
+    "a": 1,
+    "e": "“I usually listen to a pop or rock song as soon as I get out of bed” = nghe nhạc ngay khi vừa ngủ dậy."
    }
   ],
   "id": "l2_0004",
@@ -158,19 +174,23 @@
   "q": [
    {
     "q": "horse riding",
-    "a": 0
+    "a": 0,
+    "e": "“I’ve been learning to ride horses since I was a child” = cưỡi ngựa từ nhỏ, vẫn là sở thích."
    },
    {
     "q": "mountain biking",
-    "a": 3
+    "a": 3,
+    "e": "“I prefer mountain biking with my friends to conquer high peaks” = thích đạp xe địa hình cùng bạn."
    },
    {
     "q": "going for a run",
-    "a": 1
+    "a": 1,
+    "e": "“We usually go jogging in the early morning” = chạy bộ buổi sáng sớm."
    },
    {
     "q": "climbing",
-    "a": 2
+    "a": 2,
+    "e": "“I’ve decided to just go hiking every weekend instead” = chuyển sang đi bộ đường dài (leo núi) mỗi cuối tuần."
    }
   ],
   "id": "l2_0005",
@@ -195,19 +215,23 @@
   "q": [
    {
     "q": "in the street",
-    "a": 2
+    "a": 2,
+    "e": "“I choose to jog on the street because of its convenience” = chạy bộ ngoài đường vì tiện lợi."
    },
    {
     "q": "in the fitness centre",
-    "a": 0
+    "a": 0,
+    "e": "“I bought a one-year gym membership and go there to exercise” = mua thẻ tập gym để tập trong nhà."
    },
    {
     "q": "at the seaside",
-    "a": 1
+    "a": 1,
+    "e": "“I usually walk along the beach simply to relax” = đi bộ dọc bãi biển để thư giãn."
    },
    {
     "q": "on the running track",
-    "a": 3
+    "a": 3,
+    "e": "“I often run on the track there” (ở sân vận động) = chạy trên đường chạy của sân vận động."
    }
   ],
   "id": "l2_0006",
@@ -232,19 +256,23 @@
   "q": [
    {
     "q": "find exercise tiring",
-    "a": 2
+    "a": 2,
+    "e": "“I end up feeling extremely exhausted” = tập xong cảm thấy cực kỳ kiệt sức."
    },
    {
     "q": "has fun when exercising with friends",
-    "a": 3
+    "a": 3,
+    "e": "“what really motivates me to workout is catching up with my friends there” = tập vui vì được gặp bạn bè."
    },
    {
     "q": "hate exercising",
-    "a": 0
+    "a": 0,
+    "e": "“I still wouldn’t like to exercise” = không thích tập thể dục."
    },
    {
     "q": "help improve work performance",
-    "a": 1
+    "a": 1,
+    "e": "“exercising actually boosts my productivity a lot” = tập thể dục giúp tăng năng suất làm việc."
    }
   ],
   "id": "l2_0007",
@@ -269,19 +297,23 @@
   "q": [
    {
     "q": "communicate with friends",
-    "a": 1
+    "a": 1,
+    "e": "“stay constantly connected with friends” = giữ liên lạc thường xuyên với bạn bè."
    },
    {
     "q": "complete assignments",
-    "a": 2
+    "a": 2,
+    "e": "“quickly go online and find the answers” (làm bài tập) = dùng internet để hoàn thành bài tập."
    },
    {
     "q": "watch films",
-    "a": 0
+    "a": 0,
+    "e": "“it allows me to watch movies for free at home” = dùng internet để xem phim."
    },
    {
     "q": "find transport information",
-    "a": 3
+    "a": 3,
+    "e": "“I usually use the internet to find directions and public transport” = tìm thông tin phương tiện di chuyển."
    }
   ],
   "id": "l2_0008",
@@ -306,19 +338,23 @@
   "q": [
    {
     "q": "as part of their job",
-    "a": 2
+    "a": 2,
+    "e": "“Now, I’m a writer and a comic book creator” = vẽ minh họa như một phần công việc."
    },
    {
     "q": "social activity",
-    "a": 0
+    "a": 0,
+    "e": "“I’m also part of a volunteer organization that specializes in teaching art to poor children” = vẽ như hoạt động từ thiện xã hội."
    },
    {
     "q": "with children",
-    "a": 1
+    "a": 1,
+    "e": "“I think drawing with my children is a great way to understand them better” = vẽ cùng con cái."
    },
    {
     "q": "alone",
-    "a": 3
+    "a": 3,
+    "e": "“I want to focus entirely on my work” = thích vẽ một mình, tập trung hoàn toàn vào việc của mình."
    }
   ],
   "id": "l2_0009",
@@ -343,19 +379,23 @@
   "q": [
    {
     "q": "walk alone",
-    "a": 2
+    "a": 2,
+    "e": "“I always go there on foot” (sau khi chuyển gần công ty hơn) = đi bộ đi làm một mình."
    },
    {
     "q": "walk with a friend",
-    "a": 3
+    "a": 3,
+    "e": "“I usually walk to the company with a close friend” = đi bộ đi làm cùng bạn thân."
    },
    {
     "q": "travel by bus",
-    "a": 0
+    "a": 0,
+    "e": "“I always look for ways to use public transportation, like buses or trains” = đi làm bằng xe buýt."
    },
    {
     "q": "travel by car",
-    "a": 1
+    "a": 1,
+    "e": "“we often drive to work together” (với mẹ) = lái xe đi làm."
    }
   ],
   "id": "l2_0010",
@@ -380,19 +420,23 @@
   "q": [
    {
     "q": "In a quiet place",
-    "a": 1
+    "a": 1,
+    "e": "“I usually study in places such as my room in my house or in my office” = học ở nơi yên tĩnh."
    },
    {
     "q": "With music",
-    "a": 2
+    "a": 2,
+    "e": "“I prefer listening to music while studying” = học cùng âm nhạc."
    },
    {
     "q": "In various places",
-    "a": 0
+    "a": 0,
+    "e": "“I can study in different places, like coffee shops, libraries, or parks” = học ở nhiều nơi khác nhau."
    },
    {
     "q": "Late at night",
-    "a": 3
+    "a": 3,
+    "e": "“I usually study at night when everyone in the house is asleep” = học muộn vào ban đêm."
    }
   ],
   "id": "l2_0011",
@@ -417,19 +461,23 @@
   "q": [
    {
     "q": "In the coffee shop",
-    "a": 0
+    "a": 0,
+    "e": "“There’s a coffee shop near my house, and I often go there to study” = học ở quán cà phê."
    },
    {
     "q": "On public transport",
-    "a": 2
+    "a": 2,
+    "e": "“when I’m on the train, I use the time to do homework” = học trên phương tiện công cộng (tàu)."
    },
    {
     "q": "At home",
-    "a": 3
+    "a": 3,
+    "e": "“I usually sit on the sofa in the living room to study” = học ở nhà, nơi yên tĩnh."
    },
    {
     "q": "In the park",
-    "a": 1
+    "a": 1,
+    "e": "“I prefer sitting under the trees in the park to study” = học trong công viên."
    }
   ],
   "id": "l2_0012",
@@ -454,19 +502,23 @@
   "q": [
    {
     "q": "Not driving to work",
-    "a": 0
+    "a": 0,
+    "e": "“I don't drive to work anymore” = không còn lái xe đi làm nữa."
    },
    {
     "q": "Using less water",
-    "a": 1
+    "a": 1,
+    "e": "“I take shorter showers, turn off the tap while brushing my teeth” = dùng ít nước hơn."
    },
    {
     "q": "Using less electricity",
-    "a": 2
+    "a": 2,
+    "e": "“I always turn off the lights when I don’t need them” = dùng ít điện hơn."
    },
    {
     "q": "Shopping online",
-    "a": 3
+    "a": 3,
+    "e": "“I’ve decided to shop online as a way to protect the environment” = mua sắm trực tuyến để bảo vệ môi trường."
    }
   ],
   "id": "l2_0013",
@@ -491,19 +543,23 @@
   "q": [
    {
     "q": "Buying environmentally friendly products",
-    "a": 0
+    "a": 0,
+    "e": "“I only purchase products that are sustainably sourced or made from recycled materials” = mua sản phẩm thân thiện môi trường."
    },
    {
     "q": "Not using commercial cleaning products",
-    "a": 1
+    "a": 1,
+    "e": "“I stopped buying commercial cleaners altogether” = không dùng chất tẩy rửa thương mại."
    },
    {
     "q": "Giving away used items",
-    "a": 2
+    "a": 2,
+    "e": "“passing on my old clothes and furniture instead of dumping them” = cho đi đồ cũ thay vì vứt bỏ."
    },
    {
     "q": "Reusing containers for storing food",
-    "a": 3
+    "a": 3,
+    "e": "“I use glass jars and old tubs for storing leftovers” = tái sử dụng đồ đựng để trữ thức ăn."
    }
   ],
   "id": "l2_0014",
@@ -528,19 +584,23 @@
   "q": [
    {
     "q": "Using less water",
-    "a": 0
+    "a": 0,
+    "e": "“We installed a barrel beneath the roof gutter” = lắp thùng hứng nước mưa để tiết kiệm nước."
    },
    {
     "q": "Not driving to work",
-    "a": 1
+    "a": 1,
+    "e": "“Now the car remains at home Monday to Friday” = không lái xe đi làm nữa."
    },
    {
     "q": "Shopping online",
-    "a": 2
+    "a": 2,
+    "e": "“I place one online delivery order each week” = mua sắm trực tuyến."
    },
    {
     "q": "Using less electricity",
-    "a": 3
+    "a": 3,
+    "e": "“stopped running the tumble dryer on sunny days, and replaced two ancient bulbs” = ngừng dùng máy sấy vào ngày nắng, thay bóng đèn cũ để tiết kiệm điện."
    }
   ],
   "id": "l2_0015",
@@ -565,19 +625,23 @@
   "q": [
    {
     "q": "It saves time",
-    "a": 0
+    "a": 0,
+    "e": "“I can find what I want in minutes and then I’m done” = mua online tiết kiệm thời gian."
    },
    {
     "q": "The products are delivered to their door",
-    "a": 1
+    "a": 1,
+    "e": "“The delivery driver brings it right to my doorstep” = sản phẩm được giao tận cửa."
    },
    {
     "q": "It is cheaper",
-    "a": 2
+    "a": 2,
+    "e": "“Online stores are practically giving stuff away compared to what you’d pay in-store” = mua online rẻ hơn."
    },
    {
     "q": "There are more choices",
-    "a": 3
+    "a": 3,
+    "e": "“you step into the biggest shopping centre in the world” = mua online giống như bước vào trung tâm mua sắm lớn nhất thế giới, có vô vàn lựa chọn."
    }
   ],
   "id": "l2_0016",
@@ -602,19 +666,23 @@
   "q": [
    {
     "q": "The products are delivered to their door",
-    "a": 0
+    "a": 0,
+    "e": "“my orders get delivered straight to my doorstep” = sản phẩm được giao tận cửa."
    },
    {
     "q": "It saves time",
-    "a": 1
+    "a": 1,
+    "e": "“It really helps me get things done much faster” (so với mua ở cửa hàng) = mua online tiết kiệm thời gian."
    },
    {
     "q": "It is cheaper",
-    "a": 2
+    "a": 2,
+    "e": "“it's usually more affordable” = mua online thường rẻ hơn."
    },
    {
     "q": "There are more choices",
-    "a": 3
+    "a": 3,
+    "e": "“the incredible variety of products available” = có nhiều lựa chọn hơn khi mua online."
    }
   ],
   "id": "l2_0017",
@@ -639,19 +707,23 @@
   "q": [
    {
     "q": "It saves time",
-    "a": 0
+    "a": 0,
+    "e": "“Ordering online frees up hours of my weekend” = mua online tiết kiệm thời gian."
    },
    {
     "q": "It is cheaper",
-    "a": 1
+    "a": 1,
+    "e": "“I end up spending significantly less cash” = tốn ít tiền hơn đáng kể."
    },
    {
     "q": "There are more choices",
-    "a": 2
+    "a": 2,
+    "e": "“the internet gives you so many styles, colours, and alternatives to browse through” = có nhiều lựa chọn hơn."
    },
    {
     "q": "The products are delivered",
-    "a": 3
+    "a": 3,
+    "e": "“everything just arrives right at my front door” = sản phẩm được giao tận nơi."
    }
   ],
   "id": "l2_0018",
@@ -676,19 +748,23 @@
   "q": [
    {
     "q": "Listen to music to relax",
-    "a": 0
+    "a": 0,
+    "e": "“the best way to unwind after a long day” = cách tốt nhất để thư giãn sau một ngày dài."
    },
    {
     "q": "Listen to music while studying",
-    "a": 1
+    "a": 1,
+    "e": "“music is a must when I’m doing my schoolwork” = nghe nhạc trong lúc học."
    },
    {
     "q": "Listen to music while singing",
-    "a": 2
+    "a": 2,
+    "e": "“I like to join in with the words and try to improve my voice” = nghe nhạc trong lúc hát."
    },
    {
     "q": "Listen to music after waking up",
-    "a": 3
+    "a": 3,
+    "e": "“I like to start my day with music as soon as I wake up” = nghe nhạc sau khi thức dậy."
    }
   ],
   "id": "l2_0019",
@@ -713,19 +789,23 @@
   "q": [
    {
     "q": "After waking up",
-    "a": 0
+    "a": 0,
+    "e": "“the only time I really enjoy putting on my favorite upbeat playlist is right in the early morning” = nghe nhạc sau khi thức dậy."
    },
    {
     "q": "While singing",
-    "a": 1
+    "a": 1,
+    "e": "“I spend a lot of time working on my vocal exercises and practicing new songs” = nghe nhạc trong lúc hát."
    },
    {
     "q": "While studying",
-    "a": 2
+    "a": 2,
+    "e": "“I prefer to put my headphones on when I sit down to do my assignments” = nghe nhạc trong lúc học."
    },
    {
     "q": "To relax",
-    "a": 3
+    "a": 3,
+    "e": "“all I want to do is sit on the sofa and listen to some nice tracks to help me unwind” = nghe nhạc để thư giãn."
    }
   ],
   "id": "l2_0020",
@@ -750,19 +830,23 @@
   "q": [
    {
     "q": "Going for a run",
-    "a": 0
+    "a": 0,
+    "e": "“I found that I get the most out of a good jog” = chạy bộ quanh công viên/dọc sông."
    },
    {
     "q": "Walking",
-    "a": 1
+    "a": 1,
+    "e": "“I find going out on foot to be the perfect balance for me” = đi bộ để vận động nhẹ nhàng."
    },
    {
     "q": "Horse riding",
-    "a": 2
+    "a": 2,
+    "e": "“Riding through open fields or along forest paths is an amazing way to stay active” = cưỡi ngựa qua cánh đồng/đường rừng để vận động."
    },
    {
     "q": "Mountain biking",
-    "a": 3
+    "a": 3,
+    "e": "“taking my bike off-road on steep, rocky tracks” = đạp xe địa hình."
    }
   ],
   "id": "l2_0021",
@@ -787,19 +871,23 @@
   "q": [
    {
     "q": "Horse riding",
-    "a": 0
+    "a": 0,
+    "e": "“The mare I ride is called Pepper, and she knows the route better than I do” = cưỡi ngựa."
    },
    {
     "q": "Hiking",
-    "a": 1
+    "a": 1,
+    "e": "“Walking uphill takes longer and lacks the rush of cycling” = đi bộ lên núi mất nhiều thời gian hơn đạp xe nhưng vẫn là cách khám phá núi."
    },
    {
     "q": "Going for a run",
-    "a": 2
+    "a": 2,
+    "e": "“Some days I run; on others I slow down and watch the birds” = đi chạy bộ (running)."
    },
    {
     "q": "Mountain biking",
-    "a": 3
+    "a": 3,
+    "e": "“We load our bikes onto a van, climb forest tracks, and race down muddy slopes” = đạp xe địa hình."
    }
   ],
   "id": "l2_0022",
@@ -824,19 +912,23 @@
   "q": [
    {
     "q": "In the street",
-    "a": 0
+    "a": 0,
+    "e": "“Going for a run on the pavements through town is what I love most” = chạy ngoài đường phố."
    },
    {
     "q": "In the fitness centre",
-    "a": 1
+    "a": 1,
+    "e": "“I like running at the gym best” (trên máy chạy bộ) = chạy trong phòng tập gym."
    },
    {
     "q": "On the running track",
-    "a": 2
+    "a": 2,
+    "e": "“the lanes at the sports ground are the best place to train” = chạy trên đường chạy ở sân thể thao."
    },
    {
     "q": "At the seaside",
-    "a": 3
+    "a": 3,
+    "e": "“There’s nothing better than running along the shore” = chạy dọc bờ biển."
    }
   ],
   "id": "l2_0023",
@@ -861,19 +953,23 @@
   "q": [
    {
     "q": "Exercises with other people",
-    "a": 0
+    "a": 0,
+    "e": "“Working out in a big group allows me to do both at the same time” = tập cùng nhiều người khác."
    },
    {
     "q": "Is not a big fan of exercising",
-    "a": 1
+    "a": 1,
+    "e": "“I must admit, I’m not the biggest fan of working out” = không phải người hâm mộ việc tập thể dục."
    },
    {
     "q": "Exercises to feel less tired",
-    "a": 2
+    "a": 2,
+    "e": "“it gives me a burst of energy and reduces my fatigue” = tập để bớt mệt mỏi."
    },
    {
     "q": "Exercises to improve work performance",
-    "a": 3
+    "a": 3,
+    "e": "“I feel more focused, energized, and ready to tackle my work with renewed vigor” = tập xong thấy tập trung hơn, làm việc hiệu quả hơn."
    }
   ],
   "id": "l2_0024",
@@ -898,19 +994,23 @@
   "q": [
    {
     "q": "Has fun exercising with others",
-    "a": 0
+    "a": 0,
+    "e": "“The company, jokes, and friendly competition are what keep me coming back” = tập cùng người khác rất vui."
    },
    {
     "q": "Finds exercise tiring",
-    "a": 1
+    "a": 1,
+    "e": "“Exercise simply drains me, and I need a long rest before I feel like myself again” = tập xong thấy mệt."
    },
    {
     "q": "Exercises to improve work performance",
-    "a": 2
+    "a": 2,
+    "e": "“I noticed I was finishing reports earlier and handling difficult clients more calmly” = tập giúp cải thiện hiệu suất làm việc."
    },
    {
     "q": "Hates exercising",
-    "a": 3
+    "a": 3,
+    "e": "“exercising just for the sake of it feels like unpaid work” = ghét tập thể dục."
    }
   ],
   "id": "l2_0025",
@@ -935,19 +1035,23 @@
   "q": [
    {
     "q": "Hates exercising",
-    "a": 0
+    "a": 0,
+    "e": "“I just really despise physical workouts altogether” = ghét tập thể dục."
    },
    {
     "q": "Has fun exercising with friends",
-    "a": 1
+    "a": 1,
+    "e": "“The only reason I keep going to my workout classes is because of the people I go with” = tập vui vì có bạn bè."
    },
    {
     "q": "Exercises to improve work performance",
-    "a": 2
+    "a": 2,
+    "e": "“my mind felt so much clearer when I sat down to handle my office paperwork” = tập giúp cải thiện hiệu suất công việc."
    },
    {
     "q": "Finds exercise tiring",
-    "a": 3
+    "a": 3,
+    "e": "“I am completely wiped out and spend the rest of the day just resting on the couch” = tập xong thấy mệt."
    }
   ],
   "id": "l2_0026",
@@ -972,19 +1076,23 @@
   "q": [
    {
     "q": "Communicate with friends",
-    "a": 0
+    "a": 0,
+    "e": "“the internet lets me communicate easily and quickly” = dùng internet để liên lạc với bạn bè."
    },
    {
     "q": "Watch films",
-    "a": 1
+    "a": 1,
+    "e": "“I can stream them directly on my laptop or TV” (phim) = dùng internet để xem phim."
    },
    {
     "q": "Complete assignments",
-    "a": 2
+    "a": 2,
+    "e": "“the internet is an essential tool for completing my school assignments” = dùng internet để làm bài tập."
    },
    {
     "q": "Find transport information",
-    "a": 3
+    "a": 3,
+    "e": "“I always use the internet to check transportation details” = dùng internet để tìm thông tin di chuyển."
    }
   ],
   "id": "l2_0027",
@@ -1009,19 +1117,23 @@
   "q": [
    {
     "q": "As part of their job",
-    "a": 0
+    "a": 0,
+    "e": "“Art is how I earn my living, so it comes with structure, deadlines, clients” = vẽ như một phần công việc."
    },
    {
     "q": "Alone",
-    "a": 1
+    "a": 1,
+    "e": "“Creating on my own brings a peace where I can explore and say what I feel, just for myself” = sáng tác một mình mang lại sự bình yên cho riêng mình."
    },
    {
     "q": "With children",
-    "a": 2
+    "a": 2,
+    "e": "“Teaching them is a reminder that creativity should be free and fun” = vẽ cùng trẻ em."
    },
    {
     "q": "Social activity",
-    "a": 3
+    "a": 3,
+    "e": "“Art becomes a shared experience, bringing us all together” = vẽ như hoạt động xã hội."
    }
   ],
   "id": "l2_0028",
@@ -1046,19 +1158,23 @@
   "q": [
    {
     "q": "Walk alone",
-    "a": 0
+    "a": 0,
+    "e": "“just the steady rhythm of my own footsteps” = chỉ có nhịp bước chân của riêng mình, đi bộ một mình."
    },
    {
     "q": "Travel by bus",
-    "a": 1
+    "a": 1,
+    "e": "“I hop on, find a seat if I’m lucky, and just watch the world go by” = đi làm bằng xe buýt."
    },
    {
     "q": "Walk with a friend",
-    "a": 2
+    "a": 2,
+    "e": "“I get to catch up with my mates, laugh about silly things” = đi bộ cùng bạn."
    },
    {
     "q": "Travel by car",
-    "a": 3
+    "a": 3,
+    "e": "“it’s just me, behind the wheel, and the open road” = đi làm bằng ô tô."
    }
   ],
   "id": "l2_0029",
@@ -1083,19 +1199,23 @@
   "q": [
    {
     "q": "With music",
-    "a": 0
+    "a": 0,
+    "e": "“having some background songs makes a noticeable difference” = học cùng âm nhạc."
    },
    {
     "q": "Late at night",
-    "a": 1
+    "a": 1,
+    "e": "“the hours after dark work best for my learning” = học muộn vào ban đêm."
    },
    {
     "q": "In a quiet place",
-    "a": 2
+    "a": 2,
+    "e": "“I usually end up in a silent room at home or a secluded corner in the library” = học ở nơi yên tĩnh."
    },
    {
     "q": "In various places",
-    "a": 3
+    "a": 3,
+    "e": "“Changing my study space has really helped me focus better” = học ở nhiều nơi khác nhau."
    }
   ],
   "id": "l2_0030",
@@ -1120,19 +1240,23 @@
   "q": [
    {
     "q": "Paid a high price",
-    "a": 0
+    "a": 0,
+    "e": "“everything cost more than I expected” = phải trả giá cao."
    },
    {
     "q": "Met the helpful staff",
-    "a": 1
+    "a": 1,
+    "e": "“one of the waitresses came over and explained everything patiently” = gặp nhân viên nhiệt tình giúp đỡ."
    },
    {
     "q": "Was still hungry after dinner",
-    "a": 2
+    "a": 2,
+    "e": "“when I got home, I still had to make myself a sandwich” = vẫn còn đói sau bữa tối."
    },
    {
     "q": "Watched a perfect performance",
-    "a": 3
+    "a": 3,
+    "e": "“I couldn’t find a single mistake in their performance” = xem màn trình diễn hoàn hảo."
    }
   ],
   "id": "l2_0031",
@@ -1157,19 +1281,23 @@
   "q": [
    {
     "q": "Watched a perfect performance",
-    "a": 0
+    "a": 0,
+    "e": "“a musician started playing some beautiful songs” = xem màn trình diễn nhạc hay."
    },
    {
     "q": "Was still hungry after dinner",
-    "a": 1
+    "a": 1,
+    "e": "“I had to make myself a sandwich when I got back home” = vẫn còn đói sau bữa tối."
    },
    {
     "q": "Ordered the wrong dish",
-    "a": 2
+    "a": 2,
+    "e": "“accidentally asked for the wrong thing” = vô tình gọi nhầm món."
    },
    {
     "q": "Met the successful staff member",
-    "a": 3
+    "a": 3,
+    "e": "“she had recently received an award for her work there” = gặp nhân viên thành công (được giải thưởng)."
    }
   ],
   "id": "l2_0032",
@@ -1194,19 +1322,23 @@
   "q": [
    {
     "q": "Was still hungry after dinner",
-    "a": 0
+    "a": 0,
+    "e": "“I had to buy a burger on my way home because I was hungry” = vẫn còn đói sau bữa tối."
    },
    {
     "q": "Watched a perfect performance",
-    "a": 1
+    "a": 1,
+    "e": "“His movements were fantastic and flawless” (đầu bếp biểu diễn) = xem màn trình diễn hoàn hảo."
    },
    {
     "q": "Paid a high price",
-    "a": 2
+    "a": 2,
+    "e": "“The total was way more than we expected” = phải trả giá cao."
    },
    {
     "q": "Met the helpful staff",
-    "a": 3
+    "a": 3,
+    "e": "“they cleaned it up immediately and brought a new bowl for free” = gặp nhân viên nhiệt tình giúp đỡ."
    }
   ],
   "id": "l2_0033",
@@ -1231,19 +1363,23 @@
   "q": [
    {
     "q": "Wants to visit again",
-    "a": 0
+    "a": 0,
+    "e": "“I would definitely like to go back another day and spend more time there” = muốn quay lại thăm bảo tàng."
    },
    {
     "q": "Finished the visit quickly",
-    "a": 1
+    "a": 1,
+    "e": "“took a few photos, and left after about thirty minutes” = kết thúc chuyến thăm nhanh."
    },
    {
     "q": "Enjoyed the use of technology",
-    "a": 2
+    "a": 2,
+    "e": "“visitors could try touch screens, audio guides, and even virtual reality” = thích công nghệ hiện đại trong bảo tàng."
    },
    {
     "q": "Got lost during the visit",
-    "a": 3
+    "a": 3,
+    "e": "“I ended up walking around the same area several times” = bị lạc trong lúc tham quan."
    }
   ],
   "id": "l2_0034",
@@ -1268,19 +1404,23 @@
   "q": [
    {
     "q": "Prefers another activity",
-    "a": 0
+    "a": 0,
+    "e": "“I’d much rather play basketball or watch videos about sports” = thích hoạt động khác hơn đọc sách."
    },
    {
     "q": "Doesn't have time to read",
-    "a": 1
+    "a": 1,
+    "e": "“at the moment, I hardly pick up a book at all” = không có thời gian đọc sách."
    },
    {
     "q": "Reads when traveling to school",
-    "a": 2
+    "a": 2,
+    "e": "“The only time I read properly is on the bus in the morning” = đọc sách khi đi học bằng xe buýt."
    },
    {
     "q": "Reads on their bed",
-    "a": 3
+    "a": 3,
+    "e": "“the best place is my bed” = nơi tốt nhất để đọc sách là trên giường."
    }
   ],
   "id": "l2_0035",
@@ -1305,19 +1445,23 @@
   "q": [
    {
     "q": "Reads when traveling to school",
-    "a": 0
+    "a": 0,
+    "e": "“the signal disappears through two villages, so I open a book instead” = không có sóng điện thoại trên xe buýt đi học nên mở sách ra đọc."
    },
    {
     "q": "Doesn't have time to read",
-    "a": 1
+    "a": 1,
+    "e": "“what I lack is a free, awake hour in which to enjoy them” = không có thời gian đọc sách."
    },
    {
     "q": "Prefers another activity",
-    "a": 2
+    "a": 2,
+    "e": "“I would rather meet friends for basketball, repair my bike, or watch a match” = thích hoạt động khác hơn đọc sách."
    },
    {
     "q": "Reads on their bed",
-    "a": 3
+    "a": 3,
+    "e": "“I prop up the pillows, use a small lamp, and read until my eyes begin closing” = tựa gối, bật đèn nhỏ và đọc trên giường đến khi buồn ngủ."
    }
   ],
   "id": "l2_0036",
@@ -1342,19 +1486,23 @@
   "q": [
    {
     "q": "Prefers other activities over reading books",
-    "a": 0
+    "a": 0,
+    "e": "“I will almost always choose to go hiking, play video games, or hang out with my friends” = thích hoạt động khác hơn đọc sách."
    },
    {
     "q": "Likes reading books when at school",
-    "a": 1
+    "a": 1,
+    "e": "“I would spend hours in the library exploring everything from classic literature to science fiction” (khi còn là học sinh) = thích đọc sách khi còn đi học."
    },
    {
     "q": "Doesn't have time to read books",
-    "a": 2
+    "a": 2,
+    "e": "“there are just not enough hours in the day for it” = không có thời gian đọc sách."
    },
    {
     "q": "Doesn't like reading books",
-    "a": 3
+    "a": 3,
+    "e": "“Reading is definitely not my thing” = không thích đọc sách."
    }
   ],
   "id": "l2_0037",
@@ -1379,19 +1527,23 @@
   "q": [
    {
     "q": "Shopping with friends",
-    "a": 0
+    "a": 0,
+    "e": "“I prefer to go with my mates because it’s always more enjoyable than going alone” = mua sắm cùng bạn bè."
    },
    {
     "q": "Shopping alone",
-    "a": 1
+    "a": 1,
+    "e": "“I prefer to go on my own because I can spend as much time as I want” = mua sắm một mình."
    },
    {
     "q": "Shopping on holiday",
-    "a": 2
+    "a": 2,
+    "e": "“I usually visit the stores during holidays, when many of them have big sales” = mua sắm vào kỳ nghỉ lễ."
    },
    {
     "q": "Shopping in a quiet place",
-    "a": 3
+    "a": 3,
+    "e": "“being somewhere peaceful is the best way to enjoy the experience” = mua sắm ở nơi yên tĩnh."
    }
   ],
   "id": "l2_0038",
@@ -1416,19 +1568,23 @@
   "q": [
    {
     "q": "Considers the environmental impact",
-    "a": 0
+    "a": 0,
+    "e": "“I also notice how much packaging they use and whether the materials can be recycled” = cân nhắc tác động môi trường khi mua sắm."
    },
    {
     "q": "Has limited time for shopping",
-    "a": 1
+    "a": 1,
+    "e": "“I prepare a list and choose one place where I can buy everything” (vì work takes up most of my week) = ít thời gian mua sắm."
    },
    {
     "q": "Shops only on the internet",
-    "a": 2
+    "a": 2,
+    "e": "“I continue to order everything digitally and have it delivered rather than visiting a store myself” = chỉ mua sắm qua mạng."
    },
    {
     "q": "Tries to save money",
-    "a": 3
+    "a": 3,
+    "e": "“I compare prices across several shops, check delivery charges, and search for discount codes” = cố gắng tiết kiệm tiền."
    }
   ],
   "id": "l2_0039",
@@ -1453,19 +1609,23 @@
   "q": [
    {
     "q": "Tries to save money",
-    "a": 0
+    "a": 0,
+    "e": "“I always wait for discounts” = luôn chờ đợt giảm giá để tiết kiệm tiền."
    },
    {
     "q": "Shops only on the internet",
-    "a": 1
+    "a": 1,
+    "e": "“I just prefer to sit in front of my computer and browse around to buy things online” = chỉ mua sắm qua mạng."
    },
    {
     "q": "Considers the environmental impact",
-    "a": 2
+    "a": 2,
+    "e": "“Environmental problems are always on my mind when I shop” = luôn nghĩ đến vấn đề môi trường khi mua sắm."
    },
    {
     "q": "Has limited shopping time",
-    "a": 3
+    "a": 3,
+    "e": "“I have to do it in a huge rush” = phải mua sắm trong sự vội vã vì ít thời gian."
    }
   ],
   "id": "l2_0040",
@@ -1490,19 +1650,23 @@
   "q": [
    {
     "q": "Like animals",
-    "a": 0
+    "a": 0,
+    "e": "“I really love doing sports around pets” = thích tập thể dục quanh thú cưng (động vật)."
    },
    {
     "q": "Play in the street",
-    "a": 1
+    "a": 1,
+    "e": "“I used to play football and badminton with my friends outside almost every afternoon” (gần nhà, ngoài trời) = chơi ngoài đường/khu nhà."
    },
    {
     "q": "Play in a team sport",
-    "a": 2
+    "a": 2,
+    "e": "“I love joining group activities like football or basketball” = chơi thể thao đồng đội."
    },
    {
     "q": "Spend time in the water",
-    "a": 3
+    "a": 3,
+    "e": "“Swimming, diving, or simply splashing around in the sea” = dành thời gian dưới nước."
    }
   ],
   "id": "l2_0041",
@@ -1527,19 +1691,23 @@
   "q": [
    {
     "q": "Animals make good company",
-    "a": 0
+    "a": 0,
+    "e": "“it’s simply about having someone there to share the day with” = động vật là bạn đồng hành tốt."
    },
    {
     "q": "Animals should spend time outdoors",
-    "a": 1
+    "a": 1,
+    "e": "“they need proper time out in the open” = động vật cần thời gian thực sự ở ngoài trời."
    },
    {
     "q": "Animals are too costly",
-    "a": 2
+    "a": 2,
+    "e": "“they can be very expensive to take care of” = chăm sóc động vật rất tốn kém."
    },
    {
     "q": "Animals need other animals' company",
-    "a": 3
+    "a": 3,
+    "e": "“rabbits and birds like to live in pairs or groups of the same type” = động vật cần bạn đồng loại."
    }
   ],
   "id": "l2_0042",
@@ -1564,19 +1732,23 @@
   "q": [
    {
     "q": "Choose clothes for outdoor activities",
-    "a": 0
+    "a": 0,
+    "e": "“I need clothes that are easy to move in” (khi chơi thể thao ngoài trời) = chọn trang phục cho hoạt động ngoài trời."
    },
    {
     "q": "Choose clothes for holidays",
-    "a": 1
+    "a": 1,
+    "e": "“I always try to pick outfits for trips that are light and comfortable” = chọn trang phục cho kỳ nghỉ."
    },
    {
     "q": "Make their own clothes",
-    "a": 2
+    "a": 2,
+    "e": "“I enjoy designing the things I wear because it lets me be creative” = tự thiết kế/may trang phục của mình."
    },
    {
     "q": "Wear warm clothes",
-    "a": 3
+    "a": 3,
+    "e": "“I usually put on sweaters, scarves, and thick jackets when it’s cold” = mặc đồ ấm."
    }
   ],
   "id": "l2_0043",

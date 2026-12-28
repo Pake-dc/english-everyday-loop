@@ -1173,6 +1173,7 @@ export const QuestionBody: React.FC<{
                   Đáp án: <b>{labels[q.a]}</b>
                 </div>
               ) : null}
+              {rev && q.e ? <div className="m">{q.e}</div> : null}
             </div>
           );
         })}
