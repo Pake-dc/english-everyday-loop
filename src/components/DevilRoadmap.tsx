@@ -49,7 +49,7 @@ export const DevilRoadmap: React.FC<{
         <div className="card col">
           <b>{day.title}</b>
           <div className="m">
-            {day.level} · đã đọc {readCount}/{day.lessons.length} bài
+            Đã đọc {readCount}/{day.lessons.length} bài
           </div>
         </div>
         <div className="devil-lessons">
@@ -85,7 +85,6 @@ export const DevilRoadmap: React.FC<{
         <PageHeader title={`Bước ${day.n}/${days.length}`} onBack={() => setView({ screen: 'list' })} />
         <div className="card col">
           <b>{day.title}</b>
-          <div className="m">{day.level}</div>
         </div>
 
         <button type="button" className="card row devil-theory-entry" onClick={() => setView({ screen: 'theory', n: day.n })}>
@@ -180,9 +179,7 @@ export const DevilRoadmap: React.FC<{
                 <b>
                   Bước {day.n}/{days.length}
                 </b>
-                <div className="m">
-                  {day.title} · {day.level}
-                </div>
+                <div className="m">{day.title}</div>
                 <div className="m">{status}</div>
               </span>
               {!locked && <Icon name="chevron" />}

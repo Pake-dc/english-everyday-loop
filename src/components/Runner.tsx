@@ -327,7 +327,7 @@ export const Runner: React.FC<{
           />
 
           <div className="dock">
-            {run.i > 5 && <label className="row"><span className="grow">Đến câu</span><select aria-label="Chọn câu đã làm" value={reviewIdx} onChange={e => { audioCtrl.stop(); setReviewIdx(Number(e.target.value)); window.scrollTo(0, 0); }}>{Array.from({ length: run.i }, (_, i) => <option key={i} value={i}>Câu {i + 1}</option>)}</select></label>}
+            {run.i > 5 && <label className="row wrong-nav"><span className="grow">Đến câu</span><select aria-label="Chọn câu đã làm" value={reviewIdx} onChange={e => { audioCtrl.stop(); setReviewIdx(Number(e.target.value)); window.scrollTo(0, 0); }}>{Array.from({ length: run.i }, (_, i) => <option key={i} value={i}>Câu {i + 1}</option>)}</select></label>}
             <div className="row">
               <button
                 type="button"
