@@ -196,6 +196,17 @@ def main():
             assert sub.get("q") and isinstance(sub.get("o"), list) and len(sub["o"]) == 3, f"{item['id']}[{j}]: cần 3 lựa chọn"
             assert sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"
 
+    l5 = load("listening_p5.json")
+    for idx, item in enumerate(l5):
+        check_meta(item, f"listening_p5[{idx}]")
+        assert item.get("t") and item.get("script"), f"{item['id']}: thiếu t hoặc script"
+        audio = DATA / "audio" / f"{item['id']}.m4a"
+        assert audio.is_file() and audio.stat().st_size > 0, f"{item['id']}: thiếu {audio.name}"
+        assert isinstance(item.get("q"), list) and len(item["q"]) >= 1, f"{item['id']}: thiếu câu hỏi"
+        for j, sub in enumerate(item["q"]):
+            assert sub.get("q") and isinstance(sub.get("o"), list) and 2 <= len(sub["o"]) <= 4, f"{item['id']}[{j}]: cần 2-4 lựa chọn"
+            assert isinstance(sub.get("a"), int) and 0 <= sub["a"] < len(sub["o"]), f"{item['id']}[{j}]: đáp án không hợp lệ"
+
     vocab = {}
     for vk in ("v1", "v2", "v3", "v4"):
         vd = load(f"vocab_{vk}.json")
@@ -281,7 +292,7 @@ def main():
     print(
         f"OK: {len(all_ids)} id duy nhất | "
         f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, r4={len(r4)}, "
-        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, "
+        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, l5={len(l5)}, "
         f"v1={len(vocab['v1'])}, v2={len(vocab['v2'])}, v3={len(vocab['v3'])}, v4={len(vocab['v4'])}, "
         f"s5={len(s5)}, ex={len(ex)}, "
         f"wc1={len(wc1)}, wc2={len(wc2)}, wc3={len(wc3)}, wc4={len(wc4)}, "

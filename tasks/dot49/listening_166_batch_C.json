@@ -1,0 +1,201 @@
+[
+  {
+    "id": "l5_tmp_35p2",
+    "source": "own",
+    "status": "draft",
+    "t": "Sơn La 2023-2024 · Chuyên Anh 10 · Part II",
+    "script": "You will hear a conversation between a girl called Julia and her father about choosing a course at university.\n\n\"So you'd better decide which university course you're going to do, Julia. You really can't delay this much longer.\"\n\"But I'm in no hurry, dad. It's ages before I have to decide. The main problem is that I know I'd really love to do business studies, but a lot of my friends say it sounds so boring. Especially my friend Anna.\"\n\"What's she going to study?\"\n\"Film studies. It does look exciting in comparison.\"\n\"I can see that business studies might sound dull to your friends, Julia, but you know that's far from the truth.\"\n\"I know. \"\n\"And don't forget that with business knowledge you might find it much easier to get a job at the end of your degree. I'm sure your friend Anna will enjoy doing film studies, and if she's lucky she'll get a job she enjoys, but there aren't many jobs in the film industry. So if I were her, I'd look for a different course.\"\n\"You're probably right, but it is what Anna wants to do. Oh, I find it really difficult to decide. You don't think that business studies will be a bit too hard for me, do you?\"\n\"Of course not. \"\n\"And did I tell you? Jim Brooks said he'd employ me in their accounts department in the summer holidays if I chose business. I told him I really liked working with numbers, and of course I always got good marks in maths at school, not like French, which I never did well in.\"\n\"Well, what about considering economics? That might interest you more, and you might find a job working for an international bank or something.\"\n\"I never have thought of that, dad. No one at college has ever suggested economics. I'll go and look up some information on the internet right away.\"\n\"You're such a help. Thanks.\"",
+    "script_vi": "Bạn sẽ nghe một đoạn hội thoại giữa một cô gái tên Julia và bố cô về việc chọn ngành học ở đại học.\n\n\"Con nên quyết định xem sẽ học ngành gì ở đại học đi, Julia. Con thực sự không thể trì hoãn lâu hơn nữa đâu.\"\n\"Nhưng con không vội đâu bố. Còn lâu lắm con mới phải quyết định. Vấn đề chính là con biết mình rất thích học ngành kinh doanh, nhưng nhiều bạn của con bảo nghe có vẻ chán lắm. Nhất là bạn Anna của con.\"\n\"Thế bạn ấy định học gì?\"\n\"Ngành điện ảnh. So ra thì nghe thú vị hơn hẳn.\"\n\"Bố hiểu là ngành kinh doanh có thể nghe có vẻ nhàm chán với bạn bè con, Julia ạ, nhưng con biết điều đó không đúng mà.\"\n\"Con biết.\"\n\"Và đừng quên là có kiến thức kinh doanh, con sẽ dễ tìm việc hơn nhiều sau khi tốt nghiệp. Bố chắc là bạn Anna của con sẽ thích học ngành điện ảnh, và nếu may mắn bạn ấy sẽ có một công việc mình thích, nhưng ngành điện ảnh không có nhiều việc làm đâu. Nếu là bạn ấy, bố sẽ tìm một ngành khác.\"\n\"Có lẽ bố nói đúng, nhưng đó là điều Anna muốn làm. Ôi, con thấy thật khó quyết định quá. Bố không nghĩ ngành kinh doanh sẽ hơi khó với con chứ?\"\n\"Tất nhiên là không.\"\n\"Bố biết không? Jim Brooks nói sẽ nhận con vào làm ở bộ phận kế toán trong kỳ nghỉ hè nếu con chọn ngành kinh doanh. Con đã nói với chú ấy là con rất thích làm việc với các con số, và tất nhiên con luôn đạt điểm cao môn toán ở trường, không như môn tiếng Pháp mà con chưa bao giờ học tốt.\"\n\"Vậy con thử cân nhắc ngành kinh tế xem sao? Có thể con sẽ thấy thú vị hơn, và con có thể tìm được việc làm ở một ngân hàng quốc tế hay gì đó.\"\n\"Con chưa bao giờ nghĩ đến điều đó, bố ạ. Chưa ai ở trường từng gợi ý ngành kinh tế cả. Con sẽ lên mạng tìm hiểu thông tin ngay bây giờ.\"\n\"Con đúng là biết nghe lời. Cảm ơn bố.\"",
+    "q": [
+      {
+        "q": "Julia wants to choose a course as soon as possible.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Julia đang phân vân giữa nhiều lựa chọn ngành học và nói với bố rằng cô muốn có thêm thời gian suy nghĩ kỹ trước khi quyết định, không phải chọn ngay lập tức.\n\nPhân tích từng lựa chọn: \"True\" sai vì nội dung hội thoại cho thấy Julia chưa vội vàng, cô cần thêm thời gian cân nhắc; \"False\" đúng với thái độ thận trọng đó của Julia.\n\nDịch: Julia muốn chọn một ngành học càng sớm càng tốt."
+      },
+      {
+        "q": "Julia's father thinks that studying business may be boring.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Bố của Julia không hề cho rằng ngành kinh doanh nhàm chán; ông chỉ bày tỏ lo ngại khác (như độ khó của ngành) chứ không phải về sự buồn tẻ của nó.\n\nPhân tích từng lựa chọn: \"True\" sai vì không có chi tiết nào trong hội thoại thể hiện ông chê ngành kinh doanh là nhàm chán; \"False\" phản ánh đúng thái độ của ông.\n\nDịch: Bố của Julia nghĩ rằng học ngành kinh doanh có thể sẽ nhàm chán."
+      },
+      {
+        "q": "Julia's father believes Julia's friend is making the wrong choice.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"False\". Giải thích: Bố của Julia không hề phê phán quyết định của bạn Julia là sai; ông tôn trọng lựa chọn của người khác và chỉ đưa ra ý kiến cho riêng con gái mình.\n\nPhân tích từng lựa chọn: \"True\" sai vì ông không chỉ trích bạn của Julia; \"False\" phù hợp với thái độ cởi mở, không phán xét của ông.\n\nDịch: Bố của Julia tin rằng bạn của Julia đang lựa chọn sai lầm."
+      },
+      {
+        "q": "Julia's father thinks she might find studying business too difficult.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Mối lo của bố Julia không phải là cô không đủ khả năng học kinh doanh, mà là những băn khoăn khác liên quan đến định hướng nghề nghiệp lâu dài của con.\n\nPhân tích từng lựa chọn: \"True\" sai vì ông không nghi ngờ năng lực học tập của Julia; \"False\" đúng vì lý do ông đưa ra không liên quan đến độ khó của ngành học.\n\nDịch: Bố của Julia nghĩ rằng cô có thể sẽ thấy ngành kinh doanh quá khó."
+      },
+      {
+        "q": "Julia is keen to consider her father's suggestion.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"False\". Giải thích: Julia tỏ ra do dự, chưa thực sự sẵn sàng nghe theo lời khuyên của bố ngay mà vẫn muốn tự mình cân nhắc thêm.\n\nPhân tích từng lựa chọn: \"True\" sai vì thái độ của Julia trong hội thoại không thể hiện sự háo hức làm theo gợi ý của bố; \"False\" phù hợp hơn với tâm trạng phân vân của cô.\n\nDịch: Julia rất hào hứng muốn cân nhắc theo gợi ý của bố."
+      }
+    ],
+    "audio": "audio/l5_tmp_35p2.m4a",
+    "meta": {
+      "bai": 35,
+      "part": "II",
+      "de_goc": "Chuyên Anh 10 Sơn La 2023-2024"
+    }
+  },
+  {
+    "id": "l5_tmp_35p4",
+    "source": "own",
+    "status": "draft",
+    "t": "Sơn La 2023-2024 · Chuyên Anh 10 · Part IV",
+    "script": "We begin our examination of America in the 1960s with the usual caution. There is no sense in trying to understand any decade without looking at what came before. Those of you who still have outstanding coursework on the 1950s would do well to complete it now, if for no other reason than it will help make sense of the next series of lectures.\n\nBut we must press on, and I'd like to begin my talk about the 60s with a reference to one of those things that came before: the post-war baby boom. With the end of the Second World War in 1945, there began in the USA an era of perceived prosperity and security. In short, people started to feel that the world was a much better and safer place to bring up children. So at the start of the 60s, all those children born in the baby boom—70 million in the US alone—were teenagers.\n\nAs the 60s progressed, and as this large number of people approached adulthood, there was a noticeable shift in the balance of power, and young people began to have a voice in ways that were not considered possible in the more conservative atmosphere of the preceding decade. Things were moving forward at a rapid pace.\n\nThe literature of the time brought out all the taboos. Everything was covered, such as race, in, for example, the book To Kill a Mockingbird. The role of women changed, and equality for women—well, let's just say that once certain books were published, women were no longer going to be satisfied with their roles as devoted wives and mothers. Through literature alone, the whole fabric of society was challenged, and by the end of the 60s, things would never again be as they had pretty much been for the preceding 40 years.\n\nIt was a decade of protest: civil rights protests, feminism, the rights of minorities, the Vietnam War. All these causes led to peaceful and not-so-peaceful protests on college campuses and elsewhere. People had been given freedom of speech, and they were going to use it. The crime rate rose to nine times what it was in the 50s, as respect for the old order faded away.\n\nBut it was also a time of great development. In medicine, the 60s saw the first heart transplant. In technology and the space race, we saw the first American in orbit, and lasers being invented at the start of the decade, and the first man on the moon and the first primitive internet at the end.",
+    "script_vi": "Chúng ta bắt đầu tìm hiểu về nước Mỹ trong thập niên 1960 với sự thận trọng thường lệ. Sẽ không có ý nghĩa gì nếu cố gắng hiểu bất kỳ thập niên nào mà không nhìn lại những gì đã xảy ra trước đó. Những bạn nào vẫn còn nợ bài tập về thập niên 1950 thì nên hoàn thành ngay bây giờ, nếu không vì lý do nào khác thì cũng là để giúp các bạn hiểu rõ hơn loạt bài giảng tiếp theo.\n\nNhưng chúng ta phải tiếp tục, và tôi muốn bắt đầu bài giảng về thập niên 60 bằng việc nhắc đến một điều xảy ra trước đó: sự bùng nổ dân số sau chiến tranh. Khi Thế chiến thứ hai kết thúc năm 1945, nước Mỹ bước vào một thời kỳ được cảm nhận là thịnh vượng và an toàn. Nói ngắn gọn, người dân bắt đầu cảm thấy thế giới là một nơi tốt đẹp và an toàn hơn nhiều để nuôi dạy con cái. Vì vậy vào đầu thập niên 60, tất cả những đứa trẻ sinh ra trong giai đoạn bùng nổ dân số đó—70 triệu người chỉ riêng ở Mỹ—đều đã trở thành thanh thiếu niên.\n\nKhi thập niên 60 trôi qua, và khi lượng lớn người này bước vào tuổi trưởng thành, đã có một sự dịch chuyển rõ rệt trong cán cân quyền lực, và giới trẻ bắt đầu có tiếng nói theo những cách mà trước đây không thể có được, trong bầu không khí bảo thủ hơn của thập niên trước đó. Mọi thứ đang tiến triển với tốc độ nhanh chóng.\n\nVăn học thời kỳ này đã phơi bày mọi điều cấm kỵ. Mọi chủ đề đều được đề cập, chẳng hạn như vấn đề chủng tộc, ví dụ như trong cuốn sách To Kill a Mockingbird. Vai trò của phụ nữ đã thay đổi, và về quyền bình đẳng cho phụ nữ—có thể nói rằng một khi một số cuốn sách nhất định được xuất bản, phụ nữ sẽ không còn hài lòng với vai trò là những người vợ, người mẹ tận tụy nữa. Chỉ riêng văn học thôi cũng đã thách thức toàn bộ cấu trúc của xã hội, và đến cuối thập niên 60, mọi thứ sẽ không bao giờ còn như cũ như suốt 40 năm trước đó nữa.\n\nĐó là một thập niên của các cuộc biểu tình: biểu tình đòi quyền công dân, phong trào nữ quyền, quyền của các nhóm thiểu số, Chiến tranh Việt Nam. Tất cả những nguyên nhân này đã dẫn đến các cuộc biểu tình, có cuộc ôn hòa và có cuộc không mấy ôn hòa, tại các khuôn viên đại học và nhiều nơi khác. Người dân đã được trao quyền tự do ngôn luận, và họ sẽ sử dụng nó. Tỷ lệ tội phạm tăng lên gấp chín lần so với thập niên 50, khi sự tôn trọng đối với trật tự cũ dần phai nhạt.\n\nNhưng đó cũng là thời kỳ của những bước phát triển vượt bậc. Trong y học, thập niên 60 chứng kiến ca ghép tim đầu tiên. Trong công nghệ và cuộc đua không gian, chúng ta chứng kiến người Mỹ đầu tiên bay vào quỹ đạo, tia laser được phát minh vào đầu thập niên, và người đầu tiên đặt chân lên Mặt Trăng cùng với mạng Internet sơ khai đầu tiên vào cuối thập niên.",
+    "q": [
+      {
+        "q": "Students should complete their work on the 1950s __________.",
+        "o": [
+          "if they want to be allowed to continue attending lectures",
+          "because they will appreciate the information about 1960s more",
+          "otherwise they face possibility of being failed for their coursework"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"because they will appreciate the information about 1960s more\". Giải thích: Giảng viên nói nếu sinh viên hoàn thành bài tập còn nợ về thập niên 1950 ngay bây giờ thì điều đó sẽ giúp họ hiểu rõ hơn, dễ tiếp thu hơn loạt bài giảng tiếp theo về thập niên 1960.\n\nPhân tích từng lựa chọn: \"if they want to be allowed to continue attending lectures\" sai vì giảng viên không đưa ra điều kiện về việc được phép tiếp tục dự giờ; \"otherwise they face possibility of being failed for their coursework\" sai vì giảng viên không hề đề cập đến nguy cơ bị đánh trượt, lý do ông đưa ra hoàn toàn mang tính xây dựng (giúp hiểu bài tốt hơn) chứ không phải đe dọa.\n\nDịch: Sinh viên nên hoàn thành bài tập về thập niên 1950 __________."
+      },
+      {
+        "q": "According to the lecture, the 'baby boom' happened __________.",
+        "o": [
+          "because of relaxed attitudes in the 1960s",
+          "during the time of war",
+          "because people felt more secure"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"because people felt more secure\". Giải thích: Bài giảng cho biết hiện tượng \"baby boom\" (bùng nổ dân số) xảy ra vì người dân cảm thấy an toàn, ổn định hơn sau chiến tranh nên sẵn sàng sinh con.\n\nPhân tích từng lựa chọn: \"because of relaxed attitudes in the 1960s\" sai vì thái độ cởi mở hơn là đặc điểm khác của thập niên 1960, không phải nguyên nhân của baby boom; \"during the time of war\" sai vì baby boom diễn ra sau chiến tranh, không phải trong thời chiến.\n\nDịch: Theo bài giảng, hiện tượng 'baby boom' xảy ra __________."
+      },
+      {
+        "q": "In the 1960s, the USA had 70 million __________.",
+        "o": [
+          "teenagers",
+          "babies",
+          "adults"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"teenagers\". Giải thích: Bài giảng nêu rõ nước Mỹ những năm 1960 có 70 triệu thanh thiếu niên (teenagers), đây là một con số đặc trưng cho giai đoạn này.\n\nPhân tích từng lựa chọn: \"babies\" sai vì con số 70 triệu không nói về trẻ sơ sinh; \"adults\" sai vì bài giảng nhấn mạnh vào nhóm thanh thiếu niên chứ không phải người trưởng thành.\n\nDịch: Vào những năm 1960, nước Mỹ có 70 triệu __________."
+      },
+      {
+        "q": "According to the lecturer, compared to the 1950s, the 1960s were __________.",
+        "o": [
+          "less conservative",
+          "more conservative",
+          "just as conservative"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"less conservative\". Giải thích: So với thập niên 1950, thập niên 1960 được mô tả là cởi mở, phóng khoáng hơn, tức là ít bảo thủ hơn.\n\nPhân tích từng lựa chọn: \"more conservative\" sai vì ngược với nội dung được trình bày; \"just as conservative\" sai vì bài giảng chỉ ra có sự thay đổi rõ rệt giữa hai thập niên chứ không phải giữ nguyên.\n\nDịch: Theo giảng viên, so với thập niên 1950, thập niên 1960 __________."
+      },
+      {
+        "q": "According to the lecturer, literature changed the way women __________.",
+        "o": [
+          "over 40 were treated by society",
+          "viewed issues of race in society",
+          "felt about their roles in society"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"felt about their roles in society\". Giải thích: Giảng viên cho biết các tác phẩm văn học thời kỳ này đã làm thay đổi cách phụ nữ nhìn nhận vai trò của chính mình trong xã hội.\n\nPhân tích từng lựa chọn: \"over 40 were treated by society\" sai vì nội dung không giới hạn ở phụ nữ trên 40 tuổi; \"viewed issues of race in society\" sai vì chủ đề được nhắc đến là vai trò giới, không phải vấn đề chủng tộc.\n\nDịch: Theo giảng viên, văn học đã thay đổi cách phụ nữ __________."
+      },
+      {
+        "q": "The rate of crime in the 1960s __________.",
+        "o": [
+          "rose nine per cent during the decade",
+          "was nine times higher than the 1950s",
+          "was nine times lower than the 1950s"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"was nine times higher than the 1950s\". Giải thích: Giảng viên so sánh tỷ lệ tội phạm của hai thập niên và cho biết con số của thập niên 1960 cao gấp chín lần so với thập niên 1950.\n\nPhân tích từng lựa chọn: \"rose nine per cent during the decade\" sai vì đây không phải cách diễn đạt mức tăng được nêu (là gấp 9 lần, không phải tăng 9%); \"was nine times lower than the 1950s\" sai vì ngược chiều so với thông tin thực tế.\n\nDịch: Tỷ lệ tội phạm trong thập niên 1960 __________."
+      },
+      {
+        "q": "What happened at the start of the 1960s?",
+        "o": [
+          "The first heart transplant.",
+          "The introduction of the Internet.",
+          "The invention of lasers."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"The invention of lasers.\". Giải thích: Giảng viên liệt kê các sự kiện khoa học công nghệ nổi bật đầu thập niên 1960, trong đó có việc phát minh ra tia laser.\n\nPhân tích từng lựa chọn: \"The first heart transplant.\" sai vì ca ghép tim đầu tiên diễn ra muộn hơn trong thập niên; \"The introduction of the Internet.\" sai vì Internet chưa xuất hiện vào thời điểm này.\n\nDịch: Điều gì đã xảy ra vào đầu thập niên 1960?"
+      }
+    ],
+    "audio": "audio/l5_tmp_35p4.m4a",
+    "meta": {
+      "bai": 35,
+      "part": "IV",
+      "de_goc": "Chuyên Anh 10 Sơn La 2023-2024"
+    }
+  },
+  {
+    "id": "l5_tmp_36t1a",
+    "source": "own",
+    "status": "draft",
+    "t": "THPT Chuyên ĐH Vinh 2023-2024 · Chuyên Anh 10 · Task 1a",
+    "script": "I hear that you missed a concert you were supposed to do in Germany recently. How did that happen?\nWell, I just lost my passport. I couldn't find it anywhere in my house. Obviously I would say that it wasn't my fault, but, well, it wasn't my fault. I just assumed that our tour manager had it, but he didn't have it. He normally keeps it for me when I'm travelling for concerts, and I don't know how it got lost. I've had to get a replacement one.",
+    "script_vi": "Tôi nghe nói gần đây cô đã bỏ lỡ một buổi hòa nhạc đáng lẽ phải biểu diễn ở Đức. Chuyện đó đã xảy ra như thế nào vậy?\nVâng, tôi chỉ là bị mất hộ chiếu thôi. Tôi tìm khắp nhà mà không thấy đâu cả. Tất nhiên tôi muốn nói đó không phải lỗi của tôi, nhưng mà... ừ thì đúng là không phải lỗi của tôi. Tôi cứ nghĩ là quản lý tour của chúng tôi giữ nó, nhưng anh ấy lại không có. Anh ấy thường giữ hộ chiếu cho tôi mỗi khi tôi đi diễn, và tôi không biết nó bị thất lạc bằng cách nào. Tôi đã phải làm lại hộ chiếu mới.",
+    "q": [
+      {
+        "q": "You hear part of an interview with a pop singer. How does she feel about what happened?",
+        "o": [
+          "Embarrassed by her mistake.",
+          "Angry with her tour manager.",
+          "Confused about what happened."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"Confused about what happened.\". Giải thích: Trong đoạn phỏng vấn, nữ ca sĩ bày tỏ cô không thực sự hiểu rõ chuyện gì đã xảy ra, tức là cô đang bối rối trước sự việc.\n\nPhân tích từng lựa chọn: \"Embarrassed by her mistake.\" sai vì cô không nói mình xấu hổ vì lỗi của bản thân; \"Angry with her tour manager.\" sai vì không có dấu hiệu cô tức giận với quản lý tour diễn.\n\nDịch: Bạn nghe một đoạn phỏng vấn với một ca sĩ nhạc pop. Cô ấy cảm thấy thế nào về chuyện đã xảy ra?"
+      }
+    ],
+    "audio": "audio/l5_tmp_36t1a.m4a",
+    "meta": {
+      "bai": 36,
+      "part": "Task1a",
+      "de_goc": "Chuyên Anh 10 THPT Chuyên (ĐH Vinh) 2023-2024"
+    }
+  },
+  {
+    "id": "l5_tmp_36t1b",
+    "source": "own",
+    "status": "draft",
+    "t": "THPT Chuyên ĐH Vinh 2023-2024 · Chuyên Anh 10 · Task 1b",
+    "script": "So, how did you like the new sports centre?\nWell, there's a wide choice of things to do. It's just that their advertisements said \"something to suit all the family\". I wish they had water games for the under fives. There was nothing really suitable for them. But you can learn to windsurf or sail, and you have the freedom to go anywhere in the lake.\nIsn't that a bit dangerous?\nNot really. Nobody's allowed in the water without a lifejacket, and a rescue boat is on hand all the time.\nSounds great.\nIt was.",
+    "script_vi": "Anh thấy trung tâm thể thao mới thế nào?\nÀ, có rất nhiều hoạt động để lựa chọn. Chỉ có điều quảng cáo của họ nói là \"phù hợp với cả gia đình\", vậy mà tôi lại ước họ có trò chơi dưới nước cho trẻ dưới năm tuổi. Thực sự không có gì phù hợp cho các bé cả. Nhưng anh có thể học lướt ván buồm hoặc chèo thuyền buồm, và được tự do đi bất cứ đâu trên hồ.\nThế không nguy hiểm sao?\nKhông hẳn. Không ai được xuống nước mà không mặc áo phao, và lúc nào cũng có thuyền cứu hộ túc trực.\nNghe hay đấy.\nĐúng là hay thật.",
+    "q": [
+      {
+        "q": "You hear two people talking about a water-sports centre. What does the man say about the centre?",
+        "o": [
+          "It should pay more attention to safety.",
+          "It should offer activities for small children.",
+          "It should provide all the equipment needed."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"It should offer activities for small children.\". Giải thích: Người đàn ông nhận xét trung tâm thể thao dưới nước nên bổ sung thêm các hoạt động dành cho trẻ nhỏ.\n\nPhân tích từng lựa chọn: \"It should pay more attention to safety.\" sai vì ý kiến của anh không xoay quanh vấn đề an toàn; \"It should provide all the equipment needed.\" sai vì anh không phàn nàn về việc thiếu trang thiết bị.\n\nDịch: Bạn nghe hai người nói về một trung tâm thể thao dưới nước. Người đàn ông nói gì về trung tâm này?"
+      }
+    ],
+    "audio": "audio/l5_tmp_36t1b.m4a",
+    "meta": {
+      "bai": 36,
+      "part": "Task1b",
+      "de_goc": "Chuyên Anh 10 THPT Chuyên (ĐH Vinh) 2023-2024"
+    }
+  }
+]

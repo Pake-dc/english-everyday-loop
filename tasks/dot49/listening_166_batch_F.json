@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "l5_F0001",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Thanh Hóa 2019-2020 · Question I",
+    "script": "Graduate schools in the United States are reporting a 9% increase in applications from international students this year. The increase is the same as two years ago. Last year's gain was 11%. China, Mexico, and Brazil showed the biggest increases in applications to enter masters and doctoral programs this fall. Engineering is the top area of study for international students and had the biggest increase in applications. Gains in business and physical and earth sciences were close behind. Life sciences showed no growth in the latest survey by the Council of Graduate Schools. The survey includes the top five countries that send graduate students to the United States, plus Mexico and Brazil. The top five are China, India, South Korea, Taiwan, and Canada.",
+    "script_vi": "Các trường sau đại học ở Hoa Kỳ báo cáo mức tăng 9% số đơn đăng ký từ sinh viên quốc tế trong năm nay. Mức tăng này bằng với hai năm trước. Mức tăng của năm ngoái là 11%. Trung Quốc, Mexico và Brazil có mức tăng đơn đăng ký lớn nhất vào các chương trình thạc sĩ và tiến sĩ trong mùa thu này. Kỹ thuật (Engineering) là lĩnh vực học được sinh viên quốc tế lựa chọn nhiều nhất và có mức tăng đơn đăng ký lớn nhất. Mức tăng trong lĩnh vực kinh doanh cũng như khoa học vật lý và trái đất theo sát phía sau. Khoa học đời sống không có sự tăng trưởng nào trong khảo sát mới nhất của Hội đồng các Trường Sau đại học (Council of Graduate Schools). Khảo sát này bao gồm năm quốc gia hàng đầu gửi sinh viên sau đại học đến Hoa Kỳ, cộng thêm Mexico và Brazil. Năm quốc gia hàng đầu đó là Trung Quốc, Ấn Độ, Hàn Quốc, Đài Loan và Canada.",
+    "q": [
+      {
+        "q": "How many percents do graduate schools in the United States increase in applications from international students this year?",
+        "o": [
+          "nineteen percents",
+          "ninety percents",
+          "nine percents",
+          "one ninth percents"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"nine percents\". Giải thích: bài nghe nói rõ \"a 9% increase\" (tăng 9%), tức \"nine percent(s)\".\n\nPhân tích từng lựa chọn: \"nineteen percents\" (19%) là lựa chọn gây nhiễu do âm gần giống \"nine\"/\"nineteen\", không khớp số liệu; \"ninety percents\" (90%) là con số phi lý so với ngữ cảnh tăng trưởng đơn đăng ký; \"one ninth percents\" không phải cách diễn đạt số liệu xuất hiện trong bài, chỉ là phương án bịa thêm.\n\nDịch: Các trường sau đại học ở Mỹ báo cáo mức tăng bao nhiêu phần trăm đơn đăng ký từ sinh viên quốc tế trong năm nay?"
+      },
+      {
+        "q": "When are the increases the same as?",
+        "o": [
+          "two years ago",
+          "seven years ago",
+          "eleven years ago",
+          "twenty-two years ago"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"two years ago\". Giải thích: bài nghe nói \"The increase is the same as two years ago\".\n\nPhân tích từng lựa chọn: \"seven years ago\" và \"twenty-two years ago\" là các mốc thời gian không được nhắc đến trong bài; \"eleven years ago\" nhầm lẫn với con số \"11%\" (mức tăng của năm ngoái), không phải mốc so sánh được hỏi.\n\nDịch: Mức tăng năm nay bằng với mức tăng của thời điểm nào?"
+      },
+      {
+        "q": "Which countries showed the biggest increases in applications to enter master's and doctoral programs this fall?",
+        "o": [
+          "China",
+          "China, Mexico",
+          "Mexico and Brazil",
+          "China, Mexico and Brazil"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"China, Mexico and Brazil\". Giải thích: bài nghe nói rõ \"China, Mexico, and Brazil showed the biggest increases in applications to enter masters and doctoral programs this fall\".\n\nPhân tích từng lựa chọn: \"China\" và \"China, Mexico\" chỉ liệt kê thiếu, bỏ sót Brazil và/hoặc Mexico; \"Mexico and Brazil\" bỏ sót China dù China được nhắc đến đầu tiên trong bài.\n\nDịch: Những quốc gia nào có mức tăng đơn đăng ký vào các chương trình thạc sĩ và tiến sĩ lớn nhất trong mùa thu này?"
+      },
+      {
+        "q": "Which is the top area of study for international students?",
+        "o": [
+          "Engine",
+          "Business",
+          "Engineering",
+          "Engineer"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"Engineering\". Giải thích: bài nghe nói \"Engineering is the top area of study for international students and had the biggest increase in applications\".\n\nPhân tích từng lựa chọn: \"Business\" chỉ được nhắc là có mức tăng theo sau Engineering, không phải lĩnh vực đứng đầu; \"Engine\" và \"Engineer\" là các từ gây nhiễu về mặt âm/chính tả với \"Engineering\" nhưng sai về từ loại, không phải tên lĩnh vực học được nhắc trong bài.\n\nDịch: Lĩnh vực học hàng đầu của sinh viên quốc tế là gì?"
+      },
+      {
+        "q": "Who made the survey?",
+        "o": [
+          "South Korea",
+          "The Council of Graduate Schools",
+          "India",
+          "Brazil"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"The Council of Graduate Schools\". Giải thích: bài nghe nói \"the latest survey by the Council of Graduate Schools\".\n\nPhân tích từng lựa chọn: \"South Korea\" và \"India\" chỉ là hai trong số các quốc gia nằm trong danh sách top 5 nước gửi sinh viên sau đại học đến Mỹ, không phải đơn vị thực hiện khảo sát; \"Brazil\" cũng chỉ là một quốc gia được nhắc đến trong số liệu khảo sát, không phải tổ chức thực hiện khảo sát.\n\nDịch: Ai đã thực hiện cuộc khảo sát này?"
+      }
+    ],
+    "audio": "audio/l5_F0001.m4a",
+    "meta": {
+      "bai": 80,
+      "part": "Question I",
+      "de_goc": "HSG 9 Thanh Hóa 2019-2020",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0002",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Thanh Hóa 2019-2020 · Question II",
+    "script": "The word jeans comes from a kind of material that was made in Europe. The material called jean was named after sailors from Genoa in Italy because they wore clothes made from it. In the 18th century jean cloth was made completely from cotton and workers at that time loved wearing it because the material was very strong and it did not wear out easily. In the 1960s many university and college students wore jeans. Designers made different styles of jeans to match the 1960s fashions, embroidered jeans, painted jeans and so on. In the 1970s more and more people started wearing jeans because they became cheaper. In the 1980s jeans finally made high fashion clothing when famous designers started making their own styles of jeans with their own labels on them. Sales of jeans went up and up but in the 1990s the worldwide economic situation got worse and the sale of jeans stopped growing. However jeans have never been out of fashion and today young generation is still fond of wearing them.",
+    "script_vi": "Từ \"jeans\" bắt nguồn từ một loại vải được sản xuất ở châu Âu. Loại vải tên \"jean\" được đặt theo tên các thủy thủ đến từ Genoa, Italy, vì họ mặc quần áo may từ loại vải này. Vào thế kỷ 18, vải jean được làm hoàn toàn từ bông và công nhân thời đó rất thích mặc vì vải rất bền, không dễ sờn rách. Vào những năm 1960, nhiều sinh viên đại học và cao đẳng mặc quần jeans. Các nhà thiết kế tạo ra nhiều kiểu jeans khác nhau để hợp thời trang những năm 1960, như jeans thêu, jeans vẽ sơn, v.v. Vào những năm 1970, ngày càng nhiều người mặc jeans vì giá rẻ hơn. Vào những năm 1980, jeans cuối cùng đã trở thành thời trang cao cấp khi các nhà thiết kế nổi tiếng tự tạo ra kiểu jeans riêng và gắn nhãn hiệu của mình lên đó. Doanh số jeans tăng liên tục nhưng đến những năm 1990, tình hình kinh tế thế giới xấu đi và doanh số jeans ngừng tăng. Tuy nhiên, jeans chưa bao giờ lỗi mốt và ngày nay giới trẻ vẫn rất thích mặc.",
+    "q": [
+      {
+        "q": "The word jeans comes from a kind of material that was made in Asia.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: bài nghe nói vải jean được làm ở châu Âu (\"made in Europe\"), không phải châu Á.\n\nPhân tích từng lựa chọn: \"True\" sai vì câu hỏi thay \"Europe\" bằng \"Asia\", đánh tráo địa danh so với thông tin gốc trong bài.\n\nDịch: Từ \"jeans\" bắt nguồn từ một loại vải được sản xuất ở châu Á."
+      },
+      {
+        "q": "The 1960s' fashions were embroidered jeans, painted jeans and so on.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: bài nghe nói \"Designers made different styles of jeans to match the 1960s fashions, embroidered jeans, painted jeans and so on\", khớp đúng với câu hỏi.\n\nPhân tích từng lựa chọn: \"False\" không phù hợp vì nội dung câu hỏi trích dẫn gần như nguyên văn thông tin có trong bài nghe.\n\nDịch: Thời trang những năm 1960 là jeans thêu, jeans vẽ sơn, v.v."
+      },
+      {
+        "q": "More and more people started wearing jeans because they became cheaper 1970s.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: bài nghe nói \"In the 1970s more and more people started wearing jeans because they became cheaper\", khớp đúng với câu hỏi.\n\nPhân tích từng lựa chọn: \"False\" không phù hợp vì thông tin trong câu hỏi được nêu đúng và trực tiếp trong bài nghe.\n\nDịch: Ngày càng nhiều người mặc jeans vì giá rẻ hơn vào những năm 1970."
+      },
+      {
+        "q": "Jeans at last became low fashion clothing in the 1980s.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: bài nghe nói jeans trở thành \"high fashion clothing\" (thời trang cao cấp) vào những năm 1980, không phải \"low fashion\" (thời trang bình dân).\n\nPhân tích từng lựa chọn: \"True\" sai vì câu hỏi đã đánh tráo \"high fashion\" thành \"low fashion\", ngược nghĩa với thông tin gốc.\n\nDịch: Jeans cuối cùng đã trở thành thời trang bình dân vào những năm 1980."
+      },
+      {
+        "q": "The sale of jeans stopped growing because the worldwide economic situation got worse in the 1990s.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: bài nghe nói \"in the 1990s the worldwide economic situation got worse and the sale of jeans stopped growing\", khớp đúng với câu hỏi.\n\nPhân tích từng lựa chọn: \"False\" không phù hợp vì quan hệ nguyên nhân - kết quả trong câu hỏi được nêu đúng như trong bài nghe.\n\nDịch: Doanh số bán jeans ngừng tăng vì tình hình kinh tế thế giới xấu đi vào những năm 1990."
+      }
+    ],
+    "audio": "audio/l5_F0002.m4a",
+    "meta": {
+      "bai": 80,
+      "part": "Question II",
+      "de_goc": "HSG 9 Thanh Hóa 2019-2020",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0003",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Hải Dương 2020-2021 · I",
+    "script": "1. How did the film end? And in this film a young man and his girlfriend try to rob a bank so they can afford to get married and go round the world together. But he gets caught outside the bank and their dream never comes true.\n2. What time does the train to Rome leave? Excuse me. What time does this train leave? This train leaves for Paris at five-three. Paris? Isn't it the Rome train? No, that goes at twenty-five to three from platform four.\n3. What is broken? I'm terribly sorry, Mum. I've just broken something. Oh dear. What was it? Well, I got up too quickly from the table to answer the phone and knocked one of your plates onto the floor. At least it wasn't your new lamp. Oh, I thought I heard a crash.\n4. Where are the man's shoes? Have you seen my old shoes? I thought they were under the chair by the television. Not anymore. They're by the door with the other rubbish. I've been tidying the flat. Well, the living room looks very nice but you're not throwing my old shoes away all the same.\n5. What will Paul get at the shop? Right. Now what do we need for this sauce so Paul can get it for me? Let me see. Onions, tomatoes, one red pepper, mushrooms and two carrots. So, what have I got? Onions. I've always got those. Tomatoes. Yes. Red pepper. No, I'll need one of those. I've got mushrooms. Oh dear, no carrots. Paul! Could you go to the shop for me please?",
+    "script_vi": "1. Bộ phim kết thúc như thế nào? Trong bộ phim này, một chàng trai trẻ và bạn gái cố gắng cướp ngân hàng để có đủ tiền kết hôn và đi du lịch vòng quanh thế giới cùng nhau. Nhưng anh ta bị bắt ngay bên ngoài ngân hàng và giấc mơ của họ không bao giờ thành hiện thực.\n2. Mấy giờ thì tàu đi Rome khởi hành? Xin lỗi. Mấy giờ tàu này khởi hành? Tàu này đi Paris lúc (nghe không thật rõ số phút) giờ năm. Paris ư? Đây không phải tàu đi Rome sao? Không, tàu đó khởi hành lúc hai giờ ba mươi lăm (25 phút trước 3 giờ) ở sân ga số 4.\n3. Cái gì bị vỡ? Con xin lỗi mẹ, con vừa làm vỡ thứ gì đó. Ôi trời. Cái gì vậy? Dạ, con đứng dậy quá nhanh khỏi bàn để nghe điện thoại và làm rơi một trong những cái đĩa của mẹ xuống sàn. May mà không phải cái đèn mới của mẹ. Ồ, mẹ có nghe thấy tiếng vỡ.\n4. Giày của người đàn ông ở đâu? Em có thấy đôi giày cũ của anh không? Anh tưởng chúng ở dưới ghế cạnh tivi. Không còn ở đó nữa. Chúng ở cạnh cửa cùng với rác khác. Em đang dọn dẹp căn hộ. Ồ, phòng khách trông đẹp đấy nhưng dù sao em cũng không được vứt giày cũ của anh đi.\n5. Paul sẽ mua gì ở cửa hàng? Được rồi. Giờ chúng ta cần gì cho món sốt này để Paul mua giúp mẹ? Để con xem. Hành tây, cà chua, một quả ớt chuông đỏ, nấm và hai củ cà rốt. Vậy mẹ có gì rồi? Hành tây. Mẹ luôn có sẵn. Cà chua. Có rồi. Ớt chuông đỏ. Không, mẹ cần mua thêm. Mẹ có nấm rồi. Ôi trời, không có cà rốt. Paul! Con ra cửa hàng mua giúp mẹ được không?",
+    "q": [
+      {
+        "q": "How did the film end?",
+        "o": [
+          "The man succeeded in robbing the bank.",
+          "The man was caught.",
+          "The man had a happy wedding."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"The man was caught.\". Giải thích: hội thoại nói \"he gets caught outside the bank\" (anh ta bị bắt ngay bên ngoài ngân hàng).\n\nPhân tích từng lựa chọn: \"The man succeeded in robbing the bank\" sai vì bài nghe nói rõ anh ta bị bắt, không cướp thành công; \"The man had a happy wedding\" sai vì đám cưới chỉ là mục đích dự định (để có tiền kết hôn), nhưng \"their dream never comes true\" cho thấy không xảy ra.\n\nDịch: Bộ phim kết thúc như thế nào?"
+      },
+      {
+        "q": "What time does the train to Rome leave?",
+        "o": [
+          "2.35",
+          "2.55",
+          "3.25"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"2.35\". Giải thích: nhân viên nói tàu đi Rome khởi hành \"at twenty-five to three from platform four\", tức 2 giờ 35 phút (25 phút trước 3 giờ).\n\nPhân tích từng lựa chọn: \"2.55\" và \"3.25\" là các mốc giờ gây nhiễu gần với cách nói \"twenty-five to three\" nhưng tính sai phút; \"3.25\" dễ nhầm vì đảo ngược nghĩa \"to\" (kém) thành \"past\" (hơn).\n\nDịch: Mấy giờ tàu đi Rome khởi hành?"
+      },
+      {
+        "q": "What is broken?",
+        "o": [
+          "the plate",
+          "the table",
+          "the lamp"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"the plate\". Giải thích: người con nói \"knocked one of your plates onto the floor\" (làm rơi vỡ một cái đĩa).\n\nPhân tích từng lựa chọn: \"the table\" chỉ là vật được nhắc đến vì người con đứng dậy khỏi bàn, không phải vật bị vỡ; \"the lamp\" được nhắc đến như một vật KHÔNG bị vỡ (\"At least it wasn't your new lamp\"), nên đây là phương án gây nhiễu rõ ràng nhất.\n\nDịch: Cái gì bị vỡ?"
+      },
+      {
+        "q": "Where are the man's shoes?",
+        "o": [
+          "under the chair",
+          "by the television",
+          "by the door"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"by the door\". Giải thích: người phụ nữ nói \"They're by the door with the other rubbish\" (giày hiện đang ở cạnh cửa cùng với rác khác).\n\nPhân tích từng lựa chọn: \"under the chair\" và \"by the television\" là vị trí CŨ mà người đàn ông nghĩ giày vẫn còn ở đó (\"I thought they were under the chair by the television\"), nhưng thực tế giày đã bị chuyển đi nơi khác.\n\nDịch: Giày của người đàn ông hiện đang ở đâu?"
+      },
+      {
+        "q": "What will Paul get at the shop?",
+        "o": [
+          "red pepper and carrots",
+          "carrots and mushrooms",
+          "red pepper and mushrooms"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"red pepper and carrots\". Giải thích: người mẹ kiểm lại nguyên liệu và thấy đã có hành tây, cà chua, nấm, chỉ còn thiếu ớt chuông đỏ (\"I'll need one of those\") và cà rốt (\"no carrots\") nên nhờ Paul đi mua hai thứ này.\n\nPhân tích từng lựa chọn: \"carrots and mushrooms\" sai vì nấm đã có sẵn trong nhà (\"I've got mushrooms\"), không cần mua thêm; \"red pepper and mushrooms\" cũng sai vì nấm không thiếu, chỉ có ớt chuông đỏ và cà rốt là thực sự thiếu.\n\nDịch: Paul sẽ mua gì ở cửa hàng?"
+      }
+    ],
+    "audio": "audio/l5_F0003.m4a",
+    "meta": {
+      "bai": 84,
+      "part": "I",
+      "de_goc": "HSG 9 Hải Dương 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0004",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Quảng Ninh (bảng B) 2020-2021 · Part 2",
+    "script": "Good morning, Mr. Thompson. Can I speak to you for a moment? Of course, Jamie. Come in. Have a seat. I've just finished looking through the reports for this term. It looks like the pupils are doing very well. Yes, I think they are. It's all going fine. So, Jamie, what's on your mind? Well, I've been thinking about next month's camping trip, the one for year 10. Yes, we've got it scheduled, if I'm not mistaken. Let's just check. Oh, right, yes, you're right. So... Well, I've been thinking about how we might possibly make this year's event even better than last year's. Not that last year's wasn't great, but... Suggestions for improvement are always welcome, Jamie. So, what have you been thinking about? Well, to tell the truth, I wasn't completely happy with the camp we used last year. It was rather small, and I didn't feel that the grounds were particularly well kept. Go on. I did some searching, and I think I found the perfect spot. It's called Shepton Meadows, and... Is that the campsite in the Lake District? No. Actually, it's just outside Carlisle. It's a huge site, and it's on a lovely lake, Lake Brandt, I believe it's called. Half the site is forested, and the rest, the actual camping area, is grassy. For kids that rarely get to see anything more than concrete, it's ideal. And the facilities are amazing. There's a basketball court, a large pool, and a football pitch. There are well-marked trails through the forest for hiking, and the lake is there for swimming and other water sports. I believe there's even a lifeguard service. That sounds like it might suit our purposes perfectly. Did you happen to find out about availability and cost? Yes, as a matter of fact, I did. I called them yesterday evening, and there are plenty of spots available, and because we're a non-profit organization, they said they would give me a reduction in the price. If I remember correctly, we paid £5 a head last year. Yes, per night, right? Yes, each child paid £10 for the two nights. Well, at this campsite, it's only £4 per night, and they told me that if we had over 50 children, which we do, they could give us a further 10% off. That's very reasonable, isn't it? Well, from what you've told me, I think we should probably go ahead and book. Excellent. I'm sure the children will love it. I'm sure they will.",
+    "script_vi": "Chào buổi sáng, thầy Thompson. Em có thể nói chuyện với thầy một chút được không? Được chứ, Jamie. Vào đi, ngồi xuống. Tôi vừa xem xong báo cáo học kỳ này. Có vẻ như các em học sinh đang học rất tốt. Vâng, em nghĩ vậy ạ. Mọi thứ đều ổn. Vậy, Jamie, em đang nghĩ gì vậy? Dạ, em đang nghĩ về chuyến cắm trại tháng sau, chuyến dành cho khối 10. Ừ, chúng ta đã lên lịch rồi, nếu tôi nhớ không nhầm. Để em kiểm tra lại. À đúng rồi, vâng, thầy nói đúng. Vậy... Dạ, em đang nghĩ xem làm thế nào để sự kiện năm nay có thể tốt hơn năm ngoái. Không phải năm ngoái không tốt, nhưng... Những đề xuất cải thiện luôn được hoan nghênh, Jamie. Vậy em đã nghĩ đến điều gì? Dạ, thành thật mà nói, em không hoàn toàn hài lòng với khu cắm trại năm ngoái. Nó khá nhỏ, và em cảm thấy khuôn viên không được chăm sóc tốt lắm. Nói tiếp đi. Em đã tìm hiểu và em nghĩ em đã tìm ra một chỗ hoàn hảo. Nó tên là Shepton Meadows, và... Đó có phải là khu cắm trại ở vùng Lake District không? Không ạ. Thực ra nó nằm ngay ngoại ô Carlisle. Đó là một khu đất rất rộng, nằm bên một hồ nước đẹp, hình như tên là hồ Brandt. Một nửa khu đất là rừng, phần còn lại, khu cắm trại thực sự, là đồng cỏ. Đối với những đứa trẻ hiếm khi thấy gì khác ngoài bê tông, đây là nơi lý tưởng. Và cơ sở vật chất thì tuyệt vời. Có sân bóng rổ, một bể bơi lớn, và một sân bóng đá. Có các lối mòn được đánh dấu rõ ràng xuyên rừng để đi bộ đường dài, và hồ nước dùng để bơi lội và các môn thể thao dưới nước khác. Em tin là còn có cả dịch vụ cứu hộ nữa. Nghe có vẻ rất phù hợp với mục đích của chúng ta. Em có tìm hiểu được về tình trạng còn chỗ trống và chi phí không? Vâng, thực ra em có tìm hiểu rồi ạ. Em đã gọi điện tối qua, và còn rất nhiều chỗ trống, và vì chúng ta là một tổ chức phi lợi nhuận nên họ nói sẽ giảm giá cho chúng ta. Nếu em nhớ không nhầm, năm ngoái chúng ta trả 5 bảng một người. Vâng, mỗi đêm, đúng không? Vâng, mỗi em trả 10 bảng cho hai đêm. Còn ở khu cắm trại này, chỉ có 4 bảng mỗi đêm, và họ nói nếu chúng ta có trên 50 em, mà đúng là chúng ta có, họ sẽ giảm thêm 10% nữa. Vậy là rất hợp lý phải không ạ? Dạ, từ những gì em vừa kể, tôi nghĩ chúng ta nên tiến hành đặt chỗ. Tuyệt vời. Tôi chắc chắn các em sẽ rất thích. Em cũng chắc chắn là vậy ạ.",
+    "q": [
+      {
+        "q": "The camping trip will be held __________.",
+        "o": [
+          "the following month",
+          "from the 24th to the 26th",
+          "over a five-day period."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"the following month\". Giải thích: Jamie nói \"I've been thinking about next month's camping trip\" (chuyến cắm trại tháng tới), tức tháng kế tiếp.\n\nPhân tích từng lựa chọn: \"from the 24th to the 26th\" là chi tiết ngày tháng không khớp chính xác với mốc được xác nhận trong hội thoại; \"over a five-day period\" không được nhắc đến, đây là khoảng thời gian bịa thêm không có trong bài.\n\nDịch: Chuyến cắm trại sẽ diễn ra khi nào?"
+      },
+      {
+        "q": "Jamie's complaint about last year's trip was that__________.",
+        "o": [
+          "the camp wasn't big enough",
+          "he was unhappy while at the camp",
+          "he had problems finding the camp"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"the camp wasn't big enough\". Giải thích: Jamie nói khu cắm trại năm ngoái \"was rather small\" (khá nhỏ) và khuôn viên không được chăm sóc tốt.\n\nPhân tích từng lựa chọn: \"he was unhappy while at the camp\" diễn đạt sai trọng tâm lời phàn nàn — Jamie phàn nàn về đặc điểm của khu đất (nhỏ, không được chăm sóc tốt) chứ không nói về cảm xúc cá nhân khi ở đó; \"he had problems finding the camp\" không được nhắc đến, không có chi tiết nào về việc khó tìm đường.\n\nDịch: Lời phàn nàn của Jamie về chuyến đi năm ngoái là gì?"
+      },
+      {
+        "q": "The campsite is located__________",
+        "o": [
+          "in the Lake District",
+          "in Carlisle",
+          "beside Lake Brant"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"beside Lake Brant\". Giải thích: Jamie nói khu đất \"it's on a lovely lake, Lake Brandt\" (nằm bên hồ Brandt).\n\nPhân tích từng lựa chọn: \"in the Lake District\" bị Jamie phủ nhận trực tiếp (\"No\") khi thầy hiệu phó hỏi; \"in Carlisle\" không chính xác vì Jamie nói khu đất nằm \"just outside Carlisle\" (ngoại ô Carlisle) chứ không phải trong thành phố Carlisle.\n\nDịch: Khu cắm trại nằm ở đâu?"
+      },
+      {
+        "q": "Jamie thinks the forests will be good for children who__________.",
+        "o": [
+          "are used to nature",
+          "live in cities",
+          "like sports"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"live in cities\". Giải thích: Jamie nói \"For kids that rarely get to see anything more than concrete, it's ideal\" (lý tưởng cho những đứa trẻ hiếm khi thấy gì ngoài bê tông — tức trẻ sống ở thành phố).\n\nPhân tích từng lựa chọn: \"are used to nature\" ngược với ý Jamie nói — khu rừng tốt cho trẻ CHƯA quen với thiên nhiên, không phải trẻ đã quen; \"like sports\" không liên quan đến lý do Jamie đưa ra về khu rừng, các môn thể thao được nhắc riêng ở phần cơ sở vật chất.\n\nDịch: Jamie nghĩ khu rừng sẽ tốt cho những đứa trẻ như thế nào?"
+      },
+      {
+        "q": "Each child will pay__________.",
+        "o": [
+          "less than £4 a night",
+          "approximately £5",
+          "more than £10"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"less than £4 a night\". Giải thích: Jamie nói giá là \"only £4 per night\", lại được giảm thêm 10% vì có hơn 50 trẻ, nên thực tế mỗi em trả ít hơn 4 bảng một đêm.\n\nPhân tích từng lựa chọn: \"approximately £5\" là mức giá của năm NGOÁI (not năm nay); \"more than £10\" là tổng tiền năm ngoái cho cả hai đêm (10 bảng/2 đêm = 5 bảng/đêm), không phải mức giá mới của năm nay.\n\nDịch: Mỗi trẻ sẽ phải trả bao nhiêu?"
+      }
+    ],
+    "audio": "audio/l5_F0004.m4a",
+    "meta": {
+      "bai": 88,
+      "part": "Part 2",
+      "de_goc": "HSG 9 Quảng Ninh (bảng B) 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0005",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Bắc Ninh 2021-2022 · Part II",
+    "script": "English Language Center, how may I help you? Yes, I'm calling to find out more information about your program. For example, what kind of courses do you offer? Well, first of all, the purpose of our program is to provide language learning opportunities to this area's community. Whether a student's goal is to master basic functional language skills, let's say for his or her job, or to study intensively to enter a U.S. College or University. Okay. I'm calling for a friend who's interested in attending a U.S. University. That's the kind of instruction that we provide, from basic communication courses to content-based classes such as computer literacy, inter-culture communication, and business English. Great. What are your application deadlines for the next semester? Well, we ask applicants to apply no later than two months before the semester begins. This gives us time to process the application and issue the student's I-20. An I-20? Oh, an I-20 is a form that indicates that we are giving permission for the student to study in our program. Okay. And then the student takes this form to the U.S. Embassy in his or her country to apply for the F-1 student visa. All right. What is the tuition for a full-time student? It's $2,030. And how does one apply? Well, we can send you an application and you can mail that to us, or you can fill out our application that's online at our website. And are there other materials I would need to send in addition to the application form? Yes, you would need to send in a $35 non-refundable application fee. A sponsorship form indicating who will be responsible financially for the student while studying in our program. And a bank statement showing that you or your sponsor has sufficient funds to cover tuition and expenses and living costs for the entire year of study. And how can I send these materials to you? You can either send the application packet by regular mail or you can fax it. And the application fee? We accept money orders, travelers checks, or credit cards. All right. I think that's about it. Okay, great. Oh, and what is your name? Okay. My name is Tony Nelson. You can just call and ask for me. Great. Thank you for your help. No problem. Please don't hesitate to call again if you have any other questions. Okay. Goodbye.",
+    "script_vi": "Trung tâm Anh ngữ xin nghe, tôi có thể giúp gì cho bạn? Vâng, tôi gọi để tìm hiểu thêm thông tin về chương trình của trung tâm. Ví dụ, các bạn có những khóa học nào? Trước hết, mục đích của chương trình chúng tôi là cung cấp cơ hội học ngôn ngữ cho cộng đồng trong khu vực này. Dù mục tiêu của học viên là nắm vững các kỹ năng ngôn ngữ cơ bản, chẳng hạn để phục vụ công việc, hay học chuyên sâu để vào một trường Cao đẳng hoặc Đại học ở Mỹ. Được rồi. Tôi gọi giúp một người bạn muốn theo học một trường Đại học Mỹ. Đó chính là loại hình đào tạo chúng tôi cung cấp, từ các khóa giao tiếp cơ bản đến các lớp theo chủ đề như tin học văn phòng, giao tiếp liên văn hóa, và tiếng Anh thương mại. Tuyệt. Hạn nộp hồ sơ cho học kỳ tới là khi nào? Chúng tôi yêu cầu ứng viên nộp hồ sơ chậm nhất hai tháng trước khi học kỳ bắt đầu. Điều này giúp chúng tôi có thời gian xử lý hồ sơ và cấp mẫu I-20 cho học viên. I-20 là gì ạ? À, I-20 là một loại mẫu đơn cho thấy chúng tôi đồng ý cho học viên theo học chương trình của mình. Được rồi. Sau đó học viên mang mẫu đơn này đến Đại sứ quán Mỹ tại nước mình để xin thị thực sinh viên F-1. Được rồi. Học phí cho một sinh viên học toàn thời gian là bao nhiêu? Là 2.030 đô la. Và làm thế nào để nộp hồ sơ? Chúng tôi có thể gửi cho bạn mẫu đơn và bạn gửi lại qua đường bưu điện, hoặc bạn có thể điền đơn trực tuyến trên website của chúng tôi. Ngoài mẫu đơn, tôi còn cần gửi thêm giấy tờ gì khác không? Có, bạn cần gửi kèm một khoản phí nộp hồ sơ 35 đô la không hoàn lại. Một mẫu đơn bảo trợ cho biết ai sẽ chịu trách nhiệm tài chính cho học viên trong thời gian học tại chương trình. Và một bảng sao kê ngân hàng cho thấy bạn hoặc người bảo trợ có đủ tài chính để trang trải học phí, chi phí sinh hoạt cho cả năm học. Vậy tôi gửi những giấy tờ này bằng cách nào? Bạn có thể gửi hồ sơ qua đường bưu điện thông thường hoặc fax. Còn khoản phí nộp hồ sơ thì sao? Chúng tôi chấp nhận money order, séc du lịch, hoặc thẻ tín dụng. Được rồi, tôi nghĩ vậy là đủ. Vâng, được rồi. À, cho tôi hỏi tên bạn là gì? Tên tôi là Tony Nelson. Bạn chỉ cần gọi điện và hỏi tôi là được. Tuyệt. Cảm ơn sự giúp đỡ của bạn. Không có gì. Đừng ngần ngại gọi lại nếu bạn có thêm câu hỏi nào khác. Vâng. Tạm biệt.",
+    "q": [
+      {
+        "q": "Which was NOT mentioned as part of the purpose of the English Language Center?",
+        "o": [
+          "to help international students prepare to enter institutions of higher learning",
+          "to teach students how to use English at work",
+          "to provide work opportunities for graduating students in the community",
+          "to help students use English in their daily life."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"to provide work opportunities for graduating students in the community\". Giải thích: nhân viên chỉ nói mục đích trung tâm là cung cấp cơ hội HỌC ngôn ngữ (\"provide language learning opportunities\"), không hề nhắc đến việc tạo cơ hội VIỆC LÀM cho học viên sau khi tốt nghiệp.\n\nPhân tích từng lựa chọn: \"to help international students prepare...higher learning\" được nhắc đến qua \"study intensively to enter a U.S. College or University\"; \"to teach students how to use English at work\" được nhắc qua \"for his or her job\"; \"to help students use English in their daily life\" được nhắc qua ý \"provide language learning opportunities to this area's community\" và \"basic functional language skills\" — chỉ riêng phương án về tạo việc làm là không có cơ sở trong bài nghe.\n\nDịch: Mục đích nào KHÔNG được nhắc đến của Trung tâm Anh ngữ?"
+      },
+      {
+        "q": "What is one course taught at the English Language Center?",
+        "o": [
+          "business English",
+          "US Culture",
+          "TOEFL",
+          "IELTS"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"business English\". Giải thích: nhân viên liệt kê các lớp học gồm \"computer literacy, inter-culture communication, and business English\".\n\nPhân tích từng lựa chọn: \"US Culture\", \"TOEFL\", \"IELTS\" đều không được nhắc đến trong danh sách khóa học của trung tâm, chỉ là các tên khóa học/kỳ thi quen thuộc được thêm vào để gây nhiễu.\n\nDịch: Một khóa học được giảng dạy tại Trung tâm Anh ngữ là gì?"
+      },
+      {
+        "q": "If the Fall semester begins on August 29th, by what date should one apply to the program?",
+        "o": [
+          "May 29th",
+          "June 29th",
+          "July 29th",
+          "April 29th"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"June 29th\". Giải thích: nhân viên nói phải nộp hồ sơ chậm nhất \"two months before the semester begins\" (hai tháng trước khi học kỳ bắt đầu); học kỳ bắt đầu 29/8 nên hạn nộp là 29/6.\n\nPhân tích từng lựa chọn: \"May 29th\" tương ứng ba tháng trước, không khớp mốc \"hai tháng\" được nêu; \"July 29th\" tương ứng một tháng trước, cũng sai mốc thời gian; \"April 29th\" tương ứng bốn tháng trước, sai rõ ràng nhất.\n\nDịch: Nếu học kỳ Thu bắt đầu ngày 29 tháng 8, hạn chót nộp đơn là ngày nào?"
+      },
+      {
+        "q": "What is the tuition for a full-time student?",
+        "o": [
+          "$2013",
+          "$2300",
+          "$2030",
+          "$2033"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"$2030\". Giải thích: nhân viên nói trực tiếp \"It's $2,030\".\n\nPhân tích từng lựa chọn: \"$2013\", \"$2300\", \"$2033\" là các con số gây nhiễu có cách đọc gần giống \"$2,030\" nhưng đều sai so với con số được nêu rõ trong bài nghe.\n\nDịch: Học phí cho một sinh viên học toàn thời gian là bao nhiêu?"
+      },
+      {
+        "q": "Which one was NOT mentioned as part of the application packet a student must send to the center?",
+        "o": [
+          "sponsorship form",
+          "bank statement",
+          "application fee",
+          "high school transcripts"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"high school transcripts\". Giải thích: nhân viên chỉ liệt kê cần gửi phí nộp hồ sơ (\"$35 non-refundable application fee\"), mẫu đơn bảo trợ (\"sponsorship form\"), và sao kê ngân hàng (\"bank statement\") — không hề nhắc đến học bạ cấp 3.\n\nPhân tích từng lựa chọn: \"sponsorship form\", \"bank statement\", \"application fee\" đều được nêu rõ ràng trong bài nghe là các giấy tờ cần nộp, chỉ riêng \"high school transcripts\" là không có cơ sở.\n\nDịch: Giấy tờ nào KHÔNG được nhắc đến là một phần của bộ hồ sơ cần nộp cho trung tâm?"
+      }
+    ],
+    "audio": "audio/l5_F0005.m4a",
+    "meta": {
+      "bai": 91,
+      "part": "Part II",
+      "de_goc": "HSG 9 Bắc Ninh 2021-2022",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0006",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Hải Dương 2020-2021 · IV",
+    "script": "In our series on careers, I'm talking to college student Sarah Mercer, who wants to become a weather forecaster. Sarah, when did you become interested in weather? Well, I could actually read a weather map when I was ten. I remember we had really cold winters in my hometown that made travelling difficult. So because of that, I'd switch on the TV forecast to see when we'd have good weather. My science teacher was surprised how much I knew during our lessons on weather at school. And did your family encourage you? My grandfather recorded the weather every day, but I was too young to remember that. It probably influenced my father though. He became a science teacher. But my mum bought me special notebooks to record the weather, just like my grandfather had done, and those helped me a lot. And you started a weather club at your school. What happened there? Well, my teacher asked me to help other pupils learn about the weather, so I started the club. The school already had a mini-weather station, so we used what we found out from that to put in the daily weather diary. That's now kept in the school library. And I found the information very useful for school projects I worked on. And your family's hobby is sailing, isn't it? Have you had any bad experiences with weather on your trips? Well, one day we went sailing when the forecast that morning was for good weather. But we didn't listen to it again later, which you should always do, because it changed and we got caught in a storm. At least we were wearing our wet weather clothes. But now I always watch the clouds to see if bad weather's on the way. So what kind of job will you have in the future? My friends think I'm doing this to get a job as a TV weather presenter. But I'd be too nervous for that. But I'm attracted by the idea of going to different countries to work. And there are good jobs working with international sailing teams. But I'm not sure if that's for me. So finally, Sarah, what's your favourite weather? Well, everyone likes it when it's sunny. And I do too. But when it's pouring down outside, you get great grey clouds that are really beautiful. So I usually rush out in the wet. Fog is interesting too, the way it suddenly appears. But it's a bit dangerous, so I can't say I really like it. Well, thanks Sarah.",
+    "script_vi": "Trong chuyên mục nghề nghiệp, tôi đang trò chuyện với sinh viên Sarah Mercer, người muốn trở thành một nhà dự báo thời tiết. Sarah này, bạn bắt đầu thích thời tiết từ khi nào? À, tôi thực sự đã biết đọc bản đồ thời tiết từ năm 10 tuổi. Tôi nhớ quê tôi có những mùa đông rất lạnh khiến việc đi lại khó khăn. Vì vậy tôi thường bật kênh dự báo thời tiết trên TV để xem khi nào trời sẽ đẹp. Cô giáo khoa học của tôi đã ngạc nhiên vì tôi biết nhiều như vậy trong giờ học về thời tiết ở trường. Gia đình bạn có khuyến khích bạn không? Ông tôi ghi chép thời tiết mỗi ngày, nhưng tôi còn quá nhỏ để nhớ điều đó. Có lẽ điều đó đã ảnh hưởng đến bố tôi - ông trở thành giáo viên khoa học. Nhưng mẹ tôi đã mua cho tôi những cuốn sổ đặc biệt để ghi chép thời tiết, giống như ông tôi từng làm, và chúng giúp tôi rất nhiều. Bạn đã lập một câu lạc bộ thời tiết ở trường, chuyện đó thế nào? À, cô giáo nhờ tôi giúp các bạn khác tìm hiểu về thời tiết, nên tôi đã lập câu lạc bộ đó. Trường đã có sẵn một trạm thời tiết mini, nên chúng tôi dùng thông tin từ đó để ghi vào nhật ký thời tiết hằng ngày. Cuốn nhật ký đó giờ được lưu ở thư viện trường. Và tôi thấy thông tin đó rất hữu ích cho các dự án học tập của mình. Sở thích của gia đình bạn là đi thuyền buồm phải không? Bạn có từng gặp sự cố thời tiết xấu trong các chuyến đi không? À, một lần chúng tôi đi thuyền khi dự báo sáng hôm đó là trời đẹp. Nhưng chúng tôi đã không nghe lại dự báo sau đó - điều mà lẽ ra lúc nào cũng nên làm - vì thời tiết đã thay đổi và chúng tôi bị mắc kẹt trong một cơn bão. May là chúng tôi đã mặc đồ đi mưa. Nhưng giờ tôi luôn quan sát mây để biết liệu thời tiết xấu có sắp đến không. Vậy trong tương lai bạn sẽ làm công việc gì? Bạn bè tôi nghĩ tôi làm thế này để trở thành người dẫn chương trình thời tiết trên TV. Nhưng tôi sẽ quá hồi hộp để làm việc đó. Tôi lại thấy hứng thú với ý tưởng được đi làm việc ở nhiều quốc gia khác nhau. Và cũng có những công việc tốt khi làm cùng các đội thuyền buồm quốc tế. Nhưng tôi không chắc đó có phải là việc dành cho mình không. Cuối cùng, Sarah, kiểu thời tiết yêu thích của bạn là gì? À, ai cũng thích khi trời nắng, tôi cũng vậy. Nhưng khi trời đổ mưa to, bạn sẽ thấy những đám mây xám rất đẹp. Vì vậy tôi thường chạy ra ngoài trời mưa. Sương mù cũng thú vị, vì cách nó đột ngột xuất hiện. Nhưng nó cũng khá nguy hiểm, nên tôi không thể nói là mình thực sự thích nó. Cảm ơn Sarah nhé.",
+    "q": [
+      {
+        "q": "Why did Sarah first become interested in the weather?",
+        "o": [
+          "She studied weather in school science lessons.",
+          "She had experience of bad weather where she lived.",
+          "She saw programs about weather on TV.",
+          "She heard programs about weather on radio."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"She had experience of bad weather where she lived.\" Giải thích: Sarah kể cô biết đọc bản đồ thời tiết từ năm 10 tuổi vì quê cô có những mùa đông rất lạnh khiến việc đi lại khó khăn (\"we had really cold winters in my hometown that made travelling difficult\") — chính trải nghiệm thời tiết xấu tại nơi cô sống đã khơi nguồn sự quan tâm này.\n\nPhân tích từng lựa chọn: \"She studied weather in school science lessons\" sai vì việc học ở trường (cô giáo khoa học ngạc nhiên vì cô biết nhiều) xảy ra SAU khi cô đã quan tâm đến thời tiết, không phải nguyên nhân ban đầu. \"She saw programs about weather on TV\" sai vì việc xem dự báo TV cũng là kết quả của sở thích có sẵn (\"I'd switch on the TV forecast\"), không phải lý do cô bắt đầu thích thời tiết. \"She heard programs about weather on radio\" không được nhắc đến trong bài, radio không xuất hiện ở đây.\n\nDịch: \"Tại sao Sarah lần đầu quan tâm đến thời tiết? Vì nơi cô sống từng có thời tiết xấu.\""
+      },
+      {
+        "q": "Who encouraged Sarah's interest in the weather at home?",
+        "o": [
+          "her uncle",
+          "her father",
+          "her grandfather",
+          "her mother"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"her mother\". Giải thích: Sarah nói mẹ cô đã mua cho cô những cuốn sổ đặc biệt để ghi chép thời tiết (\"my mum bought me special notebooks to record the weather... and those helped me a lot\") — đây là người trực tiếp hỗ trợ và khuyến khích sở thích của cô.\n\nPhân tích từng lựa chọn: \"her grandfather\" sai vì ông cô ghi chép thời tiết hằng ngày nhưng Sarah \"was too young to remember that\" — bà không trực tiếp khuyến khích cô vì cô còn quá nhỏ. \"her father\" sai vì bố cô chỉ có thể bị ảnh hưởng gián tiếp bởi ông ngoại (\"it probably influenced my father... he became a science teacher\"), không phải người khuyến khích Sarah. \"her uncle\" không hề được nhắc đến trong bài.\n\nDịch: \"Ai trong gia đình đã khuyến khích Sarah quan tâm đến thời tiết? Mẹ của cô ấy.\""
+      },
+      {
+        "q": "Pupils at Sarah's school club __________.",
+        "o": [
+          "produced a book about the weather",
+          "provided information to the school for projects",
+          "set up equipment for studying the weather",
+          "give information to the school club"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"produced a book about the weather\". Giải thích: Sarah kể các thành viên câu lạc bộ dùng dữ liệu từ trạm thời tiết có sẵn để ghi vào một cuốn nhật ký thời tiết hằng ngày, và cuốn đó hiện được lưu ở thư viện trường (\"we used what we found out from that to put in the daily weather diary. That's now kept in the school library\") — về bản chất đây chính là một cuốn sách/tài liệu về thời tiết do các em làm ra.\n\nPhân tích từng lựa chọn: \"set up equipment for studying the weather\" sai vì trạm thời tiết mini đã có sẵn ở trường từ trước (\"the school already had a mini-weather station\"), các em không phải người lắp đặt thiết bị. \"provided information to the school for projects\" đảo ngược chiều thông tin: chính Sarah là người lấy thông tin từ nhật ký đó để dùng cho dự án của mình (\"I found the information very useful for school projects I worked on\"), chứ không phải câu lạc bộ cung cấp thông tin cho trường. \"give information to the school club\" không khớp với nội dung, câu lạc bộ là nơi tạo ra nhật ký chứ không phải nơi nhận thông tin từ đâu khác.\n\nDịch: \"Các học sinh trong câu lạc bộ của Sarah ở trường đã làm ra một cuốn sách về thời tiết.\""
+      },
+      {
+        "q": "What mistake did Sarah's family make during a sailing trip?",
+        "o": [
+          "They didn't recognize signs of bad weather coming.",
+          "They hadn't made preparations for bad weather.",
+          "They failed to check weather forecasts regularly.",
+          "They made preparations for good weather."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"They failed to check weather forecasts regularly.\" Giải thích: Sarah kể gia đình cô đi thuyền khi dự báo buổi sáng là trời đẹp, nhưng \"we didn't listen to it again later, which you should always do\" — tức là lỗi của họ là không kiểm tra lại dự báo thời tiết thường xuyên, dẫn đến bị bất ngờ bởi cơn bão.\n\nPhân tích từng lựa chọn: \"They didn't recognize signs of bad weather coming\" sai vì vấn đề không phải là họ không nhận ra dấu hiệu trời xấu bằng mắt thường, mà là họ không cập nhật lại dự báo. \"They hadn't made preparations for bad weather\" sai vì thực tế họ vẫn có chuẩn bị cơ bản, bằng chứng là họ đang mặc đồ đi mưa khi gặp bão (\"At least we were wearing our wet weather clothes\"). \"They made preparations for good weather\" không được đề cập và không phải là \"mistake\" (lỗi) được nói đến trong bài.\n\nDịch: \"Gia đình Sarah đã mắc lỗi gì trong chuyến đi thuyền? Họ đã không kiểm tra lại dự báo thời tiết thường xuyên.\""
+      },
+      {
+        "q": "Sarah thinks in the future she'd like to __________.",
+        "o": [
+          "work in the area of sport",
+          "be on TV weather programs",
+          "stay in the area",
+          "travel abroad for her job"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"travel abroad for her job\". Giải thích: Sarah nói cô bị hấp dẫn bởi ý tưởng được đi làm việc ở nhiều quốc gia khác nhau và có những công việc tốt khi làm cùng các đội thuyền buồm quốc tế (\"I'm attracted by the idea of going to different countries to work. And there are good jobs working with international sailing teams\").\n\nPhân tích từng lựa chọn: \"be on TV weather programs\" sai vì cô nói rõ mình sẽ quá hồi hộp để làm người dẫn chương trình thời tiết trên TV (\"I'd be too nervous for that\") — đây là điều cô KHÔNG muốn làm. \"work in the area of sport\" và \"stay in the area\" đều không được nhắc đến; thực tế cô muốn RA NƯỚC NGOÀI làm việc, trái ngược hẳn với \"stay in the area\" (ở lại một chỗ).\n\nDịch: \"Trong tương lai Sarah muốn đi làm việc ở nước ngoài.\""
+      }
+    ],
+    "audio": "audio/l5_F0006.m4a",
+    "meta": {
+      "bai": 84,
+      "part": "IV",
+      "de_goc": "HSG 9 Hải Dương 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0007",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Nghệ An (bảng B) 2020-2021 · Part 1",
+    "script": "Megan Singleton joins me now to talk travel. How are you, Megan? Oh, I'm very well. I'm at the Hastings Farmers Market, and I heard you say you're coming down here this afternoon. Yeah, coming down for a couple of days, school holidays, coming to see a bit of family. I do love heading to Hawkes Bay. Yes, well, it's waiting for you. Blue skies, not a breath of air. Fantastic. I will drag myself to the top of Tomato Peak a couple of times. Yes, good. Now, but more importantly, you have been, of course, down in the South Island and enjoying Central Otago. And you just got a new blog up at bloggeratlarge.com about your drive through Queenstown and Central Otago. Yeah, so I've made it like a little bit of a loop itinerary. So you could just drive from Queenstown to Wanaka in an hour. But we did it in five days. So I created a loop. So here's a tip that people need to know. If you're renting a camper van, you are probably not allowed to drive to Crown Range Road at any time of year. So just check that on your policy. So in which case you would go around past the Kawerau Bungie Jump at Gibson Valley, Cromwell and come round the Lindis Pass and do it that way. So I've set up this loop where I've done it the other way. So if you're in your own car, of course, you can leave Queenstown and go via the Shotover Jet, some pools, Arrowtown, and then up to before you get to Wanaka, on the way to Wanaka, over the Crown Range, you have to stop at the Cardrona Hotel, which was built in 1863 for the gold miners. They say it's the most photographed pub in New Zealand, probably is. And it's a gorgeous time for a lunch, get a burger, sit in the garden or sit inside by the roaring fire. And actually, since I was last there, it's really built up like a wee town around it. So opposite the pub where you used to park, it was just a big open space. There's now lots of little shops and galleries, because of course the Cardrona ski fields are right there. And then you travel further along and you'll get to the Cardrona Distillery, which does free gin tasting and whiskey tasting. Or you can do an actual tour. And that's really worth stopping. And they have a restaurant there as well. So if you don't want pub grub, that's a nice idea to do that. And of course, you turn off at the Bra Fence to get into the Cardrona distillery. So what is the deal with the Bra Fence, Megan? You know, I was on wiki this morning and I think it's a new Bra Fence, because the original Bra Fence they raised about $10,000 for breast cancer awareness, and then it got taken down. So I have to just double check what it looks like. This might be a new Bra Fence because it's now attached to a private land, before it was on public land. But yeah, look, there'd be thousands of bras tied on to the fence. And there is a big billboard there for fundraising purposes. Oh, look, and thank you very much for the blog. If you are heading down that way, Megan's got a really good itinerary there for you, so you can head to bloggeratlarge.com.",
+    "script_vi": "Megan Singleton tham gia cùng tôi để nói về du lịch. Chào Megan, bạn khỏe không? Ồ, tôi rất khỏe. Tôi đang ở chợ nông sản Hastings, và tôi nghe nói bạn sẽ xuống đây chiều nay. Đúng vậy, tôi xuống đây vài ngày, nghỉ hè của trường, đến thăm gia đình một chút. Tôi rất thích đến Hawkes Bay. Vâng, nơi đó đang chờ bạn đấy - trời xanh, không một ngọn gió. Tuyệt vời. Tôi sẽ cố leo lên đỉnh Tomato Peak vài lần. Tốt, tốt. Nhưng quan trọng hơn, gần đây bạn đã ở đảo Nam và tận hưởng vùng Central Otago. Và bạn vừa đăng một bài blog mới trên bloggeratlarge.com về chuyến lái xe qua Queenstown và Central Otago. Đúng vậy, tôi đã làm thành một hành trình vòng tròn nho nhỏ. Bạn có thể lái xe thẳng từ Queenstown đến Wanaka chỉ trong một tiếng. Nhưng chúng tôi đã đi mất năm ngày, vì tôi tạo thành một vòng khép kín. Đây là một mẹo mọi người cần biết: nếu bạn thuê xe camper van, có thể bạn sẽ không được phép lái vào đường Crown Range Road vào bất kỳ thời điểm nào trong năm - hãy kiểm tra lại hợp đồng thuê xe. Trong trường hợp đó bạn sẽ phải đi vòng qua chỗ nhảy bungee Kawerau ở Gibson Valley, Cromwell rồi vòng qua đèo Lindis. Tôi đã thiết kế hành trình theo chiều ngược lại. Nếu bạn tự lái xe riêng, bạn có thể rời Queenstown, đi qua Shotover Jet, vài hồ nước nhỏ, Arrowtown, rồi trước khi đến Wanaka, qua đèo Crown Range, bạn phải dừng ở khách sạn Cardrona, được xây năm 1863 cho thợ mỏ vàng. Người ta nói đó là quán rượu được chụp ảnh nhiều nhất New Zealand, có lẽ đúng vậy. Đây là thời điểm tuyệt vời để ăn trưa, gọi một chiếc burger, ngồi trong vườn hoặc ngồi trong nhà bên lò sưởi. Và kể từ lần tôi đến đó trước đây, khu vực xung quanh đã phát triển thành một thị trấn nhỏ. Chỗ trước đây là bãi đất trống đối diện quán rượu giờ có rất nhiều cửa hàng và phòng tranh nhỏ, vì khu trượt tuyết Cardrona ở ngay gần đó. Rồi đi tiếp bạn sẽ đến Cardrona Distillery, nơi có nếm rượu gin và whisky miễn phí, hoặc bạn có thể tham gia một tour thực sự - rất đáng để dừng chân. Họ cũng có một nhà hàng ở đó, nên nếu không muốn ăn đồ quán rượu thì đây là lựa chọn hay. Và tất nhiên, bạn rẽ ở hàng rào áo ngực (Bra Fence) để vào Cardrona Distillery. Vậy hàng rào áo ngực đó là thế nào, Megan? Sáng nay tôi có xem trên wiki, tôi nghĩ đây là một hàng rào mới, vì hàng rào gốc đã quyên được khoảng 10.000 đô để nâng cao nhận thức về ung thư vú, rồi sau đó bị dỡ bỏ. Nên tôi phải kiểm tra lại xem nó trông thế nào. Có thể đây là hàng rào mới vì giờ nó nằm trên đất tư nhân, trước đây là đất công. Nhưng đúng là có hàng nghìn chiếc áo ngực được buộc vào hàng rào đó, và có một tấm biển lớn ở đó để gây quỹ. Cảm ơn bạn rất nhiều vì bài blog này. Nếu bạn định đi theo hướng đó, Megan có một hành trình rất hay cho bạn, hãy vào bloggeratlarge.com.",
+    "q": [
+      {
+        "q": "Megan travelled from Queenstown to Wanaka in a car.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Megan nói rõ cô đã tạo một hành trình lái xe (\"I created a loop\") vòng từ Queenstown qua nhiều điểm (Shotover Jet, Arrowtown, đèo Crown Range, khách sạn Cardrona...) rồi đến Wanaka, toàn bộ hành trình được thực hiện bằng ô tô — xác nhận cô đã đi từ Queenstown đến Wanaka bằng xe hơi.\n\nPhân tích từng lựa chọn: \"False\" sai vì toàn bộ nội dung bài nói đều mô tả một chuyến lái xe cụ thể qua từng điểm dừng trên đường, không có chi tiết nào cho thấy cô dùng phương tiện khác (như máy bay hay xe buýt) để di chuyển giữa hai thị trấn này.\n\nDịch: \"Megan đã đi từ Queenstown đến Wanaka bằng ô tô.\" — Đúng."
+      },
+      {
+        "q": "There are different things to see at Wanaka.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Trên hành trình tới Wanaka, Megan kể ra rất nhiều điểm tham quan đa dạng: khách sạn/quán rượu lịch sử Cardrona xây từ 1863, khu phố nhỏ với nhiều cửa hàng và phòng tranh mới mọc lên, khu trượt tuyết Cardrona, xưởng chưng cất rượu Cardrona Distillery có nếm gin/whisky, và cả hàng rào áo ngực (Bra Fence) nổi tiếng — cho thấy rõ ràng có nhiều điều khác nhau để xem và trải nghiệm trong khu vực này.\n\nPhân tích từng lựa chọn: \"False\" sai vì nội dung liệt kê ít nhất 5-6 điểm tham quan khác nhau về loại hình (lịch sử, ẩm thực, thể thao mùa đông, rượu, biểu tượng văn hóa), hoàn toàn trái ngược với ý cho rằng không có gì đa dạng để xem.\n\nDịch: \"Có nhiều điều khác nhau để xem ở khu vực Wanaka.\" — Đúng."
+      }
+    ],
+    "audio": "audio/l5_F0007.m4a",
+    "meta": {
+      "bai": 86,
+      "part": "Part 1",
+      "de_goc": "HSG 9 Nghệ An (bảng B) 2020-2021",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0008",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Nghệ An (bảng B) 2020-2021 · Part 3",
+    "script": "Hello, I'm Sarah Robinson and I'm going to talk to you about freediving. Today, freediving is an extreme sport which is very popular all around the world. However, the origins of freediving go a long way back in history, about 4000 years in fact, when people used to dive for pearls and to catch fish to eat. So, what is modern freediving exactly? Also called breath hold or apnea, it is the art of diving without any breathing equipment. It's a sport which sets records for the deepest dive and the longest time somebody holds their breath. There are a lot of talented freedivers, but one of the world's most successful and most popular is Tanya Streeter. Tanya grew up in Grand Cayman, an island in the Caribbean Sea, so of course, she spent a lot of her childhood snorkelling and looking at the fish and other sea life. She used to love diving as deep as possible, looking for rocks and shells. Then, in 1997, Tanya did an introductory class on freediving. She found out that she was really good so decided to carry on with it. Within months, she started to enter competitions. In 1998, she set the World Women's No Limits Record with a dive of 113 meters off the coast of the Cayman Islands. She went on to set many more records after that. Although freediving is a really exciting sport, it can also be very dangerous. Not breathing for a very long time can cause damage to your brain. Freedivers have to learn the right breathing techniques, but they also have to be extremely physically fit. Most freedivers have a very hard training schedule. Tanya, for example, spends two hours every day either running or riding a bike. She then dives and swims in the pool for another three hours. Of course, if you want to take up freediving, I'm not suggesting you take it quite so seriously at first. You may not ever want to enter any competitions, and you certainly don't have to start off in the sea. The first thing you should do is to have professional classes to learn about safety. You'll need to find a swimming pool that offers these. You should also get as fit as possible. You'll then find out that freediving is a really wonderful way to experience the underwater world.",
+    "script_vi": "Xin chào, tôi là Sarah Robinson và tôi sẽ nói chuyện với các bạn về môn lặn tự do (freediving). Ngày nay, freediving là một môn thể thao mạo hiểm rất phổ biến trên toàn thế giới. Tuy nhiên, nguồn gốc của freediving đã có từ rất lâu trong lịch sử, khoảng 4000 năm trước, khi con người từng lặn để tìm ngọc trai và bắt cá để ăn. Vậy freediving hiện đại thực chất là gì? Còn được gọi là \"nín thở\" hay \"apnea\", đây là nghệ thuật lặn mà không cần bất kỳ thiết bị thở nào. Đây là môn thể thao lập kỷ lục về độ sâu lặn và thời gian nín thở lâu nhất. Có rất nhiều vận động viên freediving tài năng, nhưng một trong những người thành công và nổi tiếng nhất thế giới là Tanya Streeter. Tanya lớn lên ở Grand Cayman, một hòn đảo thuộc biển Caribbean, vì vậy cô đã dành phần lớn tuổi thơ để lặn snorkelling và ngắm cá cùng các sinh vật biển khác. Cô từng rất thích lặn càng sâu càng tốt để tìm đá và vỏ sò. Sau đó, vào năm 1997, Tanya tham gia một lớp học nhập môn về freediving. Cô nhận ra mình thực sự giỏi nên quyết định tiếp tục theo đuổi. Chỉ trong vài tháng, cô bắt đầu tham gia các cuộc thi. Năm 1998, cô lập kỷ lục Thế giới Nữ hạng No Limits với cú lặn sâu 113 mét ngoài khơi quần đảo Cayman. Sau đó cô còn lập thêm nhiều kỷ lục khác. Dù freediving là một môn thể thao rất thú vị, nó cũng có thể rất nguy hiểm. Việc không thở trong thời gian dài có thể gây tổn thương não. Người lặn tự do phải học đúng kỹ thuật thở, đồng thời cũng cần có thể lực cực kỳ tốt. Hầu hết các vận động viên freediving đều có lịch tập luyện rất khắc nghiệt. Ví dụ như Tanya, mỗi ngày cô dành hai giờ để chạy bộ hoặc đạp xe, sau đó lặn và bơi trong hồ bơi thêm ba giờ nữa. Tất nhiên, nếu bạn muốn bắt đầu tập freediving, tôi không gợi ý bạn phải nghiêm túc như vậy ngay từ đầu. Bạn không nhất thiết phải tham gia thi đấu, và chắc chắn không cần bắt đầu ngay ngoài biển. Việc đầu tiên nên làm là tham gia các lớp học chuyên nghiệp để tìm hiểu về an toàn. Bạn sẽ cần tìm một hồ bơi có dạy khóa học này. Bạn cũng nên rèn luyện thể lực càng tốt càng hay. Rồi bạn sẽ thấy freediving thực sự là một cách tuyệt vời để khám phá thế giới dưới nước.",
+    "q": [
+      {
+        "q": "What does Sarah say about the history of free-diving?",
+        "o": [
+          "It has always been an extreme sport.",
+          "It was once a way of finding food.",
+          "It's less than four hundred years old."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"It was once a way of finding food.\" Giải thích: Sarah nói nguồn gốc của freediving có từ khoảng 4000 năm trước, khi con người lặn để tìm ngọc trai và bắt cá để ăn (\"people used to dive for pearls and to catch fish to eat\") — tức là ban đầu nó là một cách để kiếm thức ăn, không phải thể thao.\n\nPhân tích từng lựa chọn: \"It has always been an extreme sport\" sai vì Sarah nói rõ freediving CHỈ LÀ môn thể thao mạo hiểm ở hiện tại (\"Today, freediving is an extreme sport\"), còn trong lịch sử nó mang mục đích sinh tồn khác hẳn. \"It's less than four hundred years old\" sai hoàn toàn về số liệu, vì bài nói nó có lịch sử khoảng 4000 năm, không phải dưới 400 năm.\n\nDịch: \"Sarah nói gì về lịch sử của môn lặn tự do? Nó từng là một cách để tìm kiếm thức ăn.\""
+      },
+      {
+        "q": "What does Sarah say about free-diving today?",
+        "o": [
+          "It requires special equipment.",
+          "It's non-competitive.",
+          "It has several different names."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"It has several different names.\" Giải thích: Sarah nói freediving hiện đại còn được gọi là \"breath hold\" hoặc \"apnea\" (\"Also called breath hold or apnea\") — cho thấy môn thể thao này có nhiều tên gọi khác nhau.\n\nPhân tích từng lựa chọn: \"It requires special equipment\" sai vì định nghĩa chính của freediving là lặn KHÔNG dùng bất kỳ thiết bị thở nào (\"the art of diving without any breathing equipment\"). \"It's non-competitive\" sai vì bài nói rõ đây là môn lập kỷ lục về độ sâu và thời gian nín thở, và sau đó Tanya cũng tham gia nhiều cuộc thi đấu — cho thấy nó hoàn toàn có tính cạnh tranh.\n\nDịch: \"Sarah nói gì về môn lặn tự do ngày nay? Nó có nhiều tên gọi khác nhau.\""
+      },
+      {
+        "q": "Tanya Streeter grew up __________.",
+        "o": [
+          "in a poor fishing village",
+          "in a mountainous area",
+          "on an island in the Caribbean Sea"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"on an island in the Caribbean Sea\". Giải thích: Bài nói rõ \"Tanya grew up in Grand Cayman, an island in the Caribbean Sea\" — Tanya lớn lên ở Grand Cayman, một hòn đảo thuộc biển Caribbean.\n\nPhân tích từng lựa chọn: \"in a poor fishing village\" sai vì không có chi tiết nào nói nơi cô lớn lên là một làng chài nghèo; bài chỉ nói đó là một hòn đảo ở Caribbean. \"in a mountainous area\" sai hoàn toàn, vì một hòn đảo biển Caribbean như Grand Cayman không được mô tả là vùng núi, và nội dung bài hoàn toàn xoay quanh biển (snorkelling, lặn tìm đá và vỏ sò).\n\nDịch: \"Tanya Streeter lớn lên trên một hòn đảo thuộc biển Caribbean.\""
+      },
+      {
+        "q": "How did Tanya Streeter spend a lot of her childhood?",
+        "o": [
+          "training to be a diver",
+          "sailing and fishing",
+          "playing in the sea"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"playing in the sea\". Giải thích: Bài nói Tanya \"spent a lot of her childhood snorkelling and looking at the fish and other sea life\" và thích \"diving as deep as possible, looking for rocks and shells\" — đây là những hoạt động vui chơi, khám phá dưới biển mang tính giải trí thời thơ ấu, không phải huấn luyện bài bản.\n\nPhân tích từng lựa chọn: \"training to be a diver\" sai vì việc huấn luyện bài bản chỉ bắt đầu từ năm 1997 khi cô tham gia lớp học nhập môn, tức là sau tuổi thơ, không phải trong suốt thời thơ ấu. \"sailing and fishing\" không được nhắc đến; bài chỉ nói đến snorkelling và lặn tìm đá/vỏ sò, không có hoạt động chèo thuyền buồm hay câu cá.\n\nDịch: \"Tanya Streeter đã dành phần lớn tuổi thơ của mình để vui chơi dưới biển.\""
+      },
+      {
+        "q": "Tanya Streeter liked diving as deep as possible looking for __________.",
+        "o": [
+          "rocks and shells",
+          "fish and rocks",
+          "rocks and shrimps"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"rocks and shells\". Giải thích: Bài nói nguyên văn \"She used to love diving as deep as possible, looking for rocks and shells\" — Tanya thích lặn càng sâu càng tốt để tìm đá và vỏ sò.\n\nPhân tích từng lựa chọn: \"fish and rocks\" sai vì tuy cá có được nhắc đến ở phần snorkelling trước đó, nhưng hoạt động \"lặn sâu để tìm\" cụ thể lại gắn với đá VÀ VỎ SÒ, không phải đá và cá. \"rocks and shrimps\" sai vì \"shrimps\" (tôm) không hề được nhắc đến trong toàn bộ bài nói.\n\nDịch: \"Tanya Streeter thích lặn càng sâu càng tốt để tìm đá và vỏ sò.\""
+      },
+      {
+        "q": "Tanya did an introductory class on free diving in __________.",
+        "o": [
+          "1997",
+          "1897",
+          "1797"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"1997\". Giải thích: Bài nói rõ \"in 1997, Tanya did an introductory class on freediving\" — Tanya tham gia lớp học nhập môn về freediving vào năm 1997.\n\nPhân tích từng lựa chọn: \"1897\" và \"1797\" đều sai vì đây chỉ là các mốc thời gian na ná về mặt chữ số (nghe gần giống \"1997\") nhưng không khớp với năm thực tế được nêu trong bài; các mốc này còn quá xa trong quá khứ để phù hợp với tiểu sử của một vận động viên đương đại như Tanya.\n\nDịch: \"Tanya đã tham gia một lớp học nhập môn về lặn tự do vào năm 1997.\""
+      },
+      {
+        "q": "Tanya realized she was a talented free-diver after __________.",
+        "o": [
+          "she'd entered her first free-diving competition",
+          "she'd had one lesson in free-diving",
+          "she'd been doing it for a while"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"she'd had one lesson in free-diving\". Giải thích: Bài nói Tanya tham gia MỘT lớp học nhập môn (\"did an introductory class\"), và ngay sau đó \"she found out that she was really good so decided to carry on with it\" — tức là cô nhận ra mình có tài ngay sau buổi học đầu tiên đó, rồi mới quyết định tiếp tục và sau đó vài tháng mới bắt đầu thi đấu.\n\nPhân tích từng lựa chọn: \"she'd entered her first free-diving competition\" sai vì theo trình tự trong bài, việc nhận ra tài năng xảy ra TRƯỚC khi cô thi đấu, dẫn đến việc cô mới quyết định thi đấu, không phải ngược lại. \"she'd been doing it for a while\" sai vì bài nhấn mạnh cô nhận ra tài năng rất nhanh, chỉ sau một lớp học, không phải sau một thời gian dài luyện tập.\n\nDịch: \"Tanya nhận ra mình có tài năng lặn tự do ngay sau khi cô học một buổi học về môn này.\""
+      },
+      {
+        "q": "Not breathing for a long time can cause damage to your __________.",
+        "o": [
+          "lung",
+          "brain",
+          "heart"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"brain\". Giải thích: Bài nói nguyên văn \"Not breathing for a very long time can cause damage to your brain\" — không thở trong thời gian dài có thể gây tổn thương não.\n\nPhân tích từng lựa chọn: \"lung\" (phổi) và \"heart\" (tim) đều không được nhắc đến trong bài liên quan đến tác hại của việc nín thở lâu; mặc dù nghe có vẻ hợp lý về mặt y học thông thường, bài chỉ xác nhận cụ thể bộ phận bị ảnh hưởng là não.\n\nDịch: \"Việc không thở trong thời gian dài có thể gây tổn thương não.\""
+      },
+      {
+        "q": "How does Tanya train?",
+        "o": [
+          "She exercises for five hours every day.",
+          "She swims in the sea every day.",
+          "She goes running every day."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"She exercises for five hours every day.\" Giải thích: Bài nói Tanya \"spends two hours every day either running or riding a bike. She then dives and swims in the pool for another three hours\" — tổng cộng cô tập luyện 2 giờ (chạy/đạp xe) cộng thêm 3 giờ (lặn/bơi) mỗi ngày, tức là 5 giờ mỗi ngày.\n\nPhân tích từng lựa chọn: \"She goes running every day\" chỉ đúng một phần (vì cô có thể chạy HOẶC đạp xe, không nhất thiết luôn chạy), và bỏ sót phần lớn thời lượng tập luyện (3 giờ lặn/bơi). \"She swims in the sea every day\" sai vì bài nói cô bơi/lặn trong HỒ BƠI (\"swims in the pool\"), không phải ngoài biển.\n\nDịch: \"Tanya tập luyện như thế nào? Cô ấy tập thể dục 5 giờ mỗi ngày.\""
+      },
+      {
+        "q": "What advice about free-diving does Sarah give to beginners?",
+        "o": [
+          "Practise in the sea whenever possible.",
+          "Take proper lessons.",
+          "Enter as many competitions as you can."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"Take proper lessons.\" Giải thích: Sarah khuyên \"The first thing you should do is to have professional classes to learn about safety\" — việc đầu tiên người mới nên làm là tham gia các lớp học chuyên nghiệp để học về an toàn.\n\nPhân tích từng lựa chọn: \"Practise in the sea whenever possible\" sai vì Sarah nói rõ người mới \"certainly don't have to start off in the sea\" — không cần bắt đầu tập ngay ngoài biển. \"Enter as many competitions as you can\" sai vì Sarah nói người mới \"may not ever want to enter any competitions\" — không nhất thiết phải thi đấu, và đây không phải lời khuyên của cô cho người mới bắt đầu.\n\nDịch: \"Lời khuyên của Sarah cho người mới bắt đầu môn lặn tự do là gì? Hãy tham gia các khóa học bài bản.\""
+      }
+    ],
+    "audio": "audio/l5_F0008.m4a",
+    "meta": {
+      "bai": 86,
+      "part": "Part 3",
+      "de_goc": "HSG 9 Nghệ An (bảng B) 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0009",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Quảng Ninh (bảng B) 2020-2021 · Part 3",
+    "script": "We've also got a great entertainment program lined up for you, starting tonight with our welcoming party. We have a top band lined up for your entertainment, but I'm not allowed to say who they are. All I can say is that I am sure you will not be disappointed. So come along to Blackmore Hall at 9 o'clock this evening to get your university experience off to a flying start. Just one point. I'm afraid this event is limited to freshers only. Because of space restrictions, you can't bring a friend tonight. Sorry about that. There's more fun and games on Monday in the Cotswold Theatre here on campus. We have booked two of the cleverest comedians in the country, Paul Frazier and Jenny Brown, for a three hour show. Paul has assured us that he and Jenny have packed the show with new material, and as they always get rave reviews for their shows, I think we can look forward to an evening of great entertainment. That's in the Cotswold Theatre on Monday evening at 7.30. Moving along a bit, on Thursday there is an important date for your diaries. This is the official Freshers Opening Ceremony when the dean welcomes you to Upton University. So remember, Thursday the 18th from 2.30 to 3.30 in Blackmore Hall. You certainly should go to this one, and by the way, light refreshments will be available. At the end of the week on Saturday, you have the chance to dress up in your smartest evening wear for the official Freshers Ball. Actually, although it's called a ball, it is quite a relaxed affair, so we are more than happy if you turn up wearing jeans and a t-shirt. The important thing is to relax and enjoy yourselves. Time and place are the same as for this evening's party. Blackmore Hall from 9 in the evening to 3 o'clock in the morning. Right, I think I've covered the most important and exciting events we have lined up for you, but there will be plenty of other things going on throughout the week. So remember to check the notice board in the entrance lobby regularly. Enjoy the rest of the day, and I look forward to meeting as many of you as possible this evening at the welcoming party.",
+    "script_vi": "Chúng tôi cũng đã chuẩn bị một chương trình giải trí tuyệt vời cho các bạn, bắt đầu ngay tối nay với buổi tiệc chào mừng. Chúng tôi đã mời được một ban nhạc hàng đầu để biểu diễn, nhưng tôi không được phép tiết lộ đó là ai. Tôi chỉ có thể nói rằng chắc chắn các bạn sẽ không thất vọng. Vậy hãy đến Hội trường Blackmore lúc 9 giờ tối nay để khởi đầu trải nghiệm đại học của mình thật bùng nổ. Chỉ có một điều cần lưu ý: sự kiện này chỉ dành riêng cho tân sinh viên thôi. Vì giới hạn về chỗ ngồi, tối nay các bạn không thể dẫn bạn bè đi cùng. Rất tiếc về điều đó. Vào thứ Hai sẽ có thêm nhiều trò vui tại Nhà hát Cotswold ngay trong khuôn viên trường. Chúng tôi đã mời được hai diễn viên hài thông minh nhất cả nước, Paul Frazier và Jenny Brown, cho một buổi diễn kéo dài ba tiếng. Paul đảm bảo rằng anh và Jenny đã chuẩn bị toàn bộ chương trình với những tiết mục hoàn toàn mới, và vì họ luôn nhận được đánh giá xuất sắc cho các buổi diễn của mình, tôi nghĩ chúng ta có thể mong chờ một buổi tối giải trí tuyệt vời. Buổi diễn đó sẽ diễn ra tại Nhà hát Cotswold vào tối thứ Hai lúc 7 giờ 30. Tiếp theo, vào thứ Năm có một ngày quan trọng các bạn cần ghi nhớ. Đó là Lễ Khai giảng chính thức dành cho tân sinh viên, khi hiệu trưởng chào đón các bạn đến với Đại học Upton. Vậy hãy nhớ: thứ Năm ngày 18, từ 2 giờ 30 đến 3 giờ 30 tại Hội trường Blackmore. Các bạn chắc chắn nên tham dự sự kiện này, và tiện thể, sẽ có đồ ăn nhẹ được phục vụ. Vào cuối tuần, thứ Bảy, các bạn sẽ có cơ hội diện những bộ trang phục dạ hội đẹp nhất cho Dạ hội Tân sinh viên chính thức. Thực ra, dù được gọi là \"dạ hội\" nhưng đây là một sự kiện khá thoải mái, nên chúng tôi hoàn toàn vui vẻ nếu các bạn mặc quần jean và áo phông đến dự. Điều quan trọng là thư giãn và tận hưởng. Thời gian và địa điểm giống như buổi tiệc tối nay: Hội trường Blackmore, từ 9 giờ tối đến 3 giờ sáng. Được rồi, tôi nghĩ tôi đã giới thiệu những sự kiện quan trọng và thú vị nhất đã lên lịch cho các bạn, nhưng sẽ còn rất nhiều hoạt động khác diễn ra suốt tuần. Vì vậy hãy nhớ thường xuyên kiểm tra bảng thông báo ở sảnh vào. Chúc các bạn có một ngày tốt lành, và tôi mong được gặp càng nhiều bạn càng tốt tại buổi tiệc chào mừng tối nay.",
+    "q": [
+      {
+        "q": "Sally cannot reveal the name of the band for the first party.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Người nói nói rõ \"We have a top band lined up for your entertainment, but I'm not allowed to say who they are\" — cô không được phép tiết lộ tên ban nhạc sẽ biểu diễn tại buổi tiệc chào mừng tối nay.\n\nPhân tích từng lựa chọn: \"False\" sai vì câu nói trên khẳng định trực tiếp và rõ ràng rằng cô không được phép nói tên ban nhạc, không có chi tiết nào mâu thuẫn với điều này trong toàn bộ đoạn.\n\nDịch: \"Sally không thể tiết lộ tên ban nhạc cho buổi tiệc đầu tiên.\" — Đúng."
+      },
+      {
+        "q": "This event is for all students.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Người nói nói rõ \"I'm afraid this event is limited to freshers only\" — buổi tiệc chào mừng này CHỈ dành cho tân sinh viên (freshers), không phải cho tất cả sinh viên.\n\nPhân tích từng lựa chọn: \"True\" sai vì ngược lại hoàn toàn với thông tin trong bài: sự kiện bị giới hạn chỉ cho freshers, và thậm chí các bạn còn không được phép dẫn bạn bè đi cùng (\"you can't bring a friend tonight\") vì lý do không gian có hạn.\n\nDịch: \"Sự kiện này dành cho tất cả sinh viên.\" — Sai."
+      },
+      {
+        "q": "There will be a concert in the Cotswold Theatre on Monday.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Sự kiện tại Nhà hát Cotswold vào thứ Hai là một buổi diễn hài kịch với hai diễn viên hài Paul Frazier và Jenny Brown (\"We have booked two of the cleverest comedians in the country... for a three hour show\"), không phải một buổi hòa nhạc (concert).\n\nPhân tích từng lựa chọn: \"True\" sai vì nhầm lẫn giữa \"buổi diễn hài\" (comedy show) với \"buổi hòa nhạc\" (concert) — bài không hề nhắc đến âm nhạc hay ban nhạc nào biểu diễn vào thứ Hai, chỉ có hai diễn viên hài.\n\nDịch: \"Sẽ có một buổi hòa nhạc tại Nhà hát Cotswold vào thứ Hai.\" — Sai, đó là buổi diễn hài kịch."
+      },
+      {
+        "q": "There is an important event on Thursday.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Người nói nhấn mạnh \"on Thursday there is an important date for your diaries. This is the official Freshers Opening Ceremony\" — Lễ Khai giảng chính thức dành cho tân sinh viên diễn ra vào thứ Năm, được mô tả là một ngày quan trọng cần ghi nhớ.\n\nPhân tích từng lựa chọn: \"False\" sai vì bài nói trực tiếp và nhấn mạnh tầm quan trọng của sự kiện này (\"You certainly should go to this one\"), không có gì mâu thuẫn với việc đây là một sự kiện quan trọng.\n\nDịch: \"Có một sự kiện quan trọng vào thứ Năm.\" — Đúng."
+      },
+      {
+        "q": "There is no formal dress code for the Freshers' Ball.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Người nói nói rõ dù được gọi là \"ball\" (dạ hội) nhưng đây là một sự kiện khá thoải mái, và ban tổ chức hoàn toàn vui vẻ nếu sinh viên mặc quần jean và áo phông (\"we are more than happy if you turn up wearing jeans and a t-shirt\") — tức là không có quy định trang phục trang trọng bắt buộc.\n\nPhân tích từng lựa chọn: \"False\" sai vì ngược với nội dung bài: mặc dù câu đầu có nhắc đến việc mặc \"smartest evening wear\", ngay sau đó người nói làm rõ thực tế không bắt buộc phải ăn mặc trang trọng, trang phục thoải mái như jeans/t-shirt vẫn được chấp nhận.\n\nDịch: \"Không có quy định trang phục trang trọng bắt buộc cho Dạ hội Tân sinh viên.\" — Đúng."
+      }
+    ],
+    "audio": "audio/l5_F0009.m4a",
+    "meta": {
+      "bai": 88,
+      "part": "Part 3",
+      "de_goc": "HSG 9 Quảng Ninh (bảng B) 2020-2021",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0010",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Thái Nguyên 2020-2021 · Part 1",
+    "script": "Hi, young lady. How may I help you? Well, yeah, I'm looking for a Father's Day gift. Okay, how about getting your father a new wallet? Hmm, how much is that wallet? Uh, which one? The black one. Oh, it's only $40.95. Huh? That's too expensive for me. Do you have a cheaper one? Hmm, how about this brown leather one? Hmm, I don't think my father would like the design on the outside, and it doesn't have a place to put pictures. How much is it anyway? It's $25.99. Hmm, I don't have that much money. Okay, how much money do you have to spend? I'm not sure. Probably about $10 or so. I've been helping my mom around the house for the past week to earn some money. This is all I have. Hmm, how about this tie? That's real pretty, but the price tag says $13.99, and I know I don't have that much money. Well, let's just say the tie went on sale. How about $5? What do you say? Oh, thanks. I'll take it.",
+    "script_vi": "Chào cô bé. Tôi có thể giúp gì cho em? Dạ vâng, em đang tìm một món quà cho ngày của Cha. Được rồi, sao em không mua cho bố em một chiếc ví mới? Hừm, chiếc ví đó giá bao nhiêu ạ? À, chiếc nào? Chiếc màu đen ạ. À, chỉ 40.95 đô thôi. Hả? Vậy thì đắt quá với em. Cô có cái nào rẻ hơn không? Hừm, vậy còn chiếc ví da màu nâu này thì sao? Hừm, em nghĩ bố em sẽ không thích kiểu dáng bên ngoài của nó, với lại nó không có chỗ để ảnh. Dù sao thì giá bao nhiêu ạ? Nó giá 25.99 đô. Hừm, em không có nhiều tiền đến vậy. Được rồi, vậy em có bao nhiêu tiền để tiêu? Em không chắc nữa. Có lẽ khoảng 10 đô gì đó. Em đã giúp mẹ việc nhà cả tuần nay để kiếm thêm tiền. Đây là tất cả số tiền em có. Hừm, vậy còn chiếc cà vạt này thì sao? Cái đó đẹp thật đấy, nhưng giá ghi trên nhãn là 13.99 đô, và em biết là mình không có đủ số tiền đó. Thôi được, cứ coi như chiếc cà vạt đang được giảm giá đi. 5 đô nhé? Em thấy sao? Ồ, cảm ơn cô. Em sẽ lấy nó ạ.",
+    "q": [
+      {
+        "q": "What is the girl shopping for?",
+        "o": [
+          "a present for her mother",
+          "a present for her brother",
+          "a present for her father"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"a present for her father\". Giải thích: Ngay từ đầu cô bé nói \"I'm looking for a Father's Day gift\" — cô đang tìm một món quà cho Ngày của Cha, tức là món quà dành cho bố.\n\nPhân tích từng lựa chọn: \"a present for her mother\" sai vì người bán hàng chỉ gợi ý mua ví, cà vạt — đều là quà cho nam giới, và cô bé nhắc đến việc giúp MẸ làm việc nhà để kiếm tiền mua quà, chứ không phải mua quà CHO mẹ. \"a present for her brother\" không được nhắc đến; toàn bộ cuộc hội thoại chỉ xoay quanh \"Father's Day gift\".\n\nDịch: \"Cô bé đang mua sắm quà gì? Một món quà cho bố của cô ấy.\""
+      },
+      {
+        "q": "How much is the black wallet?",
+        "o": [
+          "$49.95",
+          "$40.95",
+          "$44.95"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"$40.95\". Giải thích: Người bán hàng nói rõ về chiếc ví màu đen: \"Oh, it's only $40.95\" — giá của chiếc ví đó là 40.95 đô.\n\nPhân tích từng lựa chọn: \"$49.95\" và \"$44.95\" đều sai, đây là các con số có cách phát âm gần giống \"$40.95\" (dễ gây nhầm lẫn khi nghe) nhưng không phải con số chính xác được nói trong bài.\n\nDịch: \"Chiếc ví màu đen giá bao nhiêu? 40.95 đô la.\""
+      },
+      {
+        "q": "Why doesn't the girl like the brown wallet?",
+        "o": [
+          "There isn't a place to put pictures.",
+          "It's too big and heavy.",
+          "She doesn't like the color."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"There isn't a place to put pictures.\" Giải thích: Cô bé nói về chiếc ví da màu nâu: \"I don't think my father would like the design on the outside, and it doesn't have a place to put pictures\" — một trong hai lý do rõ ràng được nêu là chiếc ví không có chỗ để đựng ảnh.\n\nPhân tích từng lựa chọn: \"It's too big and heavy\" không được nhắc đến trong bài, cô bé không nói gì về kích thước hay trọng lượng của ví. \"She doesn't like the color\" cũng không chính xác — vấn đề cô nêu là \"kiểu dáng/thiết kế bên ngoài\" (design) chứ không phải riêng màu sắc, và lý do được xác nhận rõ ràng nhất trong đáp án là thiếu chỗ để ảnh.\n\nDịch: \"Tại sao cô bé không thích chiếc ví màu nâu? Vì nó không có chỗ để đựng ảnh.\""
+      },
+      {
+        "q": "About how much does the girl have to spend?",
+        "o": [
+          "$5.00",
+          "$10.00",
+          "$13.00"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"$10.00\". Giải thích: Khi được hỏi có bao nhiêu tiền để tiêu, cô bé trả lời \"Probably about $10 or so\" — cô có khoảng 10 đô la.\n\nPhân tích từng lựa chọn: \"$5.00\" sai vì đó là mức giá GIẢM GIÁ cuối cùng mà người bán đề nghị cho chiếc cà vạt, không phải số tiền cô bé có sẵn. \"$13.00\" sai vì đó gần với giá gốc (chưa giảm) của chiếc cà vạt ($13.99), không phải số tiền cô bé có.\n\nDịch: \"Cô bé có khoảng bao nhiêu tiền để tiêu? Khoảng 10 đô la.\""
+      },
+      {
+        "q": "What does the girl decide to buy?",
+        "o": [
+          "a pair of tights",
+          "a belt",
+          "a tie"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"a tie\". Giải thích: Cuối cùng người bán giảm giá chiếc cà vạt xuống còn $5, và cô bé đồng ý: \"Oh, thanks. I'll take it\" — ngay sau khi người bán đề nghị giá $5 cho chiếc cà vạt (tie).\n\nPhân tích từng lựa chọn: \"a pair of tights\" (quần tất) và \"a belt\" (thắt lưng) đều không được nhắc đến trong toàn bộ cuộc hội thoại; các món hàng được đề cập chỉ gồm ví (wallet) và cà vạt (tie), và cô bé đã chọn mua cà vạt.\n\nDịch: \"Cô bé quyết định mua gì? Một chiếc cà vạt.\""
+      }
+    ],
+    "audio": "audio/l5_F0010.m4a",
+    "meta": {
+      "bai": 89,
+      "part": "Part 1",
+      "de_goc": "HSG 9 Thái Nguyên 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0011",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Quảng Nam 2020-2021 · Part 2",
+    "script": "So, Lindsay, what about your dreams? What did you want to be when you were 10 years old? When I was 10 years old, I wasn't very realistic, but I knew I wanted to be very powerful. So I thought the dream job would be Wonder Woman. She can fly anywhere. She has the powers to do good and to help everyone. And she's very badass. So I wanted to be just like her. Unfortunately, it didn't come true, as I'm not Wonder Woman right now. No, I can see that, but it seems like you had a good imagination as a kid. But I guess that probably changed as you got older. What about when you were 15? Well, then when I was 15, I still wanted to be very powerful and very strong, but I had more realistic idea of what I wanted to be. But I still didn't know a lot about the world. So I just wanted to be a very powerful businesswoman. I had no idea what kind of business and I had no idea what that actually meant, but I wanted to wear all black suit and have a briefcase and go to work in a nice office and drive a nice car and do something that was very powerful. But I had no idea really what a powerful businesswoman does. Oh, well, that seems like a pretty good dream for a 15-year-old. But I guess you probably had a better idea when you were 20. So what about then? So when I was 20, then I still wanted to be powerful and strong. I guess you can see the common theme here. But then I had even more realistic idea of actual real professions. So at that time, I was quite social. I really enjoyed going to parties and I was living in New York at the time. So I thought the perfect job for me would be a public relations specialist. I thought I could be one of those people that plans parties or handles the PR, the publicity for celebrities. I kind of dream of maybe working for Madonna or working for a famous TV show and handling all their publicity representation. Well, that's great. It seems like you had a better idea by the time you're 20. But I guess you probably have some dreams now even. So what kind of dreams do you have now? Well then, when I was 20, I was quite egotistical. I just wanted, I only thought about myself and how I could have more money and be more powerful. But then something changed when I started traveling and seeing the world where I decided that I'd rather have a job that does something good for the world and gives back to the community and to the people. So now I'm a teacher and I really enjoy that, the idea of making a difference in people's lives. And in the future, maybe when I get older, I hope to start an animal shelter. So that when animals are left on the street or abandoned, they can come to my shelter and I can provide a happy home for them. Wow, that's a great vision for the future. Thanks.",
+    "script_vi": "Vậy Lindsay, còn những ước mơ của bạn thì sao? Hồi 10 tuổi bạn từng muốn trở thành ai? Khi tôi 10 tuổi, tôi không thực tế lắm, nhưng tôi biết mình muốn trở nên rất mạnh mẽ. Vậy nên tôi nghĩ công việc trong mơ của mình sẽ là Wonder Woman. Cô ấy có thể bay đến bất cứ đâu, có sức mạnh để làm điều tốt và giúp đỡ mọi người, và cô ấy rất ngầu. Vậy nên tôi muốn giống hệt cô ấy. Thật không may, điều đó đã không thành hiện thực, vì hiện tại tôi không phải là Wonder Woman. Đúng vậy, tôi thấy rõ điều đó, nhưng có vẻ bạn có trí tưởng tượng rất phong phú khi còn nhỏ. Nhưng tôi đoán điều đó chắc đã thay đổi khi bạn lớn hơn. Vậy còn hồi 15 tuổi thì sao? À, khi tôi 15 tuổi, tôi vẫn muốn trở nên mạnh mẽ và quyền lực, nhưng tôi đã có suy nghĩ thực tế hơn một chút về việc mình muốn làm gì. Nhưng tôi vẫn chưa hiểu nhiều về thế giới. Vậy nên tôi chỉ muốn trở thành một nữ doanh nhân thật quyền lực. Tôi không biết đó là ngành kinh doanh gì và cũng không hiểu điều đó thực sự có nghĩa là gì, nhưng tôi muốn mặc bộ vest đen, xách cặp táp, đi làm ở một văn phòng đẹp, lái một chiếc xe sang, và làm điều gì đó thật quyền lực. Nhưng tôi thực sự không biết một nữ doanh nhân quyền lực thì làm những gì. À, nghe có vẻ là một ước mơ khá hay với một cô bé 15 tuổi. Nhưng tôi đoán đến năm 20 tuổi chắc bạn đã có ý tưởng rõ ràng hơn. Vậy lúc đó thì sao? Khi tôi 20 tuổi, tôi vẫn muốn trở nên mạnh mẽ và quyền lực - chắc bạn thấy được điểm chung xuyên suốt rồi đấy. Nhưng lúc đó tôi đã có ý tưởng thực tế hơn nhiều về những ngành nghề thực sự. Lúc đó tôi khá hướng ngoại, tôi rất thích đi dự tiệc và đang sống ở New York. Vậy nên tôi nghĩ công việc hoàn hảo cho mình sẽ là chuyên viên quan hệ công chúng (PR). Tôi nghĩ mình có thể trở thành một trong những người tổ chức tiệc hoặc xử lý truyền thông, quảng bá cho người nổi tiếng. Tôi từng mơ được làm việc cho Madonna hoặc cho một chương trình truyền hình nổi tiếng và phụ trách toàn bộ mảng truyền thông, đại diện của họ. Ồ, thật tuyệt. Có vẻ bạn đã có ý tưởng tốt hơn khi 20 tuổi. Nhưng tôi đoán có lẽ bây giờ bạn vẫn có những ước mơ khác. Vậy hiện tại bạn có những ước mơ gì? À, lúc 20 tuổi tôi khá ích kỷ, tôi chỉ nghĩ cho bản thân mình, về việc làm sao để có nhiều tiền hơn và quyền lực hơn. Nhưng rồi có điều gì đó thay đổi khi tôi bắt đầu đi du lịch và nhìn ngắm thế giới, và tôi quyết định rằng mình muốn có một công việc làm điều tốt cho thế giới, đóng góp lại cho cộng đồng và con người. Vậy nên giờ tôi là một giáo viên, và tôi thực sự thích điều đó - ý tưởng tạo ra sự khác biệt trong cuộc sống của mọi người. Và trong tương lai, có thể khi tôi lớn tuổi hơn, tôi hy vọng sẽ mở một trại cứu hộ động vật, để khi những con vật bị bỏ rơi ngoài đường, chúng có thể đến trại của tôi và tôi có thể cho chúng một mái nhà hạnh phúc. Ồ, đó là một tầm nhìn tuyệt vời cho tương lai. Cảm ơn bạn.",
+    "q": [
+      {
+        "q": "Why did Lindsay want to be Wonder Woman?",
+        "o": [
+          "She can help people.",
+          "She liked Superman.",
+          "She is beautiful."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"She can help people.\" Giải thích: Lindsay nói Wonder Woman \"has the powers to do good and to help everyone\" — chính khả năng làm điều tốt và giúp đỡ mọi người là lý do Lindsay muốn trở thành Wonder Woman.\n\nPhân tích từng lựa chọn: \"She liked Superman\" sai vì Superman không hề được nhắc đến trong bài, Lindsay chỉ nói về Wonder Woman. \"She is beautiful\" sai vì lý do Lindsay nêu ra là sức mạnh và khả năng bay cùng việc giúp đỡ người khác, không phải ngoại hình; bài hoàn toàn không nhắc đến vẻ đẹp của nhân vật này.\n\nDịch: \"Tại sao Lindsay muốn trở thành Wonder Woman? Vì cô ấy có thể giúp đỡ mọi người.\""
+      },
+      {
+        "q": "Why did Lindsay want to be a businesswoman?",
+        "o": [
+          "To have a big house.",
+          "To wear black suits.",
+          "To tell people what to do."
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"To wear black suits.\" Giải thích: Lindsay nói cô muốn \"wear all black suit and have a briefcase and go to work in a nice office and drive a nice car\" — một trong những hình ảnh cụ thể cô mô tả về ước mơ này là mặc vest đen.\n\nPhân tích từng lựa chọn: \"To have a big house\" không được nhắc đến; Lindsay chỉ nói về văn phòng đẹp và xe sang, không nói về nhà cửa. \"To tell people what to do\" cũng không được đề cập — cô thừa nhận \"I had no idea what kind of business... I had no idea really what a powerful businesswoman does\", tức là cô không hề nghĩ đến việc chỉ đạo người khác, chỉ hình dung về vẻ ngoài quyền lực của công việc.\n\nDịch: \"Tại sao Lindsay muốn trở thành nữ doanh nhân? Để được mặc những bộ vest đen.\""
+      },
+      {
+        "q": "Why did Lindsay think a PR specialist would be the perfect job?",
+        "o": [
+          "She wanted to work with celebrities.",
+          "A friend could get her a job.",
+          "She liked planning parties."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"She wanted to work with celebrities.\" Giải thích: Lindsay nói cô mơ ước \"handles the PR, the publicity for celebrities\" và \"dream of maybe working for Madonna or working for a famous TV show\" — mong muốn làm việc với người nổi tiếng là lý do chính khiến cô thấy đây là công việc hoàn hảo.\n\nPhân tích từng lựa chọn: \"A friend could get her a job\" không được nhắc đến trong bài, không có chi tiết nào về việc nhờ bạn bè xin việc. \"She liked planning parties\" chỉ là MỘT khả năng cô nhắc đến thoáng qua (\"one of those people that plans parties\") trong khi lý do chính và được nhấn mạnh hơn hẳn là làm việc với người nổi tiếng (Madonna, chương trình TV nổi tiếng).\n\nDịch: \"Tại sao Lindsay nghĩ chuyên viên PR là công việc hoàn hảo? Vì cô ấy muốn làm việc với những người nổi tiếng.\""
+      },
+      {
+        "q": "What made Lindsay change her mind about being a PR specialist?",
+        "o": [
+          "She found a man and got married.",
+          "She stopped liking parties.",
+          "She wanted to help people."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"She wanted to help people.\" Giải thích: Lindsay kể rằng sau khi bắt đầu đi du lịch và nhìn ngắm thế giới, cô quyết định muốn có một công việc \"does something good for the world and gives back to the community and to the people\" — mong muốn giúp đỡ người khác là lý do khiến cô từ bỏ ước mơ làm PR để trở thành giáo viên.\n\nPhân tích từng lựa chọn: \"She found a man and got married\" không hề được nhắc đến trong bài, không có chi tiết nào về việc kết hôn. \"She stopped liking parties\" cũng không chính xác — bài không nói cô hết thích tiệc tùng, mà nói cô nhận ra mình từng \"quite egotistical\" (ích kỷ) và muốn thay đổi hướng đi sang giúp ích cho cộng đồng.\n\nDịch: \"Điều gì khiến Lindsay thay đổi ý định về việc làm chuyên viên PR? Cô ấy muốn giúp đỡ mọi người.\""
+      },
+      {
+        "q": "What does she want to do in the future?",
+        "o": [
+          "Have a lot of children.",
+          "Help homeless people.",
+          "Help homeless animals."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"Help homeless animals.\" Giải thích: Lindsay nói trong tương lai cô hy vọng sẽ mở một trại cứu hộ động vật để những con vật bị bỏ rơi trên đường có nơi trú ngụ hạnh phúc (\"I hope to start an animal shelter. So that when animals are left on the street or abandoned, they can come to my shelter\").\n\nPhân tích từng lựa chọn: \"Have a lot of children\" không được nhắc đến trong bài. \"Help homeless people\" sai vì đối tượng cụ thể Lindsay muốn giúp đỡ trong kế hoạch tương lai là ĐỘNG VẬT bị bỏ rơi, không phải người vô gia cư — dù trước đó cô có nói chung chung về việc giúp đỡ cộng đồng và con người qua nghề giáo viên hiện tại, kế hoạch TƯƠNG LAI cụ thể là trại cứu hộ động vật.\n\nDịch: \"Trong tương lai cô ấy muốn làm gì? Giúp đỡ những con vật bị bỏ rơi.\""
+      }
+    ],
+    "audio": "audio/l5_F0011.m4a",
+    "meta": {
+      "bai": 87,
+      "part": "Part 2",
+      "de_goc": "HSG 9 Quảng Nam 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0012",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Nghệ An (bảng A) 2020-2021 · Part 1",
+    "script": "Megan Singleton joins me now to talk travel. How are you, Megan? Oh, I'm very well. I'm at the Hastings Farmers Market, and I heard you say you're coming down here this afternoon. Yeah, coming down for a couple of days, school holidays, coming to see a bit of family. I do love heading to Hawkes Bay. Yes, well, it's waiting for you. Blue skies, not a breath of air. Fantastic. I will drag myself to the top of Tomato Peak a couple of times. Yes, good. Now, but more importantly, you have been, of course, down in the South Island and enjoying Central Otago. And you just got a new blog up at bloggeratlarge.com about your drive through Queenstown and Central Otago. Yeah, so I've made it like a little bit of a loop itinerary. So you could just drive from Queenstown to Wanaka in an hour. But we did it in five days. So I created a loop. So here's a tip that people need to know. If you're renting a camper van, you are probably not allowed to drive to Crown Range Road at any time of year. So just check that on your policy. So in which case you would go around past the Kawerau Bungie Jump at Gibson Valley, Cromwell and come round the Lindis Pass and do it that way. So I've set up this loop where I've done it the other way. So if you're in your own car, of course, you can leave Queenstown and go via the Shotover Jet, some pools, Arrowtown, and then up to before you get to Wanaka, on the way to Wanaka, over the Crown Range, you have to stop at the Cardrona Hotel, which was built in 1863 for the gold miners. They say it's the most photographed pub in New Zealand, probably is. And it's a gorgeous time for a lunch, get a burger, sit in the garden or sit inside by the roaring fire. And actually, since I was last there, it's really built up like a wee town around it. So opposite the pub where you used to park, it was just a big open space. There's now lots of little shops and galleries, because of course the Cardrona ski fields are right there. And then you travel further along and you'll get to the Cardrona Distillery, which does free gin tasting and whiskey tasting. Or you can do an actual tour. And that's really worth stopping. And they have a restaurant there as well. So if you don't want pub grub, that's a nice idea to do that. And of course, you turn off at the Bra Fence to get into the Cardrona distillery. So what is the deal with the Bra Fence, Megan? You know, I was on wiki this morning and I think it's a new Bra Fence, because the original Bra Fence they raised about $10,000 for breast cancer awareness, and then it got taken down. So I have to just double check what it looks like. This might be a new Bra Fence because it's now attached to a private land, before it was on public land. But yeah, look, there'd be thousands of bras tied on to the fence. And there is a big billboard there for fundraising purposes. Oh, look, and thank you very much for the blog. If you are heading down that way, Megan's got a really good itinerary there for you, so you can head to bloggeratlarge.com.",
+    "script_vi": "Megan Singleton tham gia cùng tôi để nói về du lịch. Chào Megan, bạn khỏe không? Ồ, tôi rất khỏe. Tôi đang ở chợ nông sản Hastings, và tôi nghe nói bạn sẽ xuống đây chiều nay. Đúng vậy, tôi xuống đây vài ngày, nghỉ hè của trường, đến thăm gia đình một chút. Tôi rất thích đến Hawkes Bay. Vâng, nơi đó đang chờ bạn đấy - trời xanh, không một ngọn gió. Tuyệt vời. Tôi sẽ cố leo lên đỉnh Tomato Peak vài lần. Tốt, tốt. Nhưng quan trọng hơn, gần đây bạn đã ở đảo Nam và tận hưởng vùng Central Otago. Và bạn vừa đăng một bài blog mới trên bloggeratlarge.com về chuyến lái xe qua Queenstown và Central Otago. Đúng vậy, tôi đã làm thành một hành trình vòng tròn nho nhỏ. Bạn có thể lái xe thẳng từ Queenstown đến Wanaka chỉ trong một tiếng. Nhưng chúng tôi đã đi mất năm ngày, vì tôi tạo thành một vòng khép kín. Đây là một mẹo mọi người cần biết: nếu bạn thuê xe camper van, có thể bạn sẽ không được phép lái vào đường Crown Range Road vào bất kỳ thời điểm nào trong năm - hãy kiểm tra lại hợp đồng thuê xe. Trong trường hợp đó bạn sẽ phải đi vòng qua chỗ nhảy bungee Kawerau ở Gibson Valley, Cromwell rồi vòng qua đèo Lindis. Tôi đã thiết kế hành trình theo chiều ngược lại. Nếu bạn tự lái xe riêng, bạn có thể rời Queenstown, đi qua Shotover Jet, vài hồ nước nhỏ, Arrowtown, rồi trước khi đến Wanaka, qua đèo Crown Range, bạn phải dừng ở khách sạn Cardrona, được xây năm 1863 cho thợ mỏ vàng. Người ta nói đó là quán rượu được chụp ảnh nhiều nhất New Zealand, có lẽ đúng vậy. Đây là thời điểm tuyệt vời để ăn trưa, gọi một chiếc burger, ngồi trong vườn hoặc ngồi trong nhà bên lò sưởi. Và kể từ lần tôi đến đó trước đây, khu vực xung quanh đã phát triển thành một thị trấn nhỏ. Chỗ trước đây là bãi đất trống đối diện quán rượu giờ có rất nhiều cửa hàng và phòng tranh nhỏ, vì khu trượt tuyết Cardrona ở ngay gần đó. Rồi đi tiếp bạn sẽ đến Cardrona Distillery, nơi có nếm rượu gin và whisky miễn phí, hoặc bạn có thể tham gia một tour thực sự - rất đáng để dừng chân. Họ cũng có một nhà hàng ở đó, nên nếu không muốn ăn đồ quán rượu thì đây là lựa chọn hay. Và tất nhiên, bạn rẽ ở hàng rào áo ngực (Bra Fence) để vào Cardrona Distillery. Vậy hàng rào áo ngực đó là thế nào, Megan? Sáng nay tôi có xem trên wiki, tôi nghĩ đây là một hàng rào mới, vì hàng rào gốc đã quyên được khoảng 10.000 đô để nâng cao nhận thức về ung thư vú, rồi sau đó bị dỡ bỏ. Nên tôi phải kiểm tra lại xem nó trông thế nào. Có thể đây là hàng rào mới vì giờ nó nằm trên đất tư nhân, trước đây là đất công. Nhưng đúng là có hàng nghìn chiếc áo ngực được buộc vào hàng rào đó, và có một tấm biển lớn ở đó để gây quỹ. Cảm ơn bạn rất nhiều vì bài blog này. Nếu bạn định đi theo hướng đó, Megan có một hành trình rất hay cho bạn, hãy vào bloggeratlarge.com.",
+    "q": [
+      {
+        "q": "Megan travelled from Queenstown to Wanaka in a car.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Megan nói rõ cô đã tạo một hành trình lái xe (\"I created a loop\") vòng từ Queenstown qua nhiều điểm (Shotover Jet, Arrowtown, đèo Crown Range, khách sạn Cardrona...) rồi đến Wanaka, toàn bộ hành trình được thực hiện bằng ô tô — xác nhận cô đã đi từ Queenstown đến Wanaka bằng xe hơi.\n\nPhân tích từng lựa chọn: \"False\" sai vì toàn bộ nội dung bài nói đều mô tả một chuyến lái xe cụ thể qua từng điểm dừng trên đường, không có chi tiết nào cho thấy cô dùng phương tiện khác (như máy bay hay xe buýt) để di chuyển giữa hai thị trấn này.\n\nDịch: \"Megan đã đi từ Queenstown đến Wanaka bằng ô tô.\" — Đúng."
+      },
+      {
+        "q": "There are different things to see at Wanaka.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Trên hành trình tới Wanaka, Megan kể ra rất nhiều điểm tham quan đa dạng: khách sạn/quán rượu lịch sử Cardrona xây từ 1863, khu phố nhỏ với nhiều cửa hàng và phòng tranh mới mọc lên, khu trượt tuyết Cardrona, xưởng chưng cất rượu Cardrona Distillery có nếm gin/whisky, và cả hàng rào áo ngực (Bra Fence) nổi tiếng — cho thấy rõ ràng có nhiều điều khác nhau để xem và trải nghiệm trong khu vực này.\n\nPhân tích từng lựa chọn: \"False\" sai vì nội dung liệt kê ít nhất 5-6 điểm tham quan khác nhau về loại hình (lịch sử, ẩm thực, thể thao mùa đông, rượu, biểu tượng văn hóa), hoàn toàn trái ngược với ý cho rằng không có gì đa dạng để xem.\n\nDịch: \"Có nhiều điều khác nhau để xem ở khu vực Wanaka.\" — Đúng."
+      }
+    ],
+    "audio": "audio/l5_F0012.m4a",
+    "meta": {
+      "bai": 85,
+      "part": "Part 1",
+      "de_goc": "HSG 9 Nghệ An (bảng A) 2020-2021",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0013",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Bà Rịa – Vũng Tàu 2021-2022 · Part I",
+    "script": "Jack Salter is a young Canadian who has just won the young photographer of the year competition. Jack, is that right? You started out taking photos of street signs. That's right. I've been serious about photography for about a year, maybe a year and a half. But I've been taking photos ever since I was little. I probably first picked up a camera when I was about seven and went around taking photos of street signs of all shapes and sizes. My mother tells me it was all down to my being attracted to the bright colours. I guess she's right. Can you tell me a little about the winning photograph? It was the first day of dry weather for a while and I decided to go out and play around with some new kit for my camera. I started off in my own yard. There wasn't much to photograph though until this butterfly happened to land on a large flower. And fortunately I was able to get what turned out to be the prize winning photo. Were you happy with the photograph? I was lucky actually because on the camera screen the butterfly didn't look terribly amazing. I could see that it was in a great position and the background scene was nice and clear but you couldn't see the pattern on its wings because of the size of the screen. It was only when I saw the picture on the computer that I realised how good it was. What do you think of the other photos from the competition? I've seen the work on display with mine and the standard is hard to believe. There are photos of animals and plants from all over the world and you can see the work of photographers from places as far apart as Russia and Australia. Has anything changed for you since winning the competition? That's a hard question. Before winning I'd been concentrating mainly on taking photos of people although after coming to London for the exhibition and talking to all the other photographers I intend to get more into doing shots of landscapes in different countries. Do you have any advice for young people starting out in photography? Don't make excuses. My entry was taken with an excellent camera but that's not everything. My method is just to get out there and do it and you don't have to go far to get the shot. You'll find something. You'll start to love it.",
+    "script_vi": "Jack Salter là một chàng trai người Canada vừa giành giải Nhiếp ảnh gia trẻ của năm. Jack này, có đúng là bạn bắt đầu bằng việc chụp ảnh các biển báo đường phố không? Đúng vậy. Tôi đã nghiêm túc theo đuổi nhiếp ảnh được khoảng một năm, có lẽ một năm rưỡi. Nhưng tôi đã chụp ảnh từ khi còn nhỏ. Có lẽ tôi cầm máy ảnh lần đầu khi khoảng bảy tuổi, và đi khắp nơi chụp các biển báo đường với đủ hình dạng, kích cỡ. Mẹ tôi nói đó là vì tôi bị thu hút bởi những màu sắc rực rỡ. Tôi nghĩ mẹ nói đúng. Bạn có thể kể một chút về bức ảnh đoạt giải không? Hôm đó là ngày đầu tiên trời khô ráo sau một thời gian, và tôi quyết định ra ngoài thử nghiệm một số thiết bị mới cho máy ảnh của mình. Tôi bắt đầu ngay trong sân nhà mình. Lúc đầu không có nhiều thứ để chụp, cho đến khi một con bướm đáp xuống một bông hoa lớn. Và may mắn là tôi đã chụp được bức ảnh sau này trở thành bức ảnh đoạt giải. Bạn có hài lòng với bức ảnh đó không? Thực ra tôi khá may mắn, vì trên màn hình máy ảnh, con bướm trông không có vẻ gì đặc biệt lắm. Tôi có thể thấy nó ở một vị trí đẹp và khung cảnh nền rất rõ nét, nhưng không thể thấy rõ hoa văn trên cánh bướm vì màn hình quá nhỏ. Chỉ khi xem ảnh trên máy tính tôi mới nhận ra nó đẹp đến mức nào. Bạn nghĩ sao về các bức ảnh khác trong cuộc thi? Tôi đã xem các tác phẩm được trưng bày cùng ảnh của mình, và trình độ thật khó tin. Có những bức ảnh về động vật và thực vật từ khắp nơi trên thế giới, và bạn có thể thấy tác phẩm của các nhiếp ảnh gia đến từ những nơi xa nhau như Nga và Australia. Có điều gì thay đổi với bạn kể từ khi giành giải không? Đó là một câu hỏi khó. Trước khi giành giải, tôi chủ yếu tập trung chụp ảnh con người, nhưng sau khi đến London dự triển lãm và trò chuyện với các nhiếp ảnh gia khác, tôi dự định sẽ chụp nhiều hơn các cảnh phong cảnh ở nhiều quốc gia khác nhau. Bạn có lời khuyên nào cho các bạn trẻ mới bắt đầu với nhiếp ảnh không? Đừng viện cớ. Bức ảnh dự thi của tôi được chụp bằng một chiếc máy ảnh rất tốt, nhưng đó không phải là tất cả. Cách của tôi chỉ đơn giản là ra ngoài và bắt tay vào làm, và bạn không cần phải đi đâu xa để có được bức ảnh đẹp. Bạn sẽ tìm thấy điều gì đó, và bạn sẽ bắt đầu yêu thích nó.",
+    "q": [
+      {
+        "q": "Why did Jack take photographs of street signs?",
+        "o": [
+          "He liked their different shapes.",
+          "His mother suggested it.",
+          "The colors were exciting."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"The colors were exciting.\" Giải thích: Jack nói \"My mother tells me it was all down to my being attracted to the bright colours. I guess she's right\" — lý do anh chụp biển báo đường phố là vì bị thu hút bởi màu sắc rực rỡ của chúng.\n\nPhân tích từng lựa chọn: \"His mother suggested it\" sai vì mẹ anh chỉ là người NHẬN XÉT/giải thích lý do sau này, không phải người gợi ý anh làm việc đó. \"He liked their different shapes\" không chính xác bằng; tuy Jack nói anh chụp biển báo \"of all shapes and sizes\" (đủ hình dạng kích cỡ), nhưng lý do cốt lõi được xác nhận là màu sắc, không phải hình dạng.\n\nDịch: \"Tại sao Jack chụp ảnh các biển báo đường phố? Vì màu sắc của chúng rất thú vị/rực rỡ.\""
+      },
+      {
+        "q": "Why did Jack go into his yard to take his winning photo?",
+        "o": [
+          "He wanted to be out in the sunshine.",
+          "He was looking for shots of flowers.",
+          "He was trying out some new equipment."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"He was trying out some new equipment.\" Giải thích: Jack nói \"I decided to go out and play around with some new kit for my camera. I started off in my own yard\" — anh ra sân nhà để thử nghiệm thiết bị mới cho máy ảnh của mình.\n\nPhân tích từng lựa chọn: \"He wanted to be out in the sunshine\" không chính xác bằng; tuy anh có nhắc đến \"ngày đầu tiên trời khô ráo\", đó chỉ là bối cảnh thời tiết thuận lợi, không phải LÝ DO chính khiến anh ra sân — lý do chính là thử thiết bị mới. \"He was looking for shots of flowers\" sai vì bông hoa (và con bướm đậu trên đó) chỉ là điều anh tình cờ gặp (\"There wasn't much to photograph though until this butterfly happened to land\"), không phải mục đích ban đầu khi ra sân.\n\nDịch: \"Tại sao Jack ra sân nhà để chụp bức ảnh đoạt giải? Vì anh ấy đang thử nghiệm một số thiết bị mới.\""
+      },
+      {
+        "q": "When Jack first looked at his winning photo, he felt __________.",
+        "o": [
+          "proud of how good it was",
+          "unsure how clear the detail was",
+          "worried about the background"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"unsure how clear the detail was\". Giải thích: Jack nói trên màn hình máy ảnh \"the butterfly didn't look terribly amazing... you couldn't see the pattern on its wings because of the size of the screen\" — anh không chắc chắn được liệu các chi tiết (hoa văn cánh bướm) có thực sự rõ nét hay không cho đến khi xem lại trên máy tính.\n\nPhân tích từng lựa chọn: \"proud of how good it was\" sai vì cảm giác tự hào/nhận ra ảnh đẹp chỉ đến SAU KHI xem trên máy tính (\"It was only when I saw the picture on the computer that I realised how good it was\"), không phải cảm giác đầu tiên. \"worried about the background\" sai vì anh nói rõ phần nền (background) \"was nice and clear\" — tức là anh hoàn toàn yên tâm về phần nền, vấn đề chỉ nằm ở chi tiết hoa văn cánh bướm.\n\nDịch: \"Khi Jack lần đầu xem bức ảnh đoạt giải, anh ấy cảm thấy không chắc chắn về độ rõ nét của chi tiết.\""
+      },
+      {
+        "q": "Jack was surprised by the other photos in the competition because __________.",
+        "o": [
+          "the quality was so high",
+          "the styles were so similar",
+          "the subjects were so unusual"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"the quality was so high\". Giải thích: Jack nói \"I've seen the work on display with mine and the standard is hard to believe\" — anh ngạc nhiên vì trình độ (chất lượng) của các bức ảnh khác cao đến mức khó tin.\n\nPhân tích từng lựa chọn: \"the styles were so similar\" sai vì thực tế ngược lại — các bức ảnh đến từ những nơi rất khác nhau (Nga, Australia...) với chủ đề đa dạng (động vật, thực vật), cho thấy sự ĐA DẠNG chứ không phải giống nhau. \"the subjects were so unusual\" không chính xác; Jack chỉ nói về sự đa dạng nguồn gốc địa lý của các nhiếp ảnh gia và chủ đề khá thông thường (động vật, thực vật), không nhấn mạnh rằng chủ đề kỳ lạ/bất thường.\n\nDịch: \"Jack ngạc nhiên trước các bức ảnh khác trong cuộc thi vì chất lượng của chúng rất cao.\""
+      },
+      {
+        "q": "Since winning the competition, Jack now hopes to __________.",
+        "o": [
+          "get ideas from other photographers",
+          "take more photos of people",
+          "travel to different countries"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"travel to different countries\". Giải thích: Jack nói sau khi đến London dự triển lãm và trò chuyện với các nhiếp ảnh gia khác, anh dự định sẽ chụp nhiều cảnh phong cảnh ở các quốc gia khác nhau hơn (\"I intend to get more into doing shots of landscapes in different countries\").\n\nPhân tích từng lựa chọn: \"take more photos of people\" sai vì đây là điều anh làm TRƯỚC KHI thắng giải (\"Before winning I'd been concentrating mainly on taking photos of people\"), còn từ nay anh muốn chuyển hướng sang phong cảnh ở nước ngoài. \"get ideas from other photographers\" không chính xác bằng — việc trò chuyện với các nhiếp ảnh gia khác chỉ là nguyên NHÂN khiến anh thay đổi định hướng, còn điều anh THỰC SỰ HY VỌNG làm trong tương lai là đi chụp phong cảnh ở nhiều nước.\n\nDịch: \"Kể từ khi giành giải, giờ đây Jack hy vọng sẽ đi du lịch đến nhiều quốc gia khác nhau.\""
+      },
+      {
+        "q": "Jack advises other young people interested in photography to __________.",
+        "o": [
+          "get the same type of camera as him",
+          "have the same attitude as him",
+          "photograph the same things as him"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"have the same attitude as him\". Giải thích: Jack khuyên \"Don't make excuses... My method is just to get out there and do it and you don't have to go far to get the shot\" — anh khuyên mọi người nên có cùng thái độ chủ động, không viện cớ, sẵn sàng ra ngoài và hành động như anh.\n\nPhân tích từng lựa chọn: \"get the same type of camera as him\" sai vì anh nói rõ \"My entry was taken with an excellent camera but that's not everything\" — tức là có máy ảnh tốt KHÔNG PHẢI là điều quan trọng nhất, phủ định luôn ý này. \"photograph the same things as him\" cũng sai vì anh không khuyên người khác chụp đúng chủ đề giống mình (biển báo, bướm...), mà khuyên về cách tiếp cận/thái độ chung chung, áp dụng cho bất kỳ chủ đề nào (\"You'll find something\").\n\nDịch: \"Jack khuyên các bạn trẻ yêu thích nhiếp ảnh nên có cùng thái độ như anh ấy.\""
+      }
+    ],
+    "audio": "audio/l5_F0013.m4a",
+    "meta": {
+      "bai": 90,
+      "part": "Part I",
+      "de_goc": "HSG 9 Bà Rịa – Vũng Tàu 2021-2022",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0014",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Bắc Giang 2020-2021 · Part 1",
+    "script": "I wonder if you could help me. I'm starting a course at Glenfield in a few weeks. I was just a bit worried about what facilities there will be and what I'll have to do. I'm especially interested in health and welfare stuff. Well, you can register with the University Health Centre on North Campus. And do I have to pay for that? Not to register, but if you have to get medicines, there's a prescription charge of £6.50. That's what we recommend for peace of mind, but it's not compulsory and if you don't live inside the catchment area, you can't in fact register there. Where do you live? Well, at the moment I'm staying at the Backpackers Hostel in Hill Street, but I will be moving from there shortly, somewhere nearer. Well, there's a map at the centre which shows you the area that the University practice can accept people from. It's what we call the yellow zone. If you live outside that area, you have to find another medical centre to register with. It sounds like I'll only qualify after I move. I think you might be right. Then in addition to the health centre, there's a free counselling service for all students situated on the North Campus. You don't have to register. People go there for advice on housing, workload, whatever, really. They can even arrange financial help. Hmm, is it confidential? Absolutely. I see. So it's basically a free phone line. The number, if you want to make a note, is 0900 762 5913. Fine. Well, I hope I won't need any of these. What I will want is access to some gym facilities. Right. Well, you'll find those on the South Campus in the Sports Centre. It's great, but it's not free. You have to present your student card and pay a fee of £22 to get a pass, but that will last you for the whole year.",
+    "script_vi": "Tôi không biết liệu bạn có thể giúp tôi được không. Tôi sắp bắt đầu một khóa học ở Glenfield trong vài tuần nữa. Tôi hơi lo lắng về việc sẽ có những cơ sở vật chất gì và mình cần phải làm gì. Tôi đặc biệt quan tâm đến vấn đề y tế và phúc lợi. Vâng, bạn có thể đăng ký với Trung tâm Y tế Trường ở North Campus. Tôi có phải trả tiền cho việc đó không? Đăng ký thì không mất phí, nhưng nếu bạn cần lấy thuốc, sẽ có phí kê đơn là 6.50 bảng. Đó là điều chúng tôi khuyến nghị để bạn yên tâm, nhưng không bắt buộc, và nếu bạn không sống trong khu vực được phục vụ thì thực ra bạn không thể đăng ký ở đó. Bạn sống ở đâu? À, hiện tại tôi đang ở tại Nhà nghỉ Backpackers trên phố Hill Street, nhưng tôi sẽ sớm chuyển đến một nơi gần hơn. À, có một bản đồ ở trung tâm cho biết khu vực mà phòng khám của trường có thể tiếp nhận. Đó gọi là khu vực vàng. Nếu bạn sống ngoài khu vực đó, bạn phải tìm một trung tâm y tế khác để đăng ký. Nghe có vẻ như tôi chỉ đủ điều kiện sau khi chuyển nhà. Tôi nghĩ bạn nói đúng đấy. Ngoài trung tâm y tế, còn có một dịch vụ tư vấn miễn phí cho tất cả sinh viên, đặt tại North Campus. Bạn không cần đăng ký trước. Mọi người đến đó để được tư vấn về nhà ở, khối lượng học tập, bất cứ vấn đề gì thực sự. Họ thậm chí có thể sắp xếp hỗ trợ tài chính. Dịch vụ đó có bảo mật không? Hoàn toàn bảo mật. Tôi hiểu rồi. Vậy về cơ bản đó là một đường dây điện thoại miễn phí. Số điện thoại, nếu bạn muốn ghi lại, là 0900 762 5913. Được rồi. Tôi hy vọng mình sẽ không cần đến những dịch vụ này. Điều tôi thực sự cần là được sử dụng một số cơ sở phòng gym. Được. Bạn sẽ tìm thấy chúng ở South Campus, tại Trung tâm Thể thao. Nơi đó rất tốt, nhưng không miễn phí. Bạn phải xuất trình thẻ sinh viên và trả phí 22 bảng để được cấp thẻ, nhưng thẻ đó sẽ có giá trị sử dụng trong cả năm.",
+    "q": [
+      {
+        "q": "If the student has to get medicines, there's a prescription charge of __________.",
+        "o": [
+          "£ 6.15",
+          "£ 6.50",
+          "£ 5.16",
+          "£ 5.60"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"£ 6.50\". Giải thích: Nhân viên tư vấn nói rõ \"if you have to get medicines, there's a prescription charge of £6.50\" — mức phí kê đơn thuốc là 6.50 bảng.\n\nPhân tích từng lựa chọn: \"£ 6.15\", \"£ 5.16\" và \"£ 5.60\" đều sai — đây là các con số có cách phát âm hoặc chữ số gần giống \"£6.50\" (dễ gây nhầm lẫn khi nghe do đảo vị trí chữ số) nhưng không khớp với con số chính xác được nêu trong bài.\n\nDịch: \"Nếu sinh viên cần lấy thuốc, sẽ có phí kê đơn là 6.50 bảng.\""
+      },
+      {
+        "q": "Where is the student living at the moment?",
+        "o": [
+          "at a hotel",
+          "at a hostel",
+          "in the Sport Centre",
+          "at his own apartment"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"at a hostel\". Giải thích: Sinh viên nói \"at the moment I'm staying at the Backpackers Hostel in Hill Street\" — hiện tại anh đang ở tại một nhà nghỉ tập thể (hostel).\n\nPhân tích từng lựa chọn: \"at a hotel\" sai vì \"Hostel\" (nhà nghỉ tập thể/ký túc xá) khác với \"Hotel\" (khách sạn) dù phát âm gần giống, dễ gây nhầm khi nghe. \"in the Sport Centre\" và \"at his own apartment\" đều không được nhắc đến; Trung tâm Thể thao chỉ được nói đến sau này liên quan đến phòng gym, không liên quan đến nơi ở, và sinh viên không hề nói mình có căn hộ riêng.\n\nDịch: \"Hiện tại sinh viên đang sống ở đâu? Tại một nhà nghỉ tập thể (hostel).\""
+      },
+      {
+        "q": "Counseling service is on the __________.",
+        "o": [
+          "North Campus",
+          "Central Campus",
+          "South Campus",
+          "West Centre"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"North Campus\". Giải thích: Nhân viên tư vấn nói \"there's a free counselling service for all students situated on the North Campus\" — dịch vụ tư vấn miễn phí đặt tại North Campus.\n\nPhân tích từng lựa chọn: \"South Campus\" sai vì đây là nơi có Trung tâm Thể thao/phòng gym (\"you'll find those on the South Campus in the Sports Centre\"), không phải dịch vụ tư vấn. \"Central Campus\" và \"West Centre\" đều không được nhắc đến trong toàn bộ bài, chỉ có North Campus và South Campus được đề cập.\n\nDịch: \"Dịch vụ tư vấn đặt tại North Campus.\""
+      },
+      {
+        "q": "If the student wants to make a note, the number is __________.",
+        "o": [
+          "09100625913",
+          "90100625913",
+          "09100762593",
+          "09007625913"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"09007625913\". Giải thích: Nhân viên tư vấn đọc rõ số điện thoại của dịch vụ tư vấn miễn phí: \"The number, if you want to make a note, is 0900 762 5913\" — ghép lại chính xác là 09007625913.\n\nPhân tích từng lựa chọn: \"09100625913\", \"90100625913\" và \"09100762593\" đều sai vì đây là các dãy số có thứ tự chữ số bị xáo trộn hoặc gần giống (dễ gây nhầm lẫn khi nghe nhanh) nhưng không khớp chính xác với số đã đọc trong bài.\n\nDịch: \"Nếu sinh viên muốn ghi lại, số điện thoại là 09007625913.\""
+      },
+      {
+        "q": "The fee you have to pay to get a pass is __________.",
+        "o": [
+          "£ 12",
+          "£ 22",
+          "£ 32",
+          "£ 42"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"£ 22\". Giải thích: Nhân viên tư vấn nói \"you have to present your student card and pay a fee of £22 to get a pass\" — phí để được cấp thẻ vào phòng gym là 22 bảng, có giá trị cả năm.\n\nPhân tích từng lựa chọn: \"£ 12\", \"£ 32\" và \"£ 42\" đều sai — đây là các con số gần giống về mặt phát âm hoặc chữ số với \"£22\" nhưng không khớp với mức phí chính xác được nêu trong bài.\n\nDịch: \"Khoản phí bạn phải trả để được cấp thẻ vào phòng gym là 22 bảng.\""
+      }
+    ],
+    "audio": "audio/l5_F0014.m4a",
+    "meta": {
+      "bai": 81,
+      "part": "Part 1",
+      "de_goc": "HSG 9 Bắc Giang 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0015",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Bắc Giang 2020-2021 · Part 2",
+    "script": "As you well know, tomorrow is the last day of school. The summer trip takes place in two weeks. So, this is the last chance for us to talk about the travel arrangements. Oh, and while I remember, some of you still have to give me a signed letter of permission from your parents. Please get those to me by the end of next week. Right. Now, we'll all meet here at the school on Saturday the 20th of June at 9am. Yes, I know it's early, but remember it takes about two hours to get to the airport. So, we all meet here, as I said, and Abbas will take us from here to the airport. The flight to Malaga takes about three hours and there will be a bus waiting there to take us to our hotel. Oh yes, I want to remind you about your luggage. Don't forget that you can only take 20 kilos in your suitcase and one piece of hand luggage weighing five kilos. So, no one can take more than 25 kilos altogether. Remember, if you do have more than 25 kilos, you'll have to pay for it. We'll be in Malaga for two weeks and we are going to visit several places of historical and cultural interest. Now, please remember that although this is a holiday, we expect you to follow certain rules. We are going to visit different places every day so you must not be late. Everyone has to be at breakfast between eight o'clock and half past eight. Mr. James and I will not be very happy if we have to come and wake you up. You will be free in the afternoons to do what you like, but you must let us know where you are going, especially if you are going into Malaga town. I know that you are all looking forward to the sunny weather in Spain, so I expect most of you will go to the beach. I have been asked to say a few words about that. The sun can be dangerous. If you stay out in the sun for too long without protection, you will get sunburn, which can be very, very painful. You are advised to wear loose fitting clothes that cover your arms and legs. Yes, I know they're not in fashion, but it's better than getting burnt. Whatever you do, you must bring a good pair of sunglasses. They are absolutely essential, but make sure you have a good pair with a filter. Finally, you can buy sun-tan oil or cream as soon as you arrive at Malaga. You can still get sunburn even when it's cloudy, so make sure you are well protected against the sun at all times.",
+    "script_vi": "Như các em đã biết, ngày mai là ngày học cuối cùng của học kỳ. Chuyến đi hè sẽ diễn ra trong hai tuần nữa. Vì vậy đây là cơ hội cuối cùng để chúng ta bàn về kế hoạch di chuyển. À, nhân tiện nhớ ra, một số em vẫn chưa nộp cho cô giấy xin phép có chữ ký của phụ huynh. Hãy nộp cho cô trước cuối tuần sau nhé. Được rồi. Chúng ta sẽ gặp nhau ở đây, tại trường, vào thứ Bảy ngày 20 tháng 6 lúc 9 giờ sáng. Vâng, cô biết là hơi sớm, nhưng các em nhớ là phải mất khoảng hai tiếng để đến sân bay. Vậy nên chúng ta sẽ gặp nhau ở đây như cô đã nói, và bác Abbas sẽ chở chúng ta từ đây ra sân bay. Chuyến bay đến Malaga mất khoảng ba tiếng, và sẽ có một chiếc xe buýt đợi sẵn ở đó để đưa chúng ta về khách sạn. À đúng rồi, cô muốn nhắc các em về hành lý. Đừng quên là các em chỉ được mang tối đa 20 kg trong vali và một kiện hành lý xách tay nặng 5 kg. Vậy nên không ai được mang quá 25 kg tổng cộng. Hãy nhớ, nếu hành lý của em vượt quá 25 kg, em sẽ phải trả thêm phí. Chúng ta sẽ ở Malaga trong hai tuần và sẽ đến thăm một số địa điểm có giá trị lịch sử và văn hóa. Bây giờ, xin các em nhớ rằng dù đây là một chuyến du lịch, chúng tôi vẫn mong các em tuân theo một số quy định. Chúng ta sẽ đến thăm những địa điểm khác nhau mỗi ngày, vì vậy các em không được đến muộn. Mọi người phải có mặt ăn sáng trong khoảng từ 8 giờ đến 8 giờ rưỡi. Thầy James và cô sẽ không vui chút nào nếu phải đến đánh thức các em dậy. Các em sẽ được tự do vào buổi chiều để làm điều mình thích, nhưng phải báo cho chúng tôi biết các em đi đâu, đặc biệt nếu vào trung tâm thành phố Malaga. Cô biết các em đều đang mong chờ thời tiết nắng đẹp ở Tây Ban Nha, nên chắc hầu hết các em sẽ ra biển. Cô được yêu cầu nói vài lời về việc đó. Ánh nắng mặt trời có thể gây nguy hiểm. Nếu các em ở ngoài nắng quá lâu mà không có biện pháp bảo vệ, các em sẽ bị cháy nắng, điều này có thể rất, rất đau. Các em nên mặc quần áo rộng rãi che kín tay và chân. Vâng, cô biết là trông không hợp thời trang, nhưng vẫn tốt hơn là bị cháy nắng. Dù làm gì đi nữa, các em cũng phải mang theo một chiếc kính râm tốt. Đó là vật dụng hoàn toàn cần thiết, nhưng hãy chắc chắn chọn loại có lớp lọc tốt. Cuối cùng, các em có thể mua dầu hoặc kem chống nắng ngay khi đến Malaga. Các em vẫn có thể bị cháy nắng ngay cả khi trời nhiều mây, nên hãy luôn bảo vệ bản thân khỏi ánh nắng mặt trời.",
+    "q": [
+      {
+        "q": "The trip takes place __________.",
+        "o": [
+          "on the last day of school",
+          "when the travel arrangements are made",
+          "in two weeks' time",
+          "when students have asked for their parents' permission"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"in two weeks' time\". Giải thích: Giáo viên nói \"The summer trip takes place in two weeks\" — chuyến đi sẽ diễn ra sau hai tuần nữa.\n\nPhân tích từng lựa chọn: \"on the last day of school\" sai vì ngày mai mới là ngày học cuối cùng (\"tomorrow is the last day of school\"), còn chuyến đi diễn ra SAU đó hai tuần, không phải cùng ngày. \"when the travel arrangements are made\" và \"when students have asked for their parents' permission\" đều sai vì đây là các điều kiện không được nêu ra để xác định thời điểm chuyến đi — thời điểm đã được ấn định cụ thể là hai tuần sau, không phụ thuộc vào việc hoàn thành các thủ tục đó.\n\nDịch: \"Chuyến đi sẽ diễn ra sau hai tuần nữa.\""
+      },
+      {
+        "q": "It will take 2 hours __________.",
+        "o": [
+          "for the plane to take off",
+          "to fly to Malaga",
+          "to wait for the bus",
+          "to get from the school to the airport"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"to get from the school to the airport\". Giải thích: Giáo viên nói \"remember it takes about two hours to get to the airport\" trong bối cảnh nói về việc đi từ trường ra sân bay — quãng đường từ trường đến sân bay mất khoảng 2 tiếng.\n\nPhân tích từng lựa chọn: \"to fly to Malaga\" sai vì thời gian BAY đến Malaga được nói riêng là khoảng BA tiếng (\"The flight to Malaga takes about three hours\"), không phải hai tiếng. \"for the plane to take off\" và \"to wait for the bus\" đều không được nhắc đến trong bài với con số hai giờ.\n\nDịch: \"Sẽ mất 2 tiếng để đi từ trường đến sân bay.\""
+      },
+      {
+        "q": "The maximum weight for each child's luggage is __________.",
+        "o": [
+          "twenty-five kilos",
+          "more than twenty-five kilos",
+          "five kilos",
+          "twenty kilos"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"twenty-five kilos\". Giải thích: Giáo viên nói \"no one can take more than 25 kilos altogether\" — tổng trọng lượng hành lý tối đa mỗi học sinh được mang là 25 kg (gồm 20 kg vali ký gửi + 5 kg hành lý xách tay).\n\nPhân tích từng lựa chọn: \"twenty kilos\" chỉ đúng với riêng vali ký gửi (\"you can only take 20 kilos in your suitcase\"), chưa tính hành lý xách tay, nên không phải TỔNG trọng lượng tối đa. \"five kilos\" chỉ là trọng lượng của hành lý xách tay, không phải tổng. \"more than twenty-five kilos\" sai vì bài nói rõ KHÔNG ai được mang quá 25 kg (nếu vượt sẽ phải trả thêm phí), tức 25kg là giới hạn tối đa, không phải mức \"hơn 25kg\" được cho phép thoải mái.\n\nDịch: \"Trọng lượng hành lý tối đa cho mỗi học sinh là 25 kg.\""
+      },
+      {
+        "q": "In the afternoon, the children __________.",
+        "o": [
+          "cannot go to the beach",
+          "will have some free time",
+          "must not be late",
+          "must go to Malaga"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"will have some free time\". Giải thích: Giáo viên nói \"You will be free in the afternoons to do what you like\" — buổi chiều học sinh được tự do làm điều mình thích.\n\nPhân tích từng lựa chọn: \"cannot go to the beach\" sai vì ngược lại, giáo viên dự đoán \"most of you will go to the beach\" vào thời gian tự do đó — đi biển hoàn toàn được phép. \"must not be late\" là quy định áp dụng cho các chuyến tham quan BUỔI SÁNG (\"We are going to visit different places every day so you must not be late\"), không phải quy định cho buổi chiều tự do. \"must go to Malaga\" sai vì học sinh chỉ cần báo nếu đi vào thị trấn Malaga (\"especially if you are going into Malaga town\"), không bắt buộc phải đến đó.\n\nDịch: \"Vào buổi chiều, học sinh sẽ có thời gian tự do.\""
+      },
+      {
+        "q": "What can be dangerous?",
+        "o": [
+          "going swimming",
+          "going out late",
+          "wearing sunglasses",
+          "staying in the sun for too long"
+        ],
+        "a": 3,
+        "e": "Đáp án đúng: \"staying in the sun for too long\". Giải thích: Giáo viên nói rõ \"The sun can be dangerous. If you stay out in the sun for too long without protection, you will get sunburn, which can be very, very painful\" — việc ở ngoài nắng quá lâu mà không bảo vệ có thể gây nguy hiểm (cháy nắng đau đớn).\n\nPhân tích từng lựa chọn: \"wearing sunglasses\" sai vì đeo kính râm được khuyên là việc NÊN LÀM để bảo vệ bản thân (\"you must bring a good pair of sunglasses... absolutely essential\"), không phải điều nguy hiểm. \"going swimming\" và \"going out late\" đều không được nhắc đến như những điều nguy hiểm trong bài; mối nguy hiểm duy nhất được nêu rõ là liên quan đến ánh nắng mặt trời.\n\nDịch: \"Điều gì có thể gây nguy hiểm? Việc ở ngoài nắng quá lâu.\""
+      }
+    ],
+    "audio": "audio/l5_F0015.m4a",
+    "meta": {
+      "bai": 81,
+      "part": "Part 2",
+      "de_goc": "HSG 9 Bắc Giang 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0016",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Gia Lai 2021-2022 · Part 3",
+    "script": "My guest today is the star of the London Ballet Company, 22-year-old Elena Karpov. Elena, you were born in Bulgaria. Did you always want to be a dancer? Well, I was a very lively little girl, so at the age of seven my mother sent me to gymnastics classes. When I was nine, I went on to ballet lessons, and from that moment I knew that I wanted to spend my life dancing. Two years later, when I was eleven, I won a place at the New York Ballet School. So, you had to move to the United States. Did you miss your family? Oh, yes. At first it was difficult being away from home and not knowing a lot of English, but it taught me how to look after myself and not to depend on others. There were other Bulgarian students there, and we actually found it quite easy to learn enough English to take part in the lessons with the other students. Tell us about your latest role with the London Ballet Company. I'm going to dance the part of Cinderella. It's a story about a poor girl who marries a handsome prince. My parents used to read it to me when I was little. I'd never seen the ballet before, but I already knew the music really well. I'm sure children will love the ballet. What do you do when you're not practicing or performing? Before I joined this company, I spent two weeks going round London as a tourist. I don't have time for sightseeing now, but I love trying on the latest fashions with my friends. I'm always buying new jeans and trainers. I'm not too keen on discos and nightclubs. I dance enough during the day. You must have lots of fans. Quite a few. They always ask for a photograph of me, but unfortunately I don't have many to give away. I sometimes sign their programs instead, and if I can, I give them one of the flowers I've received from the audience. They always ask for tickets, but of course that's not possible. What's been the best thing that's happened in your career so far? Well, I've been a guest dancer with ballet companies in Moscow and Vienna, and I appeared twice on television in Bulgaria and met the president. I shall never forget that. But the most satisfying thing for me is that I'm paid for doing what I really enjoy dancing. Helena, thank you for talking to us. Thank you.",
+    "script_vi": "Khách mời của tôi hôm nay là ngôi sao của Đoàn Ballet London, Elena Karpov, 22 tuổi. Elena này, bạn sinh ra ở Bulgaria. Bạn có luôn muốn trở thành một vũ công không? À, tôi là một cô bé rất hiếu động, nên năm 7 tuổi mẹ tôi đã cho tôi đi học thể dục dụng cụ. Khi tôi 9 tuổi, tôi chuyển sang học múa ballet, và từ khoảnh khắc đó tôi biết mình muốn dành cả đời để nhảy múa. Hai năm sau, khi tôi 11 tuổi, tôi giành được một suất học tại Trường Ballet New York. Vậy là bạn phải chuyển đến Mỹ. Bạn có nhớ gia đình không? Ồ, có chứ. Lúc đầu thật khó khăn khi phải xa nhà và không biết nhiều tiếng Anh, nhưng điều đó đã dạy tôi cách tự chăm sóc bản thân và không phụ thuộc vào người khác. Ở đó cũng có những học sinh Bulgaria khác, và chúng tôi thực ra thấy khá dễ dàng để học đủ tiếng Anh nhằm theo kịp các buổi học cùng những học sinh khác. Hãy kể cho chúng tôi nghe về vai diễn mới nhất của bạn với Đoàn Ballet London. Tôi sẽ vào vai Lọ Lem. Đó là câu chuyện về một cô gái nghèo kết hôn với một hoàng tử điển trai. Bố mẹ tôi từng đọc truyện đó cho tôi nghe khi tôi còn nhỏ. Tôi chưa từng xem vở ballet này trước đây, nhưng tôi đã biết rất rõ phần âm nhạc của nó. Tôi chắc chắn trẻ em sẽ rất thích vở ballet này. Bạn làm gì khi không luyện tập hay biểu diễn? Trước khi gia nhập đoàn này, tôi đã dành hai tuần đi tham quan khắp London như một khách du lịch. Bây giờ tôi không còn thời gian để đi tham quan nữa, nhưng tôi rất thích thử các mẫu thời trang mới cùng bạn bè. Tôi luôn mua quần jean và giày thể thao mới. Tôi không thích vũ trường hay hộp đêm cho lắm - tôi đã nhảy đủ nhiều vào ban ngày rồi. Chắc hẳn bạn có rất nhiều người hâm mộ. Cũng khá nhiều. Họ luôn xin tôi một tấm ảnh, nhưng tiếc là tôi không có nhiều ảnh để tặng. Thay vào đó đôi khi tôi ký tên vào chương trình biểu diễn của họ, và nếu có thể, tôi tặng họ một trong những bông hoa mà tôi nhận được từ khán giả. Họ cũng luôn xin vé, nhưng tất nhiên điều đó là không thể. Điều tuyệt vời nhất đã xảy đến với sự nghiệp của bạn cho đến nay là gì? À, tôi từng là vũ công khách mời cho các đoàn ballet ở Moscow và Vienna, và tôi đã xuất hiện hai lần trên truyền hình ở Bulgaria và gặp tổng thống. Tôi sẽ không bao giờ quên điều đó. Nhưng điều khiến tôi mãn nguyện nhất là tôi được trả tiền để làm điều mình thực sự yêu thích - nhảy múa. Elena, cảm ơn bạn đã trò chuyện cùng chúng tôi. Cảm ơn.",
+    "q": [
+      {
+        "q": "At ballet school in New York, Elena __________.",
+        "o": [
+          "was the only student from Bulgaria",
+          "found learning the language hard",
+          "learned to be independent"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"learned to be independent\". Giải thích: Elena nói việc xa nhà \"taught me how to look after myself and not to depend on others\" — trải nghiệm ở trường New York đã dạy cô cách tự lập, không phụ thuộc vào người khác.\n\nPhân tích từng lựa chọn: \"was the only student from Bulgaria\" sai vì cô nói rõ \"There were other Bulgarian students there\" — có những học sinh Bulgaria khác cùng học ở đó, cô không phải người duy nhất. \"found learning the language hard\" không chính xác bằng — tuy ban đầu khó khăn vì không biết nhiều tiếng Anh, nhưng cô nói các học sinh Bulgaria \"actually found it quite easy to learn enough English\" — thực ra việc học đủ tiếng Anh lại khá dễ dàng, không phải điều khó khăn kéo dài.\n\nDịch: \"Tại trường ballet ở New York, Elena đã học được cách sống tự lập.\""
+      },
+      {
+        "q": "What does Elena say about the ballet called Cinderella?",
+        "o": [
+          "Children will enjoy it.",
+          "The music was unfamiliar to her.",
+          "She saw it when she was a child."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"Children will enjoy it.\" Giải thích: Elena nói \"I'm sure children will love the ballet\" — cô tin chắc rằng trẻ em sẽ rất thích vở ballet Cinderella.\n\nPhân tích từng lựa chọn: \"The music was unfamiliar to her\" sai vì ngược lại, cô nói \"I already knew the music really well\" — cô đã rất quen thuộc với phần âm nhạc. \"She saw it when she was a child\" cũng sai vì cô nói rõ \"I'd never seen the ballet before\" — cô CHƯA TỪNG xem vở ballet này trước đây, bố mẹ chỉ ĐỌC câu chuyện cho cô nghe, không phải xem biểu diễn.\n\nDịch: \"Elena nói gì về vở ballet Lọ Lem? Trẻ em sẽ rất thích nó.\""
+      },
+      {
+        "q": "In her free time, Elena likes to __________.",
+        "o": [
+          "go sightseeing",
+          "go to clubs",
+          "go shopping"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"go shopping\". Giải thích: Elena nói \"I love trying on the latest fashions with my friends. I'm always buying new jeans and trainers\" — cô thích thử đồ thời trang mới và luôn mua quần jean, giày thể thao mới cùng bạn bè, tức là đi mua sắm.\n\nPhân tích từng lựa chọn: \"go sightseeing\" sai vì cô nói rõ \"I don't have time for sightseeing now\" — việc tham quan chỉ là hoạt động TRƯỚC KHI cô gia nhập đoàn, hiện tại cô không còn thời gian cho việc đó. \"go to clubs\" sai vì cô nói \"I'm not too keen on discos and nightclubs\" — cô không thích vũ trường/hộp đêm.\n\nDịch: \"Trong thời gian rảnh, Elena thích đi mua sắm.\""
+      },
+      {
+        "q": "What does Elena often do for her fans?",
+        "o": [
+          "She gives them a flower.",
+          "She signs one of her photographs.",
+          "She sends them a free ticket."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"She gives them a flower.\" Giải thích: Elena nói \"if I can, I give them one of the flowers I've received from the audience\" — nếu có thể, cô tặng người hâm mộ một trong những bông hoa cô nhận được từ khán giả.\n\nPhân tích từng lựa chọn: \"She signs one of her photographs\" sai vì thực tế cô nói mình không có nhiều ẢNH để tặng (\"I don't have many to give away\"), và thứ cô ký tên thay vào đó là CHƯƠNG TRÌNH biểu diễn của người hâm mộ (\"I sometimes sign their programs instead\"), không phải ảnh của chính mình. \"She sends them a free ticket\" sai vì cô nói rõ việc xin vé \"of course that's not possible\" — không thể đáp ứng yêu cầu vé của người hâm mộ.\n\nDịch: \"Elena thường làm gì cho người hâm mộ của mình? Cô ấy tặng họ một bông hoa.\""
+      },
+      {
+        "q": "What does Elena like best about her job?",
+        "o": [
+          "appearing on television",
+          "doing something she loves",
+          "travelling to different countries"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"doing something she loves\". Giải thích: Elena nói \"the most satisfying thing for me is that I'm paid for doing what I really enjoy dancing\" — điều khiến cô mãn nguyện nhất là được trả tiền để làm điều mình thực sự yêu thích, đó là nhảy múa.\n\nPhân tích từng lựa chọn: \"appearing on television\" chỉ là MỘT kỷ niệm đáng nhớ cô kể lại (\"I shall never forget that\") khi nói về thành tựu sự nghiệp, không phải điều cô thích NHẤT ở công việc. \"travelling to different countries\" cũng chỉ là một trải nghiệm cô từng có (làm vũ công khách mời ở Moscow, Vienna), không phải điều được xác nhận là cô thích nhất; điều được nhấn mạnh rõ ràng nhất (\"the most satisfying thing\") là việc được làm công việc mình yêu thích.\n\nDịch: \"Elena thích nhất điều gì ở công việc của mình? Được làm điều cô ấy yêu thích.\""
+      }
+    ],
+    "audio": "audio/l5_F0016.m4a",
+    "meta": {
+      "bai": 92,
+      "part": "Part 3",
+      "de_goc": "HSG 9 Gia Lai 2021-2022",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0017",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Quảng Nam 2020-2021 · Part 3",
+    "script": "Hi there. Morning, or should I say afternoon? I'm not late am I? Only a few minutes today but you're never exactly early are you? Well it's the traffic isn't it? There were queues of buses stopping anything from moving up the London road. But that's where you're wrong. It's the cars that make traffic jams because there are so many of them. And most of the time they have just one person in them, like you. At least the buses have more than one person in them. Anyway, I don't know why you don't come to work on your bike. You'd pass all the jams and you'd be fitter. I just don't accept that. What about the air I'd breathe while I was cycling? I'd get wet in the rain and I'd arrive at work all hot and sticky. But you wouldn't if you allowed enough time to come across the park. It's really quite pleasant riding that way and it's not much further and it's cheaper. Yeah, anything would be cheaper than the buses in this town. If they weren't so expensive, more people would catch them. They should make them cheaper. Or employers should pay part of people's bus fares. That would cut the traffic and we all get to work in much less time. And it would be healthier for everyone whether they were on a bike or not. If the buses weren't too old and smelly, some of them are terrible. But so are cars and lorries of course. So are you getting the bus tomorrow then? Well I might consider it. But unfortunately the bus stops a long way from my flat so I'd have to get up earlier. And tomorrow's my day off anyway. Honestly, I sometimes wonder how you managed to get out of bed in the mornings. Well I don't have to tomorrow. So we'd better get on with some work now. Okay, okay.",
+    "script_vi": "Chào bạn. Buổi sáng, hay nên nói là buổi chiều nhỉ? Tôi không đến muộn chứ? Hôm nay chỉ muộn vài phút thôi, nhưng mà bạn chẳng bao giờ đến sớm cả nhỉ? À, tại kẹt xe thôi mà. Có cả hàng dài xe buýt làm tắc nghẽn hết con đường London. Nhưng đó là chỗ bạn nhầm rồi. Chính xe hơi mới là nguyên nhân gây kẹt xe, vì có quá nhiều xe hơi. Và hầu hết thời gian chúng chỉ chở một người, giống như bạn vậy. Ít nhất xe buýt còn chở nhiều hơn một người. Dù sao thì, tôi không hiểu sao bạn không đi làm bằng xe đạp. Bạn sẽ tránh được hết các vụ kẹt xe, mà còn khỏe hơn nữa. Tôi không chấp nhận điều đó đâu. Thế còn không khí tôi phải hít khi đạp xe thì sao? Tôi sẽ bị ướt khi trời mưa, và đến chỗ làm trong tình trạng nóng nực, bết dính. Nhưng bạn sẽ không bị vậy nếu bạn dành đủ thời gian để đi qua công viên. Đi đường đó khá dễ chịu, không xa hơn là bao, mà lại còn rẻ hơn nữa. Ừ, cái gì cũng rẻ hơn đi xe buýt ở thị trấn này. Nếu vé xe buýt không đắt như vậy, chắc sẽ có nhiều người đi xe buýt hơn. Họ nên giảm giá vé đi. Hoặc là các công ty nên trả một phần tiền vé xe buýt cho nhân viên. Như vậy sẽ giảm được tắc đường, và tất cả chúng ta sẽ đến chỗ làm nhanh hơn nhiều. Và điều đó cũng tốt cho sức khỏe của mọi người, dù họ đi xe đạp hay không. Nếu xe buýt không cũ kỹ và hôi như vậy - một số chiếc thực sự rất tệ. Nhưng xe hơi và xe tải cũng vậy thôi, tất nhiên rồi. Vậy mai bạn có đi xe buýt không? Ừ thì, tôi có thể cân nhắc. Nhưng tiếc là trạm xe buýt ở khá xa căn hộ của tôi, nên tôi sẽ phải dậy sớm hơn. Mà mai lại là ngày nghỉ của tôi rồi. Thật tình, đôi khi tôi tự hỏi sao bạn lại có thể ra khỏi giường vào buổi sáng được nhỉ. À thì mai tôi đâu cần phải dậy sớm. Thôi, chúng ta nên bắt tay vào làm việc thôi. Được rồi, được rồi.",
+    "q": [
+      {
+        "q": "Cora disagrees with Marcus about the cause of the traffic jams.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Marcus cho rằng nguyên nhân kẹt xe là do \"queues of buses\" (hàng dài xe buýt), nhưng Cora phản bác ngay: \"that's where you're wrong. It's the cars that make traffic jams\" — cô cho rằng chính xe hơi mới là nguyên nhân gây tắc đường. Hai người rõ ràng bất đồng quan điểm về nguyên nhân kẹt xe.\n\nPhân tích từng lựa chọn: \"False\" sai vì đoạn hội thoại thể hiện rất rõ sự bất đồng trực tiếp (\"that's where you're wrong\") ngay khi Marcus vừa nêu ý kiến của mình về xe buýt.\n\nDịch: \"Cora không đồng ý với Marcus về nguyên nhân gây ra tắc đường.\" — Đúng."
+      },
+      {
+        "q": "Marcus agrees that cycling to work would be good for him.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Khi Cora gợi ý Marcus nên đi xe đạp đi làm, anh trả lời \"I just don't accept that. What about the air I'd breathe while I was cycling? I'd get wet in the rain and I'd arrive at work all hot and sticky\" — anh đưa ra hàng loạt lý do phản đối, không hề đồng ý.\n\nPhân tích từng lựa chọn: \"True\" sai vì phản ứng của Marcus là từ chối thẳng thừng ý tưởng đi xe đạp, không có dấu hiệu nào cho thấy anh đồng ý đó là điều tốt cho mình.\n\nDịch: \"Marcus đồng ý rằng đạp xe đi làm sẽ tốt cho anh ấy.\" — Sai."
+      },
+      {
+        "q": "Marcus believes employers should provide buses.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Ý tưởng \"employers should pay part of people's bus fares\" (công ty nên trả một phần tiền vé xe buýt) là do CORA đưa ra, không phải Marcus; và nội dung đó là trả một phần TIỀN VÉ, chứ không phải công ty tự cung cấp xe buýt.\n\nPhân tích từng lựa chọn: \"True\" sai vì câu này gán nhầm ý kiến cho sai người (của Cora, không phải Marcus) và cũng sai cả nội dung đề xuất (trả phí vé, không phải \"cung cấp xe buýt\").\n\nDịch: \"Marcus tin rằng các công ty nên cung cấp xe buýt.\" — Sai."
+      },
+      {
+        "q": "Marcus agrees to try coming to work by bus tomorrow.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Khi được hỏi có đi xe buýt vào ngày mai không, Marcus chỉ nói \"I might consider it\" (có thể tôi sẽ cân nhắc) rồi ngay sau đó nêu lý do không thực hiện được: trạm xe buýt xa nhà và \"tomorrow's my day off anyway\" (mai là ngày nghỉ của anh) — tức anh không hề thực sự đồng ý thử đi xe buýt vào ngày mai.\n\nPhân tích từng lựa chọn: \"True\" sai vì câu trả lời của Marcus chỉ mang tính nước đôi, và ngay sau đó anh đưa ra lý do khiến việc đó không xảy ra (ngày mai nghỉ làm nên không cần đi làm bằng gì cả).\n\nDịch: \"Marcus đồng ý thử đi làm bằng xe buýt vào ngày mai.\" — Sai."
+      },
+      {
+        "q": "Cora suggests that Marcus is lazy.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Cora nói \"Honestly, I sometimes wonder how you managed to get out of bed in the mornings\" — câu nói này ngụ ý mỉa mai rằng Marcus lười biếng, khó dậy sớm vào buổi sáng.\n\nPhân tích từng lựa chọn: \"False\" sai vì câu nói của Cora mang hàm ý châm biếm rõ ràng về thói quen dậy muộn/lười của Marcus, đặc biệt đặt trong bối cảnh anh liên tục đến muộn và tìm lý do không đổi phương tiện di chuyển.\n\nDịch: \"Cora ngụ ý rằng Marcus lười biếng.\" — Đúng."
+      }
+    ],
+    "audio": "audio/l5_F0017.m4a",
+    "meta": {
+      "bai": 87,
+      "part": "Part 3",
+      "de_goc": "HSG 9 Quảng Nam 2020-2021",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0018",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Nghệ An (bảng A) 2020-2021 · Part 3",
+    "script": "Well, Jason, shall we do some planning for our joint presentation? Yeah, let's compare the reading we've been doing. Did you read that article by Dr. Franklin? Yes, the use of games in therapy. So, we'll need to explain what kind of therapy he's talking about. Okay, so it's treating people after accidents or illnesses, rebuilding their body strength. Exactly, and Dr. Franklin sees huge potential for games. But he made the point that this isn't new. Really, since the 1990s, therapists have been experimenting with games. Yeah, I agree. Dr. Franklin illustrated that this has been going on for many years. It's not a sudden breakthrough. I was hoping he'd give some idea about how many health professionals now employ games in therapy. He doesn't really address that, does he? Okay, so, what's the biggest advantage of games in therapy? Well, most games are played in virtual reality, so the patient is moving their arms and legs, exercising their body. So, I guess it's quite cheap then. Yeah, but so are conventional exercises. I don't think that's an issue. No, okay. But I read that the games are really motivating. People are much more prepared to spend hours on rehabilitation when at games involved. I think you're right. That's the most important benefit. In fact, I read some people actually get so caught up in the game they hurt themselves, and the therapists have to slow them down. Then, did you read about the Singapore study? Yeah, I started. They were investigating whether people actually made more friends by playing games, right? That's right. They got a group of teenagers and over 60s together for 30 minutes a day playing video games. But the subjects weren't all in the same place. They were playing online. No, they were all together in a room. That's how the experiment was conducted. We should check. I'm sure it was online. You'll find I'm right. But anyway, the study found a real social benefit to game playing. Hmm, interesting. So many people say that games are solitary. Well, the Singapore study showed the players develop empathy for each other and bond over games. A good point to make in the presentation. Then, I also had a look at the anxiety study. I haven't seen that one. Well, they experimented with children waiting to see a doctor. Some were allowed to play games and some weren't. Was there a particular type of game? Well, just simple ones on handheld devices. And they found that the children who played games experienced considerably less stress and anxiety. Games distract the mind. That's the theory. Better for the children, but also better for the parents. That's what I like about this. Yeah, good point. It reduces the stress for everybody. There just needs to be some additional research to support the finding. We should also mention the Rhode Island research. Maybe, but the finding just reinforced what's been shown in earlier studies. That people can be distracted from their bad habits like eating junk food or drinking fizzy drinks by playing games. But no one had used MRI scans before, and the brain scans showed that games activate the same reward centers in the brain as the drinks or junk food. This study has supplied valid proof as to why games work this way. Actually, that's a good point. And many people would probably like to know about that.",
+    "script_vi": "Này Jason, chúng ta lên kế hoạch cho bài thuyết trình chung nhé? Được, hãy so sánh những tài liệu mà chúng ta đã đọc. Bạn đã đọc bài báo của Tiến sĩ Franklin chưa? Rồi, về việc sử dụng trò chơi trong trị liệu. Vậy chúng ta cần giải thích ông ấy đang nói đến loại hình trị liệu nào. Được rồi, đó là việc điều trị cho người sau tai nạn hoặc bệnh tật, phục hồi sức mạnh cơ thể của họ. Chính xác, và Tiến sĩ Franklin thấy tiềm năng rất lớn ở trò chơi. Nhưng ông ấy cũng chỉ ra rằng điều này không hề mới. Thật sao? Từ những năm 1990, các nhà trị liệu đã thử nghiệm dùng trò chơi rồi. Ừ, tôi đồng ý. Tiến sĩ Franklin minh họa rằng điều này đã diễn ra trong nhiều năm, không phải một bước đột phá đột ngột. Tôi cứ hy vọng ông ấy sẽ cho biết có bao nhiêu chuyên gia y tế hiện đang dùng trò chơi trong trị liệu. Ông ấy không thực sự đề cập đến điều đó nhỉ? Được rồi, vậy lợi ích lớn nhất của trò chơi trong trị liệu là gì? À, hầu hết trò chơi được chơi trong môi trường thực tế ảo, nên bệnh nhân phải cử động tay chân, luyện tập cơ thể. Vậy tôi đoán là khá rẻ nhỉ? Ừ, nhưng các bài tập thông thường cũng rẻ vậy thôi. Tôi không nghĩ đó là vấn đề. À không, nhưng tôi đọc được là trò chơi tạo động lực rất tốt. Mọi người sẵn sàng dành hàng giờ để phục hồi chức năng hơn khi có trò chơi tham gia vào. Tôi nghĩ bạn nói đúng, đó là lợi ích quan trọng nhất. Thực ra tôi còn đọc được là có người quá mải mê chơi đến mức tự làm mình bị thương, nên các nhà trị liệu phải yêu cầu họ chậm lại. Vậy bạn có đọc về nghiên cứu ở Singapore không? Có, tôi có đọc. Họ nghiên cứu xem liệu mọi người có thực sự kết bạn nhiều hơn nhờ chơi game không, đúng không? Đúng vậy. Họ tập hợp một nhóm thanh thiếu niên và người trên 60 tuổi lại, chơi video game 30 phút mỗi ngày. Nhưng những người tham gia không ở cùng một chỗ, họ chơi trực tuyến mà. Không đâu, họ ở cùng nhau trong một căn phòng. Thí nghiệm được thực hiện như vậy đấy. Chúng ta nên kiểm tra lại. Tôi chắc chắn là trực tuyến. Bạn sẽ thấy là tôi đúng thôi. Nhưng dù sao, nghiên cứu đó cũng tìm ra một lợi ích xã hội thực sự từ việc chơi game. Ồ thú vị đấy, nhiều người hay nói trò chơi là hoạt động đơn độc mà. À, nghiên cứu ở Singapore cho thấy người chơi phát triển sự đồng cảm với nhau và gắn kết qua trò chơi. Đó là một điểm hay để đưa vào bài thuyết trình. Tiếp theo, tôi cũng có xem qua nghiên cứu về lo âu. Tôi chưa xem cái đó. À, họ thử nghiệm với trẻ em đang chờ khám bác sĩ. Một số được phép chơi game, một số thì không. Có loại trò chơi cụ thể nào không? À, chỉ là những trò đơn giản trên thiết bị cầm tay thôi. Và họ phát hiện ra những đứa trẻ chơi game bị căng thẳng và lo âu ít hơn đáng kể. Trò chơi giúp đánh lạc hướng tâm trí, đó là lý thuyết của họ. Tốt cho trẻ em, nhưng cũng tốt cho cả phụ huynh nữa, đó là điều tôi thích ở nghiên cứu này. Ừ, điểm hay đấy. Nó giảm căng thẳng cho tất cả mọi người. Chỉ là cần thêm nghiên cứu bổ sung để củng cố phát hiện này. Chúng ta cũng nên nhắc đến nghiên cứu ở Rhode Island. Có thể, nhưng phát hiện đó chỉ củng cố thêm những gì các nghiên cứu trước đã chỉ ra - rằng mọi người có thể bị phân tán khỏi thói quen xấu như ăn đồ ăn vặt hay uống nước có ga nhờ chơi game. Nhưng chưa ai từng dùng máy chụp cộng hưởng từ MRI trước đó, và kết quả chụp não cho thấy trò chơi kích hoạt cùng trung tâm khen thưởng trong não giống như đồ uống hay đồ ăn vặt vậy. Nghiên cứu này đã cung cấp bằng chứng xác thực cho việc vì sao trò chơi hoạt động theo cách đó. Đúng vậy, đó là một điểm hay. Và chắc nhiều người sẽ muốn biết về điều đó.",
+    "q": [
+      {
+        "q": "According to Alya and Jason, Dr Franklin showed that video games have __________.",
+        "o": [
+          "been used in therapy for a long time",
+          "only a limited number of uses in therapy",
+          "been accepted by most doctors working in therapy"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"been used in therapy for a long time\". Giải thích: Hai bạn nói Dr Franklin chỉ ra rằng việc dùng trò chơi trong trị liệu \"isn't new\" và \"since the 1990s, therapists have been experimenting with games... this has been going on for many years. It's not a sudden breakthrough\" — tức là trò chơi đã được dùng trong trị liệu từ lâu.\n\nPhân tích từng lựa chọn: \"only a limited number of uses in therapy\" sai vì nội dung không nói về SỐ LƯỢNG cách ứng dụng giới hạn, mà nói về THỜI GIAN đã sử dụng lâu dài. \"been accepted by most doctors working in therapy\" sai vì hai bạn nói Dr Franklin \"doesn't really address\" (không thực sự đề cập) đến số lượng chuyên gia y tế hiện đang dùng trò chơi, tức bài báo không xác nhận mức độ chấp nhận rộng rãi này.\n\nDịch: \"Theo Alya và Jason, Tiến sĩ Franklin cho thấy trò chơi điện tử đã được dùng trong trị liệu từ lâu.\""
+      },
+      {
+        "q": "According to the students, what is the biggest advantage of games in therapy?",
+        "o": [
+          "Some injuries occur less frequently.",
+          "Costs are lower than other treatments.",
+          "Patients work harder at their recovery."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"Patients work harder at their recovery.\" Giải thích: Một bạn nói trò chơi \"really motivating... People are much more prepared to spend hours on rehabilitation when at games involved\", và bạn kia xác nhận \"that's the most important benefit\" — lợi ích quan trọng nhất là bệnh nhân sẵn sàng nỗ lực nhiều hơn, chăm chỉ hơn trong quá trình phục hồi.\n\nPhân tích từng lựa chọn: \"Costs are lower than other treatments\" sai vì một bạn nói ý tưởng chi phí thấp bị bác bỏ ngay: \"so are conventional exercises. I don't think that's an issue\" — bài tập thông thường cũng rẻ, nên đây không phải lợi ích nổi bật. \"Some injuries occur less frequently\" sai vì thực tế được nhắc đến lại ngược lại — một số người còn bị THƯƠNG do quá mải chơi (\"some people actually get so caught up in the game they hurt themselves\").\n\nDịch: \"Theo các bạn học sinh, lợi ích lớn nhất của trò chơi trong trị liệu là gì? Bệnh nhân nỗ lực nhiều hơn trong quá trình phục hồi.\""
+      },
+      {
+        "q": "When discussing the Singapore study, the students disagree about __________.",
+        "o": [
+          "the purpose of the research",
+          "the methodology used in the research",
+          "the conclusions reached by the researchers"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"the methodology used in the research\". Giải thích: Hai bạn tranh luận về cách thức thí nghiệm được tiến hành: một bạn nói \"the subjects weren't all in the same place. They were playing online\", bạn kia phản bác \"No, they were all together in a room. That's how the experiment was conducted\" — đây là bất đồng về PHƯƠNG PHÁP tiến hành nghiên cứu (chơi trực tuyến hay cùng một phòng), không phải về mục đích hay kết luận.\n\nPhân tích từng lựa chọn: \"the purpose of the research\" sai vì cả hai đều đồng ý mục đích là \"investigating whether people actually made more friends by playing games\" — không có tranh cãi về điều này. \"the conclusions reached by the researchers\" sai vì cả hai đều đồng ý với kết luận \"a real social benefit to game playing\" — chỉ bất đồng về cách thí nghiệm được thực hiện.\n\nDịch: \"Khi bàn về nghiên cứu ở Singapore, các bạn học sinh bất đồng về phương pháp được sử dụng trong nghiên cứu.\""
+      },
+      {
+        "q": "What impresses the students about the anxiety research?",
+        "o": [
+          "the variety of games that were used",
+          "results were confirmed in another study",
+          "both patients and their families benefitted"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"both patients and their families benefitted\". Giải thích: Một bạn nói \"Better for the children, but also better for the parents. That's what I like about this\" — điều ấn tượng với các bạn là cả trẻ em (bệnh nhân) lẫn phụ huynh (gia đình) đều được lợi từ việc giảm căng thẳng.\n\nPhân tích từng lựa chọn: \"the variety of games that were used\" sai vì thực tế được nhắc đến là \"just simple ones on handheld devices\" — chỉ là những trò ĐƠN GIẢN, không có sự đa dạng được nhấn mạnh hay gây ấn tượng. \"results were confirmed in another study\" sai vì một bạn còn nói \"There just needs to be some additional research to support the finding\" — tức là phát hiện này CHƯA được một nghiên cứu khác xác nhận, vẫn cần thêm nghiên cứu bổ sung.\n\nDịch: \"Điều gì gây ấn tượng với các bạn học sinh về nghiên cứu lo âu? Cả bệnh nhân và gia đình của họ đều được lợi.\""
+      },
+      {
+        "q": "The students agree that the Rhode Island research __________.",
+        "o": [
+          "provided reliable evidence",
+          "has received widespread publicity",
+          "has been criticized by some academics"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"provided reliable evidence\". Giải thích: Một bạn nói nghiên cứu này lần đầu dùng máy chụp MRI và \"the brain scans showed that games activate the same reward centers in the brain... This study has supplied valid proof as to why games work this way\", bạn kia đồng tình \"that's a good point\" — cả hai đều đồng ý đây là bằng chứng đáng tin cậy, có cơ sở khoa học vững chắc (chụp não).\n\nPhân tích từng lựa chọn: \"has received widespread publicity\" không được nhắc đến; không có chi tiết nào về mức độ nổi tiếng hay truyền thông đưa tin về nghiên cứu này. \"has been criticized by some academics\" cũng không được đề cập; không có ý kiến phê bình nào từ giới học thuật được nhắc tới trong đoạn hội thoại.\n\nDịch: \"Các bạn học sinh đồng ý rằng nghiên cứu ở Rhode Island đã cung cấp bằng chứng đáng tin cậy.\""
+      }
+    ],
+    "audio": "audio/l5_F0018.m4a",
+    "meta": {
+      "bai": 85,
+      "part": "Part 3",
+      "de_goc": "HSG 9 Nghệ An (bảng A) 2020-2021",
+      "format": "multiple_choice"
+    }
+  },
+  {
+    "id": "l5_F0019",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 Bắc Ninh 2021-2022 · Part III",
+    "script": "Hey, Andrew. Andrew. What? Andrew. What? What's wrong? What happened to you? What do you mean, my hair? You like my hair? I think you know what I mean, Andrew. Do you want me to be honest? What? Okay. Andrew, you put on like a ton of weight since I saw you at Christmas time. What on earth happened to you? Why are you so blunt? Well, I'm your big sister. I'm three years older than you and I can be blunt if I want. Besides, you used to say stuff like that to me all the time. You used to call me fat all the time when I was little. Oh, yeah. Well, to be honest, I started changing my life yesterday. Oh, good. I'm on the Wafu diet. What? I've never even heard of the Wafu diet. What is that? Oh, it's too difficult to explain. I found information about it in my junk mail the other day. What? You read your junk mail? No one reads their junk mail. I signed up for it and it only costs $490. Are you serious? Yeah. 490 bucks? Yeah. Like every month or every week or? I didn't check that. Oh, man. But, but, but I think it's going to be... Listen, I think you're getting scammed and it sounds really stupid. So listen, I'm not fat anymore. So trust me, if you want to lose weight, you need to do it the right way. Well, like what? Well, okay. Look, look at your running shoes over there. Andrew, they're still in the box. You've never used them. Besides exercise - yeah, exercise is wonderful, it's great - but you also need to learn to eat right. For example, you need to eat smaller portions, and you can't load up your plates with seconds and thirds like you always used to do at the family parties. Well, okay, I'll just get a bigger plate. Andrew, that won't help. Next. Oh, next? Oh, yeah. So first of all, smaller portions. Okay. Then you need to make sure you eat a good, well-balanced breakfast first thing in the morning. I do that. And then you follow that up with smaller meals throughout the day. Because you know what, if you skip breakfast, then throughout the day you feel like you need to make up for it by overeating at lunch and dinner and lots of snacks. Anyway. Oh, yeah. Don't eat late at night. Like what? Well, you know, a lot of people, they want a late night snack and stuff like that, but a lot of times that's really, really high calorie stuff like ice cream and things, and your body's not active to burn it off. So you just store all those calories as fat. You have to throw away... Oh my gosh. What? That's all you have in your freezer. You feel like ice cream in here? You don't have to throw all that away, it's low calories. Low cal. No. It's not low cal. Look right here. That's true, that's all the food you've got in here is ice cream. Okay, what else? What else? Okay. Also, what else are you eating? Well, you know, I mean seriously, all you eat is ice cream. Oh, oh, oh, look in your trash, you go to McDonald's every day. Every day you're eating fast food. Okay, you got to cut out the fast food. When you know the manager of McDonald's by name and he's your best buddy on Facebook, you know that you're going to McDonald's or any fast food place too much. Oh, this is going to be tough. Yeah, it probably will be. But you also need to eat a lot of fresh fruits and vegetables. Cut way back on sugar - no more sugary drinks like those five gallons of Coke you're drinking every day. I don't drink five gallons. Close enough, look at the size of those cups, how many times do you refill them? It will then drink what? Water. Water, it's really good for you. This is going to be tough. It might be.",
+    "script_vi": "Này, Andrew. Andrew. Gì? Andrew. Gì? Có chuyện gì vậy? Chị bị sao vậy? Ý chị là tóc em à? Chị thích tóc em hả? Chị nghĩ em hiểu chị đang nói gì mà, Andrew. Em có muốn chị nói thật không? Gì cơ? Được rồi. Andrew, em tăng cả đống cân kể từ lần chị gặp em vào dịp Giáng sinh đấy. Rốt cuộc chuyện gì đã xảy ra với em vậy? Sao chị nói thẳng thế? À, vì chị là chị gái của em mà. Chị hơn em ba tuổi nên chị có quyền nói thẳng nếu chị muốn. Với lại, hồi xưa em cũng hay nói mấy câu như vậy với chị suốt đấy thôi. Em từng gọi chị là béo suốt ngày khi chị còn nhỏ. À ừ. Thật ra thì, em bắt đầu thay đổi cuộc sống của mình từ hôm qua rồi. Ồ, tốt đấy. Em đang theo chế độ ăn kiêng Wafu. Gì cơ? Chị chưa bao giờ nghe nói đến chế độ ăn kiêng Wafu cả. Đó là gì vậy? À, giải thích thì khó lắm. Em tìm thấy thông tin về nó trong email rác của mình hôm nọ. Gì? Em đọc cả email rác à? Chẳng ai đọc email rác cả. Em đã đăng ký và nó chỉ tốn 490 đô thôi. Em nói thật đấy à? Ừ. 490 đô? Ừ. Kiểu mỗi tháng hay mỗi tuần hay sao? Em không kiểm tra cái đó. Trời ơi. Nhưng mà, nhưng mà em nghĩ nó sẽ... Nghe này, chị nghĩ em đang bị lừa đảo và nghe thật ngớ ngẩn. Vậy nghe chị này, chị không còn béo nữa. Vậy nên tin chị đi, nếu em muốn giảm cân, em cần làm đúng cách. Ừ thì như thế nào? À, được rồi. Nhìn này, nhìn đôi giày chạy bộ của em kia kìa. Andrew, chúng vẫn còn trong hộp. Em chưa bao giờ dùng chúng cả. Ngoài việc tập thể dục ra - ừ, tập thể dục rất tuyệt, rất tốt - nhưng em cũng cần học cách ăn uống đúng cách. Ví dụ, em cần ăn khẩu phần nhỏ hơn, và em không thể lấy đầy đĩa ăn thêm lần hai lần ba như em vẫn hay làm ở các bữa tiệc gia đình. Ừ thì, em sẽ lấy một cái đĩa to hơn vậy. Andrew, cái đó chẳng giúp ích gì đâu. Tiếp theo. Ồ, tiếp theo à? Ừ. Vậy đầu tiên là khẩu phần nhỏ hơn. Được rồi. Sau đó em cần đảm bảo ăn một bữa sáng đầy đủ dinh dưỡng ngay đầu ngày. Em có làm vậy mà. Rồi tiếp theo em nên ăn các bữa nhỏ hơn suốt cả ngày. Vì em biết không, nếu em bỏ bữa sáng, thì cả ngày em sẽ cảm thấy cần phải bù lại bằng cách ăn quá nhiều vào bữa trưa, bữa tối và ăn vặt nhiều. Thôi, nói tiếp nhé. À ừ. Đừng ăn khuya. Kiểu như gì? À, em biết đấy, nhiều người thích ăn vặt khuya và những thứ như vậy, nhưng nhiều lúc đó là những món calo rất cao như kem và những thứ tương tự, mà cơ thể lúc đó lại không hoạt động để đốt cháy calo đó. Vậy nên em chỉ tích trữ hết số calo đó thành mỡ thôi. Em phải vứt bớt đi... Ôi trời. Gì cơ? Đó là tất cả những gì em có trong tủ đông à. Em thích ăn kem ở đây à? Em không cần phải vứt hết đi đâu, nó ít calo mà. Ít calo á? Không đâu. Nó không hề ít calo. Nhìn ngay đây này. Đúng vậy thật, tất cả đồ ăn em có trong này toàn là kem. Được rồi, còn gì nữa? Còn gì nữa à? Được rồi. Với lại, em còn ăn gì nữa? À, em biết đấy, ý chị là thành thật mà nói, tất cả những gì em ăn chỉ là kem thôi. Ồ, ồ, ồ, nhìn vào thùng rác của em kìa, em đi McDonald's mỗi ngày đấy. Ngày nào em cũng ăn đồ ăn nhanh. Được rồi, em phải bỏ đồ ăn nhanh đi. Khi em biết tên người quản lý McDonald's và anh ta là bạn thân của em trên Facebook, thì em biết là mình đang đi McDonald's hay bất kỳ quán ăn nhanh nào quá nhiều rồi đấy. Ồ, cái này sẽ khó đây. Ừ, chắc là sẽ khó thật. Nhưng em cũng cần ăn nhiều trái cây và rau củ tươi. Giảm hẳn đường lại - đừng uống nước ngọt nhiều nữa như kiểu năm ga-lông Coca mà em uống mỗi ngày ấy. Em đâu có uống năm ga-lông. Gần đúng vậy đấy, nhìn kích cỡ mấy cái cốc kia kìa, em đổ đầy lại bao nhiêu lần rồi? Vậy thì nên uống gì? Nước. Nước, nó thực sự tốt cho em đấy. Cái này sẽ khó đây. Có thể sẽ khó thật.",
+    "q": [
+      {
+        "q": "The man and woman are close friends.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Người phụ nữ nói rõ \"I'm your big sister. I'm three years older than you\" — hai người là chị em ruột (chị gái và em trai), không phải bạn bè thân thiết.\n\nPhân tích từng lựa chọn: \"True\" sai vì mối quan hệ được xác nhận rõ ràng là quan hệ gia đình (chị-em), một mối quan hệ khác về bản chất so với \"bạn bè thân thiết\" — dù giữa họ vẫn có sự thân mật, thẳng thắn trong cách nói chuyện, đó là vì là người thân trong gia đình.\n\nDịch: \"Người đàn ông và người phụ nữ là bạn thân.\" — Sai, họ là chị em."
+      },
+      {
+        "q": "Andrew found out about his new diet through unwanted mail.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Andrew nói \"I found information about it in my junk mail the other day\" — anh biết đến chế độ ăn kiêng này qua email rác (junk mail/unwanted mail), và chị gái anh còn ngạc nhiên hỏi lại \"You read your junk mail? No one reads their junk mail.\"\n\nPhân tích từng lựa chọn: \"False\" sai vì Andrew xác nhận trực tiếp nguồn thông tin là từ email rác/thư quảng cáo không mong muốn, đúng với \"unwanted mail\".\n\nDịch: \"Andrew biết đến chế độ ăn kiêng mới của mình qua thư rác không mong muốn.\" — Đúng."
+      },
+      {
+        "q": "The cost of the Wafu Diet is $419.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Andrew nói rõ \"I signed up for it and it only costs $490\" — chi phí là 490 đô la, không phải 419 đô la.\n\nPhân tích từng lựa chọn: \"True\" sai vì con số 419 không khớp với con số 490 được nêu rõ và được nhắc lại nhiều lần trong đoạn hội thoại (\"490 bucks?\" \"Yeah\").\n\nDịch: \"Chi phí của chế độ ăn kiêng Wafu là 419 đô la.\" — Sai, thực tế là 490 đô la."
+      },
+      {
+        "q": "From the conversation, we can infer that Andrew hasn't gone running yet.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"True\". Giải thích: Khi nhắc đến đôi giày chạy bộ của Andrew, chị gái anh nói \"Andrew, they're still in the box. You've never used them\" — đôi giày vẫn còn nguyên trong hộp, chưa từng được dùng, cho thấy Andrew chưa từng đi chạy bộ.\n\nPhân tích từng lựa chọn: \"False\" sai vì chi tiết \"vẫn còn trong hộp, chưa từng dùng\" là bằng chứng trực tiếp và rõ ràng để suy luận rằng Andrew chưa hề đi chạy bộ.\n\nDịch: \"Qua cuộc hội thoại, ta có thể suy ra rằng Andrew chưa từng đi chạy bộ.\" — Đúng."
+      },
+      {
+        "q": "The woman advised the man to eat a little late at night.",
+        "o": [
+          "True",
+          "False"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"False\". Giải thích: Người chị khuyên ngược lại: \"Don't eat late at night\" — đừng ăn khuya, vì đồ ăn khuya thường nhiều calo (như kem) trong khi cơ thể không hoạt động để đốt calo, dẫn đến tích mỡ.\n\nPhân tích từng lựa chọn: \"True\" sai vì lời khuyên thực tế là KHÔNG nên ăn khuya chút nào, hoàn toàn trái ngược với nội dung câu hỏi.\n\nDịch: \"Người phụ nữ khuyên người đàn ông nên ăn một chút vào khuya.\" — Sai, cô ấy khuyên không nên ăn khuya."
+      }
+    ],
+    "audio": "audio/l5_F0019.m4a",
+    "meta": {
+      "bai": 91,
+      "part": "Part III",
+      "de_goc": "HSG 9 Bắc Ninh 2021-2022",
+      "format": "true_false"
+    }
+  },
+  {
+    "id": "l5_F0020",
+    "source": "own",
+    "status": "draft",
+    "t": "HSG 9 tỉnh Hà Tĩnh 2020-2021 · Part I",
+    "script": "You hear a girl talking to a friend about an activity camp she went to. So, how was the activity camp? I was a bit anxious when my parents left me there as I didn't know anyone. But I got into the swing of things quickly. I even went on a zip wire. It looked terrifying, but the instructors were so helpful. I felt such a buzz after I'd done it that I wanted to do it again straight away. It was your kind of thing. Cool. You should try it. Plus, you'd get to know new people. Most evenings we made a campfire and sat around it and sang songs. I even learned to play a song on the guitar.\nTwo. You hear part of an interview with a travel agent. It's really important to do your homework before a holiday. Online is an excellent way to find out about your chosen destination. Uh-huh. You can discover less obvious tourist spots and good places to eat in advance. That will make your holiday more memorable. And when should you travel? It's usually cheaper to travel during the week. Ah, what's your top travel tip? There are apps to help you get the most from your holiday. The residents really appreciate it when tourists try to speak their language. So download an app that tells you what things are in that language or that can translate words.\nSo, how's the job going? Well, it was hard working in the cafe at first as it was just so busy. There were so many customers but I expected that and soon managed to cope with the pressure and the customers liked me. That's great. I hadn't realised how important teamwork was. I discovered that employers really liked that. I really improved my communication skills. I usually worked with one other waitress and she taught me a lot of quick tips to save time. I'm hoping to work in the cafe again this summer. It pays well, and the people who work there are really nice.\nFour. You hear a girl talking about the place she lives in now. Are you glad you moved here? In the city, we lived in a flat above a shop that was open 24-7. It was noisy, especially at weekends, but I got used to it. I was always popping in to buy chocolate. Now we live in a remote village, I can't do that. I really appreciate how silent it can be, especially at night. I can sleep with the window open and breathe the fresh country air. I love it here, though I wish I could hang out with my friends. It'd be great to do some of the things here with them, stuff like hiking and cycling.\n5. You hear two friends talking about the sports they do. It's great that you can work out at home on your own. I have zero motivation if I do that. Have you tried this app? It lets you plan your own fitness routine. I've tried different apps but none have worked. I prefer going to a class where I can work out with other people. I'd rather do it at home and achieve my own goals. I feel embarrassed when I make the wrong moves in classes. I've started going to Zumba. The atmosphere is relaxed, so it's not a problem if you make a mistake. It's fun and we listen to some really great bands, so it's not so hard to keep going. I have to have my favourite songs on my MP3 player when I'm working out. It keeps me motivated.\n6. You hear two friends talking about social media. I think social media is a good way to stay connected with friends, especially those you don't see often. It lets you see what's going on. Well, I don't think we learn much by looking at what people post online. I don't think it's a true reflection of reality. People generally give a positive picture of their lives on social media about who they've seen and what they've been doing, and that may not be exactly accurate. People only tend to post about parties they've been to and holidays and life's not always like that. But they also post about what they've done at the weekend. I find that interesting.\n7. You overhear two school friends talking about a restaurant project at school. So it looks like the school restaurant project is actually going to happen. Yes. It's great isn't it? We'll be able to cook our own dishes using food from the school garden. I just hope that everyone who's excited about it now will actually help out when it opens. There's a lot of work involved in running a restaurant. It's not just the cooking. There are all the vegetables to prepare. And then there's the washing up. I think most people will be willing to help a bit. Some of the teachers said they'd help out and do things like waiting on tables and the washing up. Do you want me to ask my friends if they'll help with the preparation and some of the cooking?\n8. You hear a boy leaving a message on a friend's phone. Hi Steve. My parents really want me to babysit my little sister this weekend, but it's the school concert on Saturday and I really don't want to miss that. Do you know of anyone who would be able to do it for me? I would have asked you, but I know you're going to be playing in the concert. Perhaps one of your friends might be free? I can't think of anyone myself, so perhaps you could ask around. It would be for this Saturday from 7.30 till about 11 in the evening, and they would of course get paid. Can you let me know by tomorrow? Thanks.",
+    "script_vi": "Bạn nghe một cô gái nói chuyện với bạn về trại hoạt động mà cô đã tham gia. \"Trại hoạt động thế nào?\" \"Mình hơi lo lắng khi bố mẹ để mình ở đó vì không quen ai cả. Nhưng mình nhanh chóng hòa nhập. Mình còn thử cả dây trượt zipline — nhìn đáng sợ lắm nhưng người hướng dẫn rất tận tình. Mình cảm thấy phấn khích đến mức muốn chơi lại ngay. Đúng kiểu của cậu đấy. Thử đi, cậu sẽ quen thêm bạn mới. Hầu hết các buổi tối bọn mình đốt lửa trại, ngồi quanh và hát. Mình còn học chơi một bài trên đàn guitar.\"\nHai. Bạn nghe một phần phỏng vấn với nhân viên du lịch. \"Việc chuẩn bị trước kỳ nghỉ rất quan trọng. Tìm hiểu trực tuyến là cách tốt để biết về điểm đến đã chọn — có thể khám phá những điểm du lịch ít người biết và chỗ ăn ngon trước, giúp kỳ nghỉ đáng nhớ hơn.\" \"Vậy nên đi vào thời điểm nào?\" \"Đi vào ngày trong tuần thường rẻ hơn.\" \"Mẹo du lịch hay nhất của chị là gì?\" \"Có nhiều ứng dụng giúp tận dụng tối đa kỳ nghỉ. Người dân địa phương rất trân trọng khi khách du lịch cố gắng nói tiếng của họ, nên hãy tải một ứng dụng dịch hoặc chỉ cách gọi tên đồ vật bằng ngôn ngữ đó.\"\nBa (ngầm định theo thứ tự). \"Công việc thế nào rồi?\" \"Lúc đầu làm ở quán cà phê khá vất vả vì quá đông khách. Nhiều khách lắm nhưng mình đã lường trước nên nhanh chóng ứng phó được và khách cũng thích mình.\" \"Tuyệt quá.\" \"Mình nhận ra làm việc nhóm quan trọng thế nào — các nhà tuyển dụng rất thích điều đó. Mình cải thiện được kỹ năng giao tiếp. Mình thường làm cùng một bạn phục vụ khác, bạn ấy dạy mình nhiều mẹo tiết kiệm thời gian. Mình hy vọng hè này lại được làm ở quán — lương tốt và mọi người ở đó rất tử tế.\"\nBốn. Bạn nghe một cô gái nói về nơi cô đang sống hiện tại. \"Cậu có vui vì đã chuyển đến đây không?\" \"Ở thành phố, bọn mình sống trong căn hộ trên một cửa hàng mở cửa 24/7, ồn ào nhất là cuối tuần, nhưng mình quen rồi. Mình hay tạt vào mua socola. Giờ sống ở một ngôi làng hẻo lánh, không làm vậy được nữa, nhưng mình thực sự thích sự yên tĩnh, nhất là ban đêm. Mình có thể ngủ mở cửa sổ, hít thở không khí trong lành. Mình thích ở đây, dù ước gì có thể chơi cùng bạn bè, làm những việc như đi bộ đường dài, đạp xe.\"\nNăm. Bạn nghe hai người bạn nói về các môn thể thao họ tập. \"Tự tập ở nhà một mình hay thật, nhưng mình chẳng có động lực nếu làm vậy.\" \"Cậu thử ứng dụng này chưa? Nó giúp lên kế hoạch tập luyện riêng.\" \"Mình thử nhiều ứng dụng rồi nhưng không hiệu quả. Mình thích đến lớp tập cùng người khác hơn — tự tập ở nhà thì ngại khi làm sai động tác. Mình bắt đầu học Zumba, không khí thoải mái nên làm sai cũng không sao, lại vui vì nghe nhạc hay, nên dễ tiếp tục. Mình phải có bài hát yêu thích trên máy MP3 khi tập — nó giúp mình có động lực.\"\nSáu. Bạn nghe hai người bạn nói về mạng xã hội. \"Mình nghĩ mạng xã hội là cách tốt để giữ liên lạc với bạn bè, nhất là người ít gặp, giúp biết chuyện gì đang xảy ra.\" \"Mình thì không nghĩ học được nhiều từ những gì người ta đăng — không phản ánh đúng thực tế. Người ta thường chỉ đăng mặt tích cực của cuộc sống, những gì họ gặp, họ làm, và điều đó có thể không chính xác. Người ta chỉ hay đăng về tiệc tùng, kỳ nghỉ, cuộc sống đâu phải lúc nào cũng vậy.\" \"Nhưng họ cũng đăng cả việc đã làm vào cuối tuần mà, mình thấy điều đó thú vị.\"\nBảy. Bạn nghe lỏm hai bạn học nói về dự án nhà hàng ở trường. \"Có vẻ dự án nhà hàng của trường sắp thành hiện thực rồi.\" \"Đúng vậy, tuyệt quá nhỉ, bọn mình sẽ được tự nấu món ăn bằng rau củ từ vườn trường.\" \"Mình chỉ hy vọng những người đang hào hứng bây giờ sẽ thực sự giúp đỡ khi nhà hàng mở — có rất nhiều việc phải làm, không chỉ nấu ăn mà còn sơ chế rau, rửa bát.\" \"Mình nghĩ hầu hết mọi người sẽ sẵn lòng giúp một chút. Một số thầy cô cũng nói sẽ giúp phục vụ bàn, rửa bát.\" \"Cậu có muốn mình hỏi bạn bè xem họ có giúp sơ chế, nấu ăn không?\"\nTám. Bạn nghe một cậu bé để lại tin nhắn thoại cho bạn. \"Chào Steve, bố mẹ tớ muốn tớ trông em gái cuối tuần này, nhưng thứ Bảy lại có buổi hòa nhạc trường mà tớ không muốn bỏ lỡ. Cậu có biết ai có thể trông hộ không? Tớ định nhờ cậu nhưng biết cậu sẽ biểu diễn trong buổi hòa nhạc rồi. Có lẽ bạn nào của cậu rảnh? Tớ không nghĩ ra ai cả, cậu hỏi giúp nhé — là từ 7h30 tối đến khoảng 11h tối thứ Bảy này, và tất nhiên sẽ được trả công. Báo tớ biết trước ngày mai nhé. Cảm ơn.\"",
+    "q": [
+      {
+        "q": "You hear a girl talking to a friend about an activity camp she went to. How did the girl feel about going there?",
+        "o": [
+          "afraid of the activities she'd have to do",
+          "nervous about being on her own",
+          "unsure about meeting new people"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"nervous about being on her own.\" Giải thích: cô gái nói \"I was a bit anxious when my parents left me there as I didn't know anyone\" — lo lắng vì phải ở một mình, không quen ai.\n\nPhân tích từng lựa chọn: \"afraid of the activities\" sai vì cô không sợ hoạt động (thậm chí còn thích zipline dù ban đầu nhìn đáng sợ). \"unsure about meeting new people\" không khớp — cô lo vì chưa quen biết ai lúc đó, không phải lo việc GẶP người mới (sau đó cô còn khuyên bạn nên thử để quen thêm bạn).\n\nDịch: Bạn nghe một cô gái nói về trại hoạt động cô đã tham gia. Cô cảm thấy thế nào khi đến đó? Đáp án: lo lắng vì phải ở một mình."
+      },
+      {
+        "q": "You hear part of an interview with a travel agent. What does she recommend doing on holiday?",
+        "o": [
+          "researching good restaurants",
+          "identifying peak travel times",
+          "trying to communicate in the local language"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"trying to communicate in the local language.\" Giải thích: \"what's your top travel tip?... The residents really appreciate it when tourists try to speak their language\" — đây là lời khuyên HÀNG ĐẦU (top tip) được hỏi riêng và nhấn mạnh.\n\nPhân tích từng lựa chọn: \"researching good restaurants\" chỉ là một lợi ích phụ của việc tìm hiểu trực tuyến, không phải \"lời khuyên hàng đầu\". \"identifying peak travel times\" không khớp — bài chỉ nói đi giữa tuần RẺ hơn, không nói về việc XÁC ĐỊNH giờ cao điểm.\n\nDịch: Bạn nghe phỏng vấn nhân viên du lịch. Cô ấy khuyên nên làm gì khi đi nghỉ? Đáp án: cố gắng giao tiếp bằng ngôn ngữ địa phương."
+      },
+      {
+        "q": "You hear a boy talking about his part-time job. What has he learned from doing it?",
+        "o": [
+          "to get on well with customers",
+          "the value of being part of a team",
+          "how important communication skills are"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"the value of being part of a team.\" Giải thích: \"I hadn't realised how important teamwork was. I discovered that employers really liked that\" — bài học chính là giá trị của làm việc nhóm.\n\nPhân tích từng lựa chọn: \"get on well with customers\" chỉ được nhắc thoáng qua (\"the customers liked me\"), không phải bài học CHÍNH được nhấn mạnh. \"communication skills\" tuy có nhắc (\"I really improved my communication skills\") nhưng đây là HỆ QUẢ của làm việc nhóm với đồng nghiệp, không phải điều được nêu là bài học chính đầu tiên.\n\nDịch: Bạn nghe một cậu bé nói về công việc bán thời gian. Cậu học được gì từ đó? Đáp án: giá trị của việc làm việc nhóm."
+      },
+      {
+        "q": "You hear a girl talking about the place she lives in now. What does she like the most about it?",
+        "o": [
+          "It is quiet and peaceful.",
+          "She can live more healthily.",
+          "There are outdoor activities to do."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"It is quiet and peaceful.\" Giải thích: \"I really appreciate how silent it can be, especially at night. I can sleep with the window open and breathe the fresh country air\" — điều cô thích nhất là sự yên tĩnh.\n\nPhân tích từng lựa chọn: \"live more healthily\" không được nói rõ (chỉ nói không khí trong lành, không nhắc đến \"sống khỏe hơn\"). \"outdoor activities\" là điều cô MUỐN làm CÙNG BẠN BÈ (hiking, cycling) chứ không phải điều cô thích nhất hiện tại — thực ra cô còn tiếc vì chưa làm được.\n\nDịch: Bạn nghe một cô gái nói về nơi cô đang sống. Cô thích nhất điều gì ở đó? Đáp án: Nó yên tĩnh và thanh bình."
+      },
+      {
+        "q": "You hear two friends talking about the sports they do. What do they agree about?",
+        "o": [
+          "Music makes exercise easier to do.",
+          "Using apps can help you get fit.",
+          "It's difficult if you don't do the right thing in class."
+        ],
+        "a": 0,
+        "e": "Đáp án đúng: \"Music makes exercise easier to do.\" Giải thích: người thứ hai nói nhạc trong lớp Zumba \"it's fun and we listen to some really great bands, so it's not so hard to keep going\" và \"I have to have my favourite songs on my MP3 player when I'm working out. It keeps me motivated\" — cả hai lần đều gắn âm nhạc với việc tập luyện dễ dàng/có động lực hơn.\n\nPhân tích từng lựa chọn: \"apps can help get fit\" sai vì người đầu tiên nói mình đã thử ứng dụng nhưng \"none have worked\" — ứng dụng KHÔNG hiệu quả với cô. \"difficult if you don't do the right thing in class\" không khớp — người nói thực ra bảo lớp Zumba \"atmosphere is relaxed, so it's not a problem if you make a mistake\", tức làm sai KHÔNG phải vấn đề.\n\nDịch: Bạn nghe hai người bạn nói về thể thao. Họ đồng ý điều gì? Đáp án: Âm nhạc giúp việc tập luyện dễ dàng hơn."
+      },
+      {
+        "q": "You hear two friends talking about social media. What does the girl think about it?",
+        "o": [
+          "It's useful to see what is going on in friends' lives.",
+          "It's not a good way to find out about social events.",
+          "It gives a false picture of people's lives."
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"It gives a false picture of people's lives.\" Giải thích: cô gái nói \"I don't think it's a true reflection of reality... that may not be exactly accurate... life's not always like that\" — mạng xã hội cho thấy hình ảnh không thật về cuộc sống.\n\nPhân tích từng lựa chọn: \"useful to see what's going on in friends' lives\" là Ý KIẾN CỦA NGƯỜI BẠN KIA (\"I think social media is a good way to stay connected\"), không phải của cô gái này. \"not a good way to find out about social events\" không được đề cập — chủ đề là về TÍNH CHÂN THẬT của nội dung đăng, không phải về sự kiện xã hội.\n\nDịch: Bạn nghe hai người bạn nói về mạng xã hội. Cô gái nghĩ gì về nó? Đáp án: Nó cho thấy một bức tranh sai lệch về cuộc sống của mọi người."
+      },
+      {
+        "q": "You overhear two school friends talking about a restaurant project at school. How does the girl feel about it?",
+        "o": [
+          "worried that she won't finish the all preparation in time",
+          "concerned the restaurant won't get the assistance it needs",
+          "doubtful about her ability to cook well enough"
+        ],
+        "a": 1,
+        "e": "Đáp án đúng: \"concerned the restaurant won't get the assistance it needs.\" Giải thích: \"I just hope that everyone who's excited about it now will actually help out when it opens. There's a lot of work involved\" — cô lo liệu mọi người có thực sự RA TAY GIÚP khi nhà hàng hoạt động hay không.\n\nPhân tích từng lựa chọn: \"won't finish preparation in time\" không được nhắc — không có mốc thời gian deadline nào được đề cập. \"doubtful about her ability to cook\" sai vì cô không nghi ngờ khả năng nấu ăn của BẢN THÂN, mà lo về việc NGƯỜI KHÁC có giúp đỡ không.\n\nDịch: Bạn nghe lỏm hai bạn học nói về dự án nhà hàng trường. Cô gái cảm thấy thế nào về điều đó? Đáp án: Lo lắng rằng nhà hàng sẽ không nhận được sự hỗ trợ cần thiết."
+      },
+      {
+        "q": "You hear a boy leaving a message on a friend's phone. Why is he calling?",
+        "o": [
+          "to give his friend information about the school concert",
+          "to persuade his friend to babysit his sister",
+          "to ask his friend for help"
+        ],
+        "a": 2,
+        "e": "Đáp án đúng: \"to ask his friend for help.\" Giải thích: \"Do you know of anyone who would be able to do it for me?... perhaps you could ask around\" — cậu bé nhờ bạn giúp tìm người trông em hộ.\n\nPhân tích từng lựa chọn: \"give information about the concert\" sai vì cậu không thông báo tin tức, chỉ GIẢI THÍCH lý do bận. \"persuade his friend to babysit\" sai — cậu nói rõ KHÔNG nhờ chính người bạn này trông em (vì bạn ấy sẽ biểu diễn trong buổi hòa nhạc), mà nhờ tìm giúp người KHÁC.\n\nDịch: Bạn nghe một cậu bé để lại tin nhắn thoại cho bạn. Tại sao cậu gọi? Đáp án: để nhờ bạn giúp đỡ."
+      }
+    ],
+    "audio": "audio/l5_F0020.m4a",
+    "meta": {
+      "bai": 83,
+      "part": "I",
+      "de_goc": "HSG 9 tỉnh Hà Tĩnh 2020-2021"
+    }
+  }
+]
