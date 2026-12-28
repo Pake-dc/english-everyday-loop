@@ -5,10 +5,10 @@ export const SkillIcon: React.FC<{ k: SkillCode; color?: string }> = ({ k }) => 
   <span className={`art mini-art ${k}`} aria-hidden="true" />
 );
 
-export const FONT_STEPS = [14, 16, 18, 20];
+export const FONT_STEPS = [14, 16, 18];
 const FONT_KEY = 'aptis_fontsize';
 
-export const FONT_LABELS = ['Nhỏ', 'Vừa', 'Lớn', 'Rất lớn'];
+export const FONT_LABELS = ['Nhỏ', 'Vừa', 'Lớn'];
 
 /** Cỡ chữ đang chọn (index trong FONT_STEPS), áp dụng và lưu lại mỗi khi đổi. */
 export function useFontSizeIndex() {
