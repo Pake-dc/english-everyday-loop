@@ -25,7 +25,7 @@ export function getLines(t: PartCode, d: AnyItemData): AudioLine[] {
     const p1 = d as ListeningP1Item;
     return p1.script ? [[1, '', p1.script]] : [];
   }
-  if (t === 'l4') {
+  if (t === 'l4' || t === 'l5') {
     const p4 = d as ListeningP4Item;
     return p4.script ? [[1, '', p4.script]] : [];
   }
@@ -37,7 +37,7 @@ export function getLinesVi(t: PartCode, d: AnyItemData): string[] {
   if (t === 'l2') return (d as ListeningP2Item).sp_vi || [];
   if (t === 'l3') return (d as ListeningP3Item).d_vi || [];
   if (t === 'l1') return (d as ListeningP1Item).script_vi ? [(d as ListeningP1Item).script_vi as string] : [];
-  if (t === 'l4') return (d as ListeningP4Item).script_vi ? [(d as ListeningP4Item).script_vi as string] : [];
+  if (t === 'l4' || t === 'l5') return (d as ListeningP4Item).script_vi ? [(d as ListeningP4Item).script_vi as string] : [];
   return [];
 }
 
