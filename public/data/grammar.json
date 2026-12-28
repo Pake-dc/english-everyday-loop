@@ -40472,22 +40472,6 @@
     "status": "ready"
   },
   {
-    "t": "Nâng cao · Mệnh đề danh từ và cấu trúc câu · Bộ 7",
-    "q": "You will see it is not a very difficult job - all ___ is to keep the guests interested.",
-    "o": [
-      "what matters really",
-      "that really matters",
-      "what really matters",
-      "which will really matter"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: “that really matters”. Giải thích: Sau các từ all, only, very (và so sánh nhất) trong mệnh đề quan hệ, ta ưu tiên dùng that thay vì what/which; “what matters really”, “what really matters” không đúng ngữ pháp (what đã mang nghĩa \"the thing that\" nên không cần đi sau all), “which will really matter” sai thì.\n\nPhân tích từng lựa chọn: “what matters really”: what matters really → Không dùng dạng diễn đạt này, vì \"what = the thing that\", nên câu sẽ thừa \"all\". “that really matters”: that really matters → Sau các từ all, only và very, ta dùng \"that\" trong mệnh đề quan hệ, thay vì các đại từ quan hệ khác. “what really matters”: what really matters → Không dùng dạng diễn đạt này, tương tự “what matters really”; cụm “what really matters” không được chọn theo cấu trúc/ý nghĩa của câu nguồn. “which will really matter”: which will really matter → Không dùng dạng diễn đạt này.; cụm “which will really matter” không được chọn theo cấu trúc/ý nghĩa của câu nguồn.\n\nDịch: Bạn sẽ thấy đó không phải là một công việc khó khăn gì - tất cả những gì thực sự quan trọng là giữ cho khách luôn cảm thấy hứng thú.",
-    "id": "g_adv_c3829d57dcc4",
-    "duplicateOf": "g_adv_050d81d7f51d",
-    "source": "own",
-    "status": "ready"
-  },
-  {
     "t": "Nâng cao · Cụm động từ · Bộ 20",
     "q": "I don't believe a word he said; I think he just invented that story.",
     "o": [
@@ -65765,21 +65749,6 @@
   },
   {
     "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
-    "q": "I wasn't sure how Belinda would react because I ___ her long.",
-    "o": [
-      "didn't know",
-      "wasn't knowing",
-      "hadn't been knowing",
-      "hadn't known"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"hadn't known\". Giải thích: \"long\" tính đến thời điểm trong quá khứ (trước khi phản ứng xảy ra) là dấu hiệu quá khứ hoàn thành, nên dùng \"hadn't known\".\n\nPhân tích từng lựa chọn: \"didn't know\" là quá khứ đơn, không thể hiện được mốc \"trước một thời điểm khác trong quá khứ\". \"wasn't knowing\" \"know\" là động từ trạng thái (stative verb), không dùng ở dạng tiếp diễn. \"hadn't been knowing\" cũng sai vì \"know\" là động từ trạng thái, không chia tiếp diễn. “hadn't known”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi không chắc Belinda sẽ phản ứng thế nào vì tôi chưa quen cô ấy lâu.",
-    "id": "db2_0015",
-    "source": "destination_b2",
-    "status": "ready"
-  },
-  {
-    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
     "q": "Ian ___ at the factory long when he was made a manager.",
     "o": [
       "hadn't been working",
@@ -65790,21 +65759,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"hadn't been working\". Giải thích: \"long\" tính đến mốc \"khi được lên làm quản lý\" và nhấn mạnh quá trình, nên dùng quá khứ hoàn thành tiếp diễn \"hadn't been working\".\n\nPhân tích từng lựa chọn: \"wasn't working\" là quá khứ tiếp diễn, không thể hiện được mốc \"trước một thời điểm khác\" và quá trình kéo dài. \"didn't work\" là quá khứ đơn, không nhấn mạnh được quá trình kéo dài tính đến mốc trong quá khứ. \"wasn't worked\" là dạng bị động, không hợp nghĩa chủ động \"làm việc\". “hadn't been working”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Ian chưa làm ở nhà máy được bao lâu thì đã được cất nhắc lên làm quản lý.",
     "id": "db2_0016",
-    "source": "destination_b2",
-    "status": "ready"
-  },
-  {
-    "t": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
-    "q": "I wanted to say goodbye to Jerry, but he ___ .",
-    "o": [
-      "was already left",
-      "already left",
-      "had already been leaving",
-      "had already left"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"had already left\". Giải thích: Việc Jerry rời đi xảy ra trước hành động muốn chào tạm biệt, nên dùng quá khứ hoàn thành \"had already left\".\n\nPhân tích từng lựa chọn: \"was already left\" sai cấu trúc bị động, không hợp nghĩa chủ động \"đã rời đi\". \"already left\" là quá khứ đơn, không thể hiện được mốc \"trước một hành động khác trong quá khứ\". \"had already been leaving\" là quá khứ hoàn thành tiếp diễn, không hợp vì \"rời đi\" là hành động đã hoàn tất, không phải một quá trình kéo dài. “had already left”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi muốn chào tạm biệt Jerry nhưng cậu ấy đã rời đi rồi.",
-    "id": "db2_0017",
     "source": "destination_b2",
     "status": "ready"
   },
@@ -65925,21 +65879,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"a\". Giải thích: \"chance\" là danh từ đếm được số ít, chưa xác định cụ thể (một khả năng nói chung) nên dùng \"a\".\n\nPhân tích từng lựa chọn: \"an\" chỉ dùng trước từ bắt đầu bằng âm nguyên âm, mà \"good\" bắt đầu bằng phụ âm. \"the\" dùng khi khả năng này đã được xác định cụ thể từ trước, ở đây là nhận định chung, lần đầu nhắc đến. \"no word\" không hợp vì đây là danh từ đếm được số ít, cần có mạo từ.\n\nDịch: Rất có khả năng chúng ta sẽ đến muộn cuộc họp.",
     "id": "db2_0025",
-    "source": "destination_b2",
-    "status": "ready"
-  },
-  {
-    "t": "Nâng cao · Mạo từ · Bộ 4",
-    "q": "Reports are coming in of a major oil spill in ___ Mediterranean.",
-    "o": [
-      "a",
-      "an",
-      "the",
-      "no word"
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"the\". Giải thích: Tên vùng biển \"(the) Mediterranean\" luôn đi kèm mạo từ \"the\" theo quy tắc tên địa lý đặc biệt (biển, đại dương, sông...).\n\nPhân tích từng lựa chọn: \"a\" không dùng mạo từ \"a\" với tên riêng của một vùng biển cụ thể. \"an\" cũng không dùng \"an\" với tên riêng địa lý này. \"no word\" tên các vùng biển/đại dương luôn cần có \"the\" đứng trước, không được bỏ mạo từ.\n\nDịch: Có tin báo về một vụ tràn dầu lớn ở Địa Trung Hải.",
-    "id": "db2_0026",
     "source": "destination_b2",
     "status": "ready"
   },
@@ -66390,21 +66329,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"delivered\". Giải thích: Thể sai khiến \"get something done\": tân ngữ \"a pizza\" đứng trước quá khứ phân từ \"delivered\".\n\nPhân tích từng lựa chọn: \"be delivered\" thiếu đúng dạng cần thiết, không khớp mẫu \"get something + quá khứ phân từ\". \"to be delivered\" không đúng cấu trúc \"get something done\", vốn không cần \"to be\" ở đây. \"deliver\" là động từ nguyên mẫu, không đúng dạng quá khứ phân từ cần có trong cấu trúc sai khiến.\n\nDịch: Bố mẹ không muốn nấu ăn nên chúng tôi đặt một chiếc pizza giao tới.",
     "id": "db2_0056",
-    "source": "destination_b2",
-    "status": "ready"
-  },
-  {
-    "t": "Nâng cao · Thể sai khiến (have/get something done)",
-    "q": "You should ___ a professional to check your house for earthquake damage.",
-    "o": [
-      "have",
-      "make",
-      "take",
-      "get"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"get\". Giải thích: Cấu trúc \"get someone to do something\" (nhờ ai làm gì) phù hợp ở đây: \"get a professional to check\".\n\nPhân tích từng lựa chọn: \"have\" \"have someone do something\" cũng là cấu trúc sai khiến nhưng động từ theo sau là nguyên mẫu không \"to\" (have a professional check), không khớp với \"to check\" đã cho. \"make\" \"make someone do something\" mang nghĩa ép buộc, không hợp ngữ cảnh nhờ chuyên gia kiểm tra. \"take\" không phải động từ dùng trong cấu trúc nhờ ai làm gì theo mẫu này. “get”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn nên nhờ một chuyên gia đến kiểm tra nhà xem có bị hư hại do động đất không.",
-    "id": "db2_0057",
     "source": "destination_b2",
     "status": "ready"
   },
