@@ -23,6 +23,8 @@ import type {
   WritingSpeakingTask,
 } from '../types';
 import {
+  AiSendHelp,
+  ScoreInput,
   WritingClubP1Practice,
   WritingClubP2Practice,
   WritingClubP3Practice,
@@ -83,8 +85,9 @@ export const SpeakingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
   );
 };
 
-/** Nút "Gợi ý câu trả lời" cho đề Viết thật (w1-w4) — luôn hiện khi luyện tập (giống Thư viện
- * Club), không cần nhập điểm trước. Ở "Thi thử" không hiện, giữ đề sạch để gửi ảnh chấm AI. */
+/** Nút "Gợi ý câu trả lời" cho đề Viết thật (w1-w4) — chỉ hiện sau khi đã nhập điểm AI,
+ * giống hệt quy tắc của Nói (SpeakingHints): tự viết và tự gửi ảnh chấm điểm trước, tránh
+ * nhìn thấy gợi ý rồi chép theo. Ở "Thi thử" không hiện, giữ đề sạch để gửi ảnh chấm AI. */
 const WritingHints: React.FC<{ lines: string[] }> = ({ lines }) => {
   const [show, setShow] = useState(false);
   const [hints, setHints] = useState<Record<string, string> | null>(null);
@@ -505,64 +508,6 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
     </>
   );
 };
-
-const AiSendHelp: React.FC = () => {
-  const [open, setOpen] = useState(false);
-  return (
-    <div style={{ marginTop: 6 }}>
-      <button type="button" className="btn alt" onClick={() => setOpen((v) => !v)}>
-        {open ? 'Ẩn hướng dẫn' : '❓ Cách gửi ảnh này cho AI chấm'}
-      </button>
-      {open ? (
-        <div className="why" style={{ marginTop: 6, display: 'block' }}>
-          <p>
-            <b>ChatGPT (ứng dụng/web):</b> mở đoạn chat, bấm icon 📎 (hoặc + ) → Ảnh/Photos → chọn
-            ảnh chụp khung này → gửi.
-          </p>
-          <p>
-            <b>Claude:</b> bấm icon 📎 ở ô nhập, chọn ảnh vừa chụp → gửi.
-          </p>
-          <p>
-            <b>Gemini:</b> bấm icon ảnh ở ô nhập (hoặc + → Thư viện ảnh) → chọn ảnh → gửi.
-          </p>
-          <p>
-            Nội dung chữ vàng trong khung đã là lời nhắc sẵn cho AI, nên không cần nhập gì thêm —
-            chỉ gửi ảnh và đợi AI trả về điểm theo dạng "Điểm: XX/50", rồi nhập số đó vào ô bên
-            dưới.
-          </p>
-        </div>
-      ) : null}
-    </div>
-  );
-};
-
-const ScoreInput: React.FC<{
-  rev: boolean;
-  value: number | string | undefined;
-  onAnswer: (key: string, val: number | string | undefined) => void;
-}> = ({ rev, value, onAnswer }) => (
-  <label className="row" style={{ marginTop: 10 }}>
-    <b className="grow">Nhập điểm AI chấm (0–50)<span className="m" style={{ display: 'block' }}>Điểm ước tính để ôn tập, không phải điểm Aptis chính thức.</span></b>
-    <input
-      type="number"
-      inputMode="numeric"
-      min={0}
-      max={50}
-      disabled={rev}
-      style={{ width: 88 }}
-      placeholder="0–50"
-      value={typeof value === 'number' ? value : ''}
-      onChange={(e) => {
-        if (e.target.value === '') {
-          onAnswer('score', undefined);
-          return;
-        }
-        const v = Math.min(50, Math.max(0, Math.round(Number(e.target.value))));
-        onAnswer('score', v);
-      }}
-    />
-  </label>
-);
 
 type R2DragMeta = { kind: 'pool' | 'slot'; v: number; from?: number };
 
@@ -1236,7 +1181,7 @@ export const QuestionBody: React.FC<{
         </div>
         {effRev ? null : <AiSendHelp />}
         <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
-        {!mock ? <WritingHints lines={ws.x} /> : null}
+        {!mock && typeof it.a.score === 'number' ? <WritingHints lines={ws.x} /> : null}
       </div>
     );
   }
