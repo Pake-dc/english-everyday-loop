@@ -1084,22 +1084,12 @@ input[type="range"]:enabled { min-height: 44px; }
 .util-row b { font-size: 1rem; }
 
 .devil-intro { gap: .5rem; }
-.devil-day { gap: .6rem; }
-.devil-day.locked { opacity: .55; }
-.devil-day.done { border-color: var(--ok); }
 .devil-step {
   width: 2.25rem; height: 2.25rem; border-radius: 50%;
   background: var(--bg); display: grid; place-items: center;
   flex: none; font-weight: 800; color: var(--mute);
 }
-.devil-day.done .devil-step { background: var(--ok); color: #fff; }
-.devil-section { display: flex; flex-direction: column; gap: .5rem; }
 .devil-lessons { display: flex; flex-direction: column; gap: .4rem; }
-.devil-lesson-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
-.devil-lessons .chip {
-  border: 1px solid var(--line); background: var(--bg); color: inherit;
-  border-radius: 999px; padding: .35rem .75rem; font-size: .84rem;
-}
 .devil-read-btn {
   border: 1px solid var(--line); background: none; color: var(--mute);
   border-radius: 999px; padding: .3rem .7rem; font-size: .78rem; flex: none;
@@ -1108,5 +1098,16 @@ input[type="range"]:enabled { min-height: 44px; }
 .devil-task-row { align-items: center; padding: .5rem 0; border-top: 1px solid var(--line); }
 .devil-task-row:first-of-type { border-top: none; }
 .devil-task-row .btn { width: auto; flex: none; margin-bottom: 0; padding: .55rem 1rem; min-height: 2.6rem; }
-.devil-day .seg .btn { margin-bottom: 0; }
 .devil-reset-row .btn { width: auto; flex: none; margin-bottom: 0; padding: .55rem 1rem; min-height: 2.6rem; }
+
+.devil-list { display: flex; flex-direction: column; gap: .6rem; }
+.devil-day-row { text-align: left; width: 100%; gap: .75rem; }
+.devil-day-row.locked { opacity: .55; }
+.devil-day-row.done { border-color: var(--ok); }
+.devil-day-row.done .devil-step { background: var(--ok); color: #fff; }
+
+.devil-theory-entry { text-align: left; width: 100%; gap: .75rem; margin-bottom: .75rem; }
+
+.devil-lesson-row-v2 { gap: .5rem; padding: .6rem .9rem; }
+.devil-lesson-row-v2.on { border-color: var(--ok); }
+.devil-lesson-open { text-align: left; background: none; color: inherit; font-weight: 700; padding: 0; }

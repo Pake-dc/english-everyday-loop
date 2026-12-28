@@ -4,6 +4,10 @@ import type { PartCode } from './types';
 export const DEVIL_KEY = 'aptis_devil_v2';
 /** Ngưỡng đạt cho Ngữ pháp/Đọc/Nghe (bài có đáp án đúng/sai rõ ràng, chấm tự động). */
 export const DEVIL_PASS_RATIO = 0.8;
+/** Tỉ lệ câu "Bám sát" (đề thật) khi chọn câu cho 1 bài kiểm tra — cố định 50/50, không
+ * theo tỉ lệ cài đặt chung của Thi thử, để ngày nào cũng xen kẽ đủ cả 2 loại: vừa quen
+ * đúng dạng đề thật (Bám sát), vừa luyện thêm nội dung mở rộng (Mở rộng). */
+export const DEVIL_MIX_RATIO = 50;
 
 export type DevilSkill = 'g' | 'r' | 'l' | 'w' | 's';
 
@@ -36,6 +40,8 @@ export interface DevilTaskState {
   attempts: number;
   /** % câu đúng lần gần nhất (0-100) — chỉ có với Ngữ pháp/Đọc/Nghe. */
   lastScorePct?: number;
+  /** id các câu đã ra ở những lần làm trước — để lần làm lại ưu tiên ra câu mới, không trùng. */
+  seenIds?: string[];
 }
 
 export interface DevilProgress {
@@ -62,6 +68,26 @@ export function loadDevilProgress(): DevilProgress {
     // bỏ qua, dùng tiến trình rỗng
   }
   return emptyProgress();
+}
+
+/** Những id đã từng ra ở các lần làm trước của 1 bài kiểm tra — dùng để loại bớt khỏi
+ * kho câu hỏi khi làm lại, ưu tiên ra câu mới thay vì lặp lại y hệt lần trước. */
+export function seenIdsFor(p: DevilProgress, day: number, skill: DevilSkill): string[] {
+  return p.tasks[taskKey(day, skill)]?.seenIds ?? [];
+}
+
+/** Ghi thêm các id câu vừa làm vào danh sách "đã ra" của bài kiểm tra này. */
+export function addSeenIds(p: DevilProgress, day: number, skill: DevilSkill, ids: string[]): DevilProgress {
+  const key = taskKey(day, skill);
+  const prev = p.tasks[key];
+  const seenIds = [...new Set([...(prev?.seenIds ?? []), ...ids])];
+  return {
+    ...p,
+    tasks: {
+      ...p.tasks,
+      [key]: { pass: Boolean(prev?.pass), attempts: prev?.attempts ?? 0, lastScorePct: prev?.lastScorePct, seenIds },
+    },
+  };
 }
 
 export function saveDevilProgress(p: DevilProgress): void {
@@ -91,7 +117,12 @@ export function recordDevilTaskResult(
     ...p,
     tasks: {
       ...p.tasks,
-      [key]: { pass: Boolean(prev?.pass) || pass, attempts: (prev?.attempts ?? 0) + 1, lastScorePct },
+      [key]: {
+        pass: Boolean(prev?.pass) || pass,
+        attempts: (prev?.attempts ?? 0) + 1,
+        lastScorePct,
+        seenIds: prev?.seenIds,
+      },
     },
   };
 }

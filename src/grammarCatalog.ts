@@ -136,3 +136,10 @@ export function buildDevilDays(count = 20): DevilDay[] {
   }
   return days;
 }
+
+/** Ngày N phải ôn đủ ngữ pháp từ ngày 1 đến ngày N (ngày 1 chỉ loại A, ngày 2 thêm loại B
+ * thành A+B, ngày 3 thêm loại C thành A+B+C...) — không chỉ luyện riêng lẻ phần mới của
+ * ngày đó, để độ khó bài kiểm tra tăng dần đúng như lộ trình đã học tới đâu. */
+export function cumulativeBankIds(days: DevilDay[], uptoN: number): string[] {
+  return [...new Set(days.slice(0, uptoN).flatMap((d) => d.bankIds))];
+}

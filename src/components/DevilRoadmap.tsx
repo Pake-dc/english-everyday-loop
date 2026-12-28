@@ -12,14 +12,20 @@ import {
 } from '../devil';
 import { Icon, PageHeader } from './Navigation';
 
+type View = { screen: 'list' } | { screen: 'step'; n: number } | { screen: 'theory'; n: number };
+
 export const DevilRoadmap: React.FC<{
+  /** Quay lại đúng trang bước đang dở (sau khi vừa làm 1 bài kiểm tra) thay vì về danh
+   * sách — chỉ áp dụng lúc màn này vừa mở, không theo dõi tiếp sau đó. */
+  initialStepN?: number | null;
   onClose: () => void;
   onOpenLesson: (groupId: string, clusterId: string) => void;
   onStartTask: (day: DevilDay, skill: DevilSkill) => void;
-}> = ({ onClose, onOpenLesson, onStartTask }) => {
+}> = ({ initialStepN, onClose, onOpenLesson, onStartTask }) => {
   const days = useMemo(() => buildDevilDays(20), []);
   const [progress, setProgress] = useState<DevilProgress>(loadDevilProgress);
   const [confirmReset, setConfirmReset] = useState(false);
+  const [view, setView] = useState<View>(() => (initialStepN ? { screen: 'step', n: initialStepN } : { screen: 'list' }));
 
   const toggleLessonRead = (id: string) => {
     const next: DevilProgress = { ...progress, lessonsRead: { ...progress.lessonsRead } };
@@ -32,6 +38,96 @@ export const DevilRoadmap: React.FC<{
   const doneCount = days.filter((d) => isDayComplete(progress, d)).length;
   const allDone = doneCount === days.length;
   const hasProgress = Object.keys(progress.lessonsRead).length > 0 || Object.keys(progress.tasks).length > 0;
+  const isLocked = (index: number) => index > 0 && !isDayComplete(progress, days[index - 1]);
+
+  if (view.screen === 'theory') {
+    const day = days[view.n - 1];
+    const readCount = day.lessons.filter((l) => progress.lessonsRead[l.id]).length;
+    return (
+      <>
+        <PageHeader title={`Lý thuyết · Bước ${day.n}`} onBack={() => setView({ screen: 'step', n: day.n })} />
+        <div className="card col">
+          <b>{day.title}</b>
+          <div className="m">
+            {day.level} · đã đọc {readCount}/{day.lessons.length} bài
+          </div>
+        </div>
+        <div className="devil-lessons">
+          {day.lessons.map((l) => {
+            const read = Boolean(progress.lessonsRead[l.id]);
+            return (
+              <div key={l.id} className={`card row devil-lesson-row-v2 ${read ? 'on' : ''}`}>
+                <button type="button" className="grow devil-lesson-open" onClick={() => onOpenLesson(l.groupId, l.clusterId)}>
+                  {l.title}
+                </button>
+                <button
+                  type="button"
+                  className={`devil-read-btn ${read ? 'on' : ''}`}
+                  aria-pressed={read}
+                  onClick={() => toggleLessonRead(l.id)}
+                >
+                  {read ? '✓ Đã đọc xong' : 'Đánh dấu đã đọc xong'}
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      </>
+    );
+  }
+
+  if (view.screen === 'step') {
+    const day = days[view.n - 1];
+    const theoryDone = isDayTheoryDone(progress, day);
+    const readCount = day.lessons.filter((l) => progress.lessonsRead[l.id]).length;
+    return (
+      <>
+        <PageHeader title={`Bước ${day.n}/${days.length}`} onBack={() => setView({ screen: 'list' })} />
+        <div className="card col">
+          <b>{day.title}</b>
+          <div className="m">{day.level}</div>
+        </div>
+
+        <button type="button" className="card row devil-theory-entry" onClick={() => setView({ screen: 'theory', n: day.n })}>
+          <Icon name="knowledge" />
+          <span className="grow">
+            <b>Lý thuyết — Đọc lý thuyết</b>
+            <div className="m">
+              {readCount}/{day.lessons.length} bài{theoryDone ? ' · ✓ đã đọc xong' : ' đã đọc'}
+            </div>
+          </span>
+          <Icon name="chevron" />
+        </button>
+
+        <div className="card col">
+          <b className="m">Bài kiểm tra bắt buộc</b>
+          {DEVIL_SKILLS.map(({ skill, label, scored }) => {
+            const st = progress.tasks[taskKey(day.n, skill)];
+            const status = !st
+              ? scored
+                ? 'Chưa làm · cần ≥ 80%'
+                : 'Chưa nộp bài'
+              : st.pass
+                ? scored
+                  ? `Đạt · ${st.lastScorePct}%`
+                  : 'Đã nộp bài'
+                : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ 80%)`;
+            return (
+              <div key={skill} className="row devil-task-row">
+                <span className="grow">
+                  <b>{label}</b>
+                  <div className="m">{status}</div>
+                </span>
+                <button type="button" className={`btn ${st?.pass ? 'ghost' : 'alt'}`} onClick={() => onStartTask(day, skill)}>
+                  {st ? 'Làm lại' : 'Làm bài'}
+                </button>
+              </div>
+            );
+          })}
+        </div>
+      </>
+    );
+  }
 
   return (
     <>
@@ -40,9 +136,10 @@ export const DevilRoadmap: React.FC<{
         <b>{allDone ? '🏆 Đã hoàn thành cả 20 bước!' : '🔥 A1 → B2 trong 20 bước'}</b>
         <p className="m">
           Mỗi bước có sẵn bài học và bài kiểm tra bắt buộc — không tự chọn được số lượng. Phải đọc xong hết
-          lý thuyết, đạt từ 80% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe (được làm lại nếu chưa đạt), và nộp
-          đủ bài Viết/Nói thì mới mở bước tiếp theo. Không tính theo ngày thật — làm được bao nhiêu bước mỗi
-          ngày là tùy bạn.
+          lý thuyết, đạt từ 80% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe (được làm lại nếu chưa đạt, ra câu
+          mới không trùng lần trước), và nộp đủ bài Viết/Nói thì mới mở bước tiếp theo. Càng về sau bài Ngữ
+          pháp càng ôn gộp cả những gì đã học từ bước 1, không riêng lẻ từng bước. Không tính theo ngày thật
+          — làm được bao nhiêu bước mỗi ngày là tùy bạn.
         </p>
         <div
           className="bar"
@@ -59,15 +156,25 @@ export const DevilRoadmap: React.FC<{
         </p>
       </div>
 
-      {days.map((day, index) => {
-        const locked = index > 0 && !isDayComplete(progress, days[index - 1]);
-        const complete = isDayComplete(progress, day);
-        const theoryDone = isDayTheoryDone(progress, day);
-        const readCount = day.lessons.filter((l) => progress.lessonsRead[l.id]).length;
-
-        return (
-          <div key={day.n} className={`card col devil-day ${locked ? 'locked' : ''} ${complete ? 'done' : ''}`}>
-            <div className="row">
+      <div className="devil-list">
+        {days.map((day, index) => {
+          const locked = isLocked(index);
+          const complete = isDayComplete(progress, day);
+          const passedCount = DEVIL_SKILLS.filter(({ skill }) => progress.tasks[taskKey(day.n, skill)]?.pass).length;
+          const readCount = day.lessons.filter((l) => progress.lessonsRead[l.id]).length;
+          const status = locked
+            ? `Hoàn thành bước ${day.n - 1} để mở`
+            : complete
+              ? '✓ Hoàn thành'
+              : `Lý thuyết ${readCount}/${day.lessons.length} · Kiểm tra ${passedCount}/${DEVIL_SKILLS.length} đạt`;
+          return (
+            <button
+              key={day.n}
+              type="button"
+              className={`card row devil-day-row ${locked ? 'locked' : ''} ${complete ? 'done' : ''}`}
+              disabled={locked}
+              onClick={() => setView({ screen: 'step', n: day.n })}
+            >
               <span className="devil-step">{locked ? <Icon name="lock" size={16} /> : day.n}</span>
               <span className="grow">
                 <b>
@@ -76,75 +183,13 @@ export const DevilRoadmap: React.FC<{
                 <div className="m">
                   {day.title} · {day.level}
                 </div>
+                <div className="m">{status}</div>
               </span>
-              {complete && <span className="chk">✓</span>}
-            </div>
-
-            {locked && <p className="m">Hoàn thành đủ bước {day.n - 1} (lý thuyết + 5 bài kiểm tra) để mở bước này.</p>}
-
-            {!locked && (
-              <>
-                <div className="devil-section">
-                  <b className="m">
-                    Lý thuyết ({readCount}/{day.lessons.length}){theoryDone ? ' · ✓ đã đọc xong' : ''}
-                  </b>
-                  <div className="devil-lessons">
-                    {day.lessons.map((l) => {
-                      const read = Boolean(progress.lessonsRead[l.id]);
-                      return (
-                        <div key={l.id} className="devil-lesson-row">
-                          <button type="button" className="chip" onClick={() => onOpenLesson(l.groupId, l.clusterId)}>
-                            {l.title}
-                          </button>
-                          <button
-                            type="button"
-                            className={`devil-read-btn ${read ? 'on' : ''}`}
-                            aria-pressed={read}
-                            onClick={() => toggleLessonRead(l.id)}
-                          >
-                            {read ? '✓ Đã đọc xong' : 'Đánh dấu đã đọc xong'}
-                          </button>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="devil-section">
-                  <b className="m">Bài kiểm tra bắt buộc</b>
-                  {DEVIL_SKILLS.map(({ skill, label, scored }) => {
-                    const st = progress.tasks[taskKey(day.n, skill)];
-                    const status = !st
-                      ? scored
-                        ? 'Chưa làm · cần ≥ 80%'
-                        : 'Chưa nộp bài'
-                      : st.pass
-                        ? scored
-                          ? `Đạt · ${st.lastScorePct}%`
-                          : 'Đã nộp bài'
-                        : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ 80%)`;
-                    return (
-                      <div key={skill} className="row devil-task-row">
-                        <span className="grow">
-                          <b>{label}</b>
-                          <div className="m">{status}</div>
-                        </span>
-                        <button
-                          type="button"
-                          className={`btn ${st?.pass ? 'ghost' : 'alt'}`}
-                          onClick={() => onStartTask(day, skill)}
-                        >
-                          {st ? 'Làm lại' : 'Làm bài'}
-                        </button>
-                      </div>
-                    );
-                  })}
-                </div>
-              </>
-            )}
-          </div>
-        );
-      })}
+              {!locked && <Icon name="chevron" />}
+            </button>
+          );
+        })}
+      </div>
 
       {hasProgress &&
         (!confirmReset ? (

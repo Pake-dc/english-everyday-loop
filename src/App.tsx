@@ -7,9 +7,19 @@ import { DailyBanner, SkillGrid } from './components/Dashboard';
 import { GrammarTheory } from './components/GrammarTheory';
 import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Navigation';
 import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
-import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type DevilDay, type GrammarLevel } from './grammarCatalog';
+import { buildDevilDays, clusterById, clusterTopics, cumulativeBankIds, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type DevilDay, type GrammarLevel } from './grammarCatalog';
 import { DevilRoadmap } from './components/DevilRoadmap';
-import { devilTaskPart, loadDevilProgress, recordDevilTaskResult, saveDevilProgress, DEVIL_PASS_RATIO, type DevilSkill } from './devil';
+import {
+  addSeenIds,
+  devilTaskPart,
+  loadDevilProgress,
+  recordDevilTaskResult,
+  saveDevilProgress,
+  seenIdsFor,
+  DEVIL_MIX_RATIO,
+  DEVIL_PASS_RATIO,
+  type DevilSkill,
+} from './devil';
 import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
 import { VocabLearn } from './components/VocabLearn';
 import {
@@ -74,6 +84,7 @@ export const App: React.FC = () => {
     null
   );
   const [devilOpen, setDevilOpen] = useState(false);
+  const [devilReturnDay, setDevilReturnDay] = useState<number | null>(null);
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
   const mockMode = state.mockMode ?? 'standard';
   const mockRatio = mockMode === 'standard' ? 100 : 0;
@@ -420,16 +431,24 @@ export const App: React.FC = () => {
     window.scrollTo(0, 0);
   };
 
+  // Ngày N phải ôn tích lũy đủ ngữ pháp từ ngày 1 đến ngày N (không riêng lẻ phần mới),
+  // nên cần danh sách đủ 20 bước để gộp bankIds các bước trước — tính 1 lần, dùng lại.
+  const devilDays = React.useMemo(() => buildDevilDays(20), []);
+
   // "Lộ trình ma quỷ": mỗi bước áp đặt sẵn đúng 1 bài kiểm tra cho từng kỹ năng, không cho
   // người học tự chọn số lượng câu — số câu lấy từ defaultSize() y hệt logic size mặc định
-  // đã dùng ở các màn luyện tập khác trong app, chỉ bỏ qua bước chọn kích cỡ.
+  // đã dùng ở các màn luyện tập khác trong app, chỉ bỏ qua bước chọn kích cỡ. Làm lại khi
+  // chưa đạt sẽ ưu tiên ra câu chưa từng gặp ở những lần làm trước của chính bài đó.
   const startDevilTask = async (day: DevilDay, skill: DevilSkill) => {
     const id = ++requestId.current;
     setLoading(true);
     setErrMsg(null);
     try {
       const t: PartCode = skill === 'g' ? 'g' : devilTaskPart(day, skill);
-      const scope = skill === 'g' ? ({ bankIds: day.bankIds, title: `Bước ${day.n} · Kiểm tra Ngữ pháp` } as const) : undefined;
+      const scope =
+        skill === 'g'
+          ? ({ bankIds: cumulativeBankIds(devilDays, day.n), title: `Bước ${day.n} · Kiểm tra Ngữ pháp` } as const)
+          : undefined;
       const { own, real } = await practicePool(t, scope);
       if (id !== requestId.current) return;
       const count = own.length + real.length;
@@ -437,11 +456,20 @@ export const App: React.FC = () => {
         setErrMsg('Chưa có đủ câu hỏi cho bài kiểm tra này.');
         return;
       }
+      const seen = new Set(seenIdsFor(loadDevilProgress(), day.n, skill));
+      const freshOwn = own.filter((d) => !seen.has(d.id));
+      const freshReal = real.filter((d) => !seen.has(d.id));
       const n = Math.min(defaultSize(t, count), count);
-      const picked = pickFromPool(own, real, n, state.ratio);
+      // Chỉ loại câu đã gặp khi kho câu mới còn đủ cho 1 lượt; hết câu mới thì đành lặp lại
+      // (còn hơn không đủ câu để làm bài) — không chặn người học vì pool nhỏ.
+      const enoughFresh = freshOwn.length + freshReal.length >= n;
+      const picked = enoughFresh
+        ? pickFromPool(freshOwn, freshReal, n, DEVIL_MIX_RATIO)
+        : pickFromPool(own, real, n, DEVIL_MIX_RATIO);
       const items: RunItem[] = picked.map((d) => ({ t, d, a: {} }));
       const k = PART_META[t].k;
       setDevilOpen(false);
+      setDevilReturnDay(day.n);
       startSession(`Bước ${day.n} · ${SKILL_NAMES[k]}`, [{ k, min: Math.ceil(PART_META[t].min * n), items }], {
         devil: { day: day.n, skill },
       });
@@ -452,15 +480,19 @@ export const App: React.FC = () => {
     }
   };
 
-  // Chấm đạt/chưa đạt 1 bài kiểm tra của "Lộ trình ma quỷ" ngay khi vừa làm xong (run.done).
+  // Chấm đạt/chưa đạt 1 bài kiểm tra của "Lộ trình ma quỷ" ngay khi vừa làm xong (run.done),
+  // và ghi lại các id câu vừa ra để lần làm lại sau ưu tiên câu mới, không trùng.
   useEffect(() => {
     if (!run?.done || !run.devil) return;
     const { day, skill } = run.devil;
-    const progress = loadDevilProgress();
+    let progress = loadDevilProgress();
     const pair = run.sum[skill];
     const pass = skill === 'w' || skill === 's' ? true : pair ? pair[0] / pair[1] >= DEVIL_PASS_RATIO : false;
     const scorePct = pair ? Math.round((pair[0] / pair[1]) * 100) : undefined;
-    saveDevilProgress(recordDevilTaskResult(progress, day, skill, pass, scorePct));
+    const usedIds = run.secs.flatMap((s) => s.items.map((it) => it.d.id));
+    progress = recordDevilTaskResult(progress, day, skill, pass, scorePct);
+    progress = addSeenIds(progress, day, skill, usedIds);
+    saveDevilProgress(progress);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [run?.h]);
 
@@ -1136,7 +1168,8 @@ export const App: React.FC = () => {
         {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
         {devilOpen ? (
           <DevilRoadmap
-            onClose={() => { setDevilOpen(false); window.scrollTo(0, 0); }}
+            initialStepN={devilReturnDay}
+            onClose={() => { setDevilOpen(false); setDevilReturnDay(null); window.scrollTo(0, 0); }}
             onOpenLesson={(groupId, clusterId) => {
               setDevilOpen(false);
               setTab('knowledge');
