@@ -36,11 +36,17 @@ const unique = (values, label) => assert.equal(new Set(values).size, values.leng
 
 test('catalog preserves the reviewed mapping, and every source lesson and usage is covered once', () => {
   for (const group of proposal.groups) for (const cluster of group.clusters) delete cluster.brief;
-  const adjectiveOrder = proposal.groups.flatMap((group) => group.clusters)
-    .flatMap((cluster) => cluster.practice).flatMap((row) => row.banks).find((bank) => bank.id === 'p099');
-  assert.equal(adjectiveOrder.count, 71);
-  adjectiveOrder.count = 70; // The proposal counts the historical duplicate as a playable question.
-  assert.deepEqual(source, proposal);
+  // Bank `count` is a live derived number (it tracks grammar.json, which keeps being cleaned up —
+  // e.g. Đợt 50b removed 129 ngpgt "situational" questions that didn't match the real Aptis format),
+  // not part of the reviewed structure. Strip it from both sides before comparing the rest unchanged.
+  const stripCounts = (original) => {
+    const doc = structuredClone(original);
+    for (const group of doc.groups) for (const cluster of group.clusters) for (const row of cluster.practice)
+      for (const bank of row.banks) delete bank.count;
+    delete doc.expected.questions;
+    return doc;
+  };
+  assert.deepEqual(stripCounts(source), stripCounts(proposal));
   assert.equal(grammarGroups.length, source.expected.groups);
   assert.equal(grammarClusters.length, source.expected.clusters);
   assert.equal(lessons.length, source.expected.lessons);
@@ -128,7 +134,7 @@ test('catalog search deduplicates clusters and scoped practice samples only the 
     assert.ok(found.some(({ cluster }) => cluster.id === 'g03a'), query);
     unique(found.map(({ cluster }) => cluster.id), 'cụm tìm được');
   }
-  assert.deepEqual(clusterTopics(topics, 'g03a', 'basic').map((topic) => topic.items.length), [17, 20, 16, 20]);
+  assert.deepEqual(clusterTopics(topics, 'g03a', 'basic').map((topic) => topic.items.length), [14, 20, 13, 20]);
   assert.deepEqual(clusterTopics(topics, 'g03a', 'advanced').map((topic) => topic.items.length), [27, 23]);
   const pool = scopedGrammarPool(await loadPartData('g'), topics, 'g03a', 'advanced');
   const ids = new Set([...pool.own, ...pool.real].map(({ id }) => id));

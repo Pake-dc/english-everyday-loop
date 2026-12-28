@@ -56719,21 +56719,6 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Người phụ nữ gặp một phụ huynh mới. Cô muốn giới thiệu chính mình là giáo viên tiếng Anh. Người phụ nữ nên nói câu nào?",
-    "o": [
-      "She is an English teacher.",
-      "I am an English teacher.",
-      "He is an English teacher.",
-      "They are English teachers."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I am an English teacher.\" Giải thích: Người phụ nữ đang nói về chính mình nên dùng đại từ chủ ngữ ngôi thứ nhất số ít \"I\", đi với \"am\".\n\nPhân tích từng lựa chọn: \"She is an English teacher.\" dùng \"she\" chỉ người nữ khác đang được nhắc đến, không phải người nói nên không phù hợp khi tự giới thiệu bản thân. \"He is an English teacher.\" dùng \"he\" chỉ người nam, sai hẳn giới tính và vai trò. \"They are English teachers.\" dùng \"they\" cho nhiều người, trong khi tình huống chỉ có một người phụ nữ tự giới thiệu. “I am an English teacher.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi là giáo viên tiếng Anh.",
-    "id": "ngpgt_0001",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Đại từ chủ ngữ",
     "q": "Người phụ nữ hỏi trực tiếp bé gái và bé trai xem hai con đã sẵn sàng chưa: \"Are ___ ready, children?\"",
     "o": [
       "he",
@@ -56764,21 +56749,6 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Ở một buổi gặp mặt, bạn giới thiệu: \"This is Nam, my brother.\" Câu tiếp theo cho biết anh ấy là tài xế. Bạn nên nói câu nào?",
-    "o": [
-      "She is a driver.",
-      "He is a driver.",
-      "I am a driver.",
-      "They are drivers."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"He is a driver.\" Giải thích: Câu trước giới thiệu \"Nam, my brother\" (một người nam), câu sau tiếp tục nói về đúng người đó nên dùng \"He\".\n\nPhân tích từng lựa chọn: \"She is a driver.\" dùng \"she\" sai giới tính vì Nam là nam. \"I am a driver.\" dùng \"I\" chỉ người nói, không phải người đang được giới thiệu. \"They are drivers.\" dùng cho nhiều người, trong khi câu chỉ nói về một người là Nam. “He is a driver.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Anh ấy là tài xế.",
-    "id": "ngpgt_0004",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Đại từ chủ ngữ",
     "q": "Bạn kể về công việc của bạn và chị gái: \"My sister and I work at a hotel. ___ start work at seven.\"",
     "o": [
       "They",
@@ -56804,21 +56774,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"It\". Giải thích: Câu đang nói về \"your new laptop\" (một đồ vật), nên dùng đại từ chủ ngữ chỉ vật \"It\".\n\nPhân tích từng lựa chọn: \"He\" và \"She\" chỉ dùng cho người, không dùng cho một chiếc máy tính xách tay. \"They\" dùng cho số nhiều, trong khi câu chỉ nhắc đến một chiếc laptop. “It”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Máy tính xách tay mới của bạn có tốt không? Có. Nó chạy rất nhanh.",
     "id": "ngpgt_0006",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Đại từ chủ ngữ",
-    "q": "Chị Mai, đồng nghiệp của bạn, giúp bạn mang đồ. Bạn muốn khen trực tiếp với người khác rằng chị ấy là người rất tốt bụng. Cách nói nào phù hợp?",
-    "o": [
-      "She is very kind.",
-      "I am very kind.",
-      "They are very kind.",
-      "You are very kind."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"She is very kind.\" Giải thích: Người nói đang nhận xét về chị Mai, một người nữ đã được nhắc đến, nên dùng \"She\".\n\nPhân tích từng lựa chọn: \"I am very kind.\" dùng \"I\" là tự khen bản thân, sai với tình huống khen người khác. \"They are very kind.\" dùng cho nhiều người, trong khi chỉ có một mình chị Mai. \"You are very kind.\" dùng khi nói trực tiếp với người nghe, nhưng ở đây câu đang nhận xét về chị Mai với người thứ ba, nên dùng \"She\" phù hợp hơn. “She is very kind.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chị ấy rất tốt bụng.",
-    "id": "ngpgt_0007",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -56943,51 +56898,6 @@
     "status": "ready"
   },
   {
-    "t": "Đại từ tân ngữ",
-    "q": "Hai người khách đang đứng chờ ở cổng công ty. Bạn nhờ đồng nghiệp ra đón họ. Bạn nên nói câu nào?",
-    "o": [
-      "Can you meet him at the gate?",
-      "Can you meet them at the gate?",
-      "Can you meet us at the gate?",
-      "Can they meet you at the gate?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Can you meet them at the gate?\" Giải thích: Hai người khách đã được nhắc đến trước đó, khi đứng sau động từ \"meet\" dùng đại từ tân ngữ số nhiều \"them\".\n\nPhân tích từng lựa chọn: \"...meet him...\" dùng \"him\" chỉ một người nam, trong khi có hai vị khách. \"...meet us...\" dùng \"us\" chỉ người nói và người nghe, không phải hai vị khách. \"Can they meet you...\" đổi ngược vai trò, không đúng ý nhờ đồng nghiệp đi đón khách. “Can you meet him at the gate?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Can you meet them at the gate?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Can you meet us at the gate?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Can they meet you at the gate?” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Bạn ra đón họ ở cổng được không?",
-    "id": "ngpgt_0016",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Đại từ tân ngữ",
-    "q": "Một người khách cần đến phòng họp. Bạn mời người đó đi theo mình. Bạn nên nói câu nào?",
-    "o": [
-      "Please come with him.",
-      "Please come with them.",
-      "Please come with me.",
-      "Please come with her."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Please come with me.\" Giải thích: Người nói mời người khách đi theo chính mình, nên sau giới từ \"with\" dùng đại từ tân ngữ ngôi thứ nhất \"me\".\n\nPhân tích từng lựa chọn: \"...with him.\" dùng \"him\" chỉ một người nam khác, không phải người nói. \"...with them.\" dùng \"them\" chỉ nhiều người, không đúng với một mình người nói. \"...with her.\" dùng \"her\" chỉ một người nữ khác, không phải người nói. “Please come with him.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Please come with them.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Please come with me.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Please come with her.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Mời bạn đi theo tôi.",
-    "id": "ngpgt_0017",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Đại từ tân ngữ",
-    "q": "Bạn để quên chiếc ô trên bàn. Bạn nhờ người nhà mang chiếc ô ra xe giúp. Bạn nên nói câu nào?",
-    "o": [
-      "Can you bring her to the car?",
-      "Can you bring them to the car?",
-      "Can you bring us to the car?",
-      "Can you bring it to the car?"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Can you bring it to the car?\" Giải thích: \"chiếc ô\" là một đồ vật đã nhắc đến, khi đứng sau động từ \"bring\" dùng đại từ tân ngữ \"it\".\n\nPhân tích từng lựa chọn: \"...bring her...\" dùng \"her\" chỉ người nữ, không phù hợp với đồ vật. \"...bring them...\" dùng \"them\" chỉ nhiều người/vật, trong khi chỉ có một chiếc ô. \"...bring us...\" dùng \"us\" chỉ người nói và người nghe, không đúng với việc mang đồ vật. “Can you bring her to the car?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Can you bring them to the car?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Can you bring us to the car?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Can you bring it to the car?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn mang giúp nó ra xe được không?",
-    "id": "ngpgt_0018",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Tính từ sở hữu",
     "q": "The man has a key. ___ key is on the table.",
     "o": [
@@ -57104,51 +57014,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"Their\". Giải thích: \"Their\" chỉ \"the girl and the boy\", đứng trước danh từ \"mother\"; đây là mẹ của hai người đó, không phải mẹ của người nghe.\n\nPhân tích từng lựa chọn: \"Them\" là đại từ tân ngữ. \"They\" là đại từ chủ ngữ. \"They're\" là dạng rút gọn của \"they are\" — cả ba không dùng trước danh từ. “Their”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cô gái và cậu bé ở đây. Mẹ của họ ở đằng kia.",
     "id": "ngpgt_0026",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Tính từ sở hữu",
-    "q": "Ở sân bay, nhân viên chỉ chiếc vali màu đỏ và hỏi của ai. Đó là vali chung của bạn và vợ/chồng bạn. Bạn nên trả lời câu nào?",
-    "o": [
-      "It's their suitcase.",
-      "It's your suitcase.",
-      "It's our suitcase.",
-      "It's her suitcase."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"It's our suitcase.\" Giải thích: Chiếc vali là của chung bạn và vợ/chồng bạn (gồm cả người nói), nên dùng \"our\".\n\nPhân tích từng lựa chọn: \"...their suitcase.\" dùng \"their\" chỉ những người khác, không phải người nói. \"...your suitcase.\" dùng \"your\" chỉ người nghe. \"...her suitcase.\" dùng \"her\" chỉ một người nữ khác. “It's their suitcase.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It's your suitcase.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It's our suitcase.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “It's her suitcase.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Đó là vali của chúng tôi.",
-    "id": "ngpgt_0027",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Tính từ sở hữu",
-    "q": "Ở phòng khám, lễ tân hỏi người đàn ông lớn tuổi đi cùng bạn là ai. Đó là bố của bạn. Bạn nên trả lời câu nào?",
-    "o": [
-      "He's my father.",
-      "He's your father.",
-      "He's her father.",
-      "He's our son."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"He's my father.\" Giải thích: Người đàn ông lớn tuổi là bố của người nói, nên dùng \"my\".\n\nPhân tích từng lựa chọn: \"...your father.\" dùng \"your\" chỉ bố của người nghe. \"...her father.\" dùng \"her\" chỉ bố của một người nữ khác. \"...our son.\" dùng sai cả quan hệ (con trai) lẫn người sở hữu. “He's my father.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “He's your father.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “He's her father.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “He's our son.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Đó là bố tôi.",
-    "id": "ngpgt_0028",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Tính từ sở hữu",
-    "q": "Đồng nghiệp hỏi chiếc áo khoác trên ghế có phải của anh Nam không. Bạn biết đó là áo của anh ấy. Bạn nên trả lời câu nào?",
-    "o": [
-      "Yes, it's her jacket.",
-      "Yes, it's his jacket.",
-      "Yes, it's my jacket.",
-      "Yes, it's their jacket."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Yes, it's his jacket.\" Giải thích: Chiếc áo khoác là của anh Nam, một người nam, nên dùng \"his\".\n\nPhân tích từng lựa chọn: \"...her jacket.\" dùng \"her\" chỉ người nữ. \"...my jacket.\" dùng \"my\" chỉ người nói. \"...their jacket.\" dùng \"their\" chỉ nhiều người. “Yes, it's her jacket.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Yes, it's his jacket.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Yes, it's my jacket.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Yes, it's their jacket.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Vâng, đó là áo khoác của anh ấy.",
-    "id": "ngpgt_0029",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -57379,51 +57244,6 @@
   },
   {
     "t": "To be",
-    "q": "Bạn đang ở trong bếp. Người nhà gọi điện hỏi bạn đang ở đâu. Bạn nên trả lời câu nào?",
-    "o": [
-      "I am in the kitchen.",
-      "I am tired.",
-      "I am a cook.",
-      "The kitchen is small."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I am in the kitchen.\" Giải thích: Người nhà hỏi vị trí nên cần câu nói vị trí: am + in the kitchen.\n\nPhân tích từng lựa chọn: \"I am tired.\" nói cảm giác, không trả lời câu hỏi về vị trí. \"I am a cook.\" nói nghề nghiệp, không đúng. \"The kitchen is small.\" tả đặc điểm căn bếp, không nói mình đang ở đâu. “I am in the kitchen.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đang ở trong bếp.",
-    "id": "ngpgt_0045",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "To be",
-    "q": "Một người bạn hỏi phòng khách sạn của bạn thế nào. Phòng rộng và sạch. Bạn nên trả lời câu nào?",
-    "o": [
-      "It is near the station.",
-      "It is big and clean.",
-      "It is my room.",
-      "It is Room 12."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"It is big and clean.\" Giải thích: Cần tả đặc điểm căn phòng nên dùng is + tính từ: big, clean.\n\nPhân tích từng lựa chọn: \"It is near the station.\" nói vị trí, không phải đặc điểm phòng. \"It is my room.\" nói chủ sở hữu. \"It is Room 12.\" nói số phòng — cả hai đều không mô tả phòng rộng và sạch. “It is big and clean.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Phòng rộng và sạch.",
-    "id": "ngpgt_0046",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "To be",
-    "q": "Ở một buổi gặp, bạn giới thiệu người đàn ông đứng cạnh mình là đồng nghiệp. Bạn nên nói câu nào?",
-    "o": [
-      "He is at work.",
-      "He is busy.",
-      "He is my colleague.",
-      "He is outside."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"He is my colleague.\" Giải thích: Cần giới thiệu quan hệ đồng nghiệp nên dùng is + my colleague.\n\nPhân tích từng lựa chọn: \"He is at work.\" và \"He is outside.\" nói vị trí, không nói quan hệ. \"He is busy.\" nói tình trạng, không giới thiệu quan hệ. “He is my colleague.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Đây là đồng nghiệp của tôi.",
-    "id": "ngpgt_0047",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "To be",
     "q": "Hai đồng nghiệp nói chuyện trước giờ họp. A: ___? B: She is in the meeting room. Chọn câu hỏi phù hợp cho chỗ trống.",
     "o": [
       "Where is Lan?",
@@ -57588,51 +57408,6 @@
     "status": "ready"
   },
   {
-    "t": "This/that/these/those",
-    "q": "Ở cửa hàng, bạn chỉ mấy chiếc đèn trên kệ ở cuối cửa hàng và hỏi giá. Bạn nên nói câu nào?",
-    "o": [
-      "How much is this lamp?",
-      "How much are these lamps?",
-      "How much is that lamp?",
-      "How much are those lamps?"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"How much are those lamps?\" Giải thích: Mấy chiếc đèn ở cuối cửa hàng là nhiều và ở xa nên dùng \"those lamps\", đi với \"are\".\n\nPhân tích từng lựa chọn: \"...is this lamp?\"/\"...is that lamp?\" dùng số ít, trong khi có nhiều đèn. \"...are these lamps?\" dùng \"these\" cho vật ở gần, không phù hợp vì đèn ở cuối cửa hàng (xa). “How much is this lamp?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “How much are these lamps?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “How much is that lamp?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “How much are those lamps?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Mấy chiếc đèn kia giá bao nhiêu?",
-    "id": "ngpgt_0059",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "This/that/these/those",
-    "q": "Bạn đang cầm một chiếc điện thoại ở cửa hàng và hỏi người bán đó có phải máy mới không. Bạn nên nói câu nào?",
-    "o": [
-      "Is that phone new?",
-      "Is this phone new?",
-      "Are these phones new?",
-      "Are those phones new?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Is this phone new?\" Giải thích: Một chiếc điện thoại đang cầm trên tay (một, ở gần) nên dùng \"this phone\".\n\nPhân tích từng lựa chọn: \"Is that phone new?\" dùng cho vật ở xa. \"Are these/those phones new?\" dùng số nhiều, trong khi chỉ có một điện thoại. “Is this phone new?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Are these phones new?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Are those phones new?” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chiếc điện thoại này có phải là máy mới không?",
-    "id": "ngpgt_0060",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "This/that/these/those",
-    "q": "Bạn giới thiệu với khách hai đồng nghiệp đang đứng ngay cạnh mình. Bạn nên nói câu nào?",
-    "o": [
-      "This is my colleague, Lan.",
-      "Those are my colleagues, Lan and Minh.",
-      "These are my colleagues, Lan and Minh.",
-      "That is my colleague, Minh."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"These are my colleagues, Lan and Minh.\" Giải thích: Hai người đứng ngay cạnh (nhiều, ở gần) nên dùng \"These are\".\n\nPhân tích từng lựa chọn: \"Those are...\" dùng khi họ ở xa, không phù hợp vì họ đứng cạnh mình. \"This is.../That is...\" chỉ giới thiệu một người, trong khi có hai đồng nghiệp. “This is my colleague, Lan.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Those are my colleagues, Lan and Minh.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “These are my colleagues, Lan and Minh.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “That is my colleague, Minh.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Đây là hai đồng nghiệp của tôi, Lan và Minh.",
-    "id": "ngpgt_0061",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Danh từ số ít",
     "q": "One ___ to the airport, please.",
     "o": [
@@ -57694,21 +57469,6 @@
   },
   {
     "t": "Danh từ số ít",
-    "q": "Bạn đi ăn một mình và muốn có bàn ở nhà hàng. Bạn nên nói câu nào?",
-    "o": [
-      "A table for four, please.",
-      "Two tables, please.",
-      "A table for one, please.",
-      "Tables for six, please."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"A table for one, please.\" Giải thích: Đi ăn một mình nên cần một bàn cho một người: \"a table for one\".\n\nPhân tích từng lựa chọn: \"A table for four, please.\" và \"Tables for six, please.\" nói bàn cho nhiều người. \"Two tables, please.\" nói hai bàn — đều không đúng với một mình. “A table for one, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi một bàn cho một người.",
-    "id": "ngpgt_0066",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ số ít",
     "q": "A: How many keys do you need? B: Just ___, please. I'm here alone.",
     "o": [
       "two keys",
@@ -57734,21 +57494,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"an\". Giải thích: Mượn một chiếc ô (một vật) nên dùng \"an\" + danh từ số ít \"umbrella\" (umbrella bắt đầu bằng nguyên âm nên dùng \"an\").\n\nPhân tích từng lựa chọn: \"two\"/\"three\" đi với danh từ số nhiều, không phù hợp vì chỉ mượn một chiếc. \"some\" dùng cho danh từ không đếm được hoặc số nhiều không xác định, không phù hợp ở đây.\n\nDịch: Tôi mượn một chiếc ô được không?",
     "id": "ngpgt_0068",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ số ít",
-    "q": "Ở văn phòng, bạn cần mượn đồng nghiệp một cái bút để ký giấy. Cách nói nào phù hợp?",
-    "o": [
-      "Can I borrow a pen?",
-      "Can I borrow two pens?",
-      "Can I borrow all the pens?",
-      "Can I borrow your pens?"
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Can I borrow a pen?\" Giải thích: Chỉ cần mượn một cái bút để ký nên dùng \"a\" + danh từ số ít \"pen\".\n\nPhân tích từng lựa chọn: \"Can I borrow two pens?\" hỏi mượn hai bút, nhiều hơn cần thiết. \"Can I borrow all the pens?\" hỏi mượn tất cả, không hợp lý. \"Can I borrow your pens?\" dùng số nhiều \"pens\", không đúng khi chỉ cần một cái. “Can I borrow a pen?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi mượn một cây bút được không?",
-    "id": "ngpgt_0069",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -57869,51 +57614,6 @@
     "a": 3,
     "e": "Đáp án đúng: \"Books\". Giải thích: Nói chung về sách nên dùng danh từ số nhiều: \"book\" thêm \"-s\".\n\nPhân tích từng lựa chọn: \"Book\" là dạng số ít. \"Bookes\" sai chính tả. \"Book's\" là dạng sở hữu. “Books”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Sách giúp trẻ em học hỏi.",
     "id": "ngpgt_0077",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ số nhiều",
-    "q": "Một đồng nghiệp nước ngoài hỏi về trái cây ở Việt Nam. Bạn muốn nói chung rằng xoài ở đây rất ngon. Bạn nên nói câu nào?",
-    "o": [
-      "This mango is very good.",
-      "Two mangoes are on the table.",
-      "The mango is in the bag.",
-      "Mangoes are very good here."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Mangoes are very good here.\" Giải thích: Nói chung về xoài ở đây nên dùng danh từ số nhiều \"mangoes\" đứng một mình.\n\nPhân tích từng lựa chọn: \"This mango is very good.\" và \"The mango is in the bag.\" nói một quả cụ thể. \"Two mangoes are on the table.\" nói số lượng cụ thể trên bàn, không phải nhận xét chung. “Mangoes are very good here.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Xoài ở đây rất ngon.",
-    "id": "ngpgt_0078",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ số nhiều",
-    "q": "Ở hiệu bánh, bạn muốn mua ba chiếc bánh ngọt nhỏ. Bạn nên nói câu nào?",
-    "o": [
-      "A cake, please.",
-      "Three cakes, please.",
-      "Cakes are nice.",
-      "The cake, please."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Three cakes, please.\" Giải thích: Mua ba chiếc nên dùng \"three\" + danh từ số nhiều \"cakes\".\n\nPhân tích từng lựa chọn: \"A cake, please.\" nói một chiếc. \"Cakes are nice.\" là nhận xét chung, không phải gọi món. \"The cake, please.\" dùng danh từ số ít với \"the\". “Three cakes, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi ba chiếc bánh.",
-    "id": "ngpgt_0079",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ số nhiều",
-    "q": "Bạn báo cho đồng nghiệp biết buổi họp chiều nay có tám vị khách. Bạn nên nói câu nào?",
-    "o": [
-      "Eight guests are coming this afternoon.",
-      "A guest is coming this afternoon.",
-      "Guests are always welcome here.",
-      "The guest is coming this afternoon."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Eight guests are coming this afternoon.\" Giải thích: Có tám vị khách nên dùng \"eight\" + danh từ số nhiều \"guests\".\n\nPhân tích từng lựa chọn: \"A guest is coming...\"/\"The guest is coming...\" nói một vị khách. \"Guests are always welcome here.\" là câu nói chung, không nêu số lượng cụ thể. “Eight guests are coming this afternoon.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “A guest is coming this afternoon.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The guest is coming this afternoon.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chiều nay có tám vị khách sẽ đến.",
-    "id": "ngpgt_0080",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -58079,51 +57779,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"bottle\". Giải thích: Sau \"one\" dùng đơn vị số ít: \"one bottle of milk\".\n\nPhân tích từng lựa chọn: \"bottles\" là dạng số nhiều, không dùng sau \"one\". \"bottle's\" là dạng sở hữu. \"bottlees\" sai chính tả.\n\nDịch: Chúng tôi cần một chai sữa.",
     "id": "ngpgt_0091",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ không đếm được",
-    "q": "Ở quán cà phê, bạn gọi hai tách cà phê cho mình và đồng nghiệp. Bạn nên nói câu nào?",
-    "o": [
-      "Some coffee, please.",
-      "A cup of coffee, please.",
-      "Coffee is good here.",
-      "Two cups of coffee, please."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Two cups of coffee, please.\" Giải thích: Cần nêu đúng lượng là hai tách nên dùng đơn vị \"cups\": \"two cups of coffee\".\n\nPhân tích từng lựa chọn: \"Some coffee, please.\" không nói rõ bao nhiêu. \"A cup of coffee, please.\" chỉ nói một tách. \"Coffee is good here.\" là câu nhận xét, không phải gọi món. “Two cups of coffee, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi hai tách cà phê.",
-    "id": "ngpgt_0092",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ không đếm được",
-    "q": "Người nhà định đi mua sữa. Bạn vừa xem tủ lạnh và thấy vẫn còn sữa. Bạn nên nói câu nào?",
-    "o": [
-      "We need milk.",
-      "We have some milk in the fridge.",
-      "We have two bottles of water.",
-      "We don't have milk."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"We have some milk in the fridge.\" Giải thích: Báo nhà vẫn còn sữa nên dùng \"some milk\"; \"milk\" không có \"a\" và không thêm \"-s\".\n\nPhân tích từng lựa chọn: \"We need milk.\" và \"We don't have milk.\" nói ngược lại tình huống (hết sữa). \"We have two bottles of water.\" nói về nước, không phải sữa. “We have some milk in the fridge.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng ta còn một ít sữa trong tủ lạnh.",
-    "id": "ngpgt_0093",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Danh từ không đếm được",
-    "q": "Ở siêu thị, bạn muốn mua hai miếng phô mai. Bạn nên nói câu nào?",
-    "o": [
-      "Two pieces of cheese, please.",
-      "Some cheese, please.",
-      "A piece of cheese, please.",
-      "Cheese is expensive."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Two pieces of cheese, please.\" Giải thích: Hai miếng phô mai nên dùng đơn vị số nhiều \"pieces\": \"two pieces of cheese\".\n\nPhân tích từng lựa chọn: \"Some cheese, please.\" không nói rõ số lượng. \"A piece of cheese, please.\" chỉ nói một miếng. \"Cheese is expensive.\" là câu nhận xét, không phải gọi món. “Two pieces of cheese, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi hai miếng phô mai.",
-    "id": "ngpgt_0094",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -58444,51 +58099,6 @@
   },
   {
     "t": "Have/has · Have got/has got",
-    "q": "Một đồng nghiệp cần bút để ký giấy. Bạn có một cái bút trong túi xách. Bạn nên nói câu nào?",
-    "o": [
-      "I have a headache today.",
-      "I have two brothers.",
-      "This bag has two pockets.",
-      "I have a pen in my bag."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I have a pen in my bag.\" Giải thích: Đồng nghiệp cần bút nên bạn nói mình có đồ gì: \"I have a pen\".\n\nPhân tích từng lựa chọn: \"I have a headache today.\" nói sức khỏe. \"I have two brothers.\" nói người thân. \"This bag has two pockets.\" nói đặc điểm của chiếc túi — cả ba đều không liên quan đến việc có bút. “I have a pen in my bag.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi có một cây bút trong túi xách.",
-    "id": "ngpgt_0116",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Have/has · Have got/has got",
-    "q": "Bạn đi khám bệnh. Bác sĩ hỏi bạn bị làm sao. Bạn đang bị ho. Bạn nên trả lời câu nào?",
-    "o": [
-      "I have a new phone.",
-      "I have a cough.",
-      "I have a sister.",
-      "The clinic has a big waiting room."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I have a cough.\" Giải thích: Bác sĩ hỏi về sức khỏe nên cần \"have\" + cụm chỉ tình trạng: \"I have a cough\".\n\nPhân tích từng lựa chọn: \"I have a new phone.\" nói đồ vật. \"I have a sister.\" nói người thân. \"The clinic has a big waiting room.\" nói đặc điểm phòng khám — cả ba đều không trả lời đúng tình trạng sức khỏe. “I have a cough.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi bị ho.",
-    "id": "ngpgt_0117",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Have/has · Have got/has got",
-    "q": "Một người bạn hỏi căn nhà mới của bạn có mấy phòng ngủ. Nhà có ba phòng ngủ. Bạn nên trả lời câu nào?",
-    "o": [
-      "We have three children.",
-      "I have three keys.",
-      "It has three bedrooms.",
-      "I have three meetings today."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"It has three bedrooms.\" Giải thích: Nói căn nhà có những phòng nào là nói đặc điểm của nhà: \"It has three bedrooms\"; \"it\" thay cho căn nhà nên dùng \"has\".\n\nPhân tích từng lựa chọn: \"We have three children.\" nói người thân. \"I have three keys.\" nói đồ vật. \"I have three meetings today.\" nói lịch trình — cả ba đều không nói về số phòng ngủ của nhà. “It has three bedrooms.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nhà có ba phòng ngủ.",
-    "id": "ngpgt_0118",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Have/has · Have got/has got",
     "q": "A: Do you have any brothers or sisters? B: ___",
     "o": [
       "Yes, I have a cold.",
@@ -58709,51 +58319,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"There is not\". Giải thích: \"paper\" là danh từ không đếm được nên dùng \"There is not\".\n\nPhân tích từng lựa chọn: \"There are not\" dùng cho danh từ số nhiều. \"There not is\" sai thứ tự từ. \"There does not\" không phải cấu trúc đúng. “There is not”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Không có giấy trong máy in.",
     "id": "ngpgt_0133",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "There is/There are",
-    "q": "Một người khách hỏi gần khách sạn có chỗ uống cà phê không. Ngay cạnh khách sạn có một quán cà phê. Bạn nên trả lời câu nào?",
-    "o": [
-      "Is there a café next to the hotel?",
-      "There isn't a café next to the hotel.",
-      "There is a café next to the hotel.",
-      "There are two hotels next to the café."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"There is a café next to the hotel.\" Giải thích: Bạn giới thiệu có một quán cà phê ở cạnh khách sạn: \"There is\" + \"a café\" + nơi chốn.\n\nPhân tích từng lựa chọn: \"Is there a café next to the hotel?\" là câu hỏi, không phải câu trả lời khẳng định. \"There isn't a café next to the hotel.\" là câu phủ định, trái với thực tế có quán cà phê. \"There are two hotels next to the café.\" nói về khách sạn, không đúng ý. “There is a café next to the hotel.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Có một quán cà phê ngay cạnh khách sạn.",
-    "id": "ngpgt_0134",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "There is/There are",
-    "q": "Bạn mở tủ lạnh và thấy không còn quả trứng nào. Bạn báo cho người nhà. Bạn nên nói câu nào?",
-    "o": [
-      "There are some eggs in the fridge.",
-      "Are there any eggs in the fridge?",
-      "There is an egg in the fridge.",
-      "There aren't any eggs in the fridge."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"There aren't any eggs in the fridge.\" Giải thích: Báo không còn trứng: \"There aren't any\" + danh từ số nhiều \"eggs\".\n\nPhân tích từng lựa chọn: \"There are some eggs in the fridge.\" và \"There is an egg in the fridge.\" đều nói còn trứng, trái với thực tế. \"Are there any eggs in the fridge?\" là câu hỏi, không phải câu báo tin. “There aren't any eggs in the fridge.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Không còn quả trứng nào trong tủ lạnh.",
-    "id": "ngpgt_0135",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "There is/There are",
-    "q": "Bạn vừa đến một khách sạn và muốn biết ở đó có phòng giặt đồ không. Bạn nên hỏi câu nào?",
-    "o": [
-      "There is a laundry room here.",
-      "Is there a laundry room here?",
-      "There isn't a laundry room here.",
-      "There are two laundry rooms here."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Is there a laundry room here?\" Giải thích: Bạn chưa biết có hay không nên hỏi \"Is there...?\".\n\nPhân tích từng lựa chọn: \"There is a laundry room here.\" và \"There isn't a laundry room here.\" là câu kể, không phải câu hỏi. \"There are two laundry rooms here.\" cũng là câu kể và sai số lượng giả định. “Is there a laundry room here?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Ở đây có phòng giặt đồ không?",
-    "id": "ngpgt_0136",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -59058,51 +58623,6 @@
     "status": "ready"
   },
   {
-    "t": "Some/any",
-    "q": "Đồng nghiệp hỏi bạn có bút không. Trong ngăn kéo của bạn có mấy cái bút. Bạn nên trả lời câu nào?",
-    "o": [
-      "No, there aren't any pens in my drawer.",
-      "Are there any pens in my drawer?",
-      "Can I have some pens?",
-      "Yes, there are some pens in my drawer."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Yes, there are some pens in my drawer.\". Giải thích: Bạn báo có vài cái bút, không cần nói chính xác bao nhiêu nên dùng \"there are some pens\".\n\nPhân tích từng lựa chọn: \"No, there aren't any pens...\" là phủ định, trái với thực tế đang có bút. \"Are there any pens...?\" là câu hỏi, không phải câu trả lời. \"Can I have some pens?\" là lời xin, không phù hợp tình huống trả lời câu hỏi có/không. “No, there aren't any pens in my drawer.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Are there any pens in my drawer?” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Yes, there are some pens in my drawer.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Có, tôi có vài cái bút trong ngăn kéo.",
-    "id": "ngpgt_0157",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Some/any",
-    "q": "Ở quán cà phê, bạn muốn xin thêm một ít sữa cho cà phê. Bạn nên nói câu nào?",
-    "o": [
-      "Is there any milk in the fridge?",
-      "We don't have any milk.",
-      "Can I have some milk, please?",
-      "We have some milk at home."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Can I have some milk, please?\". Giải thích: Đây là lời xin nên dùng \"Can I have some..., please?\".\n\nPhân tích từng lựa chọn: \"Is there any milk in the fridge?\" là câu hỏi kiểm tra, không phải lời xin. \"We don't have any milk.\" là báo hết. \"We have some milk at home.\" là báo có ở nhà, không liên quan đến việc xin thêm ở quán. “Can I have some milk, please?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi xin một ít sữa được không?",
-    "id": "ngpgt_0158",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Some/any",
-    "q": "Bạn mở ví và thấy không còn tiền mặt. Bạn báo cho người đi cùng. Bạn nên nói câu nào?",
-    "o": [
-      "I have some cash.",
-      "I don't have any cash.",
-      "Do you have any cash?",
-      "Would you like some cash?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I don't have any cash.\". Giải thích: Báo không còn tiền mặt dùng \"don't have any\" + danh từ.\n\nPhân tích từng lựa chọn: \"I have some cash.\" là báo có, trái với tình huống. \"Do you have any cash?\" là câu hỏi, không phải câu báo. \"Would you like some cash?\" là lời mời, không phù hợp. “I don't have any cash.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi không còn tiền mặt.",
-    "id": "ngpgt_0159",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Much/many",
     "q": "How ___ milk do we need?",
     "o": [
@@ -59221,51 +58741,6 @@
     "source": "ngpgt",
     "status": "ready",
     "id": "ngpgt_0167"
-  },
-  {
-    "t": "Much/many",
-    "q": "Bạn kiểm tra tủ lạnh trước khi đi chợ. Vẫn còn rau nhưng không nhiều. Bạn muốn báo cho người nhà. Bạn nên nói câu nào?",
-    "o": [
-      "There aren't any vegetables in the fridge.",
-      "There are a lot of vegetables in the fridge.",
-      "There aren't many vegetables in the fridge.",
-      "How many vegetables are in the fridge?"
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"There aren't many vegetables in the fridge.\". Giải thích: Rau vẫn còn nhưng ít nên dùng \"aren't many\" + danh từ số nhiều \"vegetables\".\n\nPhân tích từng lựa chọn: \"There aren't any vegetables in the fridge.\" là báo hết hẳn, không đúng vì vẫn còn rau. \"There are a lot of vegetables in the fridge.\" là báo có nhiều, trái với tình huống. \"How many vegetables are in the fridge?\" là câu hỏi, không phải câu báo. “There aren't many vegetables in the fridge.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Trong tủ lạnh không còn nhiều rau.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0168"
-  },
-  {
-    "t": "Much/many",
-    "q": "Bạn đặt đồ ăn cho buổi liên hoan ở công ty. Bạn muốn hỏi người tổ chức có bao nhiêu người sẽ đến. Bạn nên hỏi câu nào?",
-    "o": [
-      "Who is coming?",
-      "How many people are coming?",
-      "How much food do we have?",
-      "There aren't many people here."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"How many people are coming?\". Giải thích: Hỏi số người dùng \"How many\" + danh từ số nhiều \"people\".\n\nPhân tích từng lựa chọn: \"Who is coming?\" hỏi ai đến chứ không hỏi số lượng. \"How much food do we have?\" hỏi lượng đồ ăn, không liên quan đến số người. \"There aren't many people here.\" không phải câu hỏi. “How many people are coming?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Có bao nhiêu người sẽ đến?",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0169"
-  },
-  {
-    "t": "Much/many",
-    "q": "Bạn chuẩn bị in tài liệu cho buổi họp. Bạn muốn hỏi trưởng nhóm cần in bao nhiêu bản. Bạn nên hỏi câu nào?",
-    "o": [
-      "How much paper is there?",
-      "We don't have many copies.",
-      "Where are the copies?",
-      "How many copies do we need?"
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"How many copies do we need?\". Giải thích: Hỏi số bản cần in dùng \"How many\" + danh từ số nhiều \"copies\".\n\nPhân tích từng lựa chọn: \"How much paper is there?\" hỏi lượng giấy đang có, không phải số bản cần in. \"We don't have many copies.\" không phải câu hỏi. \"Where are the copies?\" hỏi vị trí, không hỏi số lượng. “How many copies do we need?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng ta cần in bao nhiêu bản?",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0170"
   },
   {
     "t": "Much/many",
@@ -59433,51 +58908,6 @@
     "id": "ngpgt_0181"
   },
   {
-    "t": "A few/a little",
-    "q": "Người nhà định tưới thật nhiều nước cho chậu cây nhỏ. Bạn muốn nói cây chỉ cần một ít nước. Bạn nên nói câu nào?",
-    "o": [
-      "It needs a lot of water.",
-      "How much water does it need?",
-      "It only needs a little water.",
-      "It needs a few leaves."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"It only needs a little water.\". Giải thích: \"water\" là danh từ không đếm được; cần một lượng nhỏ thì dùng \"a little\" + \"water\".\n\nPhân tích từng lựa chọn: \"It needs a lot of water.\" nói cần nhiều nước, trái với ý chỉ cần một ít. \"How much water does it need?\" là câu hỏi, không phải câu khẳng định. \"It needs a few leaves.\" nói về lá cây, không liên quan đến lượng nước cần tưới. “It only needs a little water.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cây chỉ cần một ít nước thôi.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0182"
-  },
-  {
-    "t": "A few/a little",
-    "q": "Bạn làm ở một cửa hàng quần áo. Khách hỏi còn áo sơ mi cỡ M không. Trên kệ vẫn còn vài chiếc. Bạn nên trả lời câu nào?",
-    "o": [
-      "Yes, we have a few shirts in size M.",
-      "No, we don't have any shirts in size M.",
-      "Yes, we have a lot of shirts in size M.",
-      "How many shirts do you need?"
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Yes, we have a few shirts in size M.\". Giải thích: Trên kệ vẫn còn vài chiếc nên dùng \"a few\" + \"shirts\".\n\nPhân tích từng lựa chọn: \"No, we don't have any shirts in size M.\" là báo hết hàng, trái với tình huống vẫn còn vài chiếc. \"Yes, we have a lot of shirts in size M.\" nói có rất nhiều, không khớp số lượng chỉ còn vài chiếc. \"How many shirts do you need?\" hỏi lại khách, không trả lời câu hỏi của khách. “Yes, we have a few shirts in size M.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vâng, chúng tôi còn vài chiếc áo sơ mi cỡ M.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0183"
-  },
-  {
-    "t": "A few/a little",
-    "q": "Bạn vừa sơn xong chiếc ghế. Hộp sơn vẫn còn một ít, đủ sơn thêm chiếc bàn nhỏ. Bạn nên nói câu nào?",
-    "o": [
-      "There isn't any paint left.",
-      "There is a lot of paint left.",
-      "How much paint is left?",
-      "There is a little paint left."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"There is a little paint left.\". Giải thích: Vẫn còn một lượng nhỏ nên dùng \"a little\" + \"paint\" (danh từ không đếm được).\n\nPhân tích từng lựa chọn: \"There isn't any paint left.\" là báo hết sơn, trái với tình huống vẫn còn một ít. \"There is a lot of paint left.\" nói còn rất nhiều, không khớp lượng chỉ còn một ít. \"How much paint is left?\" là câu hỏi, không phải câu khẳng định. “There is a little paint left.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vẫn còn một ít sơn.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0184"
-  },
-  {
     "t": "A lot of",
     "q": "There are ___ cafés here.",
     "o": [
@@ -59539,21 +58969,6 @@
   },
   {
     "t": "A lot of",
-    "q": "Bạn vừa đi chợ về, túi đầy hoa quả. Bạn muốn báo cho người nhà rằng có rất nhiều hoa quả. Bạn nên nói câu nào?",
-    "o": [
-      "There is a little fruit in the bag.",
-      "There is a lot of fruit in the bag.",
-      "There isn't much fruit in the bag.",
-      "How much fruit is in the bag?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"There is a lot of fruit in the bag.\". Giải thích: Rất nhiều hoa quả nên dùng \"a lot of\" + \"fruit\" (danh từ không đếm được).\n\nPhân tích từng lựa chọn: \"There is a little fruit in the bag.\" nói chỉ có một ít, trái với tình huống có rất nhiều. \"There isn't much fruit in the bag.\" là báo không nhiều, cũng trái với tình huống. \"How much fruit is in the bag?\" là câu hỏi, không phải câu báo. “There is a lot of fruit in the bag.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Có rất nhiều hoa quả trong túi.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0189"
-  },
-  {
-    "t": "A lot of",
     "q": "Người nhà chuẩn bị đi mua sắm và bạn đưa tiền.\nA: ___?\nB: About 500,000 dong.\nChọn câu hỏi phù hợp cho chỗ trống.",
     "o": [
       "How much money do you need?",
@@ -59584,21 +58999,6 @@
   },
   {
     "t": "A lot of",
-    "q": "Đồng nghiệp rủ bạn đi ăn trưa sớm, nhưng hôm nay bạn còn rất nhiều giấy tờ cần ký. Bạn nên trả lời câu nào?",
-    "o": [
-      "I don't have much work today.",
-      "Sorry, I have a few papers to sign.",
-      "How many papers do you have?",
-      "Sorry, I have a lot of papers to sign."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Sorry, I have a lot of papers to sign.\". Giải thích: Rất nhiều giấy tờ nên dùng \"a lot of\" + \"papers\".\n\nPhân tích từng lựa chọn: \"I don't have much work today.\" nói ngược lại, không có nhiều việc. \"Sorry, I have a few papers to sign.\" nói chỉ có vài tờ, không khớp tình huống rất nhiều giấy tờ. \"How many papers do you have?\" là câu hỏi, không phải câu trả lời. “Sorry, I have a lot of papers to sign.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Xin lỗi, tôi còn rất nhiều giấy tờ cần ký.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0192"
-  },
-  {
-    "t": "A lot of",
     "q": "Một khách du lịch hỏi bạn về taxi gần nhà ga.\nA: Is it easy to find a taxi here?\nB: Yes, very easy. There are ___ taxis near the station.",
     "o": [
       "not many",
@@ -59614,21 +59014,6 @@
   },
   {
     "t": "A lot of",
-    "q": "Bạn làm ở quầy bán vé xem phim. Khách hỏi còn ghế không. Vẫn còn ghế nhưng không nhiều. Bạn nên trả lời câu nào?",
-    "o": [
-      "Yes, there are a lot of seats left.",
-      "No, there aren't any seats left.",
-      "Yes, but there aren't many seats left.",
-      "How many seats do you need?"
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Yes, but there aren't many seats left.\". Giải thích: Còn ghế nhưng ít nên dùng \"aren't many\" + \"seats\" trong câu phủ định.\n\nPhân tích từng lựa chọn: \"Yes, there are a lot of seats left.\" nói còn rất nhiều, không khớp tình huống còn ít. \"No, there aren't any seats left.\" nói hết ghế, trái với tình huống vẫn còn ghế. \"How many seats do you need?\" hỏi lại khách, không trả lời câu hỏi của khách. “Yes, but there aren't many seats left.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vâng, nhưng không còn nhiều ghế trống.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0194"
-  },
-  {
-    "t": "A lot of",
     "q": "Đêm nay ngoài phố rất ồn nên bạn không ngủ được.\nThere is ___ noise outside tonight.",
     "o": [
       "a little",
@@ -59641,21 +59026,6 @@
     "source": "ngpgt",
     "status": "ready",
     "id": "ngpgt_0195"
-  },
-  {
-    "t": "A lot of",
-    "q": "Ở quán ăn, nhân viên hỏi bạn có muốn thêm nước sốt không. Bạn chỉ muốn một chút. Bạn nên trả lời câu nào?",
-    "o": [
-      "Yes, just a little sauce, please.",
-      "Yes, a lot of sauce, please.",
-      "No, thank you.",
-      "How much is it?"
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Yes, just a little sauce, please.\". Giải thích: \"Sauce\" là danh từ không đếm được; muốn một chút thì nói \"a little sauce\".\n\nPhân tích từng lựa chọn: \"Yes, a lot of sauce, please.\" nói muốn nhiều, trái với ý chỉ muốn một chút. \"No, thank you.\" là từ chối hoàn toàn, không khớp vì bạn vẫn muốn một chút. \"How much is it?\" hỏi giá, không liên quan đến yêu cầu thêm nước sốt. “Yes, just a little sauce, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vâng, cho tôi một chút nước sốt thôi.",
-    "source": "ngpgt",
-    "status": "ready",
-    "id": "ngpgt_0196"
   },
   {
     "t": "A lot of",
@@ -59869,51 +59239,6 @@
   },
   {
     "t": "Hiện tại đơn",
-    "q": "Người nhà hỏi mấy giờ phòng khám mở cửa. Bảng giờ ghi phòng khám mở cửa lúc tám giờ sáng. Bạn nên trả lời câu nào?",
-    "o": [
-      "I go to the clinic at eight.",
-      "The clinic is near our home.",
-      "I work at the clinic.",
-      "The clinic opens at eight."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"The clinic opens at eight.\". Giải thích: Cần báo giờ hoạt động theo lịch cố định của phòng khám: The clinic opens at eight.\n\nPhân tích từng lựa chọn: \"I go to the clinic at eight.\" kể việc của người nói, không phải giờ mở cửa theo lịch. \"The clinic is near our home.\" nói vị trí, không nói giờ mở cửa. \"I work at the clinic.\" nói nơi làm việc, không trả lời về giờ mở cửa. “The clinic opens at eight.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Phòng khám mở cửa lúc tám giờ.",
-    "id": "ngpgt_0211",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại đơn",
-    "q": "Đồng nghiệp hỏi bạn thường làm gì vào tối thứ Bảy. Tối thứ Bảy nào bạn cũng xem phim với gia đình. Bạn nên trả lời câu nào?",
-    "o": [
-      "I like films.",
-      "I usually watch a film with my family.",
-      "The film starts at eight.",
-      "My family lives in Hue."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I usually watch a film with my family.\". Giải thích: Câu hỏi về việc thường làm, nên trả lời bằng thói quen lặp lại: I usually watch a film with my family.\n\nPhân tích từng lựa chọn: \"I like films.\" chỉ nói sở thích, không nói việc thường làm vào tối thứ Bảy. \"The film starts at eight.\" nói giờ chiếu phim, không trả lời về thói quen. \"My family lives in Hue.\" nói chỗ ở, không liên quan đến câu hỏi. “I usually watch a film with my family.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi thường xem phim cùng gia đình.",
-    "id": "ngpgt_0212",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại đơn",
-    "q": "Một người mới quen hỏi gia đình bạn sống ở đâu. Nhiều năm nay gia đình bạn ở một ngôi nhà gần chợ. Bạn nên trả lời câu nào?",
-    "o": [
-      "We go to the market every Sunday.",
-      "The market opens at six.",
-      "We live near the market.",
-      "The market is very busy."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"We live near the market.\". Giải thích: Nói chỗ ở hiện tại tương đối ổn định: We live near the market.\n\nPhân tích từng lựa chọn: \"We go to the market every Sunday.\" kể một thói quen khác, không nói chỗ ở. \"The market opens at six.\" nói giờ mở cửa của chợ, không nói chỗ ở. \"The market is very busy.\" tả khu chợ, không trả lời câu hỏi về chỗ ở. “We live near the market.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng tôi sống gần chợ.",
-    "id": "ngpgt_0213",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại đơn",
     "q": "Ở một buổi gặp, hai người mới quen nói chuyện. A: What does your brother do? B: ___",
     "o": [
       "He gets up at six.",
@@ -60089,51 +59414,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"is meeting\". Giải thích: Báo cuộc hẹn đã sắp xếp; chủ ngữ \"the woman\" (she) dùng is + động từ-ing: is meeting.\n\nPhân tích từng lựa chọn: \"meeting\" thiếu is, không đủ cấu trúc am/is/are + V-ing. \"is meet\" thiếu -ing, không đúng dạng động từ. \"are meeting\" dùng are sai vì chủ ngữ số ít, cần is. “is meeting”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Người phụ nữ sẽ gặp một phụ huynh lúc ba giờ ngày mai.",
     "id": "ngpgt_0225",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại tiếp diễn",
-    "q": "Xe máy của bạn đang được sửa nên tuần này bạn tạm đi làm bằng xe buýt. Đồng nghiệp hỏi sao không thấy xe của bạn. Bạn nên trả lời câu nào?",
-    "o": [
-      "I am waiting for the bus right now.",
-      "I am taking the bus to Hue on Friday.",
-      "I am taking the bus to work this week.",
-      "I am selling my motorbike this week."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I am taking the bus to work this week.\". Giải thích: Đi làm bằng xe buýt trong tuần này là việc tạm thời: am taking the bus to work this week.\n\nPhân tích từng lựa chọn: \"I am waiting for the bus right now.\" chỉ nói việc đang diễn ra ngay lúc nói, không giải thích vì sao cả tuần đi xe buýt. \"I am taking the bus to Hue on Friday.\" nói một chuyến đi đã định, không liên quan đến việc đi làm hằng ngày. \"I am selling my motorbike this week.\" không đúng vì xe chỉ đang được sửa, không phải đem bán. “I am taking the bus to work this week.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tuần này tôi đi làm bằng xe buýt.",
-    "id": "ngpgt_0226",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại tiếp diễn",
-    "q": "Đồng nghiệp gọi điện lúc bạn đang lái xe. Bạn muốn báo bây giờ chưa nói chuyện được. Bạn nên nói câu nào?",
-    "o": [
-      "Sorry, I am driving right now.",
-      "I am driving to Hue on Saturday.",
-      "I am driving my sister's car this week.",
-      "I drive to work every day."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Sorry, I am driving right now.\". Giải thích: Right now cho biết việc lái xe đang diễn ra ngay lúc nghe máy: I am driving right now.\n\nPhân tích từng lựa chọn: \"I am driving to Hue on Saturday.\" là một kế hoạch đã định, không phải việc đang xảy ra lúc nói. \"I am driving my sister's car this week.\" nói việc tạm thời trong tuần, không phải ngay lúc này. \"I drive to work every day.\" là thói quen hằng ngày ở hiện tại đơn, không nói việc đang xảy ra. “Sorry, I am driving right now.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Xin lỗi, tôi đang lái xe.",
-    "id": "ngpgt_0227",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại tiếp diễn",
-    "q": "Bạn đã đặt bàn ở nhà hàng lúc bảy giờ tối mai để mừng sinh nhật mẹ. Một người bạn rủ bạn đi chơi tối mai. Bạn nên trả lời câu nào?",
-    "o": [
-      "Sorry, I am having dinner with my mother now.",
-      "I am cooking dinner every day this week.",
-      "I am staying with my mother this month.",
-      "Sorry, I am having dinner with my mother at seven tomorrow."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Sorry, I am having dinner with my mother at seven tomorrow.\". Giải thích: Bàn đã đặt cho tối mai nên dùng am having dinner...at seven tomorrow để báo cuộc hẹn đã sắp xếp.\n\nPhân tích từng lựa chọn: \"Sorry, I am having dinner with my mother now.\" sai vì bữa ăn diễn ra vào tối mai, không phải ngay lúc này. \"I am cooking dinner every day this week.\" nói một việc tạm thời khác, không liên quan đến cuộc hẹn tối mai. \"I am staying with my mother this month.\" nói tình huống tạm thời trong tháng, không nói cuộc hẹn cụ thể tối mai. “Sorry, I am having dinner with my mother at seven tomorrow.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Xin lỗi, tôi có hẹn ăn tối với mẹ lúc bảy giờ ngày mai.",
-    "id": "ngpgt_0228",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -60344,51 +59624,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"watched\". Giải thích: Kể thói quen trong một giai đoạn đã kết thúc (khi còn nhỏ) nên dùng dạng quá khứ của watch: watched.\n\nPhân tích từng lựa chọn: \"watches\" là dạng hiện tại đơn, không dùng để kể thói quen thuộc một giai đoạn đã qua. \"to watch\" là dạng nguyên mẫu có to, không dùng làm động từ chính độc lập. \"watching\" là dạng V-ing, không dùng làm động từ chính độc lập ở đây. “watched”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Khi còn nhỏ, cô bé xem chương trình đó mỗi sáng.",
     "id": "ngpgt_0242",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Quá khứ đơn",
-    "q": "Trước đây bạn làm ở một nhà hàng; hồi đó ngày nào bạn cũng đạp xe đi làm. Giờ bạn đã đổi việc. Đồng nghiệp mới hỏi về công việc cũ. Bạn nên nói câu nào?",
-    "o": [
-      "I ride my bike to work every day.",
-      "When I worked at the restaurant, I rode my bike to work every day.",
-      "I rode my bike to work yesterday.",
-      "I am riding my bike to work this week."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"When I worked at the restaurant, I rode my bike to work every day.\". Giải thích: \"When I worked at the restaurant\" nói giai đoạn đã kết thúc, \"every day\" nói thói quen lúc đó.\n\nPhân tích từng lựa chọn: \"I ride my bike to work every day.\" là thói quen hiện nay, không đúng vì công việc đã đổi. \"I rode my bike to work yesterday.\" chỉ kể một lần cụ thể hôm qua, không phải thói quen cũ. \"I am riding my bike to work this week.\" là việc tạm thời tuần này, không liên quan đến công việc cũ. “When I worked at the restaurant, I rode my bike to work every day.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Khi làm ở nhà hàng, ngày nào tôi cũng đạp xe đi làm.",
-    "id": "ngpgt_0243",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Quá khứ đơn",
-    "q": "Đồng nghiệp hỏi sao chiều qua bạn không nghe máy. Cả buổi chiều hôm qua bạn ở trong một cuộc họp. Bạn nên trả lời câu nào?",
-    "o": [
-      "I usually have meetings in the afternoon.",
-      "I have a meeting this afternoon.",
-      "When I worked at the bank, I had meetings every day.",
-      "I was in a meeting all afternoon yesterday."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I was in a meeting all afternoon yesterday.\". Giải thích: \"Yesterday\" là thời điểm đã qua, was in a meeting giải thích lý do không nghe máy.\n\nPhân tích từng lựa chọn: \"I usually have meetings in the afternoon.\" nói thói quen hiện nay, không giải thích riêng cho chiều qua. \"I have a meeting this afternoon.\" nói việc hôm nay, không phải lý do của chiều qua. \"When I worked at the bank, I had meetings every day.\" nói thói quen ở công việc cũ, không liên quan đến chiều qua. “I was in a meeting all afternoon yesterday.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chiều qua tôi ở trong cuộc họp cả buổi.",
-    "id": "ngpgt_0244",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Quá khứ đơn",
-    "q": "Bạn kể cho người nhà về buổi khám bệnh sáng nay theo đúng thứ tự: đến phòng khám, chờ hai mươi phút, rồi gặp bác sĩ. Bạn nên nói câu nào?",
-    "o": [
-      "I arrived at the clinic, waited twenty minutes and then saw the doctor.",
-      "I was at the clinic this morning.",
-      "I see the doctor every month.",
-      "When I was a child, I saw the doctor every month."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I arrived at the clinic, waited twenty minutes and then saw the doctor.\". Giải thích: Ba việc arrived, waited, saw nối tiếp đúng thứ tự cần kể, đều ở dạng quá khứ.\n\nPhân tích từng lựa chọn: \"I was at the clinic this morning.\" chỉ nói mình ở phòng khám, không kể chuỗi các việc đã làm. \"I see the doctor every month.\" là thói quen hiện nay, không kể lại buổi sáng nay. \"When I was a child, I saw the doctor every month.\" là thói quen cũ, không phải chuỗi sự việc sáng nay. “I arrived at the clinic, waited twenty minutes and then saw the doctor.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đến phòng khám, chờ hai mươi phút rồi gặp bác sĩ.",
-    "id": "ngpgt_0245",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -60619,51 +59854,6 @@
   },
   {
     "t": "Will",
-    "q": "Đồng nghiệp lo không kịp in tài liệu trước buổi họp. Bạn chủ động nhận in giúp. Bạn nên nói câu nào?",
-    "o": [
-      "I think the meeting will be long.",
-      "I'll have a coffee, please.",
-      "I'll print them for you.",
-      "I think you will be late."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'll print them for you.\". Giải thích: Chủ động nhận giúp dùng will: I'll print them for you.\n\nPhân tích từng lựa chọn: \"I think the meeting will be long.\" là dự đoán, không phải lời đề nghị giúp. \"I'll have a coffee, please.\" là quyết định chọn đồ uống, không liên quan đến việc in tài liệu. \"I think you will be late.\" là dự đoán khác, không phải lời đề nghị giúp. “I'll print them for you.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi sẽ in giúp bạn.",
-    "id": "ngpgt_0261",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Will",
-    "q": "Một người quen sắp đi phỏng vấn xin việc và rất lo. Bạn tin người đó sẽ được nhận vì đã chuẩn bị kỹ. Bạn nên nói câu nào?",
-    "o": [
-      "I'll help you with the job.",
-      "I'm sure you will get the job.",
-      "I'll take the job.",
-      "I won't get the job."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I'm sure you will get the job.\". Giải thích: I'm sure + will get nêu niềm tin, dự đoán về kết quả của người nghe.\n\nPhân tích từng lựa chọn: \"I'll help you with the job.\" là lời đề nghị giúp, không phải dự đoán. \"I'll take the job.\" là quyết định của chính người nói, không liên quan đến người quen. \"I won't get the job.\" nói về bản thân người nói, không phải dự đoán về người quen. “I'm sure you will get the job.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi chắc chắn bạn sẽ được nhận việc.",
-    "id": "ngpgt_0262",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Will",
-    "q": "Bạn định mặc áo trắng đi tiệc, nhưng vừa thấy áo bị bẩn. Bạn quyết định mặc áo xanh dương. Bạn nên nói câu nào?",
-    "o": [
-      "I'll wash your shirt for you.",
-      "I think the party will be fun.",
-      "I won't forget the party.",
-      "Oh no. I'll wear the blue shirt, then."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Oh no. I'll wear the blue shirt, then.\". Giải thích: Vừa thấy áo bẩn, bạn quyết định ngay lúc đó: I'll wear the blue shirt, then.\n\nPhân tích từng lựa chọn: \"I'll wash your shirt for you.\" là lời đề nghị giúp người khác, không phải quyết định của chính bạn. \"I think the party will be fun.\" là dự đoán về buổi tiệc, không liên quan đến việc chọn áo. \"I won't forget the party.\" là lời hứa không quên buổi tiệc, không phải quyết định về áo. “Oh no. I'll wear the blue shirt, then.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Ôi không. Vậy thì tôi sẽ mặc áo xanh dương.",
-    "id": "ngpgt_0263",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Will",
     "q": "Hai vợ chồng đang xem tivi thì điện thoại reo. A: Your phone is ringing. B: Oh, thanks. ___",
     "o": [
       "I'll answer it.",
@@ -60809,51 +59999,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"blow\". Giải thích: Dự đoán từ dấu hiệu đang thấy dùng going to + động từ nguyên mẫu: going to blow away.\n\nPhân tích từng lựa chọn: \"blowing\" là dạng V-ing, không dùng ngay sau going to. \"to blow\" thừa to, sau going to chỉ cần động từ nguyên mẫu. \"blows\" thêm -s sai vì sau going to không chia theo chủ ngữ.\n\nDịch: Giấy sắp bị gió thổi bay.",
     "id": "ngpgt_0273",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Be going to",
-    "q": "Ở siêu thị, bạn thấy một em bé chạy rất nhanh trên sàn ướt. Bạn muốn nói điều sắp xảy ra. Bạn nên nói câu nào?",
-    "o": [
-      "He is going to fall.",
-      "He is going to buy some fruit.",
-      "I'll help him with his homework.",
-      "He is going to visit his grandma."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"He is going to fall.\". Giải thích: Sàn ướt và em bé chạy nhanh là dấu hiệu đang thấy, nên dự đoán: He is going to fall.\n\nPhân tích từng lựa chọn: \"He is going to buy some fruit.\" nói một ý định khác, không liên quan đến dấu hiệu sàn ướt. \"I'll help him with his homework.\" là lời đề nghị giúp, không phải dự đoán từ dấu hiệu. \"He is going to visit his grandma.\" nói một ý định khác, không liên quan đến tình huống. “He is going to fall.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cậu bé sắp ngã.",
-    "id": "ngpgt_0274",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Be going to",
-    "q": "Từ tuần trước bạn đã quyết định sẽ tập thể dục mỗi sáng, bắt đầu từ tháng sau. Đồng nghiệp hỏi bạn có kế hoạch gì cho tháng sau. Bạn nên trả lời câu nào?",
-    "o": [
-      "It's going to be cold next month.",
-      "I'll have a coffee, then.",
-      "I'm going to exercise every morning.",
-      "I exercised every morning last month."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'm going to exercise every morning.\". Giải thích: Kế hoạch đã quyết định từ trước nên dùng I'm going to exercise every morning.\n\nPhân tích từng lựa chọn: \"It's going to be cold next month.\" là dự đoán thời tiết, không liên quan đến kế hoạch tập thể dục. \"I'll have a coffee, then.\" là quyết định ngay lúc nói, không phải ý định đã có từ trước. \"I exercised every morning last month.\" kể chuyện tháng trước, không nói về kế hoạch tháng sau. “I'm going to exercise every morning.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi sẽ tập thể dục mỗi sáng.",
-    "id": "ngpgt_0275",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Be going to",
-    "q": "Mới sáng sớm mà trời đã rất nắng và nóng. Bạn muốn nêu với người nhà dự đoán của mình về hôm nay. Bạn nên nói câu nào?",
-    "o": [
-      "I'm going to buy a new hat.",
-      "It was hot yesterday.",
-      "I'll open the window for you.",
-      "It's going to be a very hot day."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"It's going to be a very hot day.\". Giải thích: Trời đã nắng nóng từ sáng sớm là dấu hiệu đang thấy, nên dự đoán: It's going to be a very hot day.\n\nPhân tích từng lựa chọn: \"I'm going to buy a new hat.\" nói một ý định khác, không phải dự đoán về thời tiết. \"It was hot yesterday.\" kể chuyện hôm qua, không phải dự đoán cho hôm nay. \"I'll open the window for you.\" là lời đề nghị giúp, không phải dự đoán. “It's going to be a very hot day.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Hôm nay sẽ rất nóng.",
-    "id": "ngpgt_0276",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -61084,51 +60229,6 @@
   },
   {
     "t": "Hiện tại hoàn thành",
-    "q": "Bạn vừa dọn xong phòng khách. Khách đang đợi ở cửa và giờ có thể vào ngồi. Bạn nên nói câu nào?",
-    "o": [
-      "I have never cleaned the living room.",
-      "I have just cleaned the living room. Come in.",
-      "I cleaned the living room last week.",
-      "How long have you lived here?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I have just cleaned the living room. Come in.\". Giải thích: Vừa dọn xong và khách có thể vào ngay: have just cleaned.\n\nPhân tích từng lựa chọn: \"I have never cleaned the living room.\" nói chưa từng làm, trái với việc vừa dọn xong. \"I cleaned the living room last week.\" kể một lần cụ thể tuần trước, không phải việc vừa hoàn thành. \"How long have you lived here?\" hỏi thời gian sống ở đây, không liên quan đến việc dọn phòng. “I have just cleaned the living room. Come in.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi vừa dọn xong phòng khách. Mời vào.",
-    "id": "ngpgt_0292",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại hoàn thành",
-    "q": "Một khách hỏi bạn làm ở khách sạn này bao lâu rồi. Bạn bắt đầu làm ở đây năm năm trước và vẫn đang làm. Bạn nên trả lời câu nào?",
-    "o": [
-      "I worked here five years ago.",
-      "I have just started work here.",
-      "I have worked here for five years.",
-      "I have never worked in a hotel."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I have worked here for five years.\". Giải thích: Bắt đầu năm năm trước và vẫn làm: have worked + for five years.\n\nPhân tích từng lựa chọn: \"I worked here five years ago.\" dùng quá khứ đơn, nghe như việc đã kết thúc, không hợp vì vẫn đang làm. \"I have just started work here.\" nói mới bắt đầu, không đúng vì đã làm năm năm. \"I have never worked in a hotel.\" nói chưa từng làm, trái với tình huống. “I have worked here for five years.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đã làm việc ở đây năm năm.",
-    "id": "ngpgt_0293",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại hoàn thành",
-    "q": "Ở buổi phỏng vấn, người tuyển dụng hỏi bạn có kinh nghiệm dạy trẻ em chưa. Bạn chưa từng dạy. Bạn nên trả lời câu nào?",
-    "o": [
-      "No, I have never taught children.",
-      "Yes, I have just taught a class.",
-      "I have taught children for three years.",
-      "I taught children yesterday."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"No, I have never taught children.\". Giải thích: Chưa từng có trải nghiệm này: have never taught.\n\nPhân tích từng lựa chọn: \"Yes, I have just taught a class.\" nói đã từng dạy, trái với việc chưa từng. \"I have taught children for three years.\" nói đã dạy ba năm, trái với việc chưa từng. \"I taught children yesterday.\" nói đã dạy hôm qua, cũng trái với việc chưa từng. “No, I have never taught children.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Không, tôi chưa từng dạy trẻ em.",
-    "id": "ngpgt_0294",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Hiện tại hoàn thành",
     "q": "Hai đồng nghiệp bàn nơi đi du lịch. A: ___ B: Yes, twice. I love it there.",
     "o": [
       "How long have you lived in Da Lat?",
@@ -61184,36 +60284,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"I can\". Giải thích: Câu hỏi Can you swim? hỏi về kỹ năng bơi; câu trả lời ngắn dùng lại can, không dùng am hoặc do.\n\nPhân tích từng lựa chọn: \"I am\" là trả lời ngắn cho câu hỏi với am/is/are, không phù hợp với câu hỏi dùng can. \"I do\" là trả lời ngắn cho câu hỏi với do/does, không phù hợp với câu hỏi dùng can. \"I swim\" là một câu đầy đủ ở thì hiện tại đơn, không phải dạng trả lời ngắn đúng chuẩn cho câu hỏi can. “I can”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn biết bơi không? — Có, tôi biết.",
     "id": "ngpgt_0298",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Can/can't",
-    "q": "Bạn chưa biết lái xe. Một người quen hỏi bạn có biết lái xe không. Bạn trả lời thế nào?",
-    "o": [
-      "I can drive.",
-      "I can't drive.",
-      "Can you drive?",
-      "Can I drive?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I can't drive.\". Giải thích: I can't drive nghĩa là tôi không biết lái xe; can't nói kỹ năng mình chưa có.\n\nPhân tích từng lựa chọn: \"I can drive.\" khẳng định biết lái xe, trái với tình huống chưa biết lái. \"Can you drive?\" là câu hỏi, chưa trả lời người quen đang hỏi mình. \"Can I drive?\" là lời xin phép, không trả lời câu hỏi về khả năng. “I can't drive.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi không biết lái xe.",
-    "id": "ngpgt_0299",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Can/can't",
-    "q": "Bạn đang tìm một người biết tiếng Nhật để tham gia câu lạc bộ ngôn ngữ. Bạn muốn hỏi một người mới về kỹ năng này. Chọn câu phù hợp với tình huống.",
-    "o": [
-      "Do you learn Japanese every day?",
-      "Can you speak Japanese?",
-      "Are you speaking Japanese now?",
-      "Do you like Japanese?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Can you speak Japanese?\". Giải thích: Can you speak Japanese? hỏi người nghe có biết nói tiếng Nhật không.\n\nPhân tích từng lựa chọn: \"Do you learn Japanese every day?\" hỏi về việc học hằng ngày, không xác định kỹ năng nói. \"Are you speaking Japanese now?\" hỏi hành động đang diễn ra, không hỏi về khả năng. \"Do you like Japanese?\" hỏi sở thích, không xác định kỹ năng nói tiếng Nhật. “Can you speak Japanese?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn có biết nói tiếng Nhật không?",
-    "id": "ngpgt_0300",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -61334,51 +60404,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"carry\". Giải thích: Lời nhờ dùng Can you + động từ nguyên mẫu: can you carry.\n\nPhân tích từng lựa chọn: \"carries\" thêm -s sai vì sau can không chia theo chủ ngữ. \"carrying\" là dạng V-ing, không dùng ngay sau can. \"to carry\" là dạng nguyên mẫu có to, không dùng ngay sau can.\n\nDịch: Bạn bê giúp tôi chiếc hộp này được không?",
     "id": "ngpgt_0308",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Can/can't",
-    "q": "Bạn đang chờ khám ở phòng khám. Bạn muốn ngồi vào chiếc ghế trống cạnh cửa và hỏi nhân viên trước. Bạn nên nói câu nào?",
-    "o": [
-      "I can sit here.",
-      "Can I sit here?",
-      "Can you sit with me?",
-      "You can't sit here."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Can I sit here?\". Giải thích: Bạn xin phép cho mình nên dùng Can I + động từ?\n\nPhân tích từng lựa chọn: \"I can sit here.\" là câu kể khẳng định khả năng, không phải lời xin phép. \"Can you sit with me?\" là nhờ người nghe ngồi cùng, khác với việc xin phép cho mình. \"You can't sit here.\" là câu nói người nghe không được ngồi, ngược với ý định của bạn. “Can I sit here?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi ngồi đây được không?",
-    "id": "ngpgt_0309",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Can/can't",
-    "q": "Ở khách sạn, bạn cần thêm một chiếc khăn tắm và nhờ nhân viên lễ tân mang lên phòng. Bạn nên nói câu nào?",
-    "o": [
-      "Can I bring a towel?",
-      "I can bring a towel.",
-      "Can you bring me a towel, please?",
-      "You can't bring a towel."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Can you bring me a towel, please?\". Giải thích: Nhờ người nghe làm một việc thì dùng Can you + động từ?\n\nPhân tích từng lựa chọn: \"Can I bring a towel?\" là xin phép tự mang khăn, không phải nhờ nhân viên mang lên. \"I can bring a towel.\" chỉ nói khả năng của chính mình, không phải lời nhờ. \"You can't bring a towel.\" nói nhân viên không được mang khăn, ngược với ý định. “Can you bring me a towel, please?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn mang giúp tôi một chiếc khăn tắm được không?",
-    "id": "ngpgt_0310",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Can/can't",
-    "q": "Đồng nghiệp hỏi ai trong nhóm biết dùng phần mềm kế toán mới. Bạn biết dùng phần mềm này. Bạn nên trả lời câu nào?",
-    "o": [
-      "I can use it.",
-      "Can I use it?",
-      "Can you use it?",
-      "You can't use it."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I can use it.\". Giải thích: Nói khả năng của mình: I can + động từ.\n\nPhân tích từng lựa chọn: \"Can I use it?\" là xin phép, không phải trả lời về khả năng của mình. \"Can you use it?\" là hỏi người khác, không phải trả lời về bản thân. \"You can't use it.\" nói người nghe không biết dùng, không đúng vì chính bạn biết dùng. “I can use it.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi biết dùng phần mềm đó.",
-    "id": "ngpgt_0311",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -61534,21 +60559,6 @@
   },
   {
     "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Bể bơi cấm chạy vì nguy hiểm. Nhân viên muốn nói rõ việc này không được phép. Câu nào diễn đạt đúng ý trong tình huống?",
-    "o": [
-      "You have to run by the pool.",
-      "You can run by the pool.",
-      "You must not run by the pool.",
-      "You must run by the pool."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"You must not run by the pool.\". Giải thích: Việc bị cấm dùng mustn't/must not + động từ: must not run.\n\nPhân tích từng lựa chọn: \"You have to run by the pool.\" nói bắt buộc phải chạy, ngược với ý cấm chạy. \"You can run by the pool.\" nói được phép chạy, trái với quy định cấm. \"You must run by the pool.\" cũng nói bắt buộc phải chạy, ngược với ý cấm. “You must not run by the pool.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn không được chạy quanh bể bơi.",
-    "id": "ngpgt_0322",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Must/have to · Mustn't — Don't have to",
     "q": "The woman does not have to ___ on Sunday.",
     "o": [
       "to work",
@@ -61619,51 +60629,6 @@
     "a": 3,
     "e": "Đáp án đúng: \"stay\". Giải thích: Sau do not have to dùng động từ nguyên mẫu: do not have to stay.\n\nPhân tích từng lựa chọn: \"staying\" là dạng V-ing, không dùng ngay sau have to. \"stays\" thêm -s sai vì sau have to không chia theo chủ ngữ. \"to stay\" thừa to, sau have to chỉ cần động từ nguyên mẫu.\n\nDịch: Bạn không cần ở lại đến cuối; bạn có thể về sớm.",
     "id": "ngpgt_0327",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Bạn mời đồng nghiệp đến nhà ăn tối. Đồng nghiệp hỏi có cần mang gì không. Bạn đã chuẩn bị đủ đồ ăn. Bạn nên trả lời câu nào?",
-    "o": [
-      "You must bring some food.",
-      "You mustn't bring anything.",
-      "You don't have to bring anything.",
-      "You have to bring something."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"You don't have to bring anything.\". Giải thích: Bạn muốn nói không cần mang gì, mang cũng không sao: don't have to.\n\nPhân tích từng lựa chọn: \"You must bring some food.\" nói bắt buộc phải mang, trái với ý đã chuẩn bị đủ. \"You mustn't bring anything.\" nghe như bị cấm mang, không đúng ý mời vì khách vẫn có thể mang nếu muốn. \"You have to bring something.\" cũng nói bắt buộc phải mang, trái với ý của bạn. “You don't have to bring anything.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn không cần mang gì cả.",
-    "id": "ngpgt_0328",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Ở phòng khám, bạn thấy biển cấm dùng điện thoại. Bạn nhắc người nhà đi cùng. Bạn nên nói câu nào?",
-    "o": [
-      "We have to use our phones here.",
-      "We mustn't use our phones here.",
-      "We don't have to use our phones here.",
-      "We can use our phones here."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"We mustn't use our phones here.\". Giải thích: Biển cấm nên dùng mustn't + động từ.\n\nPhân tích từng lựa chọn: \"We have to use our phones here.\" nói bắt buộc phải dùng, ngược với biển cấm. \"We don't have to use our phones here.\" chỉ nói không cần dùng, không nói là bị cấm. \"We can use our phones here.\" nói được phép dùng, trái với biển cấm. “We mustn't use our phones here.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng ta không được dùng điện thoại ở đây.",
-    "id": "ngpgt_0329",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Sáng mai bạn có chuyến bay lúc 6 giờ. Một người bạn rủ đi chơi khuya tối nay. Bạn giải thích vì sao phải về sớm. Bạn nên nói câu nào?",
-    "o": [
-      "I don't have to get up early tomorrow.",
-      "I mustn't get up early tomorrow.",
-      "I can't get up early tomorrow.",
-      "I have to get up early tomorrow."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I have to get up early tomorrow.\". Giải thích: Dậy sớm là việc bạn phải làm vì chuyến bay: have to + động từ.\n\nPhân tích từng lựa chọn: \"I don't have to get up early tomorrow.\" nói không cần dậy sớm, ngược với tình huống phải bay sớm. \"I mustn't get up early tomorrow.\" nói bị cấm dậy sớm, không đúng ý. \"I can't get up early tomorrow.\" nói không có khả năng dậy sớm, không đúng ý cần giải thích. “I have to get up early tomorrow.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Mai tôi phải dậy sớm.",
-    "id": "ngpgt_0330",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -61893,51 +60858,6 @@
     "status": "ready"
   },
   {
-    "t": "Should/shouldn't",
-    "q": "Một đồng nghiệp sắp nghỉ hưu. Bạn muốn mua quà nhưng chưa biết mua gì, nên hỏi ý kiến một đồng nghiệp khác. Bạn nên nói câu nào?",
-    "o": [
-      "You should buy her some flowers.",
-      "What should I buy for her?",
-      "You shouldn't buy her anything.",
-      "I should buy her a book."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"What should I buy for her?\". Giải thích: Bạn đang xin lời khuyên nên dùng câu hỏi What should I + động từ?\n\nPhân tích từng lựa chọn: \"You should buy her some flowers.\" là lời khuyên đưa ra, không phải câu hỏi xin ý kiến. \"You shouldn't buy her anything.\" cũng là lời khuyên, không phải câu hỏi. \"I should buy her a book.\" là quyết định của chính bạn, không phải câu hỏi xin ý kiến. “What should I buy for her?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi nên mua gì cho cô ấy?",
-    "id": "ngpgt_0346",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Should/shouldn't",
-    "q": "Sau bữa tiệc tối, một đồng nghiệp rất mệt và buồn ngủ nhưng định tự lái xe về nhà. Bạn khuyên đồng nghiệp đừng lái xe. Bạn nên nói câu nào?",
-    "o": [
-      "Should I drive tonight?",
-      "You should drive tonight.",
-      "You must drive tonight.",
-      "You shouldn't drive tonight."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"You shouldn't drive tonight.\". Giải thích: Khuyên tránh một việc: shouldn't + động từ.\n\nPhân tích từng lựa chọn: \"Should I drive tonight?\" là hỏi xin lời khuyên cho chính bạn, không phải lời khuyên cho đồng nghiệp. \"You should drive tonight.\" khuyên nên lái xe, ngược với ý muốn ngăn cản. \"You must drive tonight.\" nói bắt lái xe, cũng ngược ý. “You shouldn't drive tonight.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn không nên lái xe tối nay.",
-    "id": "ngpgt_0347",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Should/shouldn't",
-    "q": "Người nhà bị đau lưng sau nhiều giờ ngồi trước máy tính. Bạn gợi ý nên đứng dậy đi lại một chút. Bạn nên nói câu nào?",
-    "o": [
-      "You should stand up and walk a little.",
-      "You shouldn't stand up.",
-      "Should I stand up?",
-      "Where should I walk?"
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"You should stand up and walk a little.\". Giải thích: Gợi ý một việc có ích: should + động từ.\n\nPhân tích từng lựa chọn: \"You shouldn't stand up.\" khuyên tránh đứng dậy, ngược với ý muốn gợi ý. \"Should I stand up?\" là câu hỏi xin lời khuyên cho chính bạn, không phải lời khuyên cho người nhà. \"Where should I walk?\" cũng là câu hỏi xin lời khuyên, không phải lời khuyên bạn đưa ra. “You should stand up and walk a little.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn nên đứng dậy và đi lại một chút.",
-    "id": "ngpgt_0348",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Let's/let's not",
     "q": "Let's ___ a break.",
     "o": [
@@ -62054,51 +60974,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"park\". Giải thích: Đề xuất cùng tránh làm dùng let's not + động từ nguyên mẫu: let's not park.\n\nPhân tích từng lựa chọn: \"to park\" là dạng nguyên mẫu có to, không dùng ngay sau let's not. \"parking\" là dạng V-ing, không dùng ngay sau let's not. \"parks\" thêm -s sai vì sau let's not không chia theo chủ ngữ.\n\nDịch: Chúng ta đừng đỗ xe trước lối vào.",
     "id": "ngpgt_0356",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Let's/let's not",
-    "q": "Bạn và người nhà sắp đi siêu thị. Ở nhà vẫn còn nhiều trái cây. Bạn đề xuất hai người đừng mua thêm trái cây. Bạn nên nói câu nào?",
-    "o": [
-      "Let's buy some fruit today.",
-      "Let's not buy any fruit today.",
-      "Can you buy some fruit today?",
-      "Do we need any fruit?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Let's not buy any fruit today.\". Giải thích: Đề xuất cả hai cùng tránh mua: Let's not + động từ.\n\nPhân tích từng lựa chọn: \"Let's buy some fruit today.\" là rủ mua thêm, ngược với ý không cần mua. \"Can you buy some fruit today?\" là câu nhờ người khác mua, không phải đề xuất chung. \"Do we need any fruit?\" chỉ là câu hỏi, không nêu đề xuất. “Let's not buy any fruit today.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Hôm nay chúng ta đừng mua trái cây nữa.",
-    "id": "ngpgt_0357",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Let's/let's not",
-    "q": "Bạn muốn rủ một đồng nghiệp cùng đi xem phim vào thứ Bảy. Bạn nên nói câu nào?",
-    "o": [
-      "I watch films on Saturday.",
-      "Let's not watch a film on Saturday.",
-      "Let's watch a film on Saturday.",
-      "Do you like films?"
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Let's watch a film on Saturday.\". Giải thích: Rủ cùng làm: Let's + động từ.\n\nPhân tích từng lựa chọn: \"I watch films on Saturday.\" chỉ kể thói quen của bạn, không phải lời rủ. \"Let's not watch a film on Saturday.\" là đề xuất không xem, ngược với ý muốn rủ. \"Do you like films?\" chỉ hỏi sở thích, không phải lời rủ xem phim. “Let's watch a film on Saturday.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng ta xem phim vào thứ Bảy nhé.",
-    "id": "ngpgt_0358",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Let's/let's not",
-    "q": "Bạn và đồng nghiệp đang vội đến cuộc họp, trời sắp mưa. Bạn đề xuất hai người đừng đi bộ mà đi taxi. Bạn nên nói câu nào?",
-    "o": [
-      "Let's walk. We have time.",
-      "Let's not take a taxi.",
-      "Can you walk with me?",
-      "Let's not walk. Let's take a taxi."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Let's not walk. Let's take a taxi.\". Giải thích: Đề xuất cùng tránh đi bộ: Let's not walk, rồi rủ đi taxi: Let's take a taxi.\n\nPhân tích từng lựa chọn: \"Let's walk. We have time.\" rủ đi bộ, ngược với tình huống đang vội và trời sắp mưa. \"Let's not take a taxi.\" đề xuất không đi taxi, ngược với ý muốn đi taxi. \"Can you walk with me?\" chỉ nhờ người khác đi bộ cùng, không phải đề xuất đi taxi. “Let's not walk. Let's take a taxi.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng ta đừng đi bộ. Hãy đi taxi.",
-    "id": "ngpgt_0359",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -62249,51 +61124,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"Would you like\". Giải thích: Mời làm một việc dùng Would you like + to + động từ: Would you like to join...?\n\nPhân tích từng lựa chọn: \"Do you would like\" trộn lẫn do và would, sai cấu trúc. \"Would you liking\" thêm -ing sai vào like. \"Would you likes\" thêm -s sai vào like.\n\nDịch: Bạn có muốn tham gia buổi luyện nói cùng chúng tôi không?",
     "id": "ngpgt_0369",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Would like",
-    "q": "Bạn đang ăn trái cây ở văn phòng thì đồng nghiệp đến. Bạn mời đồng nghiệp ăn cùng. Bạn nên nói câu nào?",
-    "o": [
-      "I would like some fruit.",
-      "Do you like fruit?",
-      "Would you like some fruit?",
-      "I like fruit."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Would you like some fruit?\". Giải thích: Mời một món: Would you like + danh từ?\n\nPhân tích từng lựa chọn: \"I would like some fruit.\" nói điều bạn muốn, không phải lời mời người khác. \"Do you like fruit?\" chỉ hỏi sở thích, không phải lời mời ăn cùng. \"I like fruit.\" chỉ kể sở thích của bạn, không phải lời mời. “Would you like some fruit?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn ăn trái cây không?",
-    "id": "ngpgt_0370",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Would like",
-    "q": "Ở hiệu thuốc, bạn cần mua thuốc đau đầu và nói với dược sĩ. Bạn nên nói câu nào?",
-    "o": [
-      "Would you like some medicine?",
-      "I like this shop.",
-      "Do you have a headache?",
-      "I would like something for a headache, please."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I would like something for a headache, please.\". Giải thích: Nói điều mình muốn có một cách lịch sự: I would like + danh từ.\n\nPhân tích từng lựa chọn: \"Would you like some medicine?\" là lời mời, không phải điều bạn cần mua. \"I like this shop.\" chỉ nhận xét về cửa hàng, không nói điều cần mua. \"Do you have a headache?\" hỏi người nghe, không nói nhu cầu của bạn. “I would like something for a headache, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi xin thuốc trị đau đầu.",
-    "id": "ngpgt_0371",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Would like",
-    "q": "Bạn liên hệ với một nhà hàng để đặt bàn cho tối thứ Bảy. Bạn nên nói câu nào?",
-    "o": [
-      "Would you like to book a table?",
-      "I would like to book a table for Saturday evening.",
-      "I like this table.",
-      "Do you like Saturday evenings?"
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I would like to book a table for Saturday evening.\". Giải thích: Nói việc mình muốn làm: would like to + động từ.\n\nPhân tích từng lựa chọn: \"Would you like to book a table?\" là câu nhân viên nhà hàng hỏi khách, không phải câu bạn nói với nhà hàng. \"I like this table.\" chỉ nhận xét về cái bàn, không nói việc muốn đặt bàn. \"Do you like Saturday evenings?\" hỏi sở thích, không liên quan đến việc đặt bàn. “I would like to book a table for Saturday evening.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi muốn đặt một bàn cho tối thứ Bảy.",
-    "id": "ngpgt_0372",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -62538,51 +61368,6 @@
     "status": "ready"
   },
   {
-    "t": "Tính từ",
-    "q": "Ở cửa hàng có hai chiếc áo khoác, một chiếc đen và một chiếc nâu. Bạn muốn thử chiếc màu nâu. Bạn nên nói câu nào?",
-    "o": [
-      "Can I try on the brown jacket?",
-      "The jacket is brown.",
-      "I am cold.",
-      "Is the jacket brown?"
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Can I try on the brown jacket?\". Giải thích: Brown đứng trước jacket để chỉ đúng chiếc muốn thử.\n\nPhân tích từng lựa chọn: \"The jacket is brown.\" chỉ nhận xét màu, không nói muốn thử chiếc nào. \"I am cold.\" nói tình trạng của bạn, không liên quan đến việc chọn áo. \"Is the jacket brown?\" chỉ hỏi xác nhận màu sắc, không xin thử áo. “Can I try on the brown jacket?”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi thử chiếc áo khoác màu nâu được không?",
-    "id": "ngpgt_0389",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Tính từ",
-    "q": "Đồng nghiệp hỏi vì sao bạn chưa ăn trưa. Bạn muốn nói bạn chưa đói. Bạn nên trả lời câu nào?",
-    "o": [
-      "The food is cold.",
-      "I want the small plate.",
-      "I'm not hungry.",
-      "The café is not busy."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'm not hungry.\". Giải thích: Nói tình trạng của mình: I'm not hungry (am + not + tính từ).\n\nPhân tích từng lựa chọn: \"The food is cold.\" nói về đồ ăn, không nói tình trạng của bạn. \"I want the small plate.\" nói mong muốn về cái đĩa, không giải thích vì sao chưa ăn. \"The café is not busy.\" nói về quán ăn, không liên quan đến việc bạn có đói hay không. “I'm not hungry.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi chưa đói.",
-    "id": "ngpgt_0390",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Tính từ",
-    "q": "Người nhà hỏi chiếc xe đạp mới bạn vừa mua thế nào. Bạn muốn nói xe nhẹ và chạy nhanh. Bạn nên trả lời câu nào?",
-    "o": [
-      "I want the light bike.",
-      "I'm happy and tired.",
-      "Is it light?",
-      "It's light and fast."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"It's light and fast.\". Giải thích: Nhận xét đặc điểm của chiếc xe: is + tính từ light, fast.\n\nPhân tích từng lựa chọn: \"I want the light bike.\" chỉ nói chiếc xe muốn chọn, không nhận xét đặc điểm của xe mới mua. \"I'm happy and tired.\" nói cảm xúc của bạn, không tả đặc điểm của xe. \"Is it light?\" chỉ là câu hỏi, không phải câu trả lời nhận xét. “It's light and fast.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nó nhẹ và chạy nhanh.",
-    "id": "ngpgt_0391",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Trạng từ chỉ cách làm",
     "q": "The girl speaks ___.",
     "o": [
@@ -62764,51 +61549,6 @@
   },
   {
     "t": "Trạng từ chỉ cách làm",
-    "q": "Ở hiệu thuốc, dược sĩ giải thích cách uống thuốc rất nhanh, bạn chưa hiểu. Bạn nhờ dược sĩ giải thích lại thật chậm. Bạn nên nói câu nào?",
-    "o": [
-      "You explain things well.",
-      "Please explain it again slowly.",
-      "She speaks quickly.",
-      "Please explain it again quickly."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Please explain it again slowly.\". Giải thích: Nhờ người nghe làm theo một cách: Please + động từ + trạng từ slowly.\n\nPhân tích từng lựa chọn: \"You explain things well.\" là lời khen kỹ năng, không phải lời nhờ giải thích lại. \"She speaks quickly.\" chỉ là câu kể, không phải lời nhờ. \"Please explain it again quickly.\" dùng quickly ngược ý với mong muốn nghe chậm hơn. “Please explain it again slowly.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vui lòng giải thích lại chậm hơn.",
-    "id": "ngpgt_0404",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Trạng từ chỉ cách làm",
-    "q": "Một đồng nghiệp luôn trình bày rất tốt trong các cuộc họp. Bạn muốn khen kỹ năng này. Bạn nên nói câu nào?",
-    "o": [
-      "Please speak slowly in meetings.",
-      "You are a quiet person.",
-      "Can you speak in the meeting?",
-      "You speak very well in meetings."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"You speak very well in meetings.\". Giải thích: Khen kỹ năng: động từ speak + trạng từ well.\n\nPhân tích từng lựa chọn: \"Please speak slowly in meetings.\" là lời nhờ nói chậm, không phải lời khen. \"You are a quiet person.\" nhận xét tính cách, không phải kỹ năng trình bày. \"Can you speak in the meeting?\" là câu hỏi, không phải lời khen. “You speak very well in meetings.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Bạn trình bày rất tốt trong các cuộc họp.",
-    "id": "ngpgt_0405",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Trạng từ chỉ cách làm",
-    "q": "Một người bạn hỏi bạn thường ăn sáng thế nào vào ngày đi làm. Bạn muốn kể bạn ăn rất nhanh. Bạn nên trả lời câu nào?",
-    "o": [
-      "I eat breakfast quickly.",
-      "Please eat quickly.",
-      "You eat well.",
-      "I eat breakfast slowly."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I eat breakfast quickly.\". Giải thích: Kể cách mình làm: động từ + người/vật + trạng từ, eat breakfast quickly.\n\nPhân tích từng lựa chọn: \"Please eat quickly.\" là lời nhờ người khác, không phải kể về bản thân. \"You eat well.\" nhận xét về người nghe, không trả lời về chính bạn. \"I eat breakfast slowly.\" dùng slowly ngược ý với việc ăn rất nhanh. “I eat breakfast quickly.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi ăn sáng rất nhanh.",
-    "id": "ngpgt_0406",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Trạng từ chỉ cách làm",
     "q": "Hai đồng nghiệp nói chuyện về gia đình. A: How does your husband drive? B: He ___. He never goes too fast.",
     "o": [
       "drives fast",
@@ -62974,51 +61714,6 @@
   },
   {
     "t": "So sánh hơn",
-    "q": "Bạn đang chọn giữa hai căn nhà để thuê. Nhà A gần chỗ làm hơn nhà B. Bạn nên nói câu nào?",
-    "o": [
-      "House A is closer to my office than House B.",
-      "House B is closer to my office than House A.",
-      "House A is bigger than House B.",
-      "House A is older than House B."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"House A is closer to my office than House B.\" Giải thích: Cần so khoảng cách giữa hai nhà theo đúng chiều (A gần hơn): \"close\" đổi thành \"closer than\".\n\nPhân tích từng lựa chọn: \"House B is closer...\" đảo ngược chiều so sánh so với tình huống. \"House A is bigger...\" nói về kích thước, không phải khoảng cách. \"House A is older...\" nói về tuổi căn nhà, không đúng tiêu chí được nêu. “House A is closer to my office than House B.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “House B is closer to my office than House A.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “House A is bigger than House B.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “House A is older than House B.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Nhà A gần chỗ làm của tôi hơn nhà B.",
-    "id": "ngpgt_0418",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh hơn",
-    "q": "Hôm nay con gái bạn mệt nên đọc bài chậm hơn mọi ngày. Bạn nên nói câu nào?",
-    "o": [
-      "She reads faster than usual today.",
-      "She is slower than her brother.",
-      "Her book is longer than usual.",
-      "She reads more slowly than usual today."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"She reads more slowly than usual today.\" Giải thích: Đọc chậm hơn mọi ngày là so cách đọc, dùng \"more slowly than usual\".\n\nPhân tích từng lựa chọn: \"...reads faster...\" ngược nghĩa với \"chậm hơn\". \"She is slower than her brother.\" so với anh/em trai, không phải so với mọi ngày. \"Her book is longer than usual.\" nói về độ dài cuốn sách, không phải cách đọc. “She reads faster than usual today.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “She reads more slowly than usual today.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Hôm nay con bé đọc chậm hơn mọi ngày.",
-    "id": "ngpgt_0419",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh hơn",
-    "q": "Ở cửa hàng, bạn thử hai đôi giày. Đôi màu nâu thoải mái hơn đôi màu đen. Bạn nên nói câu nào?",
-    "o": [
-      "The black shoes are more comfortable than the brown ones.",
-      "The brown shoes are more comfortable than the black ones.",
-      "The brown shoes are cheaper than the black ones.",
-      "The black shoes are bigger than the brown ones."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"The brown shoes are more comfortable than the black ones.\" Giải thích: Đôi nâu thoải mái hơn nên dùng \"comfortable\" (tính từ dài) với \"more comfortable than\".\n\nPhân tích từng lựa chọn: \"The black shoes are more comfortable...\" đảo ngược chiều so với tình huống. \"...cheaper than...\" nói về giá, không phải độ thoải mái. \"...bigger than...\" nói về kích thước, không đúng tiêu chí. “The black shoes are more comfortable than the brown ones.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The brown shoes are more comfortable than the black ones.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The brown shoes are cheaper than the black ones.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The black shoes are bigger than the brown ones.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Đôi giày màu nâu thoải mái hơn đôi màu đen.",
-    "id": "ngpgt_0420",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh hơn",
     "q": "Hai đồng nghiệp chọn người trình bày dự án. A: Who should present our project, Nam or Minh? B: Minh. Everyone understands him. He speaks ___ than Nam.",
     "o": [
       "faster",
@@ -63164,51 +61859,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"most slowly\". Giải thích: So cách đi trong một nhóm ba đứa trẻ nên dùng dạng so sánh nhất của trạng từ: \"most\" + trạng từ.\n\nPhân tích từng lựa chọn: \"most slower\" sai vì dùng cả \"most\" lẫn \"-er\" cùng lúc. \"slowly\" là dạng gốc, chưa so sánh. \"more slowly\" là dạng so sánh hơn, chỉ dùng khi so hai người. “most slowly”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Trong ba đứa trẻ, cậu bé đi chậm nhất.",
     "id": "ngpgt_0430",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh nhất",
-    "q": "Ba đồng nghiệp chạy bộ cùng nhau mỗi sáng. Minh luôn về trước hai người còn lại. Bạn nên nói câu nào?",
-    "o": [
-      "Minh runs most slowly of the three.",
-      "Minh is the oldest of the three.",
-      "Minh runs fastest of the three.",
-      "Minh is the tallest of the three."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"Minh runs fastest of the three.\" Giải thích: Minh luôn về trước nên chạy nhanh nhất trong nhóm ba người: \"runs fastest of the three\".\n\nPhân tích từng lựa chọn: \"Minh runs most slowly...\" ngược nghĩa với việc về trước. \"Minh is the oldest...\" nói về tuổi tác, không liên quan đến tốc độ chạy. \"Minh is the tallest...\" nói về chiều cao, không giải thích việc về trước. “Minh runs most slowly of the three.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Minh is the oldest of the three.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Minh runs fastest of the three.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Minh is the tallest of the three.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Minh chạy nhanh nhất trong ba người.",
-    "id": "ngpgt_0431",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh nhất",
-    "q": "Ở cửa hàng có ba chiếc bàn. Bạn muốn chiếc to nhất cho gia đình sáu người. Bạn nên nói câu nào?",
-    "o": [
-      "I'd like the cheapest table.",
-      "I'd like the smallest table.",
-      "This table is very nice.",
-      "I'd like the biggest table."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I'd like the biggest table.\" Giải thích: Cần bàn to nhất cho sáu người nên dùng dạng so sánh nhất: \"the biggest table\".\n\nPhân tích từng lựa chọn: \"...the cheapest table.\" nói về giá, không phải kích thước. \"...the smallest table.\" ngược nghĩa với nhu cầu \"to nhất\". \"This table is very nice.\" chỉ khen chung, không nêu yêu cầu kích thước. “I'd like the cheapest table.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'd like the smallest table.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'd like the biggest table.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi muốn chiếc bàn to nhất.",
-    "id": "ngpgt_0432",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh nhất",
-    "q": "Trong nhóm đồng nghiệp của bạn, Mai cao hơn tất cả mọi người. Bạn nên nói câu nào?",
-    "o": [
-      "Mai is the tallest in our team.",
-      "Mai is the shortest in our team.",
-      "Mai is the youngest in our team.",
-      "Mai works hardest in our team."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Mai is the tallest in our team.\" Giải thích: Mai cao hơn tất cả mọi người nên dùng dạng so sánh nhất: \"the tallest in our team\".\n\nPhân tích từng lựa chọn: \"...the shortest...\" ngược nghĩa với \"cao hơn tất cả\". \"...the youngest...\" nói về tuổi tác, không phải chiều cao. \"...works hardest...\" nói về sự chăm chỉ, không liên quan đến chiều cao. “Mai is the tallest in our team.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Mai is the shortest in our team.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Mai is the youngest in our team.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Mai works hardest in our team.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Mai cao nhất trong nhóm của chúng tôi.",
-    "id": "ngpgt_0433",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -63363,51 +62013,6 @@
     "status": "ready"
   },
   {
-    "t": "So sánh ngang bằng",
-    "q": "Bạn thử hai chiếc áo khoác. Cả hai đều ấm như nhau. Bạn nên nói câu nào?",
-    "o": [
-      "This jacket isn't as warm as that one.",
-      "This jacket is as warm as that one.",
-      "This jacket is warmer than that one.",
-      "This jacket is the warmest."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"This jacket is as warm as that one.\" Giải thích: Hai chiếc ấm ngang nhau nên dùng cấu trúc ngang bằng: \"as warm as\".\n\nPhân tích từng lựa chọn: \"...isn't as warm as...\" và \"...warmer than...\" đều nói hai chiếc khác nhau về độ ấm, trái với tình huống. \"...is the warmest.\" là dạng so sánh nhất, dùng khi so trong một nhóm nhiều hơn hai, không phù hợp ở đây. “This jacket isn't as warm as that one.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “This jacket is as warm as that one.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “This jacket is warmer than that one.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “This jacket is the warmest.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chiếc áo này ấm bằng chiếc kia.",
-    "id": "ngpgt_0444",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh ngang bằng",
-    "q": "Bạn so hai con đường đến chỗ làm. Đường mới không ngắn bằng đường cũ. Bạn nên nói câu nào?",
-    "o": [
-      "The new road is as short as the old one.",
-      "The old road isn't as short as the new one.",
-      "The new road isn't as short as the old one.",
-      "The new road is shorter than the old one."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"The new road isn't as short as the old one.\" Giải thích: Đường mới ở mức thấp hơn về độ ngắn nên dùng \"not as short as\".\n\nPhân tích từng lựa chọn: \"The new road is as short as...\" nói hai đường ngắn ngang nhau, trái với tình huống. \"The old road isn't as short as the new one.\" đảo ngược hai con đường. \"The new road is shorter than...\" dùng so sánh hơn, khác với mẫu \"not as...as\" được yêu cầu. “The new road is as short as the old one.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The new road isn't as short as the old one.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The new road is shorter than the old one.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Đường mới không ngắn bằng đường cũ.",
-    "id": "ngpgt_0445",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "So sánh ngang bằng",
-    "q": "Con trai bạn mới 12 tuổi nhưng bơi nhanh như bố. Bạn nên nói câu nào?",
-    "o": [
-      "My son can't swim as fast as his father.",
-      "My son swims faster than his father.",
-      "My son is as old as his father.",
-      "My son swims as fast as his father."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"My son swims as fast as his father.\" Giải thích: Bơi nhanh như bố là mức tương đương nên dùng \"swims as fast as\".\n\nPhân tích từng lựa chọn: \"...can't swim as fast as...\" là \"chưa bằng\", trái với \"nhanh như bố\". \"...swims faster than...\" là hơn, không đúng ý ngang bằng. \"...is as old as his father.\" so về tuổi, không phải cách bơi. “My son can't swim as fast as his father.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “My son swims faster than his father.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “My son is as old as his father.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “My son swims as fast as his father.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Con trai tôi bơi nhanh như bố.",
-    "id": "ngpgt_0446",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Too",
     "q": "Đồ uống ngọt vượt mức người đàn ông thích. This drink is ___ for me.",
     "o": [
@@ -63524,51 +62129,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"too high\". Giải thích: Giải thích trở ngại bằng \"too\" + tính từ + \"to\" + động từ nguyên mẫu: \"too high to reach\".\n\nPhân tích từng lựa chọn: \"too much high\" thừa \"much\", sai cấu trúc. \"too highly\" dùng trạng từ \"highly\" (nghĩa khác, chỉ mức độ đánh giá) thay vì tính từ \"high\". \"to high\" nhầm \"to\" với \"too\".\n\nDịch: Cái kệ cao quá, không với tới được.",
     "id": "ngpgt_0454",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Too",
-    "q": "Bạn đi ăn trưa với đồng nghiệp. Món canh mặn hơn mức bạn thích. Bạn nên nói câu nào?",
-    "o": [
-      "The soup is too salty for me.",
-      "The soup is very salty, but I like it.",
-      "The soup is not salty at all.",
-      "The soup is very good."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"The soup is too salty for me.\" Giải thích: Mặn hơn mức mình thích là vượt mức phù hợp nên dùng \"too salty for me\".\n\nPhân tích từng lựa chọn: \"...very salty, but I like it.\" nghĩa là vẫn thích, trái với tình huống không thích vì mặn. \"...not salty at all.\" ngược hẳn với việc món canh mặn. \"...is very good.\" không nói đến vị mặn, không đúng ý cần diễn đạt. “The soup is too salty for me.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The soup is very salty, but I like it.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The soup is not salty at all.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The soup is very good.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Món canh mặn quá đối với tôi.",
-    "id": "ngpgt_0455",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Too",
-    "q": "Bạn muốn đọc thông báo dán trên tường, nhưng chữ nhỏ quá nên bạn không đọc được. Bạn nên nói câu nào?",
-    "o": [
-      "The words are very small.",
-      "The words are too small to read.",
-      "The words are big and clear.",
-      "I can read the words easily."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"The words are too small to read.\" Giải thích: Cần nói chữ nhỏ đến mức không đọc được nên dùng \"too small to read\".\n\nPhân tích từng lựa chọn: \"...are very small.\" chỉ nói rất nhỏ, chưa nói đến việc không đọc được. \"...are big and clear.\" trái hẳn với tình huống chữ nhỏ. \"I can read the words easily.\" ngược nghĩa với việc không đọc được. “The words are very small.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The words are too small to read.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The words are big and clear.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chữ nhỏ quá, không đọc được.",
-    "id": "ngpgt_0456",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Too",
-    "q": "Bạn giúp đồng nghiệp chuyển đồ. Chiếc bàn nặng quá, một mình bạn không chuyển nổi. Bạn nên nói câu nào?",
-    "o": [
-      "I can move the table easily.",
-      "The table is light.",
-      "The table is too heavy for me to move.",
-      "The table is too small for the room."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"The table is too heavy for me to move.\" Giải thích: Bàn nặng đến mức một mình không chuyển nổi nên dùng \"too heavy for me to move\".\n\nPhân tích từng lựa chọn: \"I can move the table easily.\" ngược nghĩa với việc không chuyển nổi. \"The table is light.\" trái với tình huống bàn nặng. \"The table is too small for the room.\" nói về kích thước so với phòng, không liên quan đến việc chuyển bàn. “The table is too heavy for me to move.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chiếc bàn nặng quá, tôi không chuyển nổi một mình.",
-    "id": "ngpgt_0457",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -63694,51 +62254,6 @@
   },
   {
     "t": "Enough/not enough",
-    "q": "Bạn đặt cơm trưa cho buổi họp mười người, nhưng cửa hàng chỉ giao sáu suất. Bạn nên báo câu nào?",
-    "o": [
-      "We have enough lunches.",
-      "The lunches aren't big enough.",
-      "We don't have enough lunches.",
-      "The lunches are too expensive."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"We don't have enough lunches.\" Giải thích: Thiếu số lượng (sáu suất cho mười người) nên dùng \"don't have enough\" + danh từ.\n\nPhân tích từng lựa chọn: \"We have enough lunches.\" ngược nghĩa với việc thiếu suất ăn. \"The lunches aren't big enough.\" nói về kích cỡ suất ăn, không phải số lượng. \"The lunches are too expensive.\" nói về giá, không liên quan đến số lượng thiếu. “We don't have enough lunches.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng tôi không có đủ suất ăn trưa.",
-    "id": "ngpgt_0466",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Enough/not enough",
-    "q": "Bạn thử một đôi giày cỡ mới ở cửa hàng. Đôi trước chật, đôi này vừa chân bạn. Bạn nên nói câu nào?",
-    "o": [
-      "These shoes are too small for me.",
-      "These shoes are big enough for me.",
-      "There aren't enough shoes in my size.",
-      "I don't have enough money for these shoes."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"These shoes are big enough for me.\" Giải thích: Đôi này đủ rộng cho chân bạn nên dùng tính từ \"big\" + \"enough\" + \"for me\".\n\nPhân tích từng lựa chọn: \"These shoes are too small for me.\" nói giày chật, trái với việc đôi này vừa chân. \"There aren't enough shoes in my size.\" nói thiếu giày đúng cỡ, không đúng tình huống. \"I don't have enough money for these shoes.\" nói về tiền, không liên quan đến việc giày vừa chân. “These shoes are big enough for me.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Đôi giày này đủ rộng với tôi.",
-    "id": "ngpgt_0467",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Enough/not enough",
-    "q": "Bạn định đi chợ mua đồ cho bữa tối. Đồ cần mua hết 200.000 đồng, nhưng trong ví chỉ còn 50.000 đồng. Bạn nên nói câu nào?",
-    "o": [
-      "I have enough money for the food.",
-      "The food isn't fresh enough.",
-      "The market isn't big enough.",
-      "I don't have enough money for the food."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I don't have enough money for the food.\" Giải thích: Tiền trong ví ít hơn số cần trả nên dùng \"don't have enough money\".\n\nPhân tích từng lựa chọn: \"I have enough money for the food.\" ngược nghĩa với việc thiếu tiền. \"The food isn't fresh enough.\" nói về độ tươi của thực phẩm, không liên quan đến tiền. \"The market isn't big enough.\" nói về độ rộng của chợ, không đúng tình huống. “I don't have enough money for the food.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi không đủ tiền mua đồ ăn.",
-    "id": "ngpgt_0468",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Enough/not enough",
     "q": "Hai phụ huynh nói chuyện khi chuẩn bị đi dã ngoại. A: Can your son carry this box? B: Yes, it's ___ for him to carry.",
     "o": [
       "too heavy",
@@ -63844,21 +62359,6 @@
   },
   {
     "t": "Giới từ",
-    "q": "Câu nào diễn đạt đúng ý trong tình huống? (lớp học bắt đầu lúc sáu giờ)",
-    "o": [
-      "The class starts in six.",
-      "The class starts to six.",
-      "The class starts on six.",
-      "The class starts at six."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"The class starts at six.\" Giải thích: Nêu giờ cụ thể nên dùng \"at\" + giờ: \"at six\".\n\nPhân tích từng lựa chọn: \"...starts in six.\" sai vì \"in\" không dùng với giờ cụ thể. \"...starts to six.\" sai vì \"to\" không dùng để nêu thời điểm. \"...starts on six.\" sai vì \"on\" không dùng với giờ. “The class starts in six.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The class starts to six.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The class starts on six.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The class starts at six.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Lớp học bắt đầu lúc sáu giờ.",
-    "id": "ngpgt_0476",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
     "q": "We arrive ___ 15 June.",
     "o": [
       "at",
@@ -63919,21 +62419,6 @@
   },
   {
     "t": "Giới từ",
-    "q": "Câu nào diễn đạt đúng ý trong tình huống? (lớp học diễn ra vào thứ Năm)",
-    "o": [
-      "Our class is in Thursday.",
-      "Our class is at Thursday.",
-      "Our class is to Thursday.",
-      "Our class is on Thursday."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Our class is on Thursday.\" Giải thích: Nêu thứ trong tuần nên dùng \"on\": \"on Thursday\".\n\nPhân tích từng lựa chọn: \"...is in Thursday.\" sai vì \"in\" không dùng với thứ. \"...is at Thursday.\" sai vì \"at\" không dùng với thứ. \"...is to Thursday.\" sai vì \"to\" không dùng để nêu thời điểm. “Our class is in Thursday.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Our class is at Thursday.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Our class is to Thursday.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Our class is on Thursday.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Lớp học của chúng tôi vào thứ Năm.",
-    "id": "ngpgt_0481",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
     "q": "I took that course ___ 2024.",
     "o": [
       "on",
@@ -63989,66 +62474,6 @@
     "a": 3,
     "e": "Đáp án đúng: \"at\". Giải thích: Nêu ban đêm nói chung nên dùng \"at night\".\n\nPhân tích từng lựa chọn: \"in\" dùng cho tháng/năm/buổi nói chung, nhưng ban đêm nói chung lại dùng \"at\". \"on\" đi với thứ/ngày, không dùng ở đây. \"to\" không dùng để nêu thời điểm.\n\nDịch: Con phố yên tĩnh vào ban đêm.",
     "id": "ngpgt_0485",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Câu nào diễn đạt đúng ý trong tình huống? (gia đình định đi chơi vào tháng Bảy)",
-    "o": [
-      "We are going away at July.",
-      "We are going away in July.",
-      "We are going away to July.",
-      "We are going away on July."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"We are going away in July.\" Giải thích: Nêu tháng nên dùng \"in\": \"in July\".\n\nPhân tích từng lựa chọn: \"...away at July.\" sai vì \"at\" không dùng với tháng. \"...away to July.\" sai vì \"to\" không dùng để nêu thời điểm. \"...away on July.\" sai vì \"on\" không dùng với tháng. “We are going away at July.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “We are going away in July.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “We are going away to July.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “We are going away on July.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chúng tôi sẽ đi chơi vào tháng Bảy.",
-    "id": "ngpgt_0486",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Con bạn sinh năm 2019. Một người hàng xóm hỏi con bạn sinh năm nào. Bạn nên trả lời câu nào?",
-    "o": [
-      "She was born on Sunday.",
-      "She was born in 2019.",
-      "She was born at night.",
-      "She was born in the morning."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"She was born in 2019.\" Giải thích: Hỏi năm sinh nên trả lời bằng \"in\" + năm: \"in 2019\".\n\nPhân tích từng lựa chọn: \"...born on Sunday.\" trả lời về thứ, không phải năm. \"...born at night.\" trả lời về thời điểm trong ngày. \"...born in the morning.\" trả lời về buổi trong ngày — cả ba đều không trả lời đúng câu hỏi về năm. “She was born on Sunday.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “She was born in 2019.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “She was born at night.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “She was born in the morning.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Con bé sinh năm 2019.",
-    "id": "ngpgt_0487",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Bạn gọi đặt bàn ở nhà hàng cho tối thứ Bảy tuần này. Bạn nên nói câu nào?",
-    "o": [
-      "I'd like to book a table for two in the evening.",
-      "I'd like to book a table for two at noon.",
-      "I'd like to book a table for two on Saturday evening.",
-      "I'd like to book a table for two in December."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'd like to book a table for two on Saturday evening.\" Giải thích: Cần nói buổi tối của một ngày cụ thể (thứ Bảy) nên dùng \"on Saturday evening\".\n\nPhân tích từng lựa chọn: \"...in the evening.\" chỉ nói buổi tối nói chung, chưa nói là ngày nào. \"...at noon.\" nói về giờ, sai thời điểm. \"...in December.\" nói về tháng, sai hẳn với \"tối thứ Bảy tuần này\". “I'd like to book a table for two in the evening.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'd like to book a table for two at noon.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'd like to book a table for two on Saturday evening.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “I'd like to book a table for two in December.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Tôi muốn đặt một bàn cho hai người vào tối thứ Bảy.",
-    "id": "ngpgt_0488",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Khách hỏi chính xác mấy giờ buổi xem nhà bắt đầu. Buổi xem nhà bắt đầu lúc ba giờ. Bạn nên trả lời câu nào?",
-    "o": [
-      "It starts at three.",
-      "It starts on Wednesday.",
-      "It starts in the afternoon.",
-      "It starts in May."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"It starts at three.\" Giải thích: Khách hỏi giờ chính xác nên dùng \"at\" + giờ: \"at three\".\n\nPhân tích từng lựa chọn: \"...on Wednesday.\" trả lời về thứ, không phải giờ. \"...in the afternoon.\" chỉ nói buổi chung, không chính xác bằng giờ. \"...in May.\" trả lời về tháng, sai hẳn với câu hỏi về giờ. “It starts at three.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “It starts on Wednesday.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It starts in the afternoon.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It starts in May.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Buổi xem nhà bắt đầu lúc ba giờ.",
-    "id": "ngpgt_0489",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -64144,21 +62569,6 @@
   },
   {
     "t": "Giới từ",
-    "q": "Chìa khóa nằm bên trong túi. Câu nào diễn đạt đúng ý trong tình huống?",
-    "o": [
-      "The keys are under the bag.",
-      "The keys are next to the bag.",
-      "The keys are on the bag.",
-      "The keys are in the bag."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"The keys are in the bag.\" Giải thích: Chìa khóa nằm bên trong túi nên dùng \"in\" để chỉ vị trí bên trong.\n\nPhân tích từng lựa chọn: \"...under the bag.\" chỉ vị trí phía dưới túi, sai. \"...next to the bag.\" chỉ vị trí bên cạnh túi, sai. \"...on the bag.\" chỉ vị trí trên bề mặt túi, sai. “The keys are under the bag.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The keys are next to the bag.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The keys are on the bag.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The keys are in the bag.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chìa khóa ở trong túi.",
-    "id": "ngpgt_0496",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
     "q": "Bé trai ngồi giữa bé gái và người đàn ông. The boy is ___ the girl and the man.",
     "o": [
       "on",
@@ -64204,21 +62614,6 @@
   },
   {
     "t": "Giới từ",
-    "q": "Hiệu thuốc nằm ngay cạnh ngân hàng. Câu nào diễn đạt đúng ý trong tình huống?",
-    "o": [
-      "The pharmacy is in the bank.",
-      "The pharmacy is under the bank.",
-      "The pharmacy is on the bank.",
-      "The pharmacy is next to the bank."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"The pharmacy is next to the bank.\" Giải thích: Hiệu thuốc nằm ngay cạnh ngân hàng nên dùng \"next to\" để chỉ vị trí bên cạnh.\n\nPhân tích từng lựa chọn: \"...in the bank.\" nghĩa là ở bên trong ngân hàng, sai. \"...under the bank.\" nghĩa là ở phía dưới ngân hàng, sai. \"...on the bank.\" nghĩa là ở trên ngân hàng, sai. “The pharmacy is in the bank.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The pharmacy is under the bank.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The pharmacy is on the bank.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The pharmacy is next to the bank.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Hiệu thuốc nằm ngay cạnh ngân hàng.",
-    "id": "ngpgt_0500",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
     "q": "Các cụm thông dụng để báo đang có mặt tại điểm hẹn hoặc nơi hoạt động. The children are ___.",
     "o": [
       "at to school",
@@ -64259,51 +62654,6 @@
     "a": 3,
     "e": "Đáp án đúng: \"at home\". Giải thích: Báo đang có mặt ở nhà dùng cụm cố định \"at home\", không thêm giới từ khác.\n\nPhân tích từng lựa chọn: \"on home\" và \"in home\" dùng sai giới từ, không phải cụm chuẩn để nói đang ở nhà. \"at to home\" ghép thêm \"to\", sai cấu trúc cụm \"at home\".\n\nDịch: Tôi đang ở nhà.",
     "id": "ngpgt_0503",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Bạn chỉ đường cho khách: quán phở nằm giữa tiệm bánh và ngân hàng. Bạn nên nói câu nào?",
-    "o": [
-      "The noodle shop is behind the bakery.",
-      "The noodle shop is between the bakery and the bank.",
-      "The noodle shop is opposite the bank.",
-      "The noodle shop is near the station."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"The noodle shop is between the bakery and the bank.\" Giải thích: Quán phở nằm giữa hai mốc nên dùng \"between ... and ...\".\n\nPhân tích từng lựa chọn: \"...is behind the bakery.\" chỉ nói phía sau tiệm bánh, thiếu mốc thứ hai. \"...is opposite the bank.\" nói đối diện ngân hàng, sai vị trí. \"...is near the station.\" nói gần ga, không khớp mô tả. “The noodle shop is behind the bakery.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The noodle shop is between the bakery and the bank.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The noodle shop is opposite the bank.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The noodle shop is near the station.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Quán phở nằm giữa tiệm bánh và ngân hàng.",
-    "id": "ngpgt_0504",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Người nhà hỏi cái ví của bạn ở đâu. Ví đang nằm trên nóc tủ lạnh. Bạn nên trả lời câu nào?",
-    "o": [
-      "It's in the fridge.",
-      "It's under the fridge.",
-      "It's on the fridge.",
-      "It's next to the fridge."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"It's on the fridge.\" Giải thích: Ví nằm trên nóc tủ lạnh (trên bề mặt) nên dùng \"on\".\n\nPhân tích từng lựa chọn: \"...in the fridge.\" nghĩa là bên trong tủ lạnh, sai. \"...under the fridge.\" nghĩa là phía dưới tủ lạnh, sai. \"...next to the fridge.\" nghĩa là bên cạnh tủ lạnh, sai. “It's in the fridge.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It's under the fridge.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “It's on the fridge.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “It's next to the fridge.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Nó ở trên nóc tủ lạnh.",
-    "id": "ngpgt_0505",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Một đồng nghiệp hỏi bạn đã đến chỗ hẹn chưa. Bạn đang đứng ở quầy lễ tân của khách sạn. Bạn nên trả lời câu nào?",
-    "o": [
-      "I'm at the reception desk.",
-      "I'm behind the hotel.",
-      "I'm at home.",
-      "I'm in my car."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I'm at the reception desk.\" Giải thích: Báo đang có mặt tại một điểm hẹn cụ thể nên dùng \"at the reception desk\".\n\nPhân tích từng lựa chọn: \"I'm behind the hotel.\" nói phía sau khách sạn, sai vị trí thực tế. \"I'm at home.\" nói đang ở nhà, trái với tình huống đang ở khách sạn. \"I'm in my car.\" nói đang ở trong xe, cũng sai. “I'm at the reception desk.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đang ở quầy lễ tân.",
-    "id": "ngpgt_0506",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -64518,66 +62868,6 @@
     "status": "ready"
   },
   {
-    "t": "Giới từ",
-    "q": "Đi từ bên này sang bên kia đường. Câu nào diễn đạt đúng ý trong tình huống?",
-    "o": [
-      "Walk from the road at the traffic lights.",
-      "Walk across the road at the traffic lights.",
-      "Walk to the road at the traffic lights.",
-      "Walk into the road at the traffic lights."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Walk across the road at the traffic lights.\" Giải thích: Đi từ bên này sang bên kia đường nên dùng \"across\".\n\nPhân tích từng lựa chọn: \"Walk from the road...\" nêu nơi xuất phát, sai ý. \"Walk to the road...\" nêu nơi đến, không diễn đạt việc băng qua. \"Walk into the road...\" nghĩa là đi vào giữa đường, không đúng ý sang bên kia. “Walk from the road at the traffic lights.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Walk across the road at the traffic lights.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Walk to the road at the traffic lights.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Walk into the road at the traffic lights.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Băng qua đường ở chỗ đèn giao thông.",
-    "id": "ngpgt_0521",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Khách hỏi đường đến trạm xe buýt. Trạm ở ngay bên kia đường. Bạn nên nói câu nào?",
-    "o": [
-      "Go across the road to the bus stop.",
-      "Go along the road for ten minutes.",
-      "Go into the shop next to the bus stop.",
-      "Go out of the station and wait."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"Go across the road to the bus stop.\" Giải thích: Trạm ở ngay bên kia đường nên cần băng qua đường bằng \"across\".\n\nPhân tích từng lựa chọn: \"Go along the road...\" nghĩa là đi dọc theo đường, không phải băng qua. \"Go into the shop...\" nói về việc vào một cửa hàng, không liên quan đến trạm xe buýt ở bên kia đường. \"Go out of the station...\" nói về việc ra khỏi ga, sai bối cảnh. “Go across the road to the bus stop.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “Go along the road for ten minutes.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Go into the shop next to the bus stop.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Go out of the station and wait.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Băng qua đường để đến trạm xe buýt.",
-    "id": "ngpgt_0522",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Bạn đang lái xe. Người nhà hỏi bạn đi đâu. Bạn đang đến bệnh viện thăm bà. Bạn nên trả lời câu nào?",
-    "o": [
-      "I'm at the hospital.",
-      "I'm driving to the hospital.",
-      "I'm driving from the hospital.",
-      "I'm walking out of the hospital."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"I'm driving to the hospital.\" Giải thích: Đang trên đường đến bệnh viện nên dùng \"to\" để nêu nơi đến: \"driving to the hospital\".\n\nPhân tích từng lựa chọn: \"I'm at the hospital.\" nghĩa là đã ở bệnh viện, trái với việc đang lái xe đi. \"I'm driving from the hospital.\" nghĩa là đang rời bệnh viện, ngược hướng. \"I'm walking out of the hospital.\" nghĩa là đang đi bộ ra khỏi bệnh viện, sai cả phương tiện lẫn hướng. “I'm driving to the hospital.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đang lái xe đến bệnh viện.",
-    "id": "ngpgt_0523",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Giới từ",
-    "q": "Trời mưa to. Bạn gọi các con đang chơi ngoài sân vào trong nhà. Bạn nên nói câu nào?",
-    "o": [
-      "Go out of the house, please.",
-      "Walk along the street, please.",
-      "Play outside, please.",
-      "Come into the house, please."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"Come into the house, please.\" Giải thích: Gọi các con từ ngoài vào trong nhà nên dùng \"into\": \"come into the house\".\n\nPhân tích từng lựa chọn: \"Go out of the house...\" nghĩa là đi ra khỏi nhà, ngược nghĩa. \"Walk along the street...\" không liên quan đến việc vào nhà. \"Play outside...\" nghĩa là tiếp tục chơi ngoài trời, trái với việc gọi vào nhà. “Go out of the house, please.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Walk along the street, please.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Play outside, please.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Come into the house, please.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Vào nhà đi con.",
-    "id": "ngpgt_0524",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
     "t": "Từ nối/Liên từ",
     "q": "Phòng vừa sáng vừa yên tĩnh. The room is bright ___ quiet.",
     "o": [
@@ -64619,21 +62909,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"and\". Giải thích: Nối hai món đồ cùng cần nên dùng \"and\": \"pens and paper\".\n\nPhân tích từng lựa chọn: \"because\" nêu lý do, sai ý. \"but\" nêu sự tương phản, không phù hợp khi liệt kê hai món đồ cùng cần. \"so\" nêu kết quả, sai ý. “and”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Chúng tôi cần cả bút lẫn giấy.",
     "id": "ngpgt_0527",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Cần cả bánh mì lẫn sữa. Câu nào diễn đạt đúng ý trong tình huống?",
-    "o": [
-      "We need bread because milk.",
-      "We need bread so milk.",
-      "We need bread and milk.",
-      "We need bread but milk."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"We need bread and milk.\" Giải thích: Nối hai món đồ cùng cần nên dùng \"and\": \"bread and milk\".\n\nPhân tích từng lựa chọn: \"...bread because milk.\" dùng \"because\" sai vì không có mối quan hệ lý do ở đây. \"...bread so milk.\" dùng \"so\" sai vì không có quan hệ kết quả. \"...bread but milk.\" dùng \"but\" sai vì hai món đồ không tương phản nhau. “We need bread because milk.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “We need bread so milk.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “We need bread and milk.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “We need bread but milk.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Chúng tôi cần cả bánh mì lẫn sữa.",
-    "id": "ngpgt_0528",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -64694,51 +62969,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"and\". Giải thích: Nối hai hành động cùng một người đã làm nên dùng \"and\": \"packed ... and put ...\".\n\nPhân tích từng lựa chọn: \"because\" nêu lý do, sai ý. \"but\" nêu sự tương phản, không phù hợp vì cả hai việc đều đã làm xong. \"so\" nêu kết quả, sai ý. “and”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Người đàn ông đã đóng gói hành lý rồi đặt chúng vào xe.",
     "id": "ngpgt_0532",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Bạn nhờ con trai làm hai việc: tắt ti vi rồi đi ngủ. Bạn nên nói câu nào?",
-    "o": [
-      "Please turn off the TV and the lights.",
-      "Please turn off the TV and go to bed.",
-      "The TV is old and small.",
-      "You and your sister can watch TV."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"Please turn off the TV and go to bed.\" Giải thích: Nhờ làm hai hành động nối tiếp nên dùng \"and\": \"turn off the TV and go to bed\".\n\nPhân tích từng lựa chọn: \"...the TV and the lights.\" chỉ có một việc là tắt hai thứ (ti vi và đèn), không nói đến việc đi ngủ. \"The TV is old and small.\" mô tả đặc điểm ti vi, không phải lời nhờ. \"You and your sister can watch TV.\" nói về việc xem ti vi, trái với lời nhờ tắt ti vi. “Please turn off the TV and the lights.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “Please turn off the TV and go to bed.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Con tắt ti vi rồi đi ngủ nhé.",
-    "id": "ngpgt_0533",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Bạn gọi đồ ở quán: một bát phở và một ly trà đá. Bạn nên nói câu nào?",
-    "o": [
-      "I'd like to eat phở and go home.",
-      "The phở is hot and tasty.",
-      "I'd like a bowl of phở and a glass of iced tea.",
-      "I eat phở and drink tea every day."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'd like a bowl of phở and a glass of iced tea.\" Giải thích: Gọi hai món nên nối bằng \"and\": \"a bowl of phở and a glass of iced tea\".\n\nPhân tích từng lựa chọn: \"...eat phở and go home.\" nối hai hành động không liên quan đến việc gọi món. \"The phở is hot and tasty.\" mô tả đặc điểm món ăn, không phải lời gọi món. \"I eat phở and drink tea every day.\" nói thói quen hằng ngày, không phải lời gọi món lúc này. “I'd like to eat phở and go home.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'd like a bowl of phở and a glass of iced tea.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Cho tôi một bát phở và một ly trà đá.",
-    "id": "ngpgt_0534",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Đồng nghiệp hỏi tối qua bạn làm gì. Sau giờ làm, bạn đi siêu thị rồi nấu bữa tối. Bạn nên trả lời câu nào?",
-    "o": [
-      "I went to the supermarket and cooked dinner.",
-      "I need rice and vegetables.",
-      "The supermarket was big and clean.",
-      "My wife and I like cooking."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I went to the supermarket and cooked dinner.\" Giải thích: Kể hai việc đã làm theo thứ tự nên dùng \"and\": \"went ... and cooked ...\".\n\nPhân tích từng lựa chọn: \"I need rice and vegetables.\" nối hai đồ vật, không phải hai hành động đã làm. \"The supermarket was big and clean.\" mô tả đặc điểm siêu thị, không trả lời câu hỏi về việc đã làm. \"My wife and I like cooking.\" nối hai người, không kể lại hành động tối qua. “I went to the supermarket and cooked dinner.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đã đi siêu thị rồi nấu bữa tối.",
-    "id": "ngpgt_0535",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -64819,21 +63049,6 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Một người bạn hỏi bạn có chạy bộ không. Bạn muốn chạy bộ mỗi sáng nhưng không dậy sớm được. Bạn nên trả lời câu nào?",
-    "o": [
-      "I want to run every morning, but I can't get up early.",
-      "I want to run every morning, and I get up early.",
-      "I run every morning, and I like it.",
-      "I can't run, but I get up early."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"I want to run every morning, but I can't get up early.\" Giải thích: Muốn làm nhưng có trở ngại (không dậy sớm được) nên dùng \"but\".\n\nPhân tích từng lựa chọn: \"...and I get up early.\" nói ngược lại, cho rằng bạn dậy sớm được, sai tình huống. \"I run every morning, and I like it.\" nói bạn đã chạy mỗi sáng, trái với việc chưa làm được. \"I can't run, but I get up early.\" đảo ngược nội dung, sai cả trở ngại lẫn mong muốn. “I want to run every morning, but I can't get up early.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “I want to run every morning, and I get up early.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Tôi muốn chạy bộ mỗi sáng, nhưng tôi không dậy sớm được.",
-    "id": "ngpgt_0541",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
     "q": "Bạn thử một đôi giày ở cửa hàng. Giày đẹp nhưng hơi chật. A: Do you like these shoes? B: They look nice, ___.",
     "o": [
       "and they're very comfortable",
@@ -64894,21 +63109,6 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Câu nào diễn đạt đúng ý trong tình huống? (đi taxi vì xe buýt đến trễ)",
-    "o": [
-      "I took a taxi so the bus was late.",
-      "I took a taxi but the bus was late.",
-      "I took a taxi and the bus was late.",
-      "I took a taxi because the bus was late."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I took a taxi because the bus was late.\" Giải thích: Nêu sự việc trước rồi lý do sau nên dùng \"because\".\n\nPhân tích từng lựa chọn: \"...so the bus was late.\" dùng \"so\" sai vì đặt kết quả vào vị trí lý do, không hợp lý. \"...but the bus was late.\" dùng \"but\" sai vì đây không phải ý tương phản. \"...and the bus was late.\" dùng \"and\" chỉ thêm thông tin, không giải thích được lý do. “I took a taxi so the bus was late.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I took a taxi but the bus was late.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I took a taxi and the bus was late.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I took a taxi because the bus was late.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi đã đi taxi vì xe buýt đến trễ.",
-    "id": "ngpgt_0546",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
     "q": "Hôm nay bạn nghỉ làm. Lý do: con bạn bị ốm. I'm not at work today ___.",
     "o": [
       "because my son isn't well",
@@ -64919,21 +63119,6 @@
     "a": 0,
     "e": "Đáp án đúng: \"because my son isn't well\". Giải thích: Nêu lý do nghỉ làm nên dùng \"because\": \"because my son isn't well\".\n\nPhân tích từng lựa chọn: \"but my son is fine\" nói con khỏe, trái với lý do con bị ốm. \"because I'm at work\" mâu thuẫn với việc \"not at work today\". \"and I'm at the office\" cũng mâu thuẫn với việc không đi làm hôm nay. “because my son isn't well”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Hôm nay tôi nghỉ làm vì con tôi không khỏe.",
     "id": "ngpgt_0547",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Đồng nghiệp hỏi vì sao bạn học tiếng Anh. Bạn học vì công ty có nhiều khách nước ngoài. Bạn nên trả lời câu nào?",
-    "o": [
-      "I study English, but our customers speak Vietnamese.",
-      "I study English, and I like music.",
-      "We have a lot of foreign customers because I study English.",
-      "I study English because we have a lot of foreign customers."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"I study English because we have a lot of foreign customers.\" Giải thích: Nêu sự việc trước rồi lý do sau nên dùng \"because\".\n\nPhân tích từng lựa chọn: \"...but our customers speak Vietnamese.\" trái với lý do có khách nước ngoài. \"...and I like music.\" không liên quan đến lý do học tiếng Anh. \"We have a lot of foreign customers because I study English.\" đảo ngược sự việc và lý do, sai logic. “I study English, but our customers speak Vietnamese.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I study English, and I like music.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I study English because we have a lot of foreign customers.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi học tiếng Anh vì công ty chúng tôi có nhiều khách nước ngoài.",
-    "id": "ngpgt_0548",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -64999,21 +63184,6 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Câu nào diễn đạt đúng ý trong tình huống? (xe buýt trễ nên đã đi taxi)",
-    "o": [
-      "The bus was late, so I took a taxi.",
-      "The bus was late, because I took a taxi.",
-      "The bus was late, and I took a taxi.",
-      "The bus was late, but I took a taxi."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"The bus was late, so I took a taxi.\" Giải thích: Nêu nguyên nhân trước rồi kết quả sau nên dùng \"so\".\n\nPhân tích từng lựa chọn: \"...because I took a taxi.\" dùng \"because\" sai vì đặt lý do vào vị trí kết quả, không hợp lý. \"...and I took a taxi.\" chỉ thêm ý, không nêu được quan hệ nguyên nhân – kết quả. \"...but I took a taxi.\" dùng \"but\" sai vì đây không phải ý tương phản. “The bus was late, so I took a taxi.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “The bus was late, because I took a taxi.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The bus was late, and I took a taxi.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “The bus was late, but I took a taxi.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Xe buýt đến trễ, nên tôi đã đi taxi.",
-    "id": "ngpgt_0553",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
     "q": "Điện thoại của bạn sắp hết pin. Bạn sẽ sạc ngay. My phone battery is low, ___.",
     "o": [
       "because I'll charge it now",
@@ -65024,21 +63194,6 @@
     "a": 1,
     "e": "Đáp án đúng: \"so I'll charge it now\". Giải thích: Pin yếu là tình huống trước, sạc ngay là việc làm tiếp theo nên dùng \"so\".\n\nPhân tích từng lựa chọn: \"because I'll charge it now\" đặt việc làm tiếp theo vào vị trí lý do, sai logic. \"but the battery is full\" nói pin đầy, trái với tình huống pin yếu. \"because it's a new phone\" không phải lý do pin yếu. “so I'll charge it now”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Điện thoại của tôi sắp hết pin, nên tôi sẽ sạc ngay.",
     "id": "ngpgt_0554",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Từ nối/Liên từ",
-    "q": "Đồng nghiệp hỏi vì sao bạn không ăn trưa. Bạn đã ăn sáng muộn. Bạn nên trả lời câu nào?",
-    "o": [
-      "I had a late breakfast because I'm not having lunch.",
-      "I'm not having lunch, but I had a late breakfast.",
-      "I'm not having lunch because I had a late breakfast.",
-      "I had a late breakfast, and I'm hungry now."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"I'm not having lunch because I had a late breakfast.\" Giải thích: Đồng nghiệp hỏi lý do nên nói sự việc trước rồi \"because\" + lý do.\n\nPhân tích từng lựa chọn: \"I had a late breakfast because I'm not having lunch.\" đảo ngược sự việc và lý do, sai logic. \"...but I had a late breakfast.\" dùng \"but\" sai vì đây không phải ý tương phản. \"I had a late breakfast, and I'm hungry now.\" nói bạn đang đói, trái với lý do ăn sáng muộn nên không ăn trưa. “I'm not having lunch, but I had a late breakfast.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “I'm not having lunch because I had a late breakfast.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Tôi không ăn trưa vì tôi đã ăn sáng muộn.",
-    "id": "ngpgt_0555",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -65174,51 +63329,6 @@
     "a": 2,
     "e": "Đáp án đúng: \"put\". Giải thích: Câu điều kiện loại 0 dùng hiện tại đơn; chủ ngữ \"they\" (số nhiều) đi với động từ nguyên mẫu, không thêm \"-s\".\n\nPhân tích từng lựa chọn: \"puts\" thêm \"-s\" sai vì chủ ngữ số nhiều. \"putting\" là dạng V-ing, không phù hợp. \"to put\" là dạng nguyên mẫu có \"to\", không dùng làm động từ chính.\n\nDịch: Nếu bọn trẻ lạnh, chúng mặc áo khoác vào.",
     "id": "ngpgt_0564",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Bạn chỉ cho khách cách dùng máy pha cà phê ở văn phòng: bấm nút đỏ thì máy bắt đầu pha. Bạn nên nói câu nào?",
-    "o": [
-      "If I drink coffee, I feel happy.",
-      "If you press the red button, the machine starts.",
-      "If you press the red button, the machine will break.",
-      "When I see the red button, I press it."
-    ],
-    "a": 1,
-    "e": "Đáp án đúng: \"If you press the red button, the machine starts.\" Giải thích: Nói quy trình thường xảy ra của máy móc nên dùng câu điều kiện loại 0: \"If + hiện tại đơn, hiện tại đơn\".\n\nPhân tích từng lựa chọn: \"If I drink coffee, I feel happy.\" nói chuyện của bản thân, không liên quan đến cách máy hoạt động. \"...the machine will break.\" dùng \"will\", sai dạng cho quy trình thường xảy ra. \"When I see the red button, I press it.\" kể hành động của người nói, không mô tả cách máy hoạt động. “If you press the red button, the machine starts.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “If you press the red button, the machine will break.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Nếu bạn bấm nút đỏ, máy sẽ bắt đầu pha.",
-    "id": "ngpgt_0565",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Đồng nghiệp hỏi bạn thường làm gì khi buổi sáng kẹt xe. Thói quen của bạn là gọi báo cho quản lý. Bạn nên trả lời câu nào?",
-    "o": [
-      "If the traffic is bad, buses are slow.",
-      "If the traffic is bad, the roads are full.",
-      "If the traffic is bad, I call my manager.",
-      "If my manager calls, I answer."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"If the traffic is bad, I call my manager.\" Giải thích: Câu hỏi về cách bạn thường xử lý nên vế kết quả phải nói việc của chính bạn: \"I call my manager\".\n\nPhân tích từng lựa chọn: \"...buses are slow.\" và \"...the roads are full.\" đều là điều nhìn chung đúng, không phải thói quen xử lý của riêng bạn. \"If my manager calls, I answer.\" đảo ngược điều kiện, không khớp tình huống kẹt xe. “If the traffic is bad, buses are slow.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “If the traffic is bad, the roads are full.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “If the traffic is bad, I call my manager.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nếu kẹt xe, tôi gọi báo cho quản lý.",
-    "id": "ngpgt_0566",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Bạn giải thích cho con: để kem ngoài nắng thì kem chảy, lần nào cũng vậy. Bạn nên nói câu nào?",
-    "o": [
-      "If I eat ice cream, I feel cold.",
-      "When I buy ice cream, I buy two.",
-      "If you leave ice cream in the sun, I eat it.",
-      "If you leave ice cream in the sun, it melts."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"If you leave ice cream in the sun, it melts.\" Giải thích: Nói điều nhìn chung đúng, lần nào cũng xảy ra, nên dùng câu điều kiện loại 0: \"If + hiện tại đơn, hiện tại đơn\".\n\nPhân tích từng lựa chọn: \"If I eat ice cream, I feel cold.\" nói cảm giác cá nhân, không liên quan đến việc để kem ngoài nắng. \"When I buy ice cream, I buy two.\" nói thói quen mua kem, sai chủ đề. \"...I eat it.\" nói người nói ăn kem, không đúng vế kết quả về việc kem chảy. “If you leave ice cream in the sun, I eat it.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “If you leave ice cream in the sun, it melts.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nếu con để kem ngoài nắng, nó sẽ chảy.",
-    "id": "ngpgt_0567",
     "source": "ngpgt",
     "status": "ready"
   },
@@ -65444,51 +63554,6 @@
     "a": 3,
     "e": "Đáp án đúng: \"have\". Giải thích: Vế \"if\" dùng hiện tại đơn theo chủ ngữ; \"the students\" (số nhiều) đi với \"have\".\n\nPhân tích từng lựa chọn: \"to have\" là dạng nguyên mẫu có \"to\", không dùng làm động từ chính. \"will have\" sai vì vế \"if\" không dùng \"will\". \"having\" là dạng V-ing, không phù hợp.\n\nDịch: Nếu học viên có câu hỏi sau giờ học, tôi sẽ trả lời.",
     "id": "ngpgt_0582",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Đồng nghiệp lo không kịp làm báo cáo. Bạn đề nghị: nếu cần, bạn sẽ kiểm tra số liệu giúp. Bạn nên nói câu nào?",
-    "o": [
-      "If you don't finish the report, the boss will be angry.",
-      "If I finish early, I'll go home.",
-      "If you need help, I'll check the numbers for you.",
-      "If I need help, I ask my colleagues."
-    ],
-    "a": 2,
-    "e": "Đáp án đúng: \"If you need help, I'll check the numbers for you.\" Giải thích: Đề nghị giúp khi có điều kiện nên dùng mẫu \"If + hiện tại đơn, I'll + động từ\".\n\nPhân tích từng lựa chọn: \"...the boss will be angry.\" là lời cảnh báo hậu quả, không phải lời đề nghị giúp đỡ. \"If I finish early, I'll go home.\" nói về kế hoạch của riêng bạn, không liên quan đến việc giúp đồng nghiệp. \"If I need help, I ask my colleagues.\" dùng câu điều kiện loại 0 (thói quen), không đúng ý đề nghị cho lần này. “If you don't finish the report, the boss will be angry.” là lựa chọn chưa phù hợp như đã phân tích ở trên. “If you need help, I'll check the numbers for you.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nếu bạn cần giúp, tôi sẽ kiểm tra số liệu giúp bạn.",
-    "id": "ngpgt_0583",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Con bạn đang chạy trên sàn nhà ướt. Bạn cảnh báo con. Bạn nên nói câu nào?",
-    "o": [
-      "If you run on the wet floor, you'll fall.",
-      "If you stop running, I'll give you a snack.",
-      "If the floor is wet, we clean it.",
-      "If you're tired, I'll carry you."
-    ],
-    "a": 0,
-    "e": "Đáp án đúng: \"If you run on the wet floor, you'll fall.\" Giải thích: Cảnh báo hậu quả có thể xảy ra nên dùng mẫu \"If + hiện tại đơn, will/won't + động từ\".\n\nPhân tích từng lựa chọn: \"...I'll give you a snack.\" là lời hứa, không phải cảnh báo. \"If the floor is wet, we clean it.\" nói thói quen xử lý sàn ướt (loại 0), không cảnh báo hậu quả cho con. \"If you're tired, I'll carry you.\" cũng là lời hứa/đề nghị, không cảnh báo. “If you run on the wet floor, you'll fall.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu. “If you stop running, I'll give you a snack.” là lựa chọn chưa phù hợp như đã phân tích ở trên.\n\nDịch: Nếu con chạy trên sàn ướt, con sẽ ngã đấy.",
-    "id": "ngpgt_0584",
-    "source": "ngpgt",
-    "status": "ready"
-  },
-  {
-    "t": "Câu điều kiện",
-    "q": "Cả nhà định đi biển cuối tuần này. Bạn nêu phương án: nếu khách sạn hết phòng, cả nhà sẽ đi vào tuần sau. Bạn nên nói câu nào?",
-    "o": [
-      "If you need a room, I'll book one for you.",
-      "If hotels are full, people stay at home.",
-      "If the hotel is full, you'll be sad.",
-      "If the hotel is full, we'll go next week."
-    ],
-    "a": 3,
-    "e": "Đáp án đúng: \"If the hotel is full, we'll go next week.\" Giải thích: Lập phương án cho một tình huống có thể xảy ra nên dùng \"If + hiện tại đơn, will + động từ\".\n\nPhân tích từng lựa chọn: \"If you need a room, I'll book one for you.\" là lời đề nghị khác, không đúng phương án được nêu. \"If hotels are full, people stay at home.\" là điều nhìn chung (loại 0), không phải phương án cụ thể của gia đình bạn. \"If the hotel is full, you'll be sad.\" chỉ nói cảm xúc, không nêu phương án xử lý. “If the hotel is full, we'll go next week.”: phù hợp với cấu trúc và nghĩa đã giải thích ở đoạn đầu.\n\nDịch: Nếu khách sạn hết phòng, chúng tôi sẽ đi vào tuần sau.",
-    "id": "ngpgt_0585",
     "source": "ngpgt",
     "status": "ready"
   },

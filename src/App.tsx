@@ -323,6 +323,12 @@ export const App: React.FC = () => {
       window.scrollTo(0, 0);
     } else if (run.mock) {
       finishRun(run);
+    } else if (!run.nav) {
+      // Phiên "Luyện trộn" (toàn bộ hoặc trong cụm): nhiều câu nhưng không gắn 1 bài cụ thể để
+      // có "bài tiếp theo" điều hướng tới, nên cần hiện tổng kết điểm + xem lại câu sai giống
+      // finishRun — updateState() bên trong đã tự bỏ qua lưu lịch sử/đánh dấu "đã xong" vì
+      // run.mock=false và run.key=undefined ở đây, đúng quy tắc không tính vào Kết quả.
+      finishRun(run);
     } else {
       finishPractice(run);
     }

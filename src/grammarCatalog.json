@@ -107,7 +107,7 @@
                   "cat": "Đại từ chủ ngữ",
                   "lvl": "basic",
                   "n": "Đại từ chủ ngữ",
-                  "count": 7,
+                  "count": 4,
                   "label": "Đại từ chủ ngữ"
                 },
                 {
@@ -115,7 +115,7 @@
                   "cat": "Đại từ tân ngữ",
                   "lvl": "basic",
                   "n": "Đại từ tân ngữ",
-                  "count": 11,
+                  "count": 8,
                   "label": "Đại từ tân ngữ"
                 }
               ]
@@ -129,7 +129,7 @@
                   "cat": "Tính từ sở hữu",
                   "lvl": "basic",
                   "n": "Tính từ sở hữu",
-                  "count": 11,
+                  "count": 8,
                   "label": "Cơ bản"
                 }
               ]
@@ -143,7 +143,7 @@
                   "cat": "This/that/these/those",
                   "lvl": "basic",
                   "n": "This/that/these/those",
-                  "count": 11,
+                  "count": 8,
                   "label": "Cơ bản"
                 }
               ]
@@ -236,7 +236,7 @@
                   "cat": "To be",
                   "lvl": "basic",
                   "n": "To be",
-                  "count": 21,
+                  "count": 18,
                   "label": "Cơ bản"
                 }
               ]
@@ -250,7 +250,7 @@
                   "cat": "Have/has · Have got/has got",
                   "lvl": "basic",
                   "n": "Have/has · Have got/has got",
-                  "count": 24,
+                  "count": 21,
                   "label": "Cơ bản"
                 }
               ]
@@ -264,7 +264,7 @@
                   "cat": "There is/There are",
                   "lvl": "basic",
                   "n": "There is/There are",
-                  "count": 18,
+                  "count": 15,
                   "label": "Cơ bản"
                 }
               ]
@@ -534,7 +534,7 @@
                   "cat": "Danh từ số ít",
                   "lvl": "basic",
                   "n": "Danh từ số ít",
-                  "count": 8,
+                  "count": 6,
                   "label": "Danh từ số ít"
                 },
                 {
@@ -542,7 +542,7 @@
                   "cat": "Danh từ số nhiều",
                   "lvl": "basic",
                   "n": "Danh từ số nhiều",
-                  "count": 14,
+                  "count": 11,
                   "label": "Danh từ số nhiều"
                 }
               ]
@@ -556,7 +556,7 @@
                   "cat": "Danh từ không đếm được",
                   "lvl": "basic",
                   "n": "Danh từ không đếm được",
-                  "count": 14,
+                  "count": 11,
                   "label": "Cơ bản"
                 }
               ]
@@ -794,7 +794,7 @@
                   "cat": "Some/any",
                   "lvl": "basic",
                   "n": "Some/any",
-                  "count": 20,
+                  "count": 17,
                   "label": "Cơ bản"
                 }
               ]
@@ -808,7 +808,7 @@
                   "cat": "Much/many",
                   "lvl": "basic",
                   "n": "Much/many",
-                  "count": 14,
+                  "count": 11,
                   "label": "Much/many"
                 },
                 {
@@ -816,7 +816,7 @@
                   "cat": "A lot of",
                   "lvl": "basic",
                   "n": "A lot of",
-                  "count": 13,
+                  "count": 9,
                   "label": "A lot of"
                 },
                 {
@@ -824,7 +824,7 @@
                   "cat": "A few/a little",
                   "lvl": "basic",
                   "n": "A few/a little",
-                  "count": 11,
+                  "count": 8,
                   "label": "A few/a little"
                 }
               ]
@@ -962,7 +962,7 @@
                   "cat": "Hiện tại đơn",
                   "lvl": "basic",
                   "n": "Hiện tại đơn",
-                  "count": 17,
+                  "count": 14,
                   "label": "Bộ 1"
                 },
                 {
@@ -992,7 +992,7 @@
                   "cat": "Hiện tại tiếp diễn",
                   "lvl": "basic",
                   "n": "Hiện tại tiếp diễn",
-                  "count": 16,
+                  "count": 13,
                   "label": "Bộ 1"
                 },
                 {
@@ -1102,7 +1102,7 @@
                   "cat": "Hiện tại hoàn thành",
                   "lvl": "basic",
                   "n": "Hiện tại hoàn thành",
-                  "count": 18,
+                  "count": 15,
                   "label": "Bộ 1"
                 },
                 {
@@ -1240,7 +1240,7 @@
                   "cat": "Quá khứ đơn",
                   "lvl": "basic",
                   "n": "Quá khứ đơn",
-                  "count": 18,
+                  "count": 15,
                   "label": "Bộ 1"
                 },
                 {
@@ -1418,7 +1418,7 @@
                   "cat": "Will",
                   "lvl": "basic",
                   "n": "Will",
-                  "count": 18,
+                  "count": 15,
                   "label": "Bộ 1"
                 },
                 {
@@ -1448,7 +1448,7 @@
                   "cat": "Be going to",
                   "lvl": "basic",
                   "n": "Be going to",
-                  "count": 13,
+                  "count": 10,
                   "label": "Bộ 1"
                 },
                 {
@@ -1771,7 +1771,7 @@
                   "cat": "Can/can't",
                   "lvl": "basic",
                   "n": "Can/can't",
-                  "count": 17,
+                  "count": 12,
                   "label": "Cơ bản"
                 }
               ]
@@ -1785,7 +1785,7 @@
                   "cat": "Must/have to · Mustn't — Don't have to",
                   "lvl": "basic",
                   "n": "Must/have to · Mustn't — Don't have to",
-                  "count": 19,
+                  "count": 15,
                   "label": "Cơ bản"
                 }
               ]
@@ -1799,7 +1799,7 @@
                   "cat": "Should/shouldn't",
                   "lvl": "basic",
                   "n": "Should/shouldn't",
-                  "count": 15,
+                  "count": 12,
                   "label": "Cơ bản"
                 }
               ]
@@ -1912,7 +1912,7 @@
                   "cat": "Would like",
                   "lvl": "basic",
                   "n": "Would like",
-                  "count": 16,
+                  "count": 13,
                   "label": "Would like"
                 },
                 {
@@ -1920,7 +1920,7 @@
                   "cat": "Let's/let's not",
                   "lvl": "basic",
                   "n": "Let's/let's not",
-                  "count": 11,
+                  "count": 8,
                   "label": "Let's/let's not"
                 }
               ]
@@ -2264,7 +2264,7 @@
                   "cat": "Tính từ",
                   "lvl": "basic",
                   "n": "Tính từ",
-                  "count": 16,
+                  "count": 13,
                   "label": "Cơ bản"
                 }
               ]
@@ -2356,7 +2356,7 @@
                   "cat": "Trạng từ chỉ cách làm",
                   "lvl": "basic",
                   "n": "Trạng từ chỉ cách làm",
-                  "count": 18,
+                  "count": 15,
                   "label": "Trạng từ chỉ cách làm"
                 },
                 {
@@ -2469,7 +2469,7 @@
                   "cat": "So sánh ngang bằng",
                   "lvl": "basic",
                   "n": "So sánh ngang bằng",
-                  "count": 10,
+                  "count": 7,
                   "label": "Cơ bản"
                 }
               ]
@@ -2483,7 +2483,7 @@
                   "cat": "So sánh hơn",
                   "lvl": "basic",
                   "n": "So sánh hơn",
-                  "count": 34,
+                  "count": 31,
                   "label": "Cơ bản"
                 },
                 {
@@ -2505,7 +2505,7 @@
                   "cat": "So sánh nhất",
                   "lvl": "basic",
                   "n": "So sánh nhất",
-                  "count": 33,
+                  "count": 30,
                   "label": "Cơ bản"
                 },
                 {
@@ -2590,7 +2590,7 @@
                   "cat": "Too",
                   "lvl": "basic",
                   "n": "Too",
-                  "count": 11,
+                  "count": 8,
                   "label": "Too"
                 },
                 {
@@ -2598,7 +2598,7 @@
                   "cat": "Enough/not enough",
                   "lvl": "basic",
                   "n": "Enough/not enough",
-                  "count": 14,
+                  "count": 11,
                   "label": "Enough/not enough"
                 }
               ]
@@ -2814,7 +2814,7 @@
                   "cat": "Giới từ",
                   "lvl": "basic",
                   "n": "Giới từ",
-                  "count": 73,
+                  "count": 58,
                   "label": "Cơ bản"
                 },
                 {
@@ -2942,7 +2942,7 @@
                   "cat": "Từ nối/Liên từ",
                   "lvl": "basic",
                   "n": "Từ nối/Liên từ",
-                  "count": 52,
+                  "count": 43,
                   "label": "Cơ bản"
                 },
                 {
@@ -3042,7 +3042,7 @@
                   "cat": "Câu điều kiện",
                   "lvl": "basic",
                   "n": "Câu điều kiện",
-                  "count": 52,
+                  "count": 46,
                   "label": "Cơ bản"
                 },
                 {
@@ -3661,6 +3661,6 @@
     "rows": 63,
     "legacyCats": 79,
     "banks": 107,
-    "questions": 4551
+    "questions": 4422
   }
 }
