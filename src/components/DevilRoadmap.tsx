@@ -1,34 +1,37 @@
 import { useMemo, useState } from 'react';
-import { buildDevilDays } from '../grammarCatalog';
+import { buildDevilDays, type DevilDay } from '../grammarCatalog';
+import {
+  DEVIL_SKILLS,
+  isDayComplete,
+  isDayTheoryDone,
+  loadDevilProgress,
+  saveDevilProgress,
+  taskKey,
+  type DevilProgress,
+  type DevilSkill,
+} from '../devil';
 import { Icon, PageHeader } from './Navigation';
-
-const STORAGE_KEY = 'aptis_devil_v1';
-
-function loadDone(): Record<number, boolean> {
-  try {
-    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
-    return raw && typeof raw === 'object' ? raw : {};
-  } catch {
-    return {};
-  }
-}
 
 export const DevilRoadmap: React.FC<{
   onClose: () => void;
   onOpenLesson: (groupId: string, clusterId: string) => void;
-  onStartPractice: (bankIds: string[], title: string) => void;
-}> = ({ onClose, onOpenLesson, onStartPractice }) => {
+  onStartTask: (day: DevilDay, skill: DevilSkill) => void;
+}> = ({ onClose, onOpenLesson, onStartTask }) => {
   const days = useMemo(() => buildDevilDays(20), []);
-  const [done, setDone] = useState<Record<number, boolean>>(loadDone);
+  const [progress, setProgress] = useState<DevilProgress>(loadDevilProgress);
   const [confirmReset, setConfirmReset] = useState(false);
 
-  const save = (next: Record<number, boolean>) => {
-    setDone(next);
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); } catch { /* vẫn dùng được trong phiên này */ }
+  const toggleLessonRead = (id: string) => {
+    const next: DevilProgress = { ...progress, lessonsRead: { ...progress.lessonsRead } };
+    if (next.lessonsRead[id]) delete next.lessonsRead[id];
+    else next.lessonsRead[id] = true;
+    setProgress(next);
+    saveDevilProgress(next);
   };
-  const toggle = (n: number) => save({ ...done, [n]: !done[n] });
-  const doneCount = days.filter((d) => done[d.n]).length;
+
+  const doneCount = days.filter((d) => isDayComplete(progress, d)).length;
   const allDone = doneCount === days.length;
+  const hasProgress = Object.keys(progress.lessonsRead).length > 0 || Object.keys(progress.tasks).length > 0;
 
   return (
     <>
@@ -36,65 +39,138 @@ export const DevilRoadmap: React.FC<{
       <div className="card col devil-intro">
         <b>{allDone ? '🏆 Đã hoàn thành cả 20 bước!' : '🔥 A1 → B2 trong 20 bước'}</b>
         <p className="m">
-          Đi tuần tự từng bước: đọc hết lý thuyết của bước, luyện hết bài tập của bước, rồi tự tick "Đã xong"
-          mới mở được bước sau. Không tính theo ngày thật — làm được bao nhiêu bước mỗi ngày là tùy bạn.
+          Mỗi bước có sẵn bài học và bài kiểm tra bắt buộc — không tự chọn được số lượng. Phải đọc xong hết
+          lý thuyết, đạt từ 80% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe (được làm lại nếu chưa đạt), và nộp
+          đủ bài Viết/Nói thì mới mở bước tiếp theo. Không tính theo ngày thật — làm được bao nhiêu bước mỗi
+          ngày là tùy bạn.
         </p>
-        <div className="bar" role="progressbar" aria-label="Số bước đã hoàn thành"
-          aria-valuenow={doneCount} aria-valuemin={0} aria-valuemax={days.length}>
+        <div
+          className="bar"
+          role="progressbar"
+          aria-label="Số bước đã hoàn thành"
+          aria-valuenow={doneCount}
+          aria-valuemin={0}
+          aria-valuemax={days.length}
+        >
           <i style={{ width: `${(doneCount / days.length) * 100}%` }} />
         </div>
-        <p className="m">Đã xong {doneCount}/{days.length} bước</p>
+        <p className="m">
+          Đã xong {doneCount}/{days.length} bước
+        </p>
       </div>
 
-      {days.map((day) => {
-        const locked = day.n > 1 && !done[day.n - 1];
-        const isDone = Boolean(done[day.n]);
+      {days.map((day, index) => {
+        const locked = index > 0 && !isDayComplete(progress, days[index - 1]);
+        const complete = isDayComplete(progress, day);
+        const theoryDone = isDayTheoryDone(progress, day);
+        const readCount = day.lessons.filter((l) => progress.lessonsRead[l.id]).length;
+
         return (
-          <div key={day.n} className={`card col devil-day ${locked ? 'locked' : ''} ${isDone ? 'done' : ''}`}>
+          <div key={day.n} className={`card col devil-day ${locked ? 'locked' : ''} ${complete ? 'done' : ''}`}>
             <div className="row">
               <span className="devil-step">{locked ? <Icon name="lock" size={16} /> : day.n}</span>
               <span className="grow">
-                <b>Bước {day.n}/{days.length}</b>
-                <div className="m">{day.title} · {day.level}</div>
+                <b>
+                  Bước {day.n}/{days.length}
+                </b>
+                <div className="m">
+                  {day.title} · {day.level}
+                </div>
               </span>
-              {isDone && <span className="chk">✓</span>}
+              {complete && <span className="chk">✓</span>}
             </div>
+
+            {locked && <p className="m">Hoàn thành đủ bước {day.n - 1} (lý thuyết + 5 bài kiểm tra) để mở bước này.</p>}
 
             {!locked && (
               <>
-                <div className="devil-lessons">
-                  {day.lessons.map((l) => (
-                    <button key={l.id} type="button" className="chip" onClick={() => onOpenLesson(l.groupId, l.clusterId)}>
-                      {l.title}
-                    </button>
-                  ))}
+                <div className="devil-section">
+                  <b className="m">
+                    Lý thuyết ({readCount}/{day.lessons.length}){theoryDone ? ' · ✓ đã đọc xong' : ''}
+                  </b>
+                  <div className="devil-lessons">
+                    {day.lessons.map((l) => {
+                      const read = Boolean(progress.lessonsRead[l.id]);
+                      return (
+                        <div key={l.id} className="devil-lesson-row">
+                          <button type="button" className="chip" onClick={() => onOpenLesson(l.groupId, l.clusterId)}>
+                            {l.title}
+                          </button>
+                          <button
+                            type="button"
+                            className={`devil-read-btn ${read ? 'on' : ''}`}
+                            aria-pressed={read}
+                            onClick={() => toggleLessonRead(l.id)}
+                          >
+                            {read ? '✓ Đã đọc xong' : 'Đánh dấu đã đọc xong'}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
-                <div className="seg">
-                  <button type="button" className="btn alt" onClick={() => onStartPractice(day.bankIds, `Bước ${day.n} · ${day.title}`)}>
-                    Luyện tập bước này
-                  </button>
+
+                <div className="devil-section">
+                  <b className="m">Bài kiểm tra bắt buộc</b>
+                  {DEVIL_SKILLS.map(({ skill, label, scored }) => {
+                    const st = progress.tasks[taskKey(day.n, skill)];
+                    const status = !st
+                      ? scored
+                        ? 'Chưa làm · cần ≥ 80%'
+                        : 'Chưa nộp bài'
+                      : st.pass
+                        ? scored
+                          ? `Đạt · ${st.lastScorePct}%`
+                          : 'Đã nộp bài'
+                        : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ 80%)`;
+                    return (
+                      <div key={skill} className="row devil-task-row">
+                        <span className="grow">
+                          <b>{label}</b>
+                          <div className="m">{status}</div>
+                        </span>
+                        <button
+                          type="button"
+                          className={`btn ${st?.pass ? 'ghost' : 'alt'}`}
+                          onClick={() => onStartTask(day, skill)}
+                        >
+                          {st ? 'Làm lại' : 'Làm bài'}
+                        </button>
+                      </div>
+                    );
+                  })}
                 </div>
-                <label className="row devil-tick">
-                  <input type="checkbox" checked={isDone} onChange={() => toggle(day.n)} />
-                  <span className="grow">Đã xong lý thuyết và bài tập của bước này</span>
-                </label>
               </>
             )}
-            {locked && <p className="m">Hoàn thành và tick Bước {day.n - 1} để mở bước này.</p>}
           </div>
         );
       })}
 
-      {doneCount > 0 && !confirmReset && (
-        <button type="button" className="btn ghost" onClick={() => setConfirmReset(true)}>Làm lại từ đầu</button>
-      )}
-      {confirmReset && (
-        <div className="card row">
-          <span className="grow m">Xóa hết tiến độ 20 bước và bắt đầu lại?</span>
-          <button type="button" className="btn ghost" onClick={() => setConfirmReset(false)}>Hủy</button>
-          <button type="button" className="btn danger" onClick={() => { save({}); setConfirmReset(false); }}>Xóa</button>
-        </div>
-      )}
+      {hasProgress &&
+        (!confirmReset ? (
+          <button type="button" className="btn ghost" onClick={() => setConfirmReset(true)}>
+            Làm lại từ đầu
+          </button>
+        ) : (
+          <div className="card row devil-reset-row">
+            <span className="grow m">Xóa hết tiến độ 20 bước và bắt đầu lại?</span>
+            <button type="button" className="btn ghost" onClick={() => setConfirmReset(false)}>
+              Hủy
+            </button>
+            <button
+              type="button"
+              className="btn danger"
+              onClick={() => {
+                const next: DevilProgress = { lessonsRead: {}, tasks: {} };
+                setProgress(next);
+                saveDevilProgress(next);
+                setConfirmReset(false);
+              }}
+            >
+              Xóa
+            </button>
+          </div>
+        ))}
     </>
   );
 };

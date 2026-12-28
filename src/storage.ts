@@ -65,6 +65,7 @@ export function saveActiveSession(run: RunState | null): void {
       mockId: run.mockId,
       mockMode: run.mockMode,
       nav: run.nav,
+      devil: run.devil,
       secs: run.secs.map((sec) => ({
         k: sec.k,
         min: sec.min,
@@ -135,6 +136,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
       mockId: saved.mockId,
       mockMode: saved.mockMode,
       nav: saved.nav,
+      devil: saved.devil,
       pend: [],
       sum: {},
     };

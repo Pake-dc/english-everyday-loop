@@ -7,8 +7,9 @@ import { DailyBanner, SkillGrid } from './components/Dashboard';
 import { GrammarTheory } from './components/GrammarTheory';
 import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Navigation';
 import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
-import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type GrammarLevel } from './grammarCatalog';
+import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type DevilDay, type GrammarLevel } from './grammarCatalog';
 import { DevilRoadmap } from './components/DevilRoadmap';
+import { devilTaskPart, loadDevilProgress, recordDevilTaskResult, saveDevilProgress, DEVIL_PASS_RATIO, type DevilSkill } from './devil';
 import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
 import { VocabLearn } from './components/VocabLearn';
 import {
@@ -179,6 +180,7 @@ export const App: React.FC = () => {
       mockId?: MockConfig['id'];
       mockMode?: RunState['mockMode'];
       nav?: RunState['nav'];
+      devil?: RunState['devil'];
     } = {}
   ) => {
     const firstSec = secs[0];
@@ -223,6 +225,7 @@ export const App: React.FC = () => {
       pend: [],
       sum: {},
       nav: opts.nav,
+      devil: opts.devil,
     };
     saveActiveSession(nextRun);
     setRun(nextRun);
@@ -406,6 +409,60 @@ export const App: React.FC = () => {
       if (id === requestId.current) setLoading(false);
     }
   };
+
+  const returnToDevil = () => {
+    ++requestId.current;
+    setRun(null);
+    setVerChoice(null);
+    setCfg(null);
+    setLoading(false);
+    setDevilOpen(true);
+    window.scrollTo(0, 0);
+  };
+
+  // "Lộ trình ma quỷ": mỗi bước áp đặt sẵn đúng 1 bài kiểm tra cho từng kỹ năng, không cho
+  // người học tự chọn số lượng câu — số câu lấy từ defaultSize() y hệt logic size mặc định
+  // đã dùng ở các màn luyện tập khác trong app, chỉ bỏ qua bước chọn kích cỡ.
+  const startDevilTask = async (day: DevilDay, skill: DevilSkill) => {
+    const id = ++requestId.current;
+    setLoading(true);
+    setErrMsg(null);
+    try {
+      const t: PartCode = skill === 'g' ? 'g' : devilTaskPart(day, skill);
+      const scope = skill === 'g' ? ({ bankIds: day.bankIds, title: `Bước ${day.n} · Kiểm tra Ngữ pháp` } as const) : undefined;
+      const { own, real } = await practicePool(t, scope);
+      if (id !== requestId.current) return;
+      const count = own.length + real.length;
+      if (!count) {
+        setErrMsg('Chưa có đủ câu hỏi cho bài kiểm tra này.');
+        return;
+      }
+      const n = Math.min(defaultSize(t, count), count);
+      const picked = pickFromPool(own, real, n, state.ratio);
+      const items: RunItem[] = picked.map((d) => ({ t, d, a: {} }));
+      const k = PART_META[t].k;
+      setDevilOpen(false);
+      startSession(`Bước ${day.n} · ${SKILL_NAMES[k]}`, [{ k, min: Math.ceil(PART_META[t].min * n), items }], {
+        devil: { day: day.n, skill },
+      });
+    } catch {
+      if (id === requestId.current) setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
+    } finally {
+      if (id === requestId.current) setLoading(false);
+    }
+  };
+
+  // Chấm đạt/chưa đạt 1 bài kiểm tra của "Lộ trình ma quỷ" ngay khi vừa làm xong (run.done).
+  useEffect(() => {
+    if (!run?.done || !run.devil) return;
+    const { day, skill } = run.devil;
+    const progress = loadDevilProgress();
+    const pair = run.sum[skill];
+    const pass = skill === 'w' || skill === 's' ? true : pair ? pair[0] / pair[1] >= DEVIL_PASS_RATIO : false;
+    const scorePct = pair ? Math.round((pair[0] / pair[1]) * 100) : undefined;
+    saveDevilProgress(recordDevilTaskResult(progress, day, skill, pass, scorePct));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [run?.h]);
 
   const startRandomMix = async () => {
     if (!cfg) return;
@@ -1086,10 +1143,7 @@ export const App: React.FC = () => {
               patchGrammar({ group: groupId, cluster: clusterId, entry: 'knowledge' });
               window.scrollTo(0, 0);
             }}
-            onStartPractice={(bankIds, title) => {
-              setDevilOpen(false);
-              void openConfig('g', { bankIds, title });
-            }}
+            onStartTask={(day, skill) => void startDevilTask(day, skill)}
           />
         ) : vocabLearnOpen ? (
           <VocabLearn onClose={() => goTab('home')} />
@@ -1100,7 +1154,7 @@ export const App: React.FC = () => {
               run={run}
               hist={state.hist}
               onOpenHistory={openHistory}
-              onGoResults={() => goTab('res')}
+              onGoResults={() => (run.devil ? returnToDevil() : goTab('res'))}
               onUpdateScore={onUpdateScore}
             />
           ) : (
@@ -1119,7 +1173,8 @@ export const App: React.FC = () => {
                 if (run.mock) {
                   setRun(null);
                   window.scrollTo(0, 0);
-                } else returnToTopics(run.nav);
+                } else if (run.devil) returnToDevil();
+                else returnToTopics(run.nav);
               }}
             />
           )

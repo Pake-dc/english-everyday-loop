@@ -1093,10 +1093,20 @@ input[type="range"]:enabled { min-height: 44px; }
   flex: none; font-weight: 800; color: var(--mute);
 }
 .devil-day.done .devil-step { background: var(--ok); color: #fff; }
-.devil-lessons { display: flex; flex-wrap: wrap; gap: .4rem; }
+.devil-section { display: flex; flex-direction: column; gap: .5rem; }
+.devil-lessons { display: flex; flex-direction: column; gap: .4rem; }
+.devil-lesson-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .devil-lessons .chip {
   border: 1px solid var(--line); background: var(--bg); color: inherit;
   border-radius: 999px; padding: .35rem .75rem; font-size: .84rem;
 }
-.devil-tick { gap: .6rem; }
-.devil-tick input[type="checkbox"] { width: 1.3rem; height: 1.3rem; flex: none; }
+.devil-read-btn {
+  border: 1px solid var(--line); background: none; color: var(--mute);
+  border-radius: 999px; padding: .3rem .7rem; font-size: .78rem; flex: none;
+}
+.devil-read-btn.on { border-color: var(--ok); color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, transparent); }
+.devil-task-row { align-items: center; padding: .5rem 0; border-top: 1px solid var(--line); }
+.devil-task-row:first-of-type { border-top: none; }
+.devil-task-row .btn { width: auto; flex: none; margin-bottom: 0; padding: .55rem 1rem; min-height: 2.6rem; }
+.devil-day .seg .btn { margin-bottom: 0; }
+.devil-reset-row .btn { width: auto; flex: none; margin-bottom: 0; padding: .55rem 1rem; min-height: 2.6rem; }

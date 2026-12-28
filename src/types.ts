@@ -375,6 +375,7 @@ export interface ActiveSession {
   mockId?: MockId;
   mockMode?: MockMode;
   nav?: RunState['nav'];
+  devil?: RunState['devil'];
 }
 
 export interface RunState {
@@ -401,4 +402,7 @@ export interface RunState {
     grammarOrder?: string[];
     grammarReturn?: 'knowledge';
   };
+  /** Đánh dấu phiên này là 1 bài kiểm tra bắt buộc của "Lộ trình ma quỷ" — dùng để
+   * tự chấm đạt/chưa đạt và điều hướng quay lại đúng màn lộ trình khi thoát/xem kết quả. */
+  devil?: { day: number; skill: 'g' | 'r' | 'l' | 'w' | 's' };
 }
