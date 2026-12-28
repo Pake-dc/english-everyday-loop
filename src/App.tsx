@@ -7,7 +7,8 @@ import { DailyBanner, SkillGrid } from './components/Dashboard';
 import { GrammarTheory } from './components/GrammarTheory';
 import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Navigation';
 import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
-import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, searchKey, type GrammarLevel } from './grammarCatalog';
+import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type GrammarLevel } from './grammarCatalog';
+import { DevilRoadmap } from './components/DevilRoadmap';
 import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
 import { VocabLearn } from './components/VocabLearn';
 import {
@@ -67,10 +68,11 @@ export const App: React.FC = () => {
   const [partCounts, setPartCounts] = useState<Partial<Record<PartCode, number>>>({});
   const [cfg, setCfg] = useState<{
     t: PartCode; n: number; ownLen: number; realLen: number;
-    scope?: { clusterId: string; level: GrammarLevel };
+    scope?: { clusterId: string; level: GrammarLevel } | { bankIds: string[]; title: string };
   } | null>(
     null
   );
+  const [devilOpen, setDevilOpen] = useState(false);
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
   const mockMode = state.mockMode ?? 'standard';
   const mockRatio = mockMode === 'standard' ? 100 : 0;
@@ -383,6 +385,7 @@ export const App: React.FC = () => {
   const practicePool = async (t: PartCode, scope?: NonNullable<typeof cfg>['scope']) => {
     const pool = await loadPartData(t);
     if (!scope) return pool;
+    if ('bankIds' in scope) return scopedGrammarPoolByBankIds(pool, await getTopics('g'), scope.bankIds);
     return scopedGrammarPool(pool, await getTopics('g'), scope.clusterId, scope.level);
   };
 
@@ -414,7 +417,7 @@ export const App: React.FC = () => {
       const picked = pickFromPool(own, real, cfg.n, state.ratio);
       const k = PART_META[cfg.t].k;
       const items: RunItem[] = picked.map((d) => ({ t: cfg.t, d, a: {} }));
-      const scopeTitle = cfg.scope && clusterById.get(cfg.scope.clusterId)?.title;
+      const scopeTitle = cfg.scope && ('bankIds' in cfg.scope ? cfg.scope.title : clusterById.get(cfg.scope.clusterId)?.title);
       startSession(`Luyện trộn · ${scopeTitle || SKILL_NAMES[k]}`, [
         { k, min: Math.ceil(PART_META[cfg.t].min * cfg.n), items },
       ]);
@@ -673,10 +676,12 @@ export const App: React.FC = () => {
       const opts = mixSizes(cfg.t, cfg.ownLen + cfg.realLen);
       return (
         <>
-          <PageHeader title={cfg.scope ? 'Trộn trong cụm' : cfg.t === 'g' ? 'Luyện trộn toàn bộ' : 'Luyện trộn'}
+          <PageHeader title={cfg.scope && 'bankIds' in cfg.scope ? cfg.scope.title : cfg.scope ? 'Trộn trong cụm' : cfg.t === 'g' ? 'Luyện trộn toàn bộ' : 'Luyện trộn'}
             onBack={() => returnToTopics()} />
           <p className="m">{cfg.scope
-            ? `${clusterById.get(cfg.scope.clusterId)?.title} · ${GRAMMAR_LEVEL_LABELS[cfg.scope.level]} · ${cfg.ownLen + cfg.realLen} câu`
+            ? 'bankIds' in cfg.scope
+              ? `${cfg.ownLen + cfg.realLen} câu`
+              : `${clusterById.get(cfg.scope.clusterId)?.title} · ${GRAMMAR_LEVEL_LABELS[cfg.scope.level]} · ${cfg.ownLen + cfg.realLen} câu`
             : meta.n}</p>
           <h2>Số {unit}</h2>
           <div className="seg">
@@ -777,6 +782,16 @@ export const App: React.FC = () => {
           if (k === 'g') patchGrammar({ entry: 'practice' });
           window.scrollTo(0, 0);
         }} />
+        <section className="app-utils">
+          <button type="button" className="card util-row" onClick={() => { setDevilOpen(true); window.scrollTo(0, 0); }}>
+            <span aria-hidden="true">🔥</span>
+            <span className="grow">
+              <b>Lộ trình ma quỷ</b>
+              <div className="m">A1 → B2 trong 20 bước · lý thuyết + bài tập</div>
+            </span>
+            <Icon name="chevron" />
+          </button>
+        </section>
       </>
     );
   };
@@ -1039,7 +1054,7 @@ export const App: React.FC = () => {
   };
 
   const showNavigation = !run || (!run.mock && !run.done && tab === 'home');
-  const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen;
+  const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen;
   const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
     if (run && !run.done) setPendingTab(id);
@@ -1062,7 +1077,21 @@ export const App: React.FC = () => {
       <AppHeader focus={!!run && !run.done} exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
       <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
         {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
-        {vocabLearnOpen ? (
+        {devilOpen ? (
+          <DevilRoadmap
+            onClose={() => { setDevilOpen(false); window.scrollTo(0, 0); }}
+            onOpenLesson={(groupId, clusterId) => {
+              setDevilOpen(false);
+              setTab('knowledge');
+              patchGrammar({ group: groupId, cluster: clusterId, entry: 'knowledge' });
+              window.scrollTo(0, 0);
+            }}
+            onStartPractice={(bankIds, title) => {
+              setDevilOpen(false);
+              void openConfig('g', { bankIds, title });
+            }}
+          />
+        ) : vocabLearnOpen ? (
           <VocabLearn onClose={() => goTab('home')} />
         ) : run ? (
           run.done ? (

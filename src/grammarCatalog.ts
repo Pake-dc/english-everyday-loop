@@ -79,3 +79,60 @@ export function scopedGrammarPool(pool: { own: TopicGroup['items']; real: TopicG
     real: pool.real.filter((item) => ids.delete(item.id)),
   };
 }
+
+/** Như clusterTopics, nhưng lấy theo một danh sách bankId cụ thể thay vì theo 1 cụm —
+ * dùng cho "Lộ trình ma quỷ", nơi mỗi bước gộp bài từ nhiều cụm khác nhau. */
+export function topicsForBankIds(topics: TopicGroup[], bankIds: string[]) {
+  const byName = new Map(topics.map((topic) => [topic.n, topic]));
+  return bankIds.flatMap((id) => {
+    const bank = bankById.get(id);
+    const topic = bank && byName.get(bank.n);
+    return topic && bank && topic.cat === bank.cat && topic.lvl === bank.lvl ? [topic] : [];
+  });
+}
+
+export function scopedGrammarPoolByBankIds(pool: { own: TopicGroup['items']; real: TopicGroup['items'] }, topics: TopicGroup[], bankIds: string[]) {
+  const ids = new Set(topicsForBankIds(topics, bankIds).flatMap((topic) => topic.items.map((item) => item.id)));
+  return {
+    own: pool.own.filter((item) => ids.delete(item.id)),
+    real: pool.real.filter((item) => ids.delete(item.id)),
+  };
+}
+
+export interface DevilDay {
+  n: number;
+  title: string;
+  level: string;
+  groupId: string;
+  clusterId: string;
+  lessons: Array<{ id: string; title: string; groupId: string; clusterId: string }>;
+  bankIds: string[];
+}
+
+/** Chia 108 bài lý thuyết (theo đúng thứ tự gốc cơ bản → nâng cao trong catalog)
+ * thành N bước đều nhau cho "Lộ trình ma quỷ". Không gắn ngày thật/lịch thật —
+ * chỉ là 1..N bước làm tuần tự, mở khoá bước sau khi tick xong bước trước. */
+export function buildDevilDays(count = 20): DevilDay[] {
+  const flat = grammarGroups.flatMap((group) => group.clusters.flatMap((cluster) =>
+    cluster.lessons.map((lesson) => ({ group, cluster, lesson }))));
+  const total = flat.length;
+  const days: DevilDay[] = [];
+  for (let n = 1; n <= count; n++) {
+    const start = Math.round(((n - 1) * total) / count);
+    const end = Math.round((n * total) / count);
+    const slice = flat.slice(start, end);
+    if (!slice.length) continue;
+    const first = slice[0];
+    const levels = [...new Set(slice.map((x) => x.lesson.level))];
+    days.push({
+      n: days.length + 1,
+      title: `${first.group.title} · ${first.cluster.title}`,
+      level: levels.join(' / '),
+      groupId: first.group.id,
+      clusterId: first.cluster.id,
+      lessons: slice.map((x) => ({ id: x.lesson.id, title: x.lesson.title, groupId: x.group.id, clusterId: x.cluster.id })),
+      bankIds: [...new Set(slice.flatMap((x) => [...x.lesson.bankIds, ...x.lesson.addBankIds]))],
+    });
+  }
+  return days;
+}

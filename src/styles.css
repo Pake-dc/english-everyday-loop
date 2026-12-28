@@ -1078,3 +1078,25 @@ button.examRow { padding: 1.6rem; gap: 1.5rem; }
 }
 input[type="number"] { padding-inline: .55rem; }
 input[type="range"]:enabled { min-height: 44px; }
+
+.app-utils { margin-top: .5rem; }
+.util-row { font-size: 1.3rem; }
+.util-row b { font-size: 1rem; }
+
+.devil-intro { gap: .5rem; }
+.devil-day { gap: .6rem; }
+.devil-day.locked { opacity: .55; }
+.devil-day.done { border-color: var(--ok); }
+.devil-step {
+  width: 2.25rem; height: 2.25rem; border-radius: 50%;
+  background: var(--bg); display: grid; place-items: center;
+  flex: none; font-weight: 800; color: var(--mute);
+}
+.devil-day.done .devil-step { background: var(--ok); color: #fff; }
+.devil-lessons { display: flex; flex-wrap: wrap; gap: .4rem; }
+.devil-lessons .chip {
+  border: 1px solid var(--line); background: var(--bg); color: inherit;
+  border-radius: 999px; padding: .35rem .75rem; font-size: .84rem;
+}
+.devil-tick { gap: .6rem; }
+.devil-tick input[type="checkbox"] { width: 1.3rem; height: 1.3rem; flex: none; }
