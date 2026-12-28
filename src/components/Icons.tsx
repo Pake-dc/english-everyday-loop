@@ -1,32 +1,8 @@
 import React from 'react';
 import type { SkillCode } from '../types';
 
-const ICON_PATHS: Record<SkillCode, string> = {
-  r: 'M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zm0 0v14',
-  l: 'M4 17v-5a8 8 0 0116 0v5M4 14h3v6H4zM17 14h3v6h-3z',
-  w: 'M4 6h12M4 11h8M4 16h5M13 19l1-4 5-5 3 3-5 5z',
-  s: 'M12 3a3 3 0 00-3 3v5a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3',
-  g: 'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5',
-  v: 'M4 4h8v16l-4-2-4 2V4zM12 4h8v16l-4-2-4 2V4z',
-};
-
-const shade = (hex: string, factor: number) => {
-  const n = parseInt(hex.slice(1), 16);
-  const r = Math.round(((n >> 16) & 255) * factor);
-  const g = Math.round(((n >> 8) & 255) * factor);
-  const b = Math.round((n & 255) * factor);
-  return `#${[r, g, b].map((v) => Math.min(255, v).toString(16).padStart(2, '0')).join('')}`;
-};
-
-export const SkillIcon: React.FC<{ k: SkillCode; color: string }> = ({ k, color }) => (
-  <span
-    className="ico"
-    style={{ background: `linear-gradient(145deg, ${shade(color, 1.18)}, ${shade(color, 0.72)})` }}
-  >
-    <svg viewBox="0 0 24 24">
-      <path d={ICON_PATHS[k]} />
-    </svg>
-  </span>
+export const SkillIcon: React.FC<{ k: SkillCode; color?: string }> = ({ k }) => (
+  <span className={`art mini-art ${k}`} aria-hidden="true" />
 );
 
 export const FONT_STEPS = [14, 16, 18, 20];

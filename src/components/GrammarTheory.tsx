@@ -225,11 +225,11 @@ export function GrammarTheory({ exam, onPractice }: {
                 setOpening(null);
               }
             }}>
-              {opening === topic ? 'Đang mở bài…' : label} <Icon name="arrow" />
+              {opening === topic ? 'Đang mở bài…' : label} 
             </button>
           ) : (
             <a key={topic} className="btn theory-practice" href={`../?${new URLSearchParams({ grammarTopic: topic })}`}>
-              {label} trên Aptis <Icon name="arrow" />
+              {label} trên Aptis 
             </a>
           );
         })}

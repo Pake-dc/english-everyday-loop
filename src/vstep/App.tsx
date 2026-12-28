@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { DailyBanner, SkillTile } from '../components/Dashboard';
 import { GrammarTheory } from '../components/GrammarTheory';
 import { VocabLearn } from '../components/VocabLearn';
-import { AppHeader, Icon, PageHeader, type Tab } from '../components/Navigation';
+import { AppHeader, Icon, PageHeader, Week, type Tab } from '../components/Navigation';
 import { examSections, loadCatalog, SKILL_NAME } from './data';
 import { Guide } from './Guide';
 import { fmtDate, fmtScore, Result } from './Results';
@@ -122,7 +122,7 @@ export function App() {
     window.scrollTo(0, 0);
   };
 
-  const goTab = (t: Tab) => { setTab(t); setSkill(null); setViewing(null); window.scrollTo(0, 0); };
+  const goTab = (t: Tab) => { setVocabLearnOpen(false); setTab(t); setSkill(null); setViewing(null); window.scrollTo(0, 0); };
   const navigate = (t: Tab) => {
     if (session?.mode === 'exam') { setLeaveTo(t); return; }
     if (session) leave();
@@ -195,7 +195,7 @@ export function App() {
         <h2>Thi riêng từng kỹ năng</h2>
         {examSections(test, SKILLS).map((s) => (
           <button key={s.skill} type="button" className="card" onClick={() => start([s.skill], SKILL_NAME[s.skill])}>
-            <span className={`dot ${s.skill}`}>{s.skill}</span>
+            <span className={`art mini-art ${s.skill.toLowerCase()}`} aria-hidden="true"/>
             <span className="grow"><b>{SKILL_NAME[s.skill]}</b><span className="m block">{SKILL_DESC[s.skill]} · {s.minutes} phút</span></span>
             <Icon name="chevron" />
           </button>
@@ -213,7 +213,7 @@ export function App() {
     }
     return (
       <>
-        <h1>Bậc VSTEP</h1>
+        <h1>Kết quả · Bậc VSTEP</h1>
         {!store.hist.length && (
           <div className="empty">
             <span className="exam-icon"><Icon name="full" size={34} /></span>
@@ -250,8 +250,8 @@ export function App() {
 
   return (
     <>
-      <AppHeader exam="VSTEP" tab={tab} onNavigate={navigate} />
-      <main id="app" className={dashboard ? 'dashboard' : undefined}>
+      <AppHeader focus={!!session} exam="VSTEP" tab={tab} onNavigate={navigate} />
+      <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
         {vocabLearnOpen ? (
           <VocabLearn exam="VSTEP" onClose={() => setVocabLearnOpen(false)} />
         ) : tab === 'knowledge' && !session ? (
@@ -265,6 +265,7 @@ export function App() {
         ) : tab === 'home' ? renderHome(catalog)
           : tab === 'mock' ? renderMock(catalog)
           : renderResults(catalog)}
+        {dashboard && <Week />}
       </main>
       <Confirm message={clearAsk ? 'Xoá toàn bộ kết quả thi thử VSTEP và bản ghi âm? Không thể hoàn tác.' : null}
         onCancel={() => setClearAsk(false)}

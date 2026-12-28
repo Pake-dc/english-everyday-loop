@@ -61,7 +61,7 @@ const wordsCache = new Map<string, Promise<WordMark[] | null>>();
 export function fetchWords(id: string): Promise<WordMark[] | null> {
   let p = wordsCache.get(id);
   if (!p) {
-    p = fetch(`./data/audio_words/${id}.json`)
+    p = fetch(`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}audio_words/${id}.json`)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null);
     wordsCache.set(id, p);
@@ -156,7 +156,7 @@ export class AudioController {
       // không phải tua chậm bằng playbackRate. Nếu bài chưa có bản _slow thì mới tua lại.
       const slowPath = audioPath.replace(/\.m4a$/, '_slow.m4a');
       const usingSlowFile = slow && slowPath !== audioPath;
-      const el = new Audio(`./data/${usingSlowFile ? slowPath : audioPath}`);
+      const el = new Audio(`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${usingSlowFile ? slowPath : audioPath}`);
       this.audioEl = el;
       el.playbackRate = usingSlowFile ? 1 : rate;
       el.preservesPitch = true;

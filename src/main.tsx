@@ -8,6 +8,8 @@ import '@fontsource/be-vietnam-pro/800.css';
 import './styles.css';
 import './dashboard.css';
 
+import './bunny.css';
+
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js').catch(() => {});

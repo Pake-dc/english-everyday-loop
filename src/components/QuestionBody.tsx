@@ -31,7 +31,7 @@ import {
 
 const ReadingAudio: React.FC<{ src?: string }> = ({ src }) => {
   if (!src) return null;
-  return <div className="card"><p className="m">Nghe bài đọc tiếng Anh</p><audio controls preload="none" src={`./data/${src}`} style={{ width: '100%' }} /></div>;
+  return <div className="card"><p className="m">Nghe bài đọc tiếng Anh</p><audio controls preload="none" src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${src}`} style={{ width: '100%' }} /></div>;
 };
 
 /** Nút "Gợi ý câu trả lời" cho đề Nói thật (s1-s4) — chỉ hiện sau khi đã nhập điểm AI,
@@ -427,7 +427,7 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
         <span className="tag">Bài {data.n}</span>
         <b style={{ display: 'block', marginTop: 6 }}>{data.topic}</b>
         {data.img.map((src, idx) => (
-          <img key={idx} className="pic" src={`./data/${src}`} alt={data.topic} />
+          <img key={idx} className="pic" src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${src}`} alt={data.topic} />
         ))}
       </div>
       <div className="seg" role="group" aria-label="Chọn câu nói">
@@ -450,7 +450,7 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
             <audio
               ref={audioRef}
               controls
-              src={`./data/${question.audio}`}
+              src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${question.audio}`}
               style={{ width: '100%', marginTop: 8 }}
               onPlay={() => heard.current.add(questionIndex)}
             />
@@ -1218,7 +1218,7 @@ export const QuestionBody: React.FC<{
           </div>
         ) : null}
         {ws.img.map((src, idx) => (
-          <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
+          <img key={idx} className="pic" src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${src}`} alt="Ảnh đề bài" />
         ))}
         {introLines.map((line, idx) => (
           <p key={idx} style={{ marginTop: 4 }}>
@@ -1262,7 +1262,7 @@ export const QuestionBody: React.FC<{
           </div>
         ) : null}
         {ws.img.map((src, idx) => (
-          <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
+          <img key={idx} className="pic" src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${src}`} alt="Ảnh đề bài" />
         ))}
         {ws.x.map((line, idx) => (
           <p key={idx} style={{ marginTop: 4 }}>
