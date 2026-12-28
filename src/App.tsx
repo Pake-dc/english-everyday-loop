@@ -6,7 +6,9 @@ import { Runner } from './components/Runner';
 import { DailyBanner, SkillGrid } from './components/Dashboard';
 import { GrammarTheory } from './components/GrammarTheory';
 import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Navigation';
-import { TopicList, defaultSize, mixSizes, searchKey } from './components/TopicList';
+import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
+import { clusterById, clusterTopics, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, searchKey, type GrammarLevel } from './grammarCatalog';
+import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
 import { VocabLearn } from './components/VocabLearn';
 import {
   findItemById,
@@ -57,12 +59,16 @@ export const App: React.FC = () => {
   const [sk, setSk] = useState<SkillCode | null>(null);
   const [part, setPart] = useState<PartCode | null>(null);
   const [query, setQuery] = useState('');
-  const [level, setLevel] = useState('all');
+  const [grammar, setGrammar] = useGrammarPosition('Aptis');
+  const patchGrammar = (patch: Partial<GrammarPosition>) => setGrammar((prev) => ({ ...prev, ...patch }));
   const [retry, setRetry] = useState(0);
   const topicScroll = useRef(0);
   const [topics, setTopics] = useState<TopicGroup[]>([]);
   const [partCounts, setPartCounts] = useState<Partial<Record<PartCode, number>>>({});
-  const [cfg, setCfg] = useState<{ t: PartCode; n: number; ownLen: number; realLen: number } | null>(
+  const [cfg, setCfg] = useState<{
+    t: PartCode; n: number; ownLen: number; realLen: number;
+    scope?: { clusterId: string; level: GrammarLevel };
+  } | null>(
     null
   );
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
@@ -114,11 +120,15 @@ export const App: React.FC = () => {
           const t = restored.nav?.t ?? restored.secs[0].items[0].t;
           setSk(PART_META[t].k);
           setPart(t === 's5' ? 's2' : t.startsWith('wc') ? `w${t[2]}` as PartCode : t);
+          if (t === 'g' && restored.nav && !restored.nav.grammarOrder) {
+            const cluster = grammarClusterForBank(restored.nav.topicN);
+            if (cluster) patchGrammar({ group: grammarGroups.find((group) => group.clusters.includes(cluster))!.id, cluster: cluster.id });
+          }
         }
         if (topic) setPendingTheoryTopic(topic);
       } else if (topic) {
         setTab('knowledge');
-        void openTheoryPractice(topic, setErrMsg);
+        void openTheoryPractice(topic, undefined, setErrMsg);
       }
     });
   }, []);
@@ -142,7 +152,6 @@ export const App: React.FC = () => {
   useEffect(() => {
     if (!part) {
       setQuery('');
-      setLevel('all');
       topicScroll.current = 0;
       setTopics([]);
       setLoading(false);
@@ -320,31 +329,35 @@ export const App: React.FC = () => {
   };
 
   const queryKey = searchKey(query.trim());
-  const visibleTopics = topics.filter((x) => {
-    if (part === 'g' && level !== 'all' && x.lvl !== level) return false;
-    return !queryKey || searchKey(x.cat || x.n).includes(queryKey);
-  });
-  const returnToTopics = () => {
+  const visibleTopics = topics.filter((x) => !queryKey || searchKey(x.cat || x.n).includes(queryKey));
+  const returnToTopics = (nav?: RunState['nav']) => {
+    ++requestId.current;
     setRun(null);
     setVerChoice(null);
     setCfg(null);
-    requestAnimationFrame(() => window.scrollTo(0, topicScroll.current));
+    setLoading(false);
+    if (nav?.grammarReturn === 'knowledge') {
+      setTab('knowledge');
+      setPart(null);
+      setSk(null);
+    } else if (part !== 'g') {
+      requestAnimationFrame(() => window.scrollTo(0, topicScroll.current));
+    }
   };
 
-  // Tìm chủ đề kế tiếp trong cùng danh sách (nav.topicN) để điều hướng "Bài tập tiếp theo"
-  // mà không cần qua màn Kết quả — dùng cho bài luyện tập (không phải Thi thử).
-  const getNextTopic = (nav?: RunState['nav']): TopicGroup | undefined => {
+  const getAdjacentTopic = (nav: RunState['nav'], offset: -1 | 1): TopicGroup | undefined => {
     if (!nav) return undefined;
-    const idx = visibleTopics.findIndex((x) => x.t === nav.t && x.n === nav.topicN);
-    if (idx < 0) return undefined;
-    return visibleTopics[idx + 1];
+    if (nav.t === 'g') {
+      const names = nav.grammarOrder ?? clusterTopics(topics, grammar.cluster, grammar.practiceLevel).map((topic) => topic.n);
+      const index = names.indexOf(nav.topicN);
+      if (index < 0) return undefined;
+      return topics.find((topic) => topic.n === names[index + offset]);
+    }
+    const index = visibleTopics.findIndex((topic) => topic.t === nav.t && topic.n === nav.topicN);
+    return index < 0 ? undefined : visibleTopics[index + offset];
   };
 
-  // Bài luyện tập Kỹ năng: không hiện màn Kết quả (CEFR/điểm) nữa — đánh dấu hoàn thành rồi đi
-  // thẳng sang chủ đề kế tiếp, hoặc về lại màn danh sách chủ đề nếu đã hết. Luôn bỏ `run` trước
-  // (dù có chủ đề kế tiếp hay không): nếu chủ đề kế tiếp có nhiều phiên bản, startTopicSession
-  // chỉ mở màn "chọn phiên bản" (không tạo run mới ngay) — màn đó chỉ hiện được khi run là null.
-  const finishPractice = (current: RunState) => {
+  const finishPractice = (current: RunState, offset: -1 | 1 = 1) => {
     audioCtrl.stop();
     clearActiveSession();
     const { answered, count } = answerProgress(current.secs.flatMap((section) => section.items));
@@ -352,44 +365,58 @@ export const App: React.FC = () => {
       const key = current.key;
       updateState((prev) => ({ ...prev, done: { ...prev.done, [key]: 1 as const } }));
     }
-    const next = getNextTopic(current.nav);
+    const next = getAdjacentTopic(current.nav, offset);
     setRun(null);
     if (next) {
-      startTopicSession(next);
+      startTopicSession(next, undefined, current.nav);
     } else {
-      returnToTopics();
+      returnToTopics(current.nav);
     }
   };
 
-  const openConfig = async (t: PartCode) => {
+  const practicePool = async (t: PartCode, scope?: NonNullable<typeof cfg>['scope']) => {
+    const pool = await loadPartData(t);
+    if (!scope) return pool;
+    return scopedGrammarPool(pool, await getTopics('g'), scope.clusterId, scope.level);
+  };
+
+  const openConfig = async (t: PartCode, scope?: NonNullable<typeof cfg>['scope']) => {
+    const id = ++requestId.current;
     setLoading(true);
+    setErrMsg(null);
     try {
-      const { own, real } = await loadPartData(t);
-      setCfg({ t, n: defaultSize(t, own.length + real.length), ownLen: own.length, realLen: real.length });
+      const { own, real } = await practicePool(t, scope);
+      if (id !== requestId.current) return;
+      const count = own.length + real.length;
+      if (!count) return;
+      setCfg({ t, n: defaultSize(t, count), ownLen: own.length, realLen: real.length, scope });
       window.scrollTo(0, 0);
     } catch {
-      setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
+      if (id === requestId.current) setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
     } finally {
-      setLoading(false);
+      if (id === requestId.current) setLoading(false);
     }
   };
 
   const startRandomMix = async () => {
     if (!cfg) return;
+    const id = ++requestId.current;
     setLoading(true);
     try {
-      const { own, real } = await loadPartData(cfg.t);
+      const { own, real } = await practicePool(cfg.t, cfg.scope);
+      if (id !== requestId.current) return;
       const picked = pickFromPool(own, real, cfg.n, state.ratio);
       const k = PART_META[cfg.t].k;
       const items: RunItem[] = picked.map((d) => ({ t: cfg.t, d, a: {} }));
-      startSession(`Luyện trộn · ${SKILL_NAMES[k]}`, [
+      const scopeTitle = cfg.scope && clusterById.get(cfg.scope.clusterId)?.title;
+      startSession(`Luyện trộn · ${scopeTitle || SKILL_NAMES[k]}`, [
         { k, min: Math.ceil(PART_META[cfg.t].min * cfg.n), items },
       ]);
       setCfg(null);
     } catch {
-      setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
+      if (id === requestId.current) setErrMsg('Không tải được bộ đề. Vui lòng thử lại.');
     } finally {
-      setLoading(false);
+      if (id === requestId.current) setLoading(false);
     }
   };
 
@@ -522,7 +549,7 @@ export const App: React.FC = () => {
   // Bắt đầu luyện 1 chủ đề (đã bấm thẻ chủ đề ở màn danh sách, hoặc "Bài tập tiếp theo" từ màn
   // kết quả). Nếu có nhiều phiên bản và chưa chỉ rõ bản nào (verIdx) thì mở màn chọn phiên bản
   // trước, giống hệt khi bấm trực tiếp từ danh sách chủ đề.
-  const startTopicSession = (x: TopicGroup, verIdx?: number) => {
+  const startTopicSession = (x: TopicGroup, verIdx?: number, grammarNav?: RunState['nav']) => {
     const doneKey = `${x.t}:${x.n}`;
     const hasVersions = !isBatchPart(x.t) && x.items.length > 1;
     if (hasVersions && verIdx === undefined) {
@@ -547,23 +574,47 @@ export const App: React.FC = () => {
     startSession(
       `${SKILL_NAMES[PART_META[x.t].k]} · ${x.n}`,
       [{ k: PART_META[x.t].k, min: Math.ceil(PART_META[x.t].min * list.length), items: list }],
-      { key: doneKey, nav: { t: x.t, topicN: x.n } }
+      { key: doneKey, nav: {
+        t: x.t, topicN: x.n,
+        grammarOrder: x.t === 'g' ? grammarNav?.grammarOrder : undefined,
+        grammarReturn: x.t === 'g' ? grammarNav?.grammarReturn : undefined,
+      } }
     );
   };
 
-  const openTheoryPractice = async (topic: string, onError?: (message: string) => void) => {
+  const openTheoryPractice = async (topic: string, order?: string[], onError?: (message: string) => void) => {
     const id = ++requestId.current;
     try {
       const groups = await getTopics('g').catch(() => {
         throw new Error('Không tải được bộ đề ngữ pháp. Vui lòng thử lại.');
       });
       if (id !== requestId.current) return;
-      const group = groups.find((item) => item.n === topic);
-      if (!group) throw new Error('Chủ đề này chưa có bài luyện tập.');
+      const byName = new Map(groups.map((group) => [group.n, group]));
+      const group = resolveGrammarTopic(topic, byName);
+      if (!group) throw new Error('Không tìm thấy bộ câu hỏi ngữ pháp.');
+      const cluster = grammarClusterForBank(group.n);
+      const scroll = window.scrollY;
       goTab('home');
       setSk('g');
       setPart('g');
-      startTopicSession(group);
+      if (order) {
+        patchGrammar({ scroll });
+      } else {
+        const owner = grammarGroups.find((item) => cluster && item.clusters.includes(cluster));
+        patchGrammar({
+          group: owner?.id ?? null, cluster: cluster?.id ?? 'unassigned', lesson: null, card: null, roadmap: false,
+          practiceLevel: group.lvl ?? 'all', scroll: 0, listScroll: 0, indexScroll: 0, entry: 'practice',
+        });
+      }
+      const names = order
+        ? [...new Set(order.flatMap((raw) => {
+            const match = resolveGrammarTopic(raw, byName);
+            return match ? [match.n] : [];
+          }))]
+        : clusterTopics(groups, cluster?.id ?? null, group.lvl ?? 'all').map((match) => match.n);
+      startTopicSession(group, undefined, {
+        t: 'g', topicN: group.n, grammarOrder: names, grammarReturn: order ? 'knowledge' : undefined,
+      });
     } catch (error) {
       if (id !== requestId.current) return;
       if (!onError) throw error;
@@ -587,7 +638,7 @@ export const App: React.FC = () => {
       const doneKey = `${x.t}:${x.n}`;
       return (
         <>
-          <PageHeader title={x.n} onBack={returnToTopics} />
+          <PageHeader title={x.n} onBack={() => returnToTopics()} />
           <p className="m">{x.items.length} phiên bản — chọn 1 để luyện</p>
           {x.items.map((_, i) => {
             const vKey = `${doneKey}:${i}`;
@@ -616,8 +667,11 @@ export const App: React.FC = () => {
       const opts = mixSizes(cfg.t, cfg.ownLen + cfg.realLen);
       return (
         <>
-          <PageHeader title="Luyện trộn" onBack={returnToTopics} />
-          <p className="m">{meta.n}</p>
+          <PageHeader title={cfg.scope ? 'Trộn trong cụm' : cfg.t === 'g' ? 'Luyện trộn toàn bộ' : 'Luyện trộn'}
+            onBack={() => returnToTopics()} />
+          <p className="m">{cfg.scope
+            ? `${clusterById.get(cfg.scope.clusterId)?.title} · ${GRAMMAR_LEVEL_LABELS[cfg.scope.level]} · ${cfg.ownLen + cfg.realLen} câu`
+            : meta.n}</p>
           <h2>Số {unit}</h2>
           <div className="seg">
             {opts
@@ -652,7 +706,7 @@ export const App: React.FC = () => {
           }} />
           <section className="topics"><TopicList part={part} topics={visibleTopics} done={state.done}
             loading={loading} error={errMsg} onRetry={() => setRetry((v) => v + 1)}
-            query={query} setQuery={setQuery} level={level} setLevel={setLevel}
+            query={query} setQuery={setQuery}
             onMix={() => {
               topicScroll.current = window.scrollY;
               openConfig(part);
@@ -714,6 +768,7 @@ export const App: React.FC = () => {
           const parts = partsOf(k);
           setSk(k);
           if (parts.length === 1) setPart(parts[0]);
+          if (k === 'g') patchGrammar({ entry: 'practice' });
           window.scrollTo(0, 0);
         }} />
       </>
@@ -975,9 +1030,21 @@ export const App: React.FC = () => {
 
   const showNavigation = !run || (!run.mock && !run.done && tab === 'home');
   const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen;
+  const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
     if (run && !run.done) setPendingTab(id);
-    else goTab(id);
+    else {
+      if (grammarVisible) patchGrammar({ scroll: window.scrollY });
+      if (id === 'knowledge') patchGrammar({ entry: 'knowledge' });
+      goTab(id);
+    }
+  };
+  const changeGrammarMode = (mode: 'knowledge' | 'practice') => {
+    ++requestId.current;
+    setErrMsg(null);
+    setTab(mode === 'knowledge' ? 'knowledge' : 'home');
+    setPart(mode === 'knowledge' ? null : 'g');
+    setSk(mode === 'knowledge' ? null : 'g');
   };
 
   return (
@@ -999,27 +1066,50 @@ export const App: React.FC = () => {
             />
           ) : (
             <Runner
-              key={run.s}
+              key={`${run.s}:${run.t0}:${run.nav?.topicN ?? ''}`}
               run={run}
               onUpdate={(next) => {
                 saveActiveSession(next);
                 setRun(next);
               }}
-              hasNextTopic={Boolean(getNextTopic(run.nav))}
+              hasNextTopic={Boolean(getAdjacentTopic(run.nav, 1))}
+              onPreviousTopic={run.nav?.t === 'g' && getAdjacentTopic(run.nav, -1) ? () => finishPractice(run, -1) : undefined}
               onNextSection={handleNextSection}
               onQuit={() => {
                 clearActiveSession();
                 if (run.mock) {
                   setRun(null);
                   window.scrollTo(0, 0);
-                } else returnToTopics();
+                } else returnToTopics(run.nav);
               }}
             />
           )
-        ) : tab === 'knowledge' ? (
+        ) : grammarVisible ? (
           <>
-            {errMsg && <p role="alert">{errMsg}</p>}
-            <GrammarTheory exam="Aptis" onPractice={openTheoryPractice} />
+            {tab === 'knowledge' && errMsg && <div className="card"><p role="alert">{errMsg}</p>
+              <button type="button" className="btn alt" onClick={() => changeGrammarMode('practice')}>Về danh mục bài tập</button>
+            </div>}
+            <GrammarTheory exam="Aptis" mode={tab === 'knowledge' ? 'knowledge' : 'practice'}
+              position={grammar} onPosition={patchGrammar} onMode={changeGrammarMode} onPractice={openTheoryPractice}
+              onBack={() => navigate('home')} practice={{
+                topics: part === 'g' ? topics : [], done: state.done, loading, error: errMsg,
+                onRetry: () => setRetry((n) => n + 1),
+                onSelect: (topic) => {
+                  patchGrammar({ scroll: window.scrollY });
+                  startTopicSession(topic, undefined, {
+                    t: 'g', topicN: topic.n,
+                    grammarOrder: clusterTopics(topics, grammar.cluster, grammar.practiceLevel).map((item) => item.n),
+                  });
+                },
+                onMix: (clusterId, level) => {
+                  patchGrammar({ scroll: window.scrollY });
+                  void openConfig('g', { clusterId, level });
+                },
+                onMixAll: () => {
+                  patchGrammar({ scroll: window.scrollY });
+                  void openConfig('g');
+                },
+              }} />
           </>
         ) : tab === 'home' ? (
           renderHome()
@@ -1040,7 +1130,7 @@ export const App: React.FC = () => {
           const topic = pendingTheoryTopic;
           setPendingTheoryTopic(null);
           setErrMsg(null);
-          void openTheoryPractice(topic, setErrMsg);
+          void openTheoryPractice(topic, undefined, setErrMsg);
         }}
       />
       <ConfirmDialog

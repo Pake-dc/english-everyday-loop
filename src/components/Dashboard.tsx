@@ -1,3 +1,4 @@
+import { grammarCounts } from '../grammarCatalog';
 import { useState } from 'react';
 import { SKILL_LIST, partsOf } from '../data';
 import type { PartCode, SkillCode } from '../types';
@@ -83,7 +84,7 @@ export function SkillGrid({ counts, rank, onChoose }: {
           const topics = parts.reduce((sum, part) => sum + (counts[part] || 0), 0);
           return (
             <SkillTile key={k} skill={k} label={n} onChoose={() => onChoose(k)}
-              detail={topics ? `${topics} chủ đề` : `${parts.length} phần`} />
+              detail={k === 'g' ? grammarCounts : topics ? `${topics} chủ đề` : `${parts.length} phần`} />
           );
         })}
       </div>

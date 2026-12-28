@@ -396,5 +396,9 @@ export interface RunState {
   sum: Partial<Record<SkillCode, [number, number]>>;
   /** Chủ đề đang luyện (bài luyện tập Kỹ năng, không dùng cho Thi thử) — để màn kết quả
    * biết đường điều hướng "Bài tập tiếp theo" / chọn phiên bản khác của cùng chủ đề. */
-  nav?: { t: PartCode; topicN: string; verIdx?: number; verCount?: number };
+  nav?: {
+    t: PartCode; topicN: string; verIdx?: number; verCount?: number;
+    grammarOrder?: string[];
+    grammarReturn?: 'knowledge';
+  };
 }

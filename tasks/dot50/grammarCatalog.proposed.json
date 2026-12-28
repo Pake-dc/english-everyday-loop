@@ -1,0 +1,3890 @@
+{
+  "version": 1,
+  "source": "English-Everyday-Tho-Bong / 2026-12-28",
+  "groups": [
+    {
+      "id": "g01",
+      "title": "Câu cơ bản & đại từ",
+      "hint": "Ai làm gì, đặt câu và hỏi đáp",
+      "clusters": [
+        {
+          "id": "g01a",
+          "title": "Đại từ & sở hữu",
+          "lessons": [
+            {
+              "id": "gt_01",
+              "title": "Đại từ nhân xưng",
+              "oldTitle": "Đại từ: I/me, he/him, they/them",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 1,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [
+                "p059",
+                "p060"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_03",
+              "title": "Tính từ sở hữu",
+              "oldTitle": "Tính từ sở hữu: my, your, his, her",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 3,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 2,
+              "bankIds": [
+                "p061"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_05",
+              "title": "This, that, these, those",
+              "oldTitle": "This, that, these, those",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 4,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 2,
+              "bankIds": [
+                "p063"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_80",
+              "title": "Sở hữu cách và of",
+              "oldTitle": "Sở hữu cách ('s) và of",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 16,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            },
+            {
+              "id": "egu_82",
+              "title": "Đại từ phản thân và each other",
+              "oldTitle": "Myself, yourself; each other",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 17,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "Chọn đại từ theo vị trí",
+            "summary": "Dùng I, he, she, they ở vị trí chủ ngữ. Dùng me, him, her, them sau động từ hoặc giới từ.",
+            "example": "She called me.",
+            "vi": "Cô ấy đã gọi cho tôi.",
+            "tip": "She thực hiện hành động. Me là người nhận cuộc gọi."
+          },
+          "search": [
+            "pronouns",
+            "tân ngữ",
+            "sở hữu cách",
+            "myself",
+            "this that"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g01a-1",
+              "title": "Đại từ nhân xưng",
+              "banks": [
+                {
+                  "id": "p059",
+                  "cat": "Đại từ chủ ngữ",
+                  "lvl": "basic",
+                  "n": "Đại từ chủ ngữ",
+                  "count": 7,
+                  "label": "Đại từ chủ ngữ"
+                },
+                {
+                  "id": "p060",
+                  "cat": "Đại từ tân ngữ",
+                  "lvl": "basic",
+                  "n": "Đại từ tân ngữ",
+                  "count": 11,
+                  "label": "Đại từ tân ngữ"
+                }
+              ]
+            },
+            {
+              "id": "g01a-2",
+              "title": "Tính từ sở hữu",
+              "banks": [
+                {
+                  "id": "p061",
+                  "cat": "Tính từ sở hữu",
+                  "lvl": "basic",
+                  "n": "Tính từ sở hữu",
+                  "count": 11,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g01a-3",
+              "title": "This/that/these/those",
+              "banks": [
+                {
+                  "id": "p063",
+                  "cat": "This/that/these/those",
+                  "lvl": "basic",
+                  "n": "This/that/these/those",
+                  "count": 11,
+                  "label": "Cơ bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g01b",
+          "title": "Be, have & there",
+          "lessons": [
+            {
+              "id": "gt_04",
+              "title": "Động từ be",
+              "oldTitle": "Động từ to be: am, is, are",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 2,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p062"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_09",
+              "title": "Have và have got",
+              "oldTitle": "Have/has và have got",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 5,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [
+                "p067"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_17",
+              "title": "Have chỉ sở hữu và hoạt động",
+              "oldTitle": "Have và Have got",
+              "oldPart": "Phần 3: Các thì",
+              "order": 41,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 2,
+              "bankIds": [],
+              "addBankIds": [
+                "p067"
+              ],
+              "seeUnits": [],
+              "role": "extension"
+            },
+            {
+              "id": "gt_10",
+              "title": "There is / there are",
+              "oldTitle": "There is, there are",
+              "oldPart": "Phần 1: Câu đơn đầu tiên",
+              "order": 6,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [
+                "p068"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Have hay have got?",
+            "summary": "Khi nói về sở hữu ở hiện tại, có thể dùng have hoặc have got.",
+            "example": "I have a bike. = I’ve got a bike.",
+            "vi": "Tôi có một chiếc xe đạp.",
+            "tip": "Khi have chỉ hoạt động, nói I have breakfast at seven."
+          },
+          "search": [
+            "have got",
+            "have has",
+            "there is",
+            "to be"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g01b-1",
+              "title": "To be",
+              "banks": [
+                {
+                  "id": "p062",
+                  "cat": "To be",
+                  "lvl": "basic",
+                  "n": "To be",
+                  "count": 21,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g01b-2",
+              "title": "Have/has · Have got/has got",
+              "banks": [
+                {
+                  "id": "p067",
+                  "cat": "Have/has · Have got/has got",
+                  "lvl": "basic",
+                  "n": "Have/has · Have got/has got",
+                  "count": 24,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g01b-3",
+              "title": "There is/There are",
+              "banks": [
+                {
+                  "id": "p068",
+                  "cat": "There is/There are",
+                  "lvl": "basic",
+                  "n": "There is/There are",
+                  "count": 18,
+                  "label": "Cơ bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g01c",
+          "title": "Hỏi, đáp & mệnh lệnh",
+          "lessons": [
+            {
+              "id": "egu_48",
+              "title": "Cách đặt câu hỏi",
+              "oldTitle": "Đặt câu hỏi",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 42,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p107"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_51",
+              "title": "Câu hỏi đuôi",
+              "oldTitle": "Câu hỏi đuôi: isn't it? do you?",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 44,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 6,
+              "bankIds": [
+                "p095"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_50",
+              "title": "Đáp ngắn và đồng tình",
+              "oldTitle": "Trả lời ngắn và đồng tình: So do I, Neither do I",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 43,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p045",
+                "p046"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Hỏi với động từ thường",
+            "summary": "Ở hiện tại đơn, dùng Do/Does + chủ ngữ + động từ nguyên mẫu khi hỏi có hoặc không.",
+            "example": "Does she live here?",
+            "vi": "Cô ấy sống ở đây à?",
+            "tip": "Sau does, giữ nguyên live."
+          },
+          "search": [
+            "questions",
+            "tag questions",
+            "so do i",
+            "neither do i",
+            "imperative"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g01c-1",
+              "title": "Cấu trúc câu hỏi",
+              "banks": [
+                {
+                  "id": "p107",
+                  "cat": "Cấu trúc câu hỏi",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Cấu trúc câu hỏi",
+                  "count": 12,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g01c-2",
+              "title": "Câu hỏi đuôi",
+              "banks": [
+                {
+                  "id": "p095",
+                  "cat": "Câu hỏi đuôi",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Câu hỏi đuôi",
+                  "count": 160,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g01c-3",
+              "title": "Các cấu trúc đồng tình",
+              "banks": [
+                {
+                  "id": "p045",
+                  "cat": "Các cấu trúc đồng tình",
+                  "lvl": "basic",
+                  "n": "Các cấu trúc đồng tình",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p046",
+                  "cat": "Các cấu trúc đồng tình",
+                  "lvl": "advanced",
+                  "n": "Các cấu trúc đồng tình · Nâng cao",
+                  "count": 1,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g01c-4",
+              "title": "Câu mệnh lệnh",
+              "banks": [
+                {
+                  "id": "p013",
+                  "cat": "Câu mệnh lệnh",
+                  "lvl": "basic",
+                  "n": "Câu mệnh lệnh",
+                  "count": 20,
+                  "label": "Cơ bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g01d",
+          "title": "Trật tự từ & hòa hợp",
+          "lessons": [
+            {
+              "id": "egu_108",
+              "title": "Vị trí các thành phần câu",
+              "oldTitle": "Trật tự từ trong câu",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 56,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "kt_03",
+              "title": "Chia động từ theo chủ ngữ",
+              "oldTitle": "Hòa hợp chủ ngữ và động từ",
+              "oldPart": "Phần 10: Nâng cao",
+              "order": 100,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p091"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Tìm chủ ngữ chính",
+            "summary": "Động từ chia theo chủ ngữ chính. Cụm giới từ chen giữa dễ làm ta chọn nhầm số ít hoặc số nhiều.",
+            "example": "The box of books is heavy.",
+            "vi": "Thùng sách này nặng.",
+            "tip": "Box là danh từ chính nên dùng is."
+          },
+          "search": [
+            "word order",
+            "subject verb agreement",
+            "chia động từ"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g01d-1",
+              "title": "Hòa hợp chủ ngữ và động từ",
+              "banks": [
+                {
+                  "id": "p091",
+                  "cat": "Hòa hợp chủ ngữ và động từ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Hòa hợp chủ ngữ và động từ",
+                  "count": 53,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "title": "Danh từ & từ hạn định",
+      "hint": "Số ít, số nhiều, mạo từ và lượng từ",
+      "clusters": [
+        {
+          "id": "g02a",
+          "title": "Các loại danh từ",
+          "lessons": [
+            {
+              "id": "gt_07",
+              "title": "Số ít và số nhiều",
+              "oldTitle": "Danh từ số ít và số nhiều",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 7,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p064",
+                "p065"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_08",
+              "title": "Đếm được và không đếm được",
+              "oldTitle": "Danh từ đếm được và không đếm được",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 8,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p066"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_79",
+              "title": "Danh từ ghép",
+              "oldTitle": "Danh từ ghép (danh từ + danh từ)",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 18,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "Đếm được hay không?",
+            "summary": "Danh từ đếm được có thể đi với số đếm. Với danh từ như advice, dùng đơn vị đếm khi cần chỉ số lượng.",
+            "example": "She gave me two pieces of advice.",
+            "vi": "Cô ấy cho tôi hai lời khuyên.",
+            "tip": "Thêm s vào piece trong cụm two pieces of advice."
+          },
+          "search": [
+            "nouns",
+            "countable",
+            "uncountable",
+            "số nhiều"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g02a-1",
+              "title": "Danh từ số ít & số nhiều",
+              "banks": [
+                {
+                  "id": "p064",
+                  "cat": "Danh từ số ít",
+                  "lvl": "basic",
+                  "n": "Danh từ số ít",
+                  "count": 8,
+                  "label": "Danh từ số ít"
+                },
+                {
+                  "id": "p065",
+                  "cat": "Danh từ số nhiều",
+                  "lvl": "basic",
+                  "n": "Danh từ số nhiều",
+                  "count": 14,
+                  "label": "Danh từ số nhiều"
+                }
+              ]
+            },
+            {
+              "id": "g02a-2",
+              "title": "Danh từ không đếm được",
+              "banks": [
+                {
+                  "id": "p066",
+                  "cat": "Danh từ không đếm được",
+                  "lvl": "basic",
+                  "n": "Danh từ không đếm được",
+                  "count": 14,
+                  "label": "Cơ bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g02b",
+          "title": "Mạo từ",
+          "lessons": [
+            {
+              "id": "egu_71",
+              "title": "A, an và the",
+              "oldTitle": "A, an, the: quy tắc chính",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 9,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [
+                "p009"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_72",
+              "title": "Dùng the hay bỏ trống?",
+              "oldTitle": "The hay không the: các trường hợp hay gặp",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 10,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 16,
+              "bankIds": [
+                "p010"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_76",
+              "title": "The với tên riêng",
+              "oldTitle": "The với tên riêng",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 11,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g02b-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "kt_15",
+              "title": "Bảng quy tắc mạo từ",
+              "oldTitle": "Cách dùng mạo từ A/AN, THE và trường hợp không dùng mạo từ",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 20,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g02b-1"
+              ],
+              "role": "reference"
+            },
+            {
+              "id": "db2_03",
+              "title": "Đối chiếu mạo từ và lượng từ",
+              "oldTitle": "Mạo từ a/an/the và lượng từ few/a few/little/a little",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 19,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 2,
+              "bankIds": [
+                "p009"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Giới thiệu rồi nhắc lại",
+            "summary": "Dùng a/an khi giới thiệu một danh từ đếm được số ít chưa xác định. Chọn the khi người nghe biết ta đang nói đến đối tượng nào.",
+            "example": "I saw a dog. The dog was asleep.",
+            "vi": "Tôi thấy một chú chó. Chú chó ấy đang ngủ.",
+            "tip": "Chọn a hoặc an theo âm đầu, như an hour và a university."
+          },
+          "search": [
+            "a an the",
+            "articles",
+            "zero article",
+            "không dùng mạo từ"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g02b-1",
+              "title": "Mạo từ",
+              "banks": [
+                {
+                  "id": "p009",
+                  "cat": "Mạo từ",
+                  "lvl": "basic",
+                  "n": "Mạo từ",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p010",
+                  "cat": "Mạo từ",
+                  "lvl": "advanced",
+                  "n": "Mạo từ · Nâng cao",
+                  "count": 60,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g02c",
+          "title": "Lượng từ",
+          "lessons": [
+            {
+              "id": "gt_11",
+              "title": "Some, any, no, none",
+              "oldTitle": "Some, any, no, none",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 12,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 12,
+              "bankIds": [
+                "p069",
+                "p020"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_12",
+              "title": "Much, many, a lot of, few, little",
+              "oldTitle": "Much, many, a lot of, (a) few, (a) little",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 13,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p070",
+                "p072",
+                "p071",
+                "p020"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_87",
+              "title": "All, most, every, whole",
+              "oldTitle": "All, most, some, none (of); every, whole",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 14,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [
+                "p020"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_88",
+              "title": "Both, either, neither, each, other",
+              "oldTitle": "Both, either, neither; each, every; other, another",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 15,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 11,
+              "bankIds": [
+                "p021",
+                "p020"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "ktB_08",
+              "title": "Bảng lượng từ",
+              "oldTitle": "Quantifiers — Từ chỉ số lượng",
+              "oldPart": "Phần 2: Danh từ, mạo từ và lượng từ",
+              "order": 21,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p020"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Much hay many?",
+            "summary": "Dùng many với danh từ đếm được số nhiều. Dùng much với danh từ không đếm được.",
+            "example": "How many cups? How much water?",
+            "vi": "Bao nhiêu chiếc cốc? Bao nhiêu nước?",
+            "tip": "A few đi với cups. A little đi với water."
+          },
+          "search": [
+            "quantifiers",
+            "some any",
+            "each every",
+            "both either neither",
+            "few little"
+          ],
+          "references": [
+            {
+              "lessonId": "db2_03",
+              "code": "3.2",
+              "label": "Few, a few, little, a little"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g02c-1",
+              "title": "Some/any",
+              "banks": [
+                {
+                  "id": "p069",
+                  "cat": "Some/any",
+                  "lvl": "basic",
+                  "n": "Some/any",
+                  "count": 20,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g02c-2",
+              "title": "Much, many, a lot of, a few, a little",
+              "banks": [
+                {
+                  "id": "p070",
+                  "cat": "Much/many",
+                  "lvl": "basic",
+                  "n": "Much/many",
+                  "count": 14,
+                  "label": "Much/many"
+                },
+                {
+                  "id": "p072",
+                  "cat": "A lot of",
+                  "lvl": "basic",
+                  "n": "A lot of",
+                  "count": 13,
+                  "label": "A lot of"
+                },
+                {
+                  "id": "p071",
+                  "cat": "A few/a little",
+                  "lvl": "basic",
+                  "n": "A few/a little",
+                  "count": 11,
+                  "label": "A few/a little"
+                }
+              ]
+            },
+            {
+              "id": "g02c-3",
+              "title": "Ôn chung lượng từ",
+              "banks": [
+                {
+                  "id": "p020",
+                  "cat": "Lượng từ",
+                  "lvl": "basic",
+                  "n": "Lượng từ",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p021",
+                  "cat": "Lượng từ",
+                  "lvl": "advanced",
+                  "n": "Lượng từ · Nâng cao",
+                  "count": 105,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "title": "Các thì & thời gian",
+      "hint": "Hiện tại, quá khứ, tương lai và phối thì",
+      "clusters": [
+        {
+          "id": "g03a",
+          "title": "Hiện tại đơn & tiếp diễn",
+          "lessons": [
+            {
+              "id": "gt_15",
+              "title": "Hiện tại đơn",
+              "oldTitle": "Hiện tại đơn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 22,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p073",
+                "p001",
+                "p002"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_16",
+              "title": "Hiện tại tiếp diễn",
+              "oldTitle": "Hiện tại tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 23,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p074",
+                "p003",
+                "p004"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_03",
+              "title": "So sánh hai thì hiện tại",
+              "oldTitle": "Phân biệt hiện tại đơn và hiện tại tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 24,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03a-1",
+                "g03a-2"
+              ],
+              "role": "reference"
+            },
+            {
+              "id": "db2_01",
+              "title": "Đối chiếu các thì hiện tại",
+              "oldTitle": "Các thì hiện tại (so sánh): hiện tại đơn, hiện tại tiếp diễn, hiện tại hoàn thành, hiện tại hoàn thành tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 39,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03a-1",
+                "g03a-2",
+                "g03b-1"
+              ],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Hiện tại đơn",
+            "summary": "Dùng để nói về thói quen và sự thật. Ở câu khẳng định, động từ thường thêm -s hoặc -es với he, she, it.",
+            "example": "She reads every evening.",
+            "vi": "Cô ấy đọc sách mỗi tối.",
+            "tip": "Nếu cô ấy đang đọc ngay lúc này, dùng She is reading now."
+          },
+          "search": [
+            "present simple",
+            "simple present",
+            "present continuous",
+            "present progressive",
+            "htd",
+            "httd",
+            "hien tai don"
+          ],
+          "references": [
+            {
+              "lessonId": "gt_20",
+              "code": null,
+              "label": "Mở bài hiện tại hoàn thành"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g03a-1",
+              "title": "Hiện tại đơn",
+              "banks": [
+                {
+                  "id": "p073",
+                  "cat": "Hiện tại đơn",
+                  "lvl": "basic",
+                  "n": "Hiện tại đơn",
+                  "count": 17,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p001",
+                  "cat": "Thì hiện tại đơn",
+                  "lvl": "basic",
+                  "n": "Thì hiện tại đơn",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p002",
+                  "cat": "Thì hiện tại đơn",
+                  "lvl": "advanced",
+                  "n": "Thì hiện tại đơn · Nâng cao",
+                  "count": 27,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03a-2",
+              "title": "Hiện tại tiếp diễn",
+              "banks": [
+                {
+                  "id": "p074",
+                  "cat": "Hiện tại tiếp diễn",
+                  "lvl": "basic",
+                  "n": "Hiện tại tiếp diễn",
+                  "count": 16,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p003",
+                  "cat": "Thì hiện tại tiếp diễn",
+                  "lvl": "basic",
+                  "n": "Thì hiện tại tiếp diễn",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p004",
+                  "cat": "Thì hiện tại tiếp diễn",
+                  "lvl": "advanced",
+                  "n": "Thì hiện tại tiếp diễn · Nâng cao",
+                  "count": 23,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g03b",
+          "title": "Hiện tại hoàn thành",
+          "lessons": [
+            {
+              "id": "gt_20",
+              "title": "Hiện tại hoàn thành",
+              "oldTitle": "Hiện tại hoàn thành",
+              "oldPart": "Phần 3: Các thì",
+              "order": 28,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [
+                "p078",
+                "p029",
+                "p030"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_12",
+              "title": "For, since và how long",
+              "oldTitle": "For, since và How long",
+              "oldPart": "Phần 3: Các thì",
+              "order": 30,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03b-1"
+              ],
+              "role": "core"
+            },
+            {
+              "id": "egu_09",
+              "title": "Hiện tại hoàn thành tiếp diễn",
+              "oldTitle": "Hiện tại hoàn thành tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 31,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_13",
+              "title": "Phân biệt với quá khứ đơn",
+              "oldTitle": "Phân biệt hiện tại hoàn thành và quá khứ đơn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 29,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03b-1",
+                "g03c-1"
+              ],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Have/has + V3",
+            "summary": "Dùng để nói về trải nghiệm hoặc sự việc có liên hệ với hiện tại.",
+            "example": "I have lived here since 2020.",
+            "vi": "Tôi đã sống ở đây từ năm 2020 và hiện vẫn sống ở đây.",
+            "tip": "Since đi với mốc bắt đầu. For đi với khoảng thời gian."
+          },
+          "search": [
+            "present perfect",
+            "for since",
+            "htht",
+            "present perfect continuous"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g03b-1",
+              "title": "Hiện tại hoàn thành",
+              "banks": [
+                {
+                  "id": "p078",
+                  "cat": "Hiện tại hoàn thành",
+                  "lvl": "basic",
+                  "n": "Hiện tại hoàn thành",
+                  "count": 18,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p029",
+                  "cat": "Thì hiện tại hoàn thành",
+                  "lvl": "basic",
+                  "n": "Thì hiện tại hoàn thành",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p030",
+                  "cat": "Thì hiện tại hoàn thành",
+                  "lvl": "advanced",
+                  "n": "Thì hiện tại hoàn thành · Nâng cao",
+                  "count": 29,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g03c",
+          "title": "Các thì quá khứ",
+          "lessons": [
+            {
+              "id": "gt_17",
+              "title": "Quá khứ đơn",
+              "oldTitle": "Quá khứ đơn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 25,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p075",
+                "p014",
+                "p015"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_06",
+              "title": "Quá khứ tiếp diễn",
+              "oldTitle": "Quá khứ tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 26,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p016",
+                "p017"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_15",
+              "title": "Quá khứ hoàn thành và hoàn thành tiếp diễn",
+              "oldTitle": "Quá khứ hoàn thành (đơn và tiếp diễn)",
+              "oldPart": "Phần 3: Các thì",
+              "order": 32,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [
+                "p047",
+                "p048",
+                "p049",
+                "p050"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_18",
+              "title": "Used to, would, be used to",
+              "oldTitle": "Used to, would và be used to",
+              "oldPart": "Phần 3: Các thì",
+              "order": 27,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            },
+            {
+              "id": "db2_02",
+              "title": "Đối chiếu các thì quá khứ",
+              "oldTitle": "Các thì quá khứ (so sánh): quá khứ đơn, quá khứ tiếp diễn, quá khứ hoàn thành, quá khứ hoàn thành tiếp diễn",
+              "oldPart": "Phần 3: Các thì",
+              "order": 40,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03c-1",
+                "g03c-2",
+                "g03c-3"
+              ],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Một việc đang diễn ra, một việc xen vào",
+            "summary": "Dùng quá khứ tiếp diễn cho bối cảnh đang diễn ra và quá khứ đơn cho sự việc xen vào.",
+            "example": "I was cooking when the phone rang.",
+            "vi": "Tôi đang nấu ăn thì điện thoại reo.",
+            "tip": "Việc đã xong trước một mốc quá khứ có thể dùng had + V3."
+          },
+          "search": [
+            "past simple",
+            "past perfect",
+            "past continuous",
+            "used to",
+            "qkd"
+          ],
+          "references": [
+            {
+              "lessonId": "egu_13",
+              "code": null,
+              "label": "So với hiện tại hoàn thành"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g03c-1",
+              "title": "Quá khứ đơn",
+              "banks": [
+                {
+                  "id": "p075",
+                  "cat": "Quá khứ đơn",
+                  "lvl": "basic",
+                  "n": "Quá khứ đơn",
+                  "count": 18,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p014",
+                  "cat": "Thì quá khứ đơn",
+                  "lvl": "basic",
+                  "n": "Thì quá khứ đơn",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p015",
+                  "cat": "Thì quá khứ đơn",
+                  "lvl": "advanced",
+                  "n": "Thì quá khứ đơn · Nâng cao",
+                  "count": 51,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03c-2",
+              "title": "Thì quá khứ tiếp diễn",
+              "banks": [
+                {
+                  "id": "p016",
+                  "cat": "Thì quá khứ tiếp diễn",
+                  "lvl": "basic",
+                  "n": "Thì quá khứ tiếp diễn",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p017",
+                  "cat": "Thì quá khứ tiếp diễn",
+                  "lvl": "advanced",
+                  "n": "Thì quá khứ tiếp diễn · Nâng cao",
+                  "count": 21,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03c-3",
+              "title": "Quá khứ hoàn thành · đơn và tiếp diễn",
+              "banks": [
+                {
+                  "id": "p047",
+                  "cat": "Thì quá khứ hoàn thành",
+                  "lvl": "basic",
+                  "n": "Thì quá khứ hoàn thành",
+                  "count": 20,
+                  "label": "Thì quá khứ hoàn thành"
+                },
+                {
+                  "id": "p049",
+                  "cat": "Thì quá khứ hoàn thành tiếp diễn",
+                  "lvl": "basic",
+                  "n": "Thì quá khứ hoàn thành tiếp diễn",
+                  "count": 20,
+                  "label": "Thì quá khứ hoàn thành tiếp diễn"
+                },
+                {
+                  "id": "p048",
+                  "cat": "Thì quá khứ hoàn thành",
+                  "lvl": "advanced",
+                  "n": "Thì quá khứ hoàn thành · Nâng cao",
+                  "count": 20,
+                  "label": "Thì quá khứ hoàn thành"
+                },
+                {
+                  "id": "p050",
+                  "cat": "Thì quá khứ hoàn thành tiếp diễn",
+                  "lvl": "advanced",
+                  "n": "Thì quá khứ hoàn thành tiếp diễn · Nâng cao",
+                  "count": 15,
+                  "label": "Thì quá khứ hoàn thành tiếp diễn"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g03d",
+          "title": "Các cách nói tương lai",
+          "lessons": [
+            {
+              "id": "gt_18",
+              "title": "Will và shall",
+              "oldTitle": "Will và shall",
+              "oldPart": "Phần 3: Các thì",
+              "order": 33,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p076",
+                "p005",
+                "p006"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_19",
+              "title": "Be going to",
+              "oldTitle": "Be going to",
+              "oldPart": "Phần 3: Các thì",
+              "order": 34,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [
+                "p077",
+                "p007",
+                "p008"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_23",
+              "title": "Chọn cách nói tương lai",
+              "oldTitle": "Chọn cách nói tương lai: will, going to hay hiện tại?",
+              "oldPart": "Phần 3: Các thì",
+              "order": 35,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03d-1",
+                "g03d-2"
+              ],
+              "role": "reference"
+            },
+            {
+              "id": "egu_24",
+              "title": "Tương lai tiếp diễn và hoàn thành",
+              "oldTitle": "Tương lai tiếp diễn và tương lai hoàn thành",
+              "oldPart": "Phần 3: Các thì",
+              "order": 36,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [
+                "p051",
+                "p052",
+                "p053",
+                "p054"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Will hay be going to?",
+            "summary": "Will thường dùng cho quyết định ngay lúc nói. Be going to thường diễn tả dự định đã có từ trước.",
+            "example": "The phone’s ringing. I’ll answer it.",
+            "vi": "Điện thoại đang reo. Để tôi nghe cho.",
+            "tip": "Lịch hẹn đã sắp xếp cũng có thể dùng hiện tại tiếp diễn."
+          },
+          "search": [
+            "will shall",
+            "future simple",
+            "going to",
+            "future perfect",
+            "future continuous"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g03d-1",
+              "title": "Tương lai đơn · will",
+              "banks": [
+                {
+                  "id": "p076",
+                  "cat": "Will",
+                  "lvl": "basic",
+                  "n": "Will",
+                  "count": 18,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p005",
+                  "cat": "Thì tương lai đơn",
+                  "lvl": "basic",
+                  "n": "Thì tương lai đơn",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p006",
+                  "cat": "Thì tương lai đơn",
+                  "lvl": "advanced",
+                  "n": "Thì tương lai đơn · Nâng cao",
+                  "count": 25,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03d-2",
+              "title": "Tương lai gần · be going to",
+              "banks": [
+                {
+                  "id": "p077",
+                  "cat": "Be going to",
+                  "lvl": "basic",
+                  "n": "Be going to",
+                  "count": 13,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p007",
+                  "cat": "Thì tương lai gần",
+                  "lvl": "basic",
+                  "n": "Thì tương lai gần",
+                  "count": 20,
+                  "label": "Bộ 2"
+                },
+                {
+                  "id": "p008",
+                  "cat": "Thì tương lai gần",
+                  "lvl": "advanced",
+                  "n": "Thì tương lai gần · Nâng cao",
+                  "count": 9,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03d-3",
+              "title": "Tương lai tiếp diễn & hoàn thành",
+              "banks": [
+                {
+                  "id": "p051",
+                  "cat": "Thì tương lai tiếp diễn",
+                  "lvl": "basic",
+                  "n": "Thì tương lai tiếp diễn",
+                  "count": 20,
+                  "label": "Thì tương lai tiếp diễn"
+                },
+                {
+                  "id": "p053",
+                  "cat": "Thì tương lai hoàn thành",
+                  "lvl": "basic",
+                  "n": "Thì tương lai hoàn thành",
+                  "count": 20,
+                  "label": "Thì tương lai hoàn thành"
+                },
+                {
+                  "id": "p052",
+                  "cat": "Thì tương lai tiếp diễn",
+                  "lvl": "advanced",
+                  "n": "Thì tương lai tiếp diễn · Nâng cao",
+                  "count": 13,
+                  "label": "Thì tương lai tiếp diễn"
+                },
+                {
+                  "id": "p054",
+                  "cat": "Thì tương lai hoàn thành",
+                  "lvl": "advanced",
+                  "n": "Thì tương lai hoàn thành · Nâng cao",
+                  "count": 22,
+                  "label": "Thì tương lai hoàn thành"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g03e",
+          "title": "Phối thì & tổng ôn",
+          "lessons": [
+            {
+              "id": "kt_02",
+              "title": "Phối thì với when, after, by the time",
+              "oldTitle": "Phối thì với when, after, by the time…",
+              "oldPart": "Phần 3: Các thì",
+              "order": 37,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [
+                "p090"
+              ],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_25",
+              "title": "Phân biệt when và if",
+              "oldTitle": "When I do/When I've done. When và If",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 92,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g03e-1",
+                "g06c-1"
+              ],
+              "role": "core"
+            },
+            {
+              "id": "kt_01",
+              "title": "Bảng 12 thì",
+              "oldTitle": "Tổng ôn 12 thì",
+              "oldPart": "Phần 3: Các thì",
+              "order": 38,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 3,
+              "bankIds": [
+                "p028",
+                "p089"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Khi nói về một mốc tương lai",
+            "summary": "Trong mệnh đề thời gian chỉ tương lai sau when, dùng hiện tại đơn nếu chỉ nêu thời điểm.",
+            "example": "I’ll call you when I get home.",
+            "vi": "Tôi sẽ gọi cho bạn khi về đến nhà.",
+            "tip": "When chỉ thời điểm. If nêu điều kiện."
+          },
+          "search": [
+            "12 thì",
+            "sequence of tenses",
+            "when after by the time",
+            "tổng ôn"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g03e-1",
+              "title": "Phối thì",
+              "banks": [
+                {
+                  "id": "p090",
+                  "cat": "Phối thì",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Phối thì",
+                  "count": 50,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03e-2",
+              "title": "Thì động từ (hỗn hợp nhiều thì)",
+              "banks": [
+                {
+                  "id": "p089",
+                  "cat": "Thì động từ (hỗn hợp nhiều thì)",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Thì động từ (hỗn hợp nhiều thì)",
+                  "count": 94,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g03e-3",
+              "title": "Các dạng động từ",
+              "banks": [
+                {
+                  "id": "p028",
+                  "cat": "Các dạng động từ",
+                  "lvl": "basic",
+                  "n": "Các dạng động từ",
+                  "count": 18,
+                  "label": "Cơ bản"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "title": "Động từ & dạng động từ",
+      "hint": "Khuyết thiếu, V-ing, to V và bị động",
+      "clusters": [
+        {
+          "id": "g04a",
+          "title": "Động từ khuyết thiếu",
+          "lessons": [
+            {
+              "id": "gt_21",
+              "title": "Khả năng · can, could, be able to",
+              "oldTitle": "Can, could, be able to",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 46,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p079",
+                "p018"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_22",
+              "title": "Nghĩa vụ · must, have to, need",
+              "oldTitle": "Must, have to, mustn't, needn't",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 47,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p080",
+                "p018"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_23",
+              "title": "Lời khuyên · should, ought to",
+              "oldTitle": "Should, ought to, had better",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 48,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 12,
+              "bankIds": [
+                "p081",
+                "p018"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_29",
+              "title": "Suy đoán · must, may, might",
+              "oldTitle": "Suy đoán: must, may, might, can't",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 49,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p018"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_27",
+              "title": "Khuyết thiếu + have + V3",
+              "oldTitle": "Động từ khuyết thiếu + have + V3",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 50,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p055",
+                "p056"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "db2_11",
+              "title": "Bảng tổng hợp theo chức năng",
+              "oldTitle": "Động từ khuyết thiếu: khả năng, xin phép, lời khuyên/chỉ trích, nghĩa vụ/sự cần thiết, mức độ chắc chắn",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 52,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p018"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            },
+            {
+              "id": "kt_09",
+              "title": "Các cặp dễ nhầm",
+              "oldTitle": "Tổng ôn: các cặp động từ khuyết thiếu dễ nhầm",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 51,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 1,
+              "bankIds": [
+                "p019"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Cấm hay không bắt buộc?",
+            "summary": "Mustn’t diễn tả điều bị cấm. Don’t have to cho biết người nghe có quyền chọn làm hay không.",
+            "example": "You don’t have to wait.",
+            "vi": "Bạn không cần phải đợi.",
+            "tip": "Muốn nói “bạn không được đợi ở đây”, dùng You mustn’t wait here."
+          },
+          "search": [
+            "modal verbs",
+            "must have to",
+            "mustn’t",
+            "can could",
+            "should",
+            "ought to",
+            "may might",
+            "have v3"
+          ],
+          "references": [
+            {
+              "lessonId": "db2_12",
+              "code": "12.4",
+              "label": "Had better"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g04a-1",
+              "title": "Can/can't",
+              "banks": [
+                {
+                  "id": "p079",
+                  "cat": "Can/can't",
+                  "lvl": "basic",
+                  "n": "Can/can't",
+                  "count": 17,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g04a-2",
+              "title": "Must, have to & các dạng phủ định",
+              "banks": [
+                {
+                  "id": "p080",
+                  "cat": "Must/have to · Mustn't — Don't have to",
+                  "lvl": "basic",
+                  "n": "Must/have to · Mustn't — Don't have to",
+                  "count": 19,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g04a-3",
+              "title": "Should/shouldn't",
+              "banks": [
+                {
+                  "id": "p081",
+                  "cat": "Should/shouldn't",
+                  "lvl": "basic",
+                  "n": "Should/shouldn't",
+                  "count": 15,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g04a-4",
+              "title": "Ôn chung động từ khuyết thiếu",
+              "banks": [
+                {
+                  "id": "p018",
+                  "cat": "Động từ khuyết thiếu",
+                  "lvl": "basic",
+                  "n": "Động từ khuyết thiếu",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p019",
+                  "cat": "Động từ khuyết thiếu",
+                  "lvl": "advanced",
+                  "n": "Động từ khuyết thiếu · Nâng cao",
+                  "count": 165,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g04a-5",
+              "title": "Khuyết thiếu chỉ quá khứ",
+              "banks": [
+                {
+                  "id": "p055",
+                  "cat": "Dạng quá khứ của động từ khuyết thiếu",
+                  "lvl": "basic",
+                  "n": "Dạng quá khứ của động từ khuyết thiếu",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p056",
+                  "cat": "Dạng quá khứ của động từ khuyết thiếu",
+                  "lvl": "advanced",
+                  "n": "Dạng quá khứ của động từ khuyết thiếu · Nâng cao",
+                  "count": 13,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g04b",
+          "title": "Lời mời, đề nghị & sở thích",
+          "lessons": [
+            {
+              "id": "gt_25",
+              "title": "Lời mời, nhờ và đề nghị",
+              "oldTitle": "Mời, xin, nhờ, rủ: would like, can I, let's",
+              "oldPart": "Phần 4: Câu hỏi và động từ khuyết thiếu",
+              "order": 45,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p083",
+                "p082"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_58",
+              "title": "Prefer, would rather, would like",
+              "oldTitle": "Prefer, would rather, would like to",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 77,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04b-1"
+              ],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Mời ai làm gì",
+            "summary": "Dùng Would you like + to V để đưa ra lời mời lịch sự.",
+            "example": "Would you like to join us?",
+            "vi": "Bạn có muốn tham gia cùng chúng tôi không?",
+            "tip": "Let’s + V dùng để rủ nhau cùng làm."
+          },
+          "search": [
+            "prefer",
+            "would rather",
+            "would like",
+            "let’s",
+            "đề xuất"
+          ],
+          "references": [
+            {
+              "lessonId": "db2_12",
+              "code": "12.4",
+              "label": "Prefer và would rather"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g04b-1",
+              "title": "Mời và đề nghị",
+              "banks": [
+                {
+                  "id": "p083",
+                  "cat": "Would like",
+                  "lvl": "basic",
+                  "n": "Would like",
+                  "count": 16,
+                  "label": "Would like"
+                },
+                {
+                  "id": "p082",
+                  "cat": "Let's/let's not",
+                  "lvl": "basic",
+                  "n": "Let's/let's not",
+                  "count": 11,
+                  "label": "Let's/let's not"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g04c",
+          "title": "V-ing, to V & V nguyên mẫu",
+          "lessons": [
+            {
+              "id": "egu_52",
+              "title": "Động từ + V-ing",
+              "oldTitle": "Động từ + V-ing",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 74,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [
+                "p092"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_53",
+              "title": "Động từ + to V hoặc V",
+              "oldTitle": "Động từ + to V và động từ + V",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 75,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 13,
+              "bankIds": [
+                "p093"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_55",
+              "title": "Đổi dạng, đổi nghĩa",
+              "oldTitle": "V-ing hay to V? Động từ đổi nghĩa",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 76,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04c-1",
+                "g04c-2"
+              ],
+              "role": "core"
+            },
+            {
+              "id": "egu_59",
+              "title": "Giới từ + V-ing",
+              "oldTitle": "Giới từ và cụm từ + V-ing",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 78,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04c-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "egu_64",
+              "title": "Tính từ + to V",
+              "oldTitle": "Tính từ + to V",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 79,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04c-2"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "egu_60",
+              "title": "Be / get used to",
+              "oldTitle": "Be/get used to something (I'm used to...)",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 81,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 2,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04c-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "db2_12",
+              "title": "Bảng phân biệt các dạng động từ",
+              "oldTitle": "Danh động từ (-ing) hay động từ nguyên mẫu (to-V); prefer/would rather/had better; nguyên mẫu chỉ mục đích",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 80,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04c-1",
+                "g04c-2"
+              ],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Chọn dạng sau động từ",
+            "summary": "Enjoy đi với V-ing. Decide đi với to V. Với một số động từ, đổi dạng sẽ đổi nghĩa.",
+            "example": "I enjoy reading. I decided to buy a book.",
+            "vi": "Tôi thích đọc sách. Tôi quyết định mua một cuốn sách.",
+            "tip": "Stop doing là ngừng một việc. Stop to do là dừng lại để làm việc khác."
+          },
+          "search": [
+            "gerund",
+            "infinitive",
+            "danh động từ",
+            "to v",
+            "be used to",
+            "ving"
+          ],
+          "references": [
+            {
+              "lessonId": "egu_18",
+              "code": "24.5",
+              "label": "Be/get used to + V-ing"
+            },
+            {
+              "lessonId": "egu_18",
+              "code": "24.6",
+              "label": "So với used to + V"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g04c-1",
+              "title": "Danh động từ",
+              "banks": [
+                {
+                  "id": "p092",
+                  "cat": "Danh động từ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Danh động từ",
+                  "count": 62,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g04c-2",
+              "title": "Động từ nguyên mẫu",
+              "banks": [
+                {
+                  "id": "p093",
+                  "cat": "Động từ nguyên mẫu",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Động từ nguyên mẫu",
+                  "count": 119,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g04d",
+          "title": "Bị động & nhờ làm",
+          "lessons": [
+            {
+              "id": "egu_41",
+              "title": "Bị động cơ bản",
+              "oldTitle": "Câu bị động",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 94,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 10,
+              "bankIds": [
+                "p033",
+                "p034"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "kt_07",
+              "title": "It is said that, be supposed to",
+              "oldTitle": "Bị động đặc biệt: It is said that, be supposed to",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 95,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g04d-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "egu_45",
+              "title": "Have / get something done",
+              "oldTitle": "Nhờ người khác làm: have/get something done",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 96,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p106"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Bị động với be + V3",
+            "summary": "Đưa đối tượng chịu tác động lên làm chủ ngữ. Chia be theo thì của câu.",
+            "example": "The room was cleaned yesterday.",
+            "vi": "Căn phòng đã được dọn hôm qua.",
+            "tip": "Khi cần nêu người thực hiện, thêm by + người thực hiện."
+          },
+          "search": [
+            "passive voice",
+            "causative",
+            "thể sai khiến",
+            "it is said"
+          ],
+          "references": [
+            {
+              "lessonId": "kt_13",
+              "code": null,
+              "label": "Rút gọn mệnh đề bị động"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g04d-1",
+              "title": "Câu bị động",
+              "banks": [
+                {
+                  "id": "p033",
+                  "cat": "Câu bị động",
+                  "lvl": "basic",
+                  "n": "Câu bị động",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p034",
+                  "cat": "Câu bị động",
+                  "lvl": "advanced",
+                  "n": "Câu bị động · Nâng cao",
+                  "count": 111,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g04d-2",
+              "title": "Nhờ làm · have/get something done",
+              "banks": [
+                {
+                  "id": "p106",
+                  "cat": "Thể sai khiến (have/get something done)",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Thể sai khiến (have/get something done)",
+                  "count": 9,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "title": "Miêu tả & so sánh",
+      "hint": "Tính từ, trạng từ, so sánh và mức độ",
+      "clusters": [
+        {
+          "id": "g05a",
+          "title": "Tính từ & trật tự",
+          "lessons": [
+            {
+              "id": "gt_26",
+              "title": "Vị trí và trật tự tính từ",
+              "oldTitle": "Tính từ: vị trí và trật tự",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 53,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p084",
+                "p099"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_97",
+              "title": "Tính từ đuôi -ing và -ed",
+              "oldTitle": "Tính từ đuôi -ing và -ed",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 54,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g05a-1"
+              ],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "Đuôi -ed hay -ing?",
+            "summary": "Với các cặp như bored và boring, -ed diễn tả cảm giác, còn -ing diễn tả đặc điểm gây ra cảm giác đó.",
+            "example": "I’m bored because the film is boring.",
+            "vi": "Tôi chán vì bộ phim tẻ nhạt.",
+            "tip": "Xác định người cảm nhận và điều khiến họ cảm thấy như vậy."
+          },
+          "search": [
+            "adjective",
+            "adjective order",
+            "tính từ đuôi ed"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g05a-1",
+              "title": "Tính từ",
+              "banks": [
+                {
+                  "id": "p084",
+                  "cat": "Tính từ",
+                  "lvl": "basic",
+                  "n": "Tính từ",
+                  "count": 16,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g05a-2",
+              "title": "Trật tự tính từ",
+              "banks": [
+                {
+                  "id": "p099",
+                  "cat": "Trật tự tính từ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Trật tự tính từ",
+                  "count": 71,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g05b",
+          "title": "Trạng từ & vị trí",
+          "lessons": [
+            {
+              "id": "gt_27",
+              "title": "Các loại trạng từ",
+              "oldTitle": "Trạng từ",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 55,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [
+                "p085",
+                "p011",
+                "p012"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_110",
+              "title": "Still, yet, already, even",
+              "oldTitle": "Still, yet, already, any more, even",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 57,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g05b-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "egu_111",
+              "title": "Even · nhấn mạnh",
+              "oldTitle": "Even — Even (ngay cả, thậm chí)",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 93,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g05b-1"
+              ],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "Mô tả cách làm",
+            "summary": "Trạng từ chỉ cách thức thường đứng sau động từ hoặc sau tân ngữ của động từ.",
+            "example": "She closed the door quietly.",
+            "vi": "Cô ấy đóng cửa khẽ khàng.",
+            "tip": "Quiet miêu tả một người hoặc vật. Quietly miêu tả cách thực hiện hành động."
+          },
+          "search": [
+            "adverbs",
+            "still yet already",
+            "even"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g05b-1",
+              "title": "Trạng từ",
+              "banks": [
+                {
+                  "id": "p085",
+                  "cat": "Trạng từ chỉ cách làm",
+                  "lvl": "basic",
+                  "n": "Trạng từ chỉ cách làm",
+                  "count": 18,
+                  "label": "Trạng từ chỉ cách làm"
+                },
+                {
+                  "id": "p011",
+                  "cat": "Trạng từ",
+                  "lvl": "basic",
+                  "n": "Trạng từ",
+                  "count": 20,
+                  "label": "Trạng từ"
+                },
+                {
+                  "id": "p012",
+                  "cat": "Trạng từ",
+                  "lvl": "advanced",
+                  "n": "Trạng từ · Nâng cao",
+                  "count": 5,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g05c",
+          "title": "Các dạng so sánh",
+          "lessons": [
+            {
+              "id": "gt_30",
+              "title": "So sánh bằng",
+              "oldTitle": "So sánh bằng: as … as",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 58,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p086"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_28",
+              "title": "So sánh hơn",
+              "oldTitle": "So sánh hơn",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 59,
+              "level": "A1–A2",
+              "focus": true,
+              "usageCount": 10,
+              "bankIds": [
+                "p024",
+                "p025"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_29",
+              "title": "So sánh nhất",
+              "oldTitle": "So sánh nhất",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 60,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [
+                "p026",
+                "p027"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "ktB_05",
+              "title": "Bảng các dạng so sánh",
+              "oldTitle": "Các loại so sánh (Degrees of comparison)",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 64,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g05c-1",
+                "g05c-2",
+                "g05c-3"
+              ],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "So sánh hơn",
+            "summary": "Dùng tính từ ngắn thêm -er hoặc more + tính từ dài, theo sau bằng than khi nêu đối tượng so sánh.",
+            "example": "This bag is lighter than mine.",
+            "vi": "Chiếc túi này nhẹ hơn túi của tôi.",
+            "tip": "Khi hai bên ngang bằng, dùng as + tính từ + as."
+          },
+          "search": [
+            "as as",
+            "comparative",
+            "superlative",
+            "comparison"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g05c-1",
+              "title": "So sánh ngang bằng",
+              "banks": [
+                {
+                  "id": "p086",
+                  "cat": "So sánh ngang bằng",
+                  "lvl": "basic",
+                  "n": "So sánh ngang bằng",
+                  "count": 10,
+                  "label": "Cơ bản"
+                }
+              ]
+            },
+            {
+              "id": "g05c-2",
+              "title": "So sánh hơn",
+              "banks": [
+                {
+                  "id": "p024",
+                  "cat": "So sánh hơn",
+                  "lvl": "basic",
+                  "n": "So sánh hơn",
+                  "count": 34,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p025",
+                  "cat": "So sánh hơn",
+                  "lvl": "advanced",
+                  "n": "So sánh hơn · Nâng cao",
+                  "count": 95,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g05c-3",
+              "title": "So sánh nhất",
+              "banks": [
+                {
+                  "id": "p026",
+                  "cat": "So sánh nhất",
+                  "lvl": "basic",
+                  "n": "So sánh nhất",
+                  "count": 33,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p027",
+                  "cat": "So sánh nhất",
+                  "lvl": "advanced",
+                  "n": "So sánh nhất · Nâng cao",
+                  "count": 23,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g05d",
+          "title": "Mức độ & kết quả",
+          "lessons": [
+            {
+              "id": "gt_32",
+              "title": "Too và enough",
+              "oldTitle": "Too và enough",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 61,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p087",
+                "p088",
+                "p105"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_101",
+              "title": "So và such",
+              "oldTitle": "So và such",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 62,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p103"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_103",
+              "title": "Quite và rather",
+              "oldTitle": "Quite và rather",
+              "oldPart": "Phần 5: Tính từ, trạng từ và so sánh",
+              "order": 63,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Too hay enough?",
+            "summary": "Too đứng trước tính từ để diễn tả quá mức. Enough đứng sau tính từ để diễn tả đủ mức.",
+            "example": "It’s warm enough to swim.",
+            "vi": "Trời đủ ấm để bơi.",
+            "tip": "Khi bổ nghĩa cho danh từ, enough đứng trước danh từ như enough time."
+          },
+          "search": [
+            "so such",
+            "too enough",
+            "quite rather",
+            "so that"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g05d-1",
+              "title": "Too & enough",
+              "banks": [
+                {
+                  "id": "p087",
+                  "cat": "Too",
+                  "lvl": "basic",
+                  "n": "Too",
+                  "count": 11,
+                  "label": "Too"
+                },
+                {
+                  "id": "p088",
+                  "cat": "Enough/not enough",
+                  "lvl": "basic",
+                  "n": "Enough/not enough",
+                  "count": 14,
+                  "label": "Enough/not enough"
+                }
+              ]
+            },
+            {
+              "id": "g05d-2",
+              "title": "So…that & such…that",
+              "banks": [
+                {
+                  "id": "p103",
+                  "cat": "Cấu trúc so...that / such...that",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Cấu trúc so...that / such...that",
+                  "count": 5,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g05d-3",
+              "title": "Ôn chung mức độ",
+              "banks": [
+                {
+                  "id": "p105",
+                  "cat": "So, such, enough, too",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · So, such, enough, too",
+                  "count": 10,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "title": "Nối ý, giới từ & điều kiện",
+      "hint": "Quan hệ giữa các từ, các ý và giả định",
+      "clusters": [
+        {
+          "id": "g06a",
+          "title": "Giới từ & cụm giới từ",
+          "lessons": [
+            {
+              "id": "gt_33",
+              "title": "Thời gian · at, on, in",
+              "oldTitle": "Giới từ chỉ thời gian: at, on, in",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 65,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 10,
+              "bankIds": [
+                "p022"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_118",
+              "title": "For, during, while, by, until",
+              "oldTitle": "For, during, while, by, until",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 66,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p022"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_34",
+              "title": "Nơi chốn",
+              "oldTitle": "Giới từ chỉ nơi chốn: in, on, at, next to",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 67,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 17,
+              "bankIds": [
+                "p022"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "gt_35",
+              "title": "Hướng di chuyển",
+              "oldTitle": "Giới từ chỉ chuyển động: to, into, across",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 68,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 9,
+              "bankIds": [
+                "p022"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "kt_16",
+              "title": "Bảng tổng hợp giới từ",
+              "oldTitle": "Giới từ chỉ thời gian, vị trí, sự chuyển động, thể cách và cụm giới từ thông dụng",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 73,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06a-1"
+              ],
+              "role": "reference"
+            },
+            {
+              "id": "egu_126",
+              "title": "Cụm cố định với on, in, at, by",
+              "oldTitle": "Cụm cố định với on, in, at, by",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 69,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 10,
+              "bankIds": [
+                "p023",
+                "p022"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            },
+            {
+              "id": "egu_128",
+              "title": "Danh từ + giới từ",
+              "oldTitle": "Danh từ + giới từ",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 72,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06a-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "egu_129",
+              "title": "Tính từ + giới từ",
+              "oldTitle": "Tính từ + giới từ",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 70,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 11,
+              "bankIds": [
+                "p023"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            },
+            {
+              "id": "egu_131",
+              "title": "Động từ + giới từ",
+              "oldTitle": "Động từ + giới từ",
+              "oldPart": "Phần 6: Giới từ",
+              "order": 71,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 23,
+              "bankIds": [
+                "p023"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "At, on hay in?",
+            "summary": "Khi nói về thời gian, thường dùng at với giờ, on với ngày và in với tháng hoặc năm.",
+            "example": "We meet at nine on Monday.",
+            "vi": "Chúng tôi gặp nhau lúc chín giờ thứ Hai.",
+            "tip": "Học cả cụm khi giới từ đi cùng từ khác, như interested in và depend on."
+          },
+          "search": [
+            "prepositions",
+            "at on in",
+            "giới từ chỉ thời gian",
+            "nơi chốn",
+            "cụm giới từ"
+          ],
+          "references": [
+            {
+              "lessonId": "egu_59",
+              "code": null,
+              "label": "Giới từ + V-ing"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g06a-1",
+              "title": "Giới từ",
+              "banks": [
+                {
+                  "id": "p022",
+                  "cat": "Giới từ",
+                  "lvl": "basic",
+                  "n": "Giới từ",
+                  "count": 73,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p023",
+                  "cat": "Giới từ",
+                  "lvl": "advanced",
+                  "n": "Giới từ · Nâng cao",
+                  "count": 138,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g06b",
+          "title": "Liên từ & từ nối",
+          "lessons": [
+            {
+              "id": "gt_36",
+              "title": "And, but, because, so",
+              "oldTitle": "And, but, because, so",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 83,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p057"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_112",
+              "title": "Nhượng bộ · although, despite",
+              "oldTitle": "Although, despite, even though: mặc dù",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 84,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06b-1"
+              ],
+              "role": "core"
+            },
+            {
+              "id": "egu_63",
+              "title": "Mục đích · to, for, so that",
+              "oldTitle": "Nói mục đích: to, for, so that",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 85,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06b-1"
+              ],
+              "role": "core"
+            },
+            {
+              "id": "egu_115",
+              "title": "As, like, as if",
+              "oldTitle": "As, like, as if",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 87,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 11,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06b-1"
+              ],
+              "role": "extension"
+            },
+            {
+              "id": "ktB_02",
+              "title": "Bảng từ nối theo ý nghĩa",
+              "oldTitle": "Bảng tổng hợp từ nối",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 88,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 8,
+              "bankIds": [
+                "p058"
+              ],
+              "addBankIds": [
+                "p097"
+              ],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Although hay despite?",
+            "summary": "Although đi với một mệnh đề. Despite thường đi với danh từ hoặc V-ing.",
+            "example": "Although it rained, we went out.",
+            "vi": "Dù trời mưa, chúng tôi vẫn ra ngoài.",
+            "tip": "Có thể viết lại thành Despite the rain, we went out."
+          },
+          "search": [
+            "conjunctions",
+            "linking words",
+            "because",
+            "although",
+            "despite",
+            "so that",
+            "liên từ"
+          ],
+          "references": [
+            {
+              "lessonId": "db2_12",
+              "code": "12.4",
+              "label": "To V chỉ mục đích"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g06b-1",
+              "title": "Liên từ & từ nối",
+              "banks": [
+                {
+                  "id": "p057",
+                  "cat": "Từ nối/Liên từ",
+                  "lvl": "basic",
+                  "n": "Từ nối/Liên từ",
+                  "count": 52,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p058",
+                  "cat": "Từ nối/Liên từ",
+                  "lvl": "advanced",
+                  "n": "Từ nối/Liên từ · Nâng cao",
+                  "count": 14,
+                  "label": "Bộ 1"
+                },
+                {
+                  "id": "p097",
+                  "cat": "Liên từ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Liên từ",
+                  "count": 109,
+                  "label": "Bộ 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g06c",
+          "title": "Câu điều kiện",
+          "lessons": [
+            {
+              "id": "gt_40",
+              "title": "Loại 0 và loại 1",
+              "oldTitle": "Câu điều kiện loại 0 và loại 1",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 89,
+              "level": "A1–A2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p031"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_37",
+              "title": "Loại 2, loại 3 và hỗn hợp",
+              "oldTitle": "Câu điều kiện loại 2, loại 3 và hỗn hợp",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 90,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 10,
+              "bankIds": [
+                "p032"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_113",
+              "title": "In case, unless, as long as",
+              "oldTitle": "In case, unless, as long as",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 86,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 7,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g06c-1"
+              ],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Có thể xảy ra trong tương lai",
+            "summary": "Với điều kiện loại 1, mẫu thường gặp là If + hiện tại đơn, will + V.",
+            "example": "If it rains, I’ll stay home.",
+            "vi": "Nếu trời mưa, tôi sẽ ở nhà.",
+            "tip": "Chọn loại câu theo ý nghĩa. Dùng loại 0 cho quy luật, loại 2 hoặc 3 cho điều giả định trái thực tế."
+          },
+          "search": [
+            "conditional",
+            "conditionals",
+            "if clause",
+            "unless",
+            "in case"
+          ],
+          "references": [
+            {
+              "lessonId": "egu_25",
+              "code": null,
+              "label": "When hay if?"
+            }
+          ],
+          "practice": [
+            {
+              "id": "g06c-1",
+              "title": "Câu điều kiện",
+              "banks": [
+                {
+                  "id": "p031",
+                  "cat": "Câu điều kiện",
+                  "lvl": "basic",
+                  "n": "Câu điều kiện",
+                  "count": 52,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p032",
+                  "cat": "Câu điều kiện",
+                  "lvl": "advanced",
+                  "n": "Câu điều kiện · Nâng cao",
+                  "count": 109,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g06d",
+          "title": "Câu ước & giả định",
+          "lessons": [
+            {
+              "id": "egu_40",
+              "title": "Wish, if only và it’s time",
+              "oldTitle": "Câu ước và It's time: wish, if only",
+              "oldPart": "Phần 8: Nối ý, câu điều kiện và câu ước",
+              "order": 91,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 5,
+              "bankIds": [
+                "p041",
+                "p042"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "kt_06",
+              "title": "Thức giả định",
+              "oldTitle": "Thức giả định: suggest that he go",
+              "oldPart": "Phần 10: Nâng cao",
+              "order": 102,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p094"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Ước một điều khác hiện tại",
+            "summary": "Dùng wish + quá khứ đơn để diễn tả ước muốn trái với thực tế ở hiện tại.",
+            "example": "I wish I had more time.",
+            "vi": "Ước gì tôi có nhiều thời gian hơn.",
+            "tip": "Khi tiếc về quá khứ, dùng wish + had + V3."
+          },
+          "search": [
+            "wish",
+            "if only",
+            "subjunctive",
+            "giả định",
+            "it’s time"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g06d-1",
+              "title": "Câu ước",
+              "banks": [
+                {
+                  "id": "p041",
+                  "cat": "Câu ước",
+                  "lvl": "basic",
+                  "n": "Câu ước",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p042",
+                  "cat": "Câu ước",
+                  "lvl": "advanced",
+                  "n": "Câu ước · Nâng cao",
+                  "count": 13,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g06d-2",
+              "title": "Giả định và điều ước",
+              "banks": [
+                {
+                  "id": "p094",
+                  "cat": "Giả định và điều ước",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Giả định và điều ước",
+                  "count": 51,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "title": "Mệnh đề & biến đổi câu",
+      "hint": "Mệnh đề, tường thuật và đảo ngữ",
+      "clusters": [
+        {
+          "id": "g07a",
+          "title": "Cấu trúc câu & mệnh đề",
+          "lessons": [
+            {
+              "id": "kt_14",
+              "title": "Mệnh đề độc lập và phụ thuộc",
+              "oldTitle": "Mệnh đề độc lập và mệnh đề phụ thuộc",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 98,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 1,
+              "bankIds": [
+                "p096"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Một mệnh đề làm chủ ngữ",
+            "summary": "Một nhóm từ có chủ ngữ và động từ có thể làm chủ ngữ cho cả câu.",
+            "example": "What you said surprised me.",
+            "vi": "Điều bạn nói khiến tôi ngạc nhiên.",
+            "tip": "Cả cụm What you said là chủ ngữ của surprised."
+          },
+          "search": [
+            "noun clause",
+            "independent clause",
+            "dependent clause",
+            "cấu trúc tổng hợp"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g07a-1",
+              "title": "Mệnh đề danh từ & cấu trúc câu",
+              "banks": [
+                {
+                  "id": "p096",
+                  "cat": "Mệnh đề danh từ và cấu trúc câu",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Mệnh đề danh từ và cấu trúc câu",
+                  "count": 129,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g07a-2",
+              "title": "Ôn nhiều cấu trúc",
+              "banks": [
+                {
+                  "id": "p102",
+                  "cat": "Cấu trúc tổng hợp (hỗn hợp)",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Cấu trúc tổng hợp (hỗn hợp)",
+                  "count": 24,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g07b",
+          "title": "Mệnh đề quan hệ & rút gọn",
+          "lessons": [
+            {
+              "id": "egu_91",
+              "title": "Who, which, that, whose",
+              "oldTitle": "Mệnh đề quan hệ: who, which, that, whose",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 99,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 21,
+              "bankIds": [
+                "p039",
+                "p040"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "kt_13",
+              "title": "Rút gọn với V-ing, V3, to V",
+              "oldTitle": "Rút gọn mệnh đề: V-ing, V3, to V",
+              "oldPart": "Phần 10: Nâng cao",
+              "order": 101,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 8,
+              "bankIds": [
+                "p104"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "egu_67",
+              "title": "Mệnh đề -ing",
+              "oldTitle": "-ing clauses (Mệnh đề -ing)",
+              "oldPart": "Phần 7: V-ing và to V",
+              "order": 82,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 3,
+              "bankIds": [],
+              "addBankIds": [],
+              "seeUnits": [
+                "g07b-2"
+              ],
+              "role": "extension"
+            }
+          ],
+          "brief": {
+            "name": "Who, which hay that?",
+            "summary": "Dùng who cho người, which cho vật. Trong mệnh đề xác định, that có thể thay thế cả hai ở nhiều vị trí.",
+            "example": "The girl who won is my sister.",
+            "vi": "Cô gái giành chiến thắng là chị tôi.",
+            "tip": "Sau dấu phẩy mở mệnh đề bổ sung thông tin, dùng who hoặc which thay cho that."
+          },
+          "search": [
+            "relative clause",
+            "who which that",
+            "participle",
+            "phân từ",
+            "rút gọn"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g07b-1",
+              "title": "Mệnh đề quan hệ",
+              "banks": [
+                {
+                  "id": "p039",
+                  "cat": "Mệnh đề quan hệ",
+                  "lvl": "basic",
+                  "n": "Mệnh đề quan hệ",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p040",
+                  "cat": "Mệnh đề quan hệ",
+                  "lvl": "advanced",
+                  "n": "Mệnh đề quan hệ · Nâng cao",
+                  "count": 80,
+                  "label": "Nâng cao"
+                }
+              ]
+            },
+            {
+              "id": "g07b-2",
+              "title": "Mệnh đề rút gọn (phân từ)",
+              "banks": [
+                {
+                  "id": "p104",
+                  "cat": "Mệnh đề rút gọn (phân từ)",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Mệnh đề rút gọn (phân từ)",
+                  "count": 11,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g07c",
+          "title": "Câu tường thuật",
+          "lessons": [
+            {
+              "id": "egu_46",
+              "title": "Cách chuyển sang lời gián tiếp",
+              "oldTitle": "Câu tường thuật",
+              "oldPart": "Phần 9: Bị động, tường thuật và mệnh đề quan hệ",
+              "order": 97,
+              "level": "B1",
+              "focus": true,
+              "usageCount": 14,
+              "bankIds": [
+                "p043",
+                "p044"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Kể lại một lời nói",
+            "summary": "Khi động từ tường thuật ở quá khứ, thường lùi thì và điều chỉnh đại từ theo người nói.",
+            "example": "“I am tired,” Lan said. → Lan said she was tired.",
+            "vi": "Lan nói rằng cô ấy mệt.",
+            "tip": "Tell thường cần người nghe đi sau, như Lan told me."
+          },
+          "search": [
+            "reported speech",
+            "indirect speech",
+            "câu gián tiếp"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g07c-1",
+              "title": "Câu tường thuật",
+              "banks": [
+                {
+                  "id": "p043",
+                  "cat": "Câu gián tiếp",
+                  "lvl": "basic",
+                  "n": "Câu gián tiếp",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p044",
+                  "cat": "Câu gián tiếp",
+                  "lvl": "advanced",
+                  "n": "Câu gián tiếp · Nâng cao",
+                  "count": 103,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g07d",
+          "title": "Đảo ngữ",
+          "lessons": [
+            {
+              "id": "ktB_04",
+              "title": "Đảo ngữ để nhấn mạnh",
+              "oldTitle": "Đảo ngữ",
+              "oldPart": "Phần 10: Nâng cao",
+              "order": 103,
+              "level": "B2",
+              "focus": false,
+              "usageCount": 6,
+              "bankIds": [
+                "p098"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Đưa never lên đầu",
+            "summary": "Khi never mở đầu câu để nhấn mạnh, đặt trợ động từ trước chủ ngữ.",
+            "example": "Never have I seen such a view.",
+            "vi": "Tôi chưa từng thấy cảnh nào như thế.",
+            "tip": "Câu gốc là I have never seen such a view."
+          },
+          "search": [
+            "inversion",
+            "never",
+            "rarely"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g07d-1",
+              "title": "Đảo ngữ",
+              "banks": [
+                {
+                  "id": "p098",
+                  "cat": "Đảo ngữ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Đảo ngữ",
+                  "count": 56,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "title": "Từ loại & cụm từ",
+      "hint": "Tra cứu nhanh theo từ hoặc cụm",
+      "clusters": [
+        {
+          "id": "g08a",
+          "title": "Nhận biết & cấu tạo từ",
+          "lessons": [
+            {
+              "id": "ktB_07",
+              "title": "Nhận biết từ loại",
+              "oldTitle": "Nhận biết từ loại (word form)",
+              "oldPart": "Phần 11: Từ vựng để tra cứu",
+              "order": 104,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 2,
+              "bankIds": [
+                "p037",
+                "p038"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Xác định từ loại cần điền",
+            "summary": "Nhìn vào vị trí trống trong câu trước khi chọn danh từ, động từ, tính từ hay trạng từ.",
+            "example": "She gave a clear explanation.",
+            "vi": "Cô ấy đưa ra lời giải thích rõ ràng.",
+            "tip": "Trong cụm a clear ___, điền danh từ explanation."
+          },
+          "search": [
+            "word form",
+            "word formation",
+            "từ loại"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g08a-1",
+              "title": "Cấu tạo từ",
+              "banks": [
+                {
+                  "id": "p037",
+                  "cat": "Cấu tạo từ",
+                  "lvl": "basic",
+                  "n": "Cấu tạo từ",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p038",
+                  "cat": "Cấu tạo từ",
+                  "lvl": "advanced",
+                  "n": "Cấu tạo từ · Nâng cao",
+                  "count": 148,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g08b",
+          "title": "Cụm động từ",
+          "lessons": [
+            {
+              "id": "egu_136",
+              "title": "Cách dùng cụm động từ",
+              "oldTitle": "Cụm động từ: cách dùng",
+              "oldPart": "Phần 11: Từ vựng để tra cứu",
+              "order": 105,
+              "level": "B1",
+              "focus": false,
+              "usageCount": 4,
+              "bankIds": [
+                "p035"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            },
+            {
+              "id": "ktB_03",
+              "title": "Tra cứu 327 cụm động từ",
+              "oldTitle": "Tra cứu 327 cụm động từ",
+              "oldPart": "Phần 11: Từ vựng để tra cứu",
+              "order": 106,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 40,
+              "bankIds": [
+                "p036"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "reference"
+            }
+          ],
+          "brief": {
+            "name": "Đọc cả cụm",
+            "summary": "Học động từ cùng tiểu từ và nghĩa của cả cụm. Với cụm tách được như turn off, đại từ tân ngữ đứng ở giữa.",
+            "example": "Please turn it off.",
+            "vi": "Hãy tắt nó đi.",
+            "tip": "Tra theo động từ gốc rồi xem cụm và ví dụ."
+          },
+          "search": [
+            "phrasal verbs",
+            "look up",
+            "turn off"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g08b-1",
+              "title": "Cụm động từ",
+              "banks": [
+                {
+                  "id": "p035",
+                  "cat": "Cụm động từ",
+                  "lvl": "basic",
+                  "n": "Cụm động từ",
+                  "count": 20,
+                  "label": "Cơ bản"
+                },
+                {
+                  "id": "p036",
+                  "cat": "Cụm động từ",
+                  "lvl": "advanced",
+                  "n": "Cụm động từ · Nâng cao",
+                  "count": 448,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g08c",
+          "title": "Cụm từ cố định",
+          "lessons": [
+            {
+              "id": "ktB_09",
+              "title": "Tra cứu cụm từ cố định",
+              "oldTitle": "Tra cứu cụm từ cố định (collocations)",
+              "oldPart": "Phần 11: Từ vựng để tra cứu",
+              "order": 107,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 23,
+              "bankIds": [
+                "p100"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Học các từ thường đi cùng nhau",
+            "summary": "Ghi nhớ cả cụm theo ngữ cảnh thay vì dịch từng từ một.",
+            "example": "We need to make a decision.",
+            "vi": "Chúng ta cần đưa ra quyết định.",
+            "tip": "Ghi chung make a decision và thêm một ví dụ của mình."
+          },
+          "search": [
+            "collocations",
+            "make a decision"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g08c-1",
+              "title": "Cụm từ cố định",
+              "banks": [
+                {
+                  "id": "p100",
+                  "cat": "Cụm từ cố định",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Cụm từ cố định",
+                  "count": 242,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "g08d",
+          "title": "Thành ngữ",
+          "lessons": [
+            {
+              "id": "ktB_10",
+              "title": "Tra cứu thành ngữ",
+              "oldTitle": "Tra cứu thành ngữ (idioms)",
+              "oldPart": "Phần 11: Từ vựng để tra cứu",
+              "order": 108,
+              "level": "B2",
+              "focus": true,
+              "usageCount": 22,
+              "bankIds": [
+                "p101"
+              ],
+              "addBankIds": [],
+              "seeUnits": [],
+              "role": "core"
+            }
+          ],
+          "brief": {
+            "name": "Hiểu nghĩa của cả cụm",
+            "summary": "Đọc tình huống trước khi suy ra nghĩa của một thành ngữ.",
+            "example": "We eat out once in a blue moon.",
+            "vi": "Chúng tôi rất hiếm khi ăn ngoài.",
+            "tip": "Once in a blue moon có nghĩa là rất hiếm khi."
+          },
+          "search": [
+            "idioms",
+            "once in a blue moon"
+          ],
+          "references": [],
+          "practice": [
+            {
+              "id": "g08d-1",
+              "title": "Thành ngữ",
+              "banks": [
+                {
+                  "id": "p101",
+                  "cat": "Thành ngữ",
+                  "lvl": "advanced",
+                  "n": "Nâng cao · Thành ngữ",
+                  "count": 213,
+                  "label": "Nâng cao"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "legacyAliases": {
+    "Nâng cao · Mạo từ": "Mạo từ · Nâng cao",
+    "Nâng cao · Lượng từ": "Lượng từ · Nâng cao",
+    "Nâng cao · Thì hiện tại đơn": "Thì hiện tại đơn · Nâng cao",
+    "Nâng cao · Thì hiện tại tiếp diễn": "Thì hiện tại tiếp diễn · Nâng cao",
+    "Nâng cao · Thì quá khứ đơn": "Thì quá khứ đơn · Nâng cao",
+    "Nâng cao · Thì quá khứ tiếp diễn": "Thì quá khứ tiếp diễn · Nâng cao",
+    "Nâng cao · Thì hiện tại hoàn thành": "Thì hiện tại hoàn thành · Nâng cao",
+    "Nâng cao · Thì quá khứ hoàn thành": "Thì quá khứ hoàn thành · Nâng cao",
+    "Nâng cao · Thì quá khứ hoàn thành tiếp diễn": "Thì quá khứ hoàn thành tiếp diễn · Nâng cao",
+    "Nâng cao · Thì tương lai đơn": "Thì tương lai đơn · Nâng cao",
+    "Nâng cao · Thì tương lai gần": "Thì tương lai gần · Nâng cao",
+    "Nâng cao · Thì tương lai tiếp diễn": "Thì tương lai tiếp diễn · Nâng cao",
+    "Nâng cao · Thì tương lai hoàn thành": "Thì tương lai hoàn thành · Nâng cao",
+    "Nâng cao · Các cấu trúc đồng tình": "Các cấu trúc đồng tình · Nâng cao",
+    "Nâng cao · Dạng quá khứ của động từ khuyết thiếu": "Dạng quá khứ của động từ khuyết thiếu · Nâng cao",
+    "Nâng cao · Động từ khuyết thiếu": "Động từ khuyết thiếu · Nâng cao",
+    "Nâng cao · Trạng từ": "Trạng từ · Nâng cao",
+    "Nâng cao · So sánh hơn": "So sánh hơn · Nâng cao",
+    "Nâng cao · So sánh nhất": "So sánh nhất · Nâng cao",
+    "Nâng cao · Giới từ": "Giới từ · Nâng cao",
+    "Nâng cao · Từ nối/Liên từ": "Từ nối/Liên từ · Nâng cao",
+    "Nâng cao · Câu điều kiện": "Câu điều kiện · Nâng cao",
+    "Nâng cao · Câu ước": "Câu ước · Nâng cao",
+    "Nâng cao · Câu bị động": "Câu bị động · Nâng cao",
+    "Nâng cao · Câu gián tiếp": "Câu gián tiếp · Nâng cao",
+    "Nâng cao · Mệnh đề quan hệ": "Mệnh đề quan hệ · Nâng cao",
+    "Nâng cao · Cấu tạo từ": "Cấu tạo từ · Nâng cao",
+    "Nâng cao · Cụm động từ": "Cụm động từ · Nâng cao"
+  },
+  "expected": {
+    "groups": 8,
+    "clusters": 32,
+    "lessons": 108,
+    "usages": 799,
+    "rows": 63,
+    "legacyCats": 79,
+    "banks": 107,
+    "questions": 4551
+  }
+}

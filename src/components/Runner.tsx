@@ -14,8 +14,9 @@ export const Runner: React.FC<{
   onUpdate: (next: RunState) => void;
   hasNextTopic: boolean;
   onNextSection: () => void;
+  onPreviousTopic?: () => void;
   onQuit: () => void;
-}> = ({ run, onUpdate, onNextSection, onQuit, hasNextTopic }) => {
+}> = ({ run, onUpdate, onNextSection, onQuit, hasNextTopic, onPreviousTopic }) => {
   const sec = run.secs[run.s];
   const it = sec.items[run.i];
   const last = run.i === sec.items.length - 1;
@@ -28,7 +29,7 @@ export const Runner: React.FC<{
   const [leftSec, setLeftSec] = useState<number>(calcLeft);
   const [totalLeftSec, setTotalLeftSec] = useState<number>(calcTotalLeft);
   const [confirmMsg, setConfirmMsg] = useState<string | null>(null);
-  const [confirmAction, setConfirmAction] = useState<'quit' | 'nextSec' | null>(null);
+  const [confirmAction, setConfirmAction] = useState<'quit' | 'nextSec' | 'previousTopic' | null>(null);
   // Xem lại câu đã làm trong phần hiện tại (chỉ xem, không sửa được) — khác với
   // "Câu trước" cũ, không còn chuyển hẳn vị trí làm bài (run.i) nữa.
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
@@ -240,6 +241,13 @@ export const Runner: React.FC<{
                     ? 'Nộp bài'
                     : hasNextTopic ? 'Bài tập tiếp theo' : answered === count ? 'Hoàn tất' : 'Kết thúc lượt'}
             </button>
+            {last && onPreviousTopic && <button type="button" className="btn ghost" onClick={() => {
+              if (answered === count) onPreviousTopic();
+              else {
+                setConfirmMsg('Chuyển về bài tập trước? Bạn còn câu chưa trả lời.');
+                setConfirmAction('previousTopic');
+              }
+            }}>Bài tập trước</button>}
             {run.i > 0 ? (
               <button
                 type="button"
@@ -317,6 +325,8 @@ export const Runner: React.FC<{
           } else if (action === 'nextSec') {
             audioCtrl.stop();
             onNextSection();
+          } else if (action === 'previousTopic') {
+            onPreviousTopic?.();
           }
         }}
       />

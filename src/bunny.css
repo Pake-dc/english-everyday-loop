@@ -387,3 +387,65 @@ body {text-rendering:optimizeLegibility}
 @media (prefers-reduced-motion: reduce) {
  .skillTile:hover .art,.skillTile:hover {transform:none}
 }
+
+/* Danh mục ngữ pháp dùng chung cho Kiến thức và Luyện tập. */
+#app:has(.grammar-catalog) { max-width: var(--max); }
+.grammar-catalog-count { margin: .25rem 0 .85rem; }
+.grammar-catalog-tools { display: flex; align-items: stretch; flex-wrap: wrap; gap: .65rem; margin: .75rem 0; }
+.grammar-catalog-tools .search { flex: 1 1 15rem; }
+.grammar-catalog-tools .btn { width: auto; margin: 0; }
+.grammar-browser { display: grid; gap: 1rem; align-items: start; }
+.grammar-groups, .grammar-cluster-pane { min-width: 0; }
+.grammar-groups { display: grid; gap: .4rem; }
+.grammar-directory-row, .grammar-row-head {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .65rem;
+  padding: .65rem .85rem;
+  text-align: start;
+}
+.grammar-directory-row { border: 1px solid var(--line); background: var(--card); border-radius: .85rem; }
+.grammar-meta { display: block; }
+.grammar-directory-row[aria-expanded="true"], .grammar-directory-row[aria-pressed="true"],
+.grammar-group-children button[aria-pressed="true"] { background: var(--soft); color: var(--softink); }
+.grammar-directory-row[aria-expanded="true"] > svg, .grammar-row-head[aria-expanded="true"] > svg { transform: rotate(90deg); }
+.grammar-group-children { display: grid; padding: .15rem .35rem .3rem .65rem; }
+.grammar-group-children button { text-align: start; border-radius: .65rem; padding: .45rem .65rem; }
+.grammar-cluster-pane > .top { position: static; }
+.grammar-practice-row.card { padding: 0; }
+.grammar-bank-list { display: grid; gap: .55rem; border-top: 1px solid var(--line); padding: .7rem .85rem; }
+.grammar-bank-list .lvl-chip { margin: 0; min-height: 44px; }
+.grammar-bank-list .lvl-chip[aria-expanded="true"] { color: var(--softink); background: var(--soft); }
+.grammar-bank {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  width: 100%;
+  min-height: 44px;
+  text-align: start;
+  padding: .5rem .45rem;
+}
+.grammar-practice-tools { margin: .65rem 0; }
+.grammar-practice-tools:empty { display: none; }
+.grammar-practice-tools .btn { margin: 0; width: auto; }
+
+@media (min-width: 760px) {
+  #app:has(.grammar-catalog) { container-type: inline-size; }
+  @container (min-width: 680px) {
+    .grammar-browser.in-cluster { grid-template-columns: 224px minmax(0, 1fr); }
+  }
+  @container (min-width: 1024px) {
+    .grammar-browser.in-cluster { grid-template-columns: clamp(260px, 24vw, 300px) minmax(0, 1fr); }
+  }
+  @container (max-width: 679px) {
+    .grammar-browser.in-cluster > .grammar-groups { display: none; }
+  }
+}
+@media (max-width: 759px) {
+  .grammar-browser.in-cluster > .grammar-groups { display: none; }
+}

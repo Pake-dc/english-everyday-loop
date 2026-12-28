@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run gen:counts && tsc -b && vite build",
+    "build": "npm run gen:counts && node --test tests/grammar-catalog.test.mjs && tsc -b && vite build",
     "preview": "vite preview",
     "check:data": "python3 tools/check_data.py && npm run check:counts",
     "gen:counts": "node tools/gen_part_counts.mjs",

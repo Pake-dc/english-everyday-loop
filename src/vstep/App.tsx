@@ -1,3 +1,4 @@
+import { useGrammarPosition } from '../grammarNavigation';
 import { useEffect, useState } from 'react';
 import { DailyBanner, SkillTile } from '../components/Dashboard';
 import { GrammarTheory } from '../components/GrammarTheory';
@@ -60,6 +61,8 @@ function groups(skill: Skill, cat: Catalog): Array<{ title: string; items: Array
 }
 
 export function App() {
+  const [grammar, setGrammar] = useGrammarPosition('VSTEP');
+  const [grammarMode, setGrammarMode] = useState<'knowledge' | 'practice'>('knowledge');
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [error, setError] = useState('');
   const [store, setStore] = useState<Store>(loadStore);
@@ -124,6 +127,8 @@ export function App() {
 
   const goTab = (t: Tab) => { setVocabLearnOpen(false); setTab(t); setSkill(null); setViewing(null); window.scrollTo(0, 0); };
   const navigate = (t: Tab) => {
+    if (tab === 'knowledge') setGrammar((prev) => ({ ...prev, scroll: window.scrollY }));
+    if (t === 'knowledge') setGrammarMode('knowledge');
     if (session?.mode === 'exam') { setLeaveTo(t); return; }
     if (session) leave();
     goTab(t);
@@ -255,7 +260,9 @@ export function App() {
         {vocabLearnOpen ? (
           <VocabLearn exam="VSTEP" onClose={() => setVocabLearnOpen(false)} />
         ) : tab === 'knowledge' && !session ? (
-          <GrammarTheory exam="VSTEP" />
+          <GrammarTheory exam="VSTEP" mode={grammarMode} position={grammar}
+            onPosition={(patch) => setGrammar((prev) => ({ ...prev, ...patch }))}
+            onMode={setGrammarMode} />
         ) : error ? (
           <div className="card"><p role="alert">{error}</p><button type="button" className="btn" onClick={load}>Thử lại</button></div>
         ) : !catalog ? (
