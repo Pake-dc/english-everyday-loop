@@ -385,6 +385,12 @@ select.blank-select {
   font-weight: 700;
 }
 
+/* Màn Kết quả: dòng "Đến câu sai" + ô chọn số câu. select mặc định width:100% nên chiếm
+   hết hàng, đẩy nhãn chữ bên cạnh co lại gần như mất chữ (xuống dòng từng ký tự) trên
+   điện thoại hẹp — ép select về đúng kích thước nội dung, nhãn giữ nguyên trên 1 dòng. */
+.wrong-nav select { width: auto; min-width: 4.5rem; flex: none; }
+.wrong-nav .grow { white-space: nowrap; }
+
 select.ok, input.ok {
   border-color: var(--ok);
   background: var(--oks);
@@ -789,6 +795,10 @@ details.ts p {
 }
 
 .ord.empty {
+  /* Ghi đè padding to của ".empty" (ô trống minh hoạ, dùng icon lớn) — ô thả câu
+     chỉ là 1 dòng ngắn, không cần cao như vậy, kẻo đẩy hết câu bên dưới ra ngoài
+     màn hình trên điện thoại. */
+  padding: 0.9rem 1rem;
   border-style: dashed;
   background: transparent;
   box-shadow: none;

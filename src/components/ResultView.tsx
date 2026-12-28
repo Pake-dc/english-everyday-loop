@@ -172,7 +172,7 @@ export const ResultView: React.FC<{
                 ✕
               </button>
             </div>
-            {wrongItems.length > 5 && <label className="row"><span className="grow">Đến câu sai</span><select aria-label="Chọn câu sai" value={reviewIdx} onChange={e => setReviewIdx(Number(e.target.value))}>{wrongItems.map((it, idx) => <option key={it.d.id} value={idx}>{idx + 1}</option>)}</select></label>}
+            {wrongItems.length > 5 && <label className="row wrong-nav"><span className="grow">Đến câu sai</span><select aria-label="Chọn câu sai" value={reviewIdx} onChange={e => setReviewIdx(Number(e.target.value))}>{wrongItems.map((it, idx) => <option key={it.d.id} value={idx}>{idx + 1}</option>)}</select></label>}
             <QuestionBody
               key={wrongItems[reviewIdx].d.id}
               it={wrongItems[reviewIdx]}
