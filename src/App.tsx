@@ -798,6 +798,7 @@ export const App: React.FC = () => {
             <div className="statbox grow">
               <div className="m">Số mục làm bài</div>
               <b>{totalQ}</b>
+              <div className="m" style={{ marginTop: 2 }}>Một số mục gồm nhiều câu nhỏ; điểm tính theo câu, không theo mục.</div>
             </div>
             <div className="statbox grow">
               <div className="m">Thời gian</div>

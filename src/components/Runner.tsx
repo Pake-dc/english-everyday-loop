@@ -115,12 +115,13 @@ export const Runner: React.FC<{
   // Thi thử mô phỏng đề thật: không cho quay lại sửa câu đã lướt qua trong cùng
   // phần. Nếu câu hiện tại còn bỏ trống, cần hỏi trước khi khoá luôn — trước đây
   // bấm "Tiếp theo" là khoá ngay, không có cảnh báo nào khác thông báo ở đầu bài thi.
-  const itemAnswered = (() => {
-    const k = PART_META[it.t].k;
+  const checkAnswered = (item: typeof it) => {
+    const k = PART_META[item.t].k;
     if (k === 'w' || k === 's') return true;
-    if (it.t === 'r2') return (it.placed ?? it.ord ?? []).some((v) => v != null);
-    return Object.values(it.a).some((v) => typeof v === 'number' || (typeof v === 'string' && v.trim()));
-  })();
+    if (item.t === 'r2') return (item.placed ?? item.ord ?? []).some((v) => v != null);
+    return Object.values(item.a).some((v) => typeof v === 'number' || (typeof v === 'string' && v.trim()));
+  };
+  const itemAnswered = checkAnswered(it);
 
   const handleNext = () => {
     audioCtrl.stop();
@@ -135,11 +136,17 @@ export const Runner: React.FC<{
       return;
     }
     if (run.mock) {
+      // Như VSTEP: báo số mục còn trống trong cả phần trước khi khóa luôn,
+      // không chỉ xác nhận chung chung khi còn nhiều mục chưa trả lời.
+      const unanswered = sec.items.filter((x) => !checkAnswered(x)).length;
       setConfirmAction('nextSec');
       setConfirmMsg(
-        run.s < run.secs.length - 1
-          ? 'Chuyển phần? Bạn sẽ không quay lại phần này.'
-          : 'Nộp bài thi?'
+        [
+          unanswered ? `Còn ${unanswered} mục chưa trả lời.` : '',
+          run.s < run.secs.length - 1
+            ? 'Chuyển phần? Bạn sẽ không quay lại phần này.'
+            : 'Nộp bài thi?',
+        ].filter(Boolean).join(' ')
       );
       return;
     }
@@ -232,6 +239,12 @@ export const Runner: React.FC<{
       <p className="m" style={{ marginBottom: 8 }}>
         {it.t === 'g' && run.nav ? run.nav.topicN : PART_META[current.t].n.replace('Part', 'Phần')}
       </p>
+
+      {run.mock && run.mockId === 'quick' && (partKind === 'w' || partKind === 's') ? (
+        <p className="m" style={{ marginTop: -4, marginBottom: 8 }}>
+          Đồng hồ ở trên là thời gian rút gọn cho bài thi nhanh, không phải thời lượng của đề gốc ghi trong hướng dẫn bên dưới.
+        </p>
+      ) : null}
 
       {reviewIdx === null ? (
         <>

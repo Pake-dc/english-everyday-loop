@@ -1,10 +1,11 @@
 import { study } from '../activity';
-import { useEffect, useEffectEvent, useState } from 'react';
+import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { PageHeader } from '../components/Navigation';
 import { SKILL_NAME } from './data';
 import { countCorrect, wordCount } from './scoring';
 import type { Catalog, Session, Unit } from './types';
 import { ExamAudio, PassageText, PracticeAudio, Questions, SpeakingBox, Transcript, WritingBox } from './Units';
+import { loadRecording } from './storage';
 import { clock, Confirm } from './ui';
 
 export function unitLabel(u: Unit): string {
@@ -59,13 +60,46 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
   });
   const start = numbered.find((x) => x.ui === session.ui)?.n ?? 1;
   const show = !exam && Boolean(session.checked[unit.id]);
+  // Tên bài đọc dài bị cắt bớt trên màn hình hẹp — thêm "Bài N/M · Câu X-Y"
+  // để vẫn biết đang ở đâu mà không cần kéo thanh tab ngang ra xem hết tên.
+  const curNumbered = numbered.filter((x) => x.ui === session.ui);
+  const rangeLabel = curNumbered.length
+    ? curNumbered.length === 1
+      ? `Câu ${curNumbered[0].n}`
+      : `Câu ${curNumbered[0].n}–${curNumbered[curNumbered.length - 1].n}`
+    : '';
+  const selTabRef = useRef<HTMLButtonElement | null>(null);
+  useEffect(() => { selTabRef.current?.scrollIntoView({ block: 'nearest', inline: 'center' }); }, [session.ui]);
 
+  // Trên bài đọc, 760px là ngưỡng đổi giữa hai cột (bài đọc + câu hỏi cuộn
+  // riêng từng cột) và một cột (cuộn theo trang, có tab "Bài đọc"/"Câu hỏi").
+  // Xoay máy qua lại ngưỡng này làm mất vị trí câu đang xem vì cuộn trang và
+  // cuộn trong cột không dùng chung một chỗ lưu — ghi lại câu vừa chọn rồi
+  // cuộn lại đúng câu đó khi layout đổi.
+  const lastQid = useRef<string | null>(null);
+  const wasWide = useRef(window.innerWidth >= 760);
   const go = (ui: number, qid?: string) => {
     onChange((s) => ({ ...s, ui }));
     setView(qid ? 'qs' : 'text');
-    if (qid) requestAnimationFrame(() => document.getElementById(`q-${qid}`)?.scrollIntoView({ block: 'center' }));
+    if (qid) { lastQid.current = qid; requestAnimationFrame(() => document.getElementById(`q-${qid}`)?.scrollIntoView({ block: 'center' })); }
     else window.scrollTo(0, 0);
   };
+
+  useEffect(() => {
+    const onResize = () => {
+      const isWide = window.innerWidth >= 760;
+      if (isWide !== wasWide.current) {
+        wasWide.current = isWide;
+        const qid = lastQid.current;
+        if (qid) {
+          setView('qs');
+          requestAnimationFrame(() => document.getElementById(`q-${qid}`)?.scrollIntoView({ block: 'center' }));
+        }
+      }
+    };
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
   const pick = (id: string, i: number) => { study(); onChange((s) => ({ ...s, answers: { ...s.answers, [id]: i } })); };
   const flag = (id: string) => onChange((s) => ({ ...s, flags: { ...s.flags, [id]: !s.flags[id] } }));
   const qprops = { start, answers: session.answers, show, onPick: pick, ...(exam ? { flags: session.flags, onFlag: flag } : {}) };
@@ -75,9 +109,24 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
     const u = catalog.units.get(id)!;
     return u.kind === 'write' && wordCount(session.texts[id] || '') < (u.task === 1 ? 120 : 250);
   }).length;
+  // Bản ghi âm nằm trong IndexedDB, không có trong session nên không đếm được
+  // ngay — tra lại mỗi khi mở hộp xác nhận "Nộp bài" để báo rõ còn bao nhiêu
+  // câu chưa có bản ghi trên máy (trước đây bấm Nộp chỉ hỏi chung chung).
+  const [noRec, setNoRec] = useState<number | null>(null);
+  useEffect(() => {
+    if (ask !== 'next' || sec.skill !== 'S') { setNoRec(null); return; }
+    let live = true;
+    Promise.all(
+      sec.units
+        .filter((id) => catalog.units.get(id)!.kind === 'speak')
+        .map((id) => loadRecording(`${session.id}_${id}`))
+    ).then((blobs) => { if (live) setNoRec(blobs.filter((b) => !b).length); });
+    return () => { live = false; };
+  }, [ask, sec, session.id]);
   const nextMessage = [
     unanswered ? `Còn ${unanswered} câu chưa trả lời.` : '',
     shortTexts ? `${shortTexts} bài viết chưa đủ số từ.` : '',
+    noRec ? `Chưa có bản ghi nào trên thiết bị cho ${noRec} câu nói.` : '',
     lastSec ? 'Nộp bài và xem kết quả?' : `Sang phần ${SKILL_NAME[session.sections[session.si + 1].skill]}? Bạn không quay lại phần này được.`,
   ].filter(Boolean).join(' ');
 
@@ -101,13 +150,20 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
       )}
 
       {sec.units.length > 1 && (
-        <nav className="unitTabs" aria-label="Các bài trong phần">
-          {sec.units.map((id, i) => (
-            <button key={id} type="button" className={i === session.ui ? 'sel' : ''} aria-current={i === session.ui ? 'step' : undefined} onClick={() => go(i)}>
-              {unitLabel(catalog.units.get(id)!)}
-            </button>
-          ))}
-        </nav>
+        <>
+          <nav className="unitTabs" aria-label="Các bài trong phần">
+            {sec.units.map((id, i) => (
+              <button key={id} type="button" ref={i === session.ui ? selTabRef : undefined} className={i === session.ui ? 'sel' : ''} aria-current={i === session.ui ? 'step' : undefined} onClick={() => go(i)}>
+                {unitLabel(catalog.units.get(id)!)}
+              </button>
+            ))}
+          </nav>
+          {rangeLabel && (
+            <p className="m" style={{ marginTop: -4, marginBottom: 8 }}>
+              Bài {session.ui + 1}/{sec.units.length} · {rangeLabel}
+            </p>
+          )}
+        </>
       )}
 
       <div key={unit.id}>

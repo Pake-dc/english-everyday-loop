@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
-import { autoScore, grade, LV, lvl, onlyG, rank, total } from '../scoring';
+import { answerProgress, autoScore, grade, LV, lvl, onlyG, rank, total } from '../scoring';
 import type { HistoryEntry, RunState, SkillCode, WritingSpeakingTask } from '../types';
 import { PageHeader } from './Navigation';
 import { QuestionBody, SpeakingHints } from './QuestionBody';
@@ -32,6 +32,13 @@ export const ResultView: React.FC<{
     const g = grade(it)!;
     return g[0] < g[1];
   });
+  // rawAuto đếm theo CÂU nhỏ (vd r1 5 mục có thể gồm 17 câu), còn wrongItems
+  // đếm theo MỤC (bài/câu lớn) — hai đơn vị khác nhau, phải ghi rõ ràng để
+  // khỏi nhầm "23 câu sai" trong khi điểm lại ghi "/42 câu".
+  const autoGradableItems = allItems.filter((it) => (['g', 'v', 'r', 'l'] as SkillCode[]).includes(PART_META[it.t].k));
+  const autoAnswered = answerProgress(autoGradableItems).answered;
+  const autoBlank = Math.max(0, rawAuto[1] - autoAnswered);
+  const autoWrong = Math.max(0, autoAnswered - rawAuto[0]);
   // Thi thử: gợi ý câu trả lời Nói không hiện lúc làm bài nữa — gom lại hết ở đây.
   const speakingTasks = allItems.filter((it) => PART_META[it.t].k === 's' && PART_FILE[it.t] === undefined);
 
@@ -73,7 +80,7 @@ export const ResultView: React.FC<{
 
       {isQuickMock && !onlyG(h) ? (
         <div className="why" style={{ marginBottom: 10 }}>
-          Bài nhanh tính số câu đúng ở ba phần chấm tự động. Điểm Viết và Nói được ghi riêng.
+          Đúng {rawAuto[0]} · Sai {autoWrong} · Bỏ trống {autoBlank} (trên tổng {rawAuto[1]} câu ở ba phần chấm tự động). Điểm Viết và Nói được ghi riêng.
         </div>
       ) : null}
 
@@ -160,19 +167,19 @@ export const ResultView: React.FC<{
       {wrongItems.length ? (
         reviewIdx === null ? (
           <button type="button" className="btn alt" onClick={() => setReviewIdx(0)}>
-            Xem lại {wrongItems.length} câu sai
+            Xem lại {wrongItems.length} mục còn sai
           </button>
         ) : (
           <div className="card">
             <div className="row" style={{ marginBottom: 10 }}>
               <b className="grow">
-                Câu sai {reviewIdx + 1}/{wrongItems.length}
+                Mục sai {reviewIdx + 1}/{wrongItems.length}
               </b>
               <button type="button" aria-label="Đóng" onClick={() => setReviewIdx(null)}>
                 ✕
               </button>
             </div>
-            {wrongItems.length > 5 && <label className="row wrong-nav"><span className="grow">Đến câu sai</span><select aria-label="Chọn câu sai" value={reviewIdx} onChange={e => setReviewIdx(Number(e.target.value))}>{wrongItems.map((it, idx) => <option key={it.d.id} value={idx}>{idx + 1}</option>)}</select></label>}
+            {wrongItems.length > 5 && <label className="row wrong-nav"><span className="grow">Đến mục sai</span><select aria-label="Chọn mục sai" value={reviewIdx} onChange={e => setReviewIdx(Number(e.target.value))}>{wrongItems.map((it, idx) => <option key={it.d.id} value={idx}>{idx + 1}</option>)}</select></label>}
             <QuestionBody
               key={wrongItems[reviewIdx].d.id}
               it={wrongItems[reviewIdx]}
