@@ -1,6 +1,5 @@
 import React from 'react';
 import type { SkillCode } from '../types';
-import { isDark, toggleTheme } from '../theme';
 
 const ICON_PATHS: Record<SkillCode, string> = {
   r: 'M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zm0 0v14',
@@ -30,31 +29,19 @@ export const SkillIcon: React.FC<{ k: SkillCode; color: string }> = ({ k, color 
   </span>
 );
 
-const FONT_STEPS = [14, 16, 18, 20];
+export const FONT_STEPS = [14, 16, 18, 20];
 const FONT_KEY = 'aptis_fontsize';
 
-const FONT_LABELS = ['Nhỏ', 'Vừa', 'Lớn', 'Rất lớn'];
+export const FONT_LABELS = ['Nhỏ', 'Vừa', 'Lớn', 'Rất lớn'];
 
-export const FontSizeControl: React.FC = () => {
+/** Cỡ chữ đang chọn (index trong FONT_STEPS), áp dụng và lưu lại mỗi khi đổi. */
+export function useFontSizeIndex() {
   const [idx, setIdx] = React.useState(() => {
     let saved: number;
     try { saved = Number(localStorage.getItem(FONT_KEY)); } catch { return 1; }
     const found = FONT_STEPS.indexOf(saved);
     return found >= 0 ? found : 1;
   });
-  const detailsRef = React.useRef<HTMLDetailsElement>(null);
-
-  React.useEffect(() => {
-    const close = (event: Event) => {
-      if (!detailsRef.current?.contains(event.target as Node)) detailsRef.current?.removeAttribute('open');
-    };
-    document.addEventListener('pointerdown', close);
-    document.addEventListener('focusin', close);
-    return () => {
-      document.removeEventListener('pointerdown', close);
-      document.removeEventListener('focusin', close);
-    };
-  }, []);
 
   React.useEffect(() => {
     const px = FONT_STEPS[idx];
@@ -62,87 +49,26 @@ export const FontSizeControl: React.FC = () => {
     try { localStorage.setItem(FONT_KEY, String(px)); } catch { /* Không có quyền lưu. */ }
   }, [idx]);
 
-  return (
-    <details className="fontctl" ref={detailsRef} onKeyDown={(e) => {
-      if (e.key === 'Escape') detailsRef.current?.removeAttribute('open');
-    }}>
-      <summary aria-label="Cỡ chữ" title="Chỉnh cỡ chữ">
-        <span>Aa</span>
-        <svg className="chev" viewBox="0 0 24 24" width="11" height="11" aria-hidden="true">
-          <path
-            d="M6 9l6 6 6-6"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.4"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
-      </summary>
-      <div className="fontctl-pop" role="group" aria-label="Chọn cỡ chữ">
-        {FONT_STEPS.map((px, i) => (
-          <button
-            key={px}
-            type="button"
-            aria-pressed={i === idx}
-            onClick={() => {
-              setIdx(i);
-              detailsRef.current?.removeAttribute('open');
-            }}
-          >
-            <span>
-              A{i > 0 ? '+'.repeat(i) : ''} · {FONT_LABELS[i]}
-            </span>
-            {i === idx ? (
-              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
-                <path
-                  d="M5 13l4 4L19 7"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            ) : null}
-          </button>
-        ))}
-      </div>
-    </details>
-  );
-};
+  return [idx, setIdx] as const;
+}
 
-export const ThemeToggle: React.FC = () => {
-  const [dark, setDark] = React.useState(isDark);
-  return (
-    <button
-      type="button"
-      className="iconBtn"
-      aria-label={dark ? 'Dùng nền sáng' : 'Dùng nền tối'}
-      title={dark ? 'Dùng nền sáng' : 'Dùng nền tối'}
-      onClick={() => setDark(toggleTheme())}
-    >
-      {dark ? (
-        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" strokeWidth="2" />
-          <path
-            d="M12 2.5v2.6M12 18.9v2.6M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12h2.6M18.9 12h2.6M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-          />
-        </svg>
-      ) : (
-        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
-          <path
-            d="M20 14.6A8.6 8.6 0 1 1 9.4 4a7.1 7.1 0 0 0 10.6 10.6z"
-            fill="currentColor"
-          />
-        </svg>
-      )}
-    </button>
-  );
-};
+export const SunIcon: React.FC = () => (
+  <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" strokeWidth="2" />
+    <path
+      d="M12 2.5v2.6M12 18.9v2.6M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12h2.6M18.9 12h2.6M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+    />
+  </svg>
+);
+
+export const MoonIcon: React.FC = () => (
+  <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+    <path d="M20 14.6A8.6 8.6 0 1 1 9.4 4a7.1 7.1 0 0 0 10.6 10.6z" fill="currentColor" />
+  </svg>
+);
 
 export const ConfirmDialog: React.FC<{
   message: string | null;

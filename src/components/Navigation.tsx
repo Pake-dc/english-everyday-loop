@@ -1,5 +1,6 @@
-import { useEffect, useRef } from 'react';
-import { FontSizeControl, ThemeToggle } from './Icons';
+import { useEffect, useRef, useState } from 'react';
+import { FONT_LABELS, FONT_STEPS, MoonIcon, SunIcon, useFontSizeIndex } from './Icons';
+import { isDark, toggleTheme } from '../theme';
 
 const paths = {
   knowledge: 'M12 6C9 3 5 3 2 4V19C5 18 9 18 12 21C15 18 19 18 22 19V4C19 3 15 3 12 6ZM12 6V21',
@@ -23,6 +24,8 @@ const paths = {
   info: 'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12ZM12 11V16M12 7.5V8',
   play: 'M6 3L20 12L6 21Z',
   stop: 'M5 5H19V19H5Z',
+  settings: 'M12 15A3 3 0 1 0 12 9A3 3 0 1 0 12 15Z'
+    + 'M19.4 15A1.65 1.65 0 0 0 19.73 16.82L19.79 16.88A2 2 0 1 1 16.96 19.71L16.9 19.65A1.65 1.65 0 0 0 15.08 19.32A1.65 1.65 0 0 0 14.08 20.83V21A2 2 0 1 1 10.08 21V20.91A1.65 1.65 0 0 0 9.08 19.4A1.65 1.65 0 0 0 7.26 19.73L7.2 19.79A2 2 0 1 1 4.37 16.96L4.43 16.9A1.65 1.65 0 0 0 4.76 15.08A1.65 1.65 0 0 0 3.25 14.08H3A2 2 0 1 1 3 10.08H3.09A1.65 1.65 0 0 0 4.6 9.08A1.65 1.65 0 0 0 4.27 7.26L4.21 7.2A2 2 0 1 1 7.04 4.37L7.1 4.43A1.65 1.65 0 0 0 8.92 4.76A1.65 1.65 0 0 0 9.92 3.25V3A2 2 0 1 1 13.92 3V3.09A1.65 1.65 0 0 0 14.92 4.6A1.65 1.65 0 0 0 16.74 4.27L16.8 4.21A2 2 0 1 1 19.63 7.04L19.57 7.1A1.65 1.65 0 0 0 19.24 8.92A1.65 1.65 0 0 0 20.75 9.92H21A2 2 0 1 1 21 13.92H20.91A1.65 1.65 0 0 0 19.4 14.92Z',
 };
 
 export function Icon({ name, size = 20 }: { name: keyof typeof paths; size?: number }) {
@@ -47,9 +50,21 @@ export function examRoot(exam: Exam) {
   return exam === 'Aptis' ? './' : '../';
 }
 
-export function ExamSwitch({ exam }: { exam: Exam }) {
+function CheckIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+      <path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+/** Menu cài đặt gộp chung: chọn hệ thi, cỡ chữ, giao diện sáng/tối — 1 icon duy nhất trên header. */
+export function SettingsMenu({ exam }: { exam: Exam }) {
   const details = useRef<HTMLDetailsElement>(null);
   const summary = useRef<HTMLElement>(null);
+  const [fontIdx, setFontIdx] = useFontSizeIndex();
+  const [dark, setDark] = useState(isDark);
+
   useEffect(() => {
     const closeOutside = (event: PointerEvent) => {
       if (!details.current?.contains(event.target as Node)) details.current?.removeAttribute('open');
@@ -59,27 +74,51 @@ export function ExamSwitch({ exam }: { exam: Exam }) {
   }, []);
 
   return (
-    <details ref={details} className="exam-switch" onKeyDown={(event) => {
+    <details ref={details} className="settings-menu" onKeyDown={(event) => {
       if (event.key === 'Escape' && details.current?.open) {
         details.current.open = false;
         summary.current?.focus();
       }
     }}>
-      <summary ref={summary} aria-label={`Chọn hệ thi · ${exam}`}>
-        {exam} <Icon name="down" size={15} />
+      <summary ref={summary} aria-label="Cài đặt" title="Cài đặt">
+        <Icon name="settings" size={19} />
       </summary>
-      <nav aria-label="Các hệ thi" className="exam-options">
-        {EXAMS.map(({ label, path }) => (
-          <a key={label} href={examRoot(exam) + path} aria-current={label === exam ? 'page' : undefined}
-            onClick={label === exam ? (event) => {
-              event.preventDefault();
-              details.current?.removeAttribute('open');
-              summary.current?.focus();
-            } : undefined}>
-            {label}
-          </a>
-        ))}
-      </nav>
+      <div className="settings-panel">
+        <p className="settings-label">Hệ thi</p>
+        <nav aria-label="Các hệ thi" className="settings-group">
+          {EXAMS.map(({ label, path }) => (
+            <a key={label} href={examRoot(exam) + path} aria-current={label === exam ? 'page' : undefined}
+              onClick={label === exam ? (event) => {
+                event.preventDefault();
+                details.current?.removeAttribute('open');
+                summary.current?.focus();
+              } : undefined}>
+              <span>{label}</span>
+              {label === exam ? <CheckIcon /> : null}
+            </a>
+          ))}
+        </nav>
+        <p className="settings-label">Cỡ chữ</p>
+        <div className="settings-group" role="group" aria-label="Chọn cỡ chữ">
+          {FONT_STEPS.map((px, i) => (
+            <button key={px} type="button" aria-pressed={i === fontIdx} onClick={() => setFontIdx(i)}>
+              <span>A{i > 0 ? '+'.repeat(i) : ''} · {FONT_LABELS[i]}</span>
+              {i === fontIdx ? <CheckIcon /> : null}
+            </button>
+          ))}
+        </div>
+        <p className="settings-label">Giao diện</p>
+        <div className="settings-group" role="group" aria-label="Chọn giao diện">
+          <button type="button" aria-pressed={!dark} onClick={() => dark && setDark(toggleTheme())}>
+            <span><SunIcon /> Sáng</span>
+            {!dark ? <CheckIcon /> : null}
+          </button>
+          <button type="button" aria-pressed={dark} onClick={() => !dark && setDark(toggleTheme())}>
+            <span><MoonIcon /> Tối</span>
+            {dark ? <CheckIcon /> : null}
+          </button>
+        </div>
+      </div>
     </details>
   );
 }
@@ -117,11 +156,7 @@ export function AppHeader({ exam, tab, onNavigate }: { exam: Exam; tab: Tab; onN
             ))}
           </nav>
         )}
-        <ExamSwitch exam={exam} />
-        <div className="headerUtils">
-          <FontSizeControl />
-          <ThemeToggle />
-        </div>
+        <SettingsMenu exam={exam} />
       </div>
     </header>
   );
