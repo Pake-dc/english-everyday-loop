@@ -4,8 +4,8 @@
   "description": "Luyện tiếng Anh theo kỹ năng và thi thử có tính giờ",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f5f7fb",
-  "theme_color": "#2f63d6",
+  "background_color": "#faf9fe",
+  "theme_color": "#7550c6",
   "icons": [
     {
       "src": "./icon-180.png",

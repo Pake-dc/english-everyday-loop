@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { SKILL_LIST, partsOf } from '../data';
 import type { PartCode, SkillCode } from '../types';
-import { SkillArt } from './SkillArt';
+import bunny from '../bunny.webp';
 import { Icon } from './Navigation';
-import fox from '../reading-fox.webp';
+
 
 const english: Record<SkillCode, string> = {
   r: 'Reading', l: 'Listening', w: 'Writing', s: 'Speaking', g: 'Grammar', v: 'Vocabulary',
@@ -12,25 +12,20 @@ const english: Record<SkillCode, string> = {
 export function DailyBanner({ onStart }: { onStart: () => void }) {
   return (
     <section className="daily-banner">
-      <svg className="scenery" aria-hidden="true" viewBox="0 0 1100 300" preserveAspectRatio="none">
-        <path fill="currentColor" opacity=".4" d="M330 300Q498 287 576 168T830 94T1100 0V300Z" />
-        <path fill="currentColor" opacity=".55" d="M234 300Q445 286 549 227T819 168Q944 185 1100 69V300Z" />
-        <path fill="#fff" opacity=".48" d="M880 300Q1024 268 1100 194V300ZM367 300Q509 275 655 287T907 300Z" />
-        <path fill="#fff" opacity=".8" d="M992 70Q990 58 1008 58C1011 28 1050 26 1055 52Q1081 48 1081 70ZM514 196Q514 186 525 186C528 166 554 165 557 185Q573 179 577 196Z" />
-      </svg>
-      <svg className="plane" viewBox="0 0 170 112" fill="none" aria-hidden="true">
-        <path d="M2 104C73 102 115 57 74 55C44 54 66 107 129 39" stroke="currentColor" strokeWidth="2" strokeDasharray="5 6" strokeLinecap="round"/>
-        <path d="M106 23L167 3L143 49L131 31Z" fill="white"/>
-        <path d="M125 29L167 3L132 33L125 42Z" fill="#7297f3"/><path d="M125 42L132 33L136 39Z" fill="#5375cf"/>
-      </svg>
-      <img className="fox" src={fox} alt="" fetchPriority="high" />
-      <div className="banner-copy">
-        <div className="daily-label"><Icon name="sparkles" size={18}/>Gợi ý hôm nay</div>
-        <h1>Từ vựng <span>mỗi ngày</span></h1>
-        <p className="wide-copy">Luyện 30 hoặc 50 câu trắc nghiệm theo chiều Anh → Việt hoặc Việt → Anh.</p>
-        <p className="compact-copy">30 hoặc 50 câu hỏi.<br/>Tự chọn chiều dịch.</p>
-        <button type="button" className="btn cta" onClick={onStart}>Học ngay <Icon name="arrow" /></button>
+      <div className="bunny-sky" aria-hidden="true">
+        <svg viewBox="0 0 920 140" preserveAspectRatio="none" className="clouds">
+          <path fill="currentColor" opacity=".55" d="M0 54 Q32 38 47 86 Q84 71 117 113 Q147 58 182 95 Q203 58 225 98 Q264 93 277 140 H0ZM480 140 Q516 81 555 115 Q592 53 652 110 Q685 79 730 119 Q760 85 818 99 Q854 58 878 76 Q887 41 920 51 V140Z"/>
+          <path fill="currentColor" d="M0 87 Q35 66 66 113 Q117 86 140 115 Q166 89 192 121 Q224 117 233 140 H0ZM573 140 Q607 100 635 130 Q671 71 718 123 Q747 99 776 122 Q808 74 864 103 Q891 71 920 87V140Z"/>
+        </svg>
+        <i/><i/><i/><i/><i/>
+        <svg className="sky-heart" viewBox="0 0 24 22" fill="currentColor"><path d="M12 5C3-6-5 6 4 14L12 21L20 14C29 6 21-6 12 5Z"/></svg>
       </div>
+      <img className="daily-bunny" src={bunny} width="116" height="116" alt="" fetchPriority="high"/>
+      <div className="banner-copy">
+        <h1>Từ vựng mỗi ngày</h1>
+        <p>30 hoặc 50 câu <span>·</span> Anh – Việt</p>
+      </div>
+      <button type="button" className="btn cta" onClick={onStart}><Icon name="play" size={15}/>Học ngay</button>
     </section>
   );
 }
@@ -43,13 +38,13 @@ export function SkillTile({ skill, label, detail, onChoose }: {
 }) {
   return (
     <button type="button" className={`skillTile ${skill}`} onClick={onChoose}>
-      <SkillArt k={skill} />
+      <span className="art" aria-hidden="true"><i/><i/></span>
       <span className="skill-copy">
         <strong>{label}</strong>
         <span lang="en">{english[skill]}</span>
         <small><Icon name="layers" size={15} />{detail}</small>
       </span>
-      <span className="tile-arrow"><Icon name="arrow" size={18} /></span>
+
     </button>
   );
 }

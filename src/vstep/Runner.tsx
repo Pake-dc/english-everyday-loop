@@ -1,3 +1,4 @@
+import { study } from '../activity';
 import { useEffect, useEffectEvent, useState } from 'react';
 import { PageHeader } from '../components/Navigation';
 import { SKILL_NAME } from './data';
@@ -65,7 +66,7 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
     if (qid) requestAnimationFrame(() => document.getElementById(`q-${qid}`)?.scrollIntoView({ block: 'center' }));
     else window.scrollTo(0, 0);
   };
-  const pick = (id: string, i: number) => onChange((s) => ({ ...s, answers: { ...s.answers, [id]: i } }));
+  const pick = (id: string, i: number) => { study(); onChange((s) => ({ ...s, answers: { ...s.answers, [id]: i } })); };
   const flag = (id: string) => onChange((s) => ({ ...s, flags: { ...s.flags, [id]: !s.flags[id] } }));
   const qprops = { start, answers: session.answers, show, onPick: pick, ...(exam ? { flags: session.flags, onFlag: flag } : {}) };
 
@@ -81,6 +82,7 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
   ].filter(Boolean).join(' ');
 
   const check = () => {
+    study();
     onChange((s) => ({ ...s, checked: { ...s.checked, [unit.id]: true } }));
     setView('qs');
   };
@@ -136,7 +138,7 @@ export function Runner({ session, catalog, onChange, onFinish, onExit }: {
         {unit.kind === 'write' && (
           <>
             <WritingBox task={unit} value={session.texts[unit.id] || ''} review={show}
-              onChange={(v) => onChange((s) => ({ ...s, texts: { ...s.texts, [unit.id]: v } }))} />
+              onChange={(v) => { study(); onChange((s) => ({ ...s, texts: { ...s.texts, [unit.id]: v } })); }} />
           </>
         )}
         {unit.kind === 'speak' && <SpeakingBox task={unit} recKey={`${session.id}_${unit.id}`} review={show} />}

@@ -1,3 +1,4 @@
+import { study } from '../activity';
 import React, { useEffect, useState } from 'react';
 import { audioCtrl, mmss } from '../audio';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
@@ -56,6 +57,7 @@ export const Runner: React.FC<{
   }, [run.s, run.end, run.t0, run.tAll]);
 
   const updateItem = (patch: Partial<typeof it>) => {
+    if (patch.a || patch.placed || patch.checked || patch.plays) study();
     const nextSecs = run.secs.map((s, si) =>
       si !== run.s
         ? s

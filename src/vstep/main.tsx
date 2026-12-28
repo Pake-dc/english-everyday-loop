@@ -9,6 +9,8 @@ import '../dashboard.css';
 import './vstep.css';
 import { App } from './App';
 
+import '../bunny.css';
+
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('../sw.js').catch(() => {});

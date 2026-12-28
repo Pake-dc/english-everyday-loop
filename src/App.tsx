@@ -5,7 +5,7 @@ import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
 import { DailyBanner, SkillGrid } from './components/Dashboard';
 import { GrammarTheory } from './components/GrammarTheory';
-import { AppHeader, Icon, PageHeader, type Tab } from './components/Navigation';
+import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Navigation';
 import { TopicList, defaultSize, mixSizes, searchKey } from './components/TopicList';
 import { VocabLearn } from './components/VocabLearn';
 import {
@@ -650,7 +650,7 @@ export const App: React.FC = () => {
             if (partsOf(PART_META[part].k).length === 1) setSk(null);
             window.scrollTo(0, 0);
           }} />
-          <TopicList part={part} topics={visibleTopics} done={state.done}
+          <section className="topics"><TopicList part={part} topics={visibleTopics} done={state.done}
             loading={loading} error={errMsg} onRetry={() => setRetry((v) => v + 1)}
             query={query} setQuery={setQuery} level={level} setLevel={setLevel}
             onMix={() => {
@@ -660,7 +660,7 @@ export const App: React.FC = () => {
             onSelect={(x) => {
               topicScroll.current = window.scrollY;
               startTopicSession(x);
-            }} />
+            }} /></section>
         </>
       );
     }
@@ -671,8 +671,8 @@ export const App: React.FC = () => {
       return (
         <>
           <PageHeader title={`Luyện kỹ năng ${skill.n}`} onBack={() => { setSk(null); window.scrollTo(0, 0); }} />
-          <div className="part-intro">
-            <SkillIcon k={skill.k} color={skill.c} />
+          <div className={`part-intro skillTile ${skill.k}`}>
+            <span className="art" aria-hidden="true" />
             <div><b>{skill.d}</b><p className="m">Chọn một trong {ps.length} phần để bắt đầu.</p></div>
           </div>
           {ps.map((t, i) => (
@@ -751,7 +751,7 @@ export const App: React.FC = () => {
           </div>
           {errMsg ? <div className="card m">{errMsg}</div> : null}
           <button type="button" className="btn" disabled={loading || !mockMix || mockMix.missing > 0} onClick={() => startMock(m)}>
-            {loading ? 'Đang tải đề…' : 'Bắt đầu thi'} <Icon name="arrow" />
+            {loading ? 'Đang tải đề…' : 'Bắt đầu thi'} 
           </button>
           <p className="m">Mỗi phần có đồng hồ riêng. Bạn có thể xem lại câu đã qua trong cùng phần nhưng không thể sửa. {m.id === 'short' ? 'Phần Viết cần nhập điểm bên ngoài.' : 'Phần Viết và Nói cần nhập điểm bên ngoài.'}</p>
           <h2>Các phần thi</h2>
@@ -819,7 +819,7 @@ export const App: React.FC = () => {
     const rawAutoLast = last ? autoScore(last) : [0, 0];
     return (
       <>
-        <h1 style={{ marginBottom: 14 }}>CEFR Level</h1>
+        <h1 style={{ marginBottom: 14 }}>Kết quả · CEFR</h1>
         {last && isQuickLast ? (
           <>
             <div className="hero row">
@@ -874,7 +874,7 @@ export const App: React.FC = () => {
             <span className="exam-icon"><Icon name="full" size={34} /></span>
             <h2>Chưa có kết quả thi thử</h2>
             <p className="m">Làm bài thi thử để xem điểm và theo dõi tiến bộ. Bài luyện theo kỹ năng được lưu riêng.</p>
-            <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn bài thi <Icon name="arrow" /></button>
+            <button type="button" className="btn" onClick={() => goTab('mock')}>Chọn bài thi </button>
           </div>
         ) : (
           <button className="card" type="button" onClick={() => openHistory(last)}>
@@ -982,8 +982,8 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <AppHeader exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
-      <main id="app" className={dashboard ? 'dashboard' : undefined}>
+      <AppHeader focus={!!run && !run.done} exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
+      <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
         {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
         {vocabLearnOpen ? (
           <VocabLearn onClose={() => goTab('home')} />
@@ -1028,6 +1028,7 @@ export const App: React.FC = () => {
         ) : (
           renderResults()
         )}
+        {dashboard && <Week />}
       </main>
 
       <ConfirmDialog

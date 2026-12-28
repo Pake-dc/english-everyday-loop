@@ -1,6 +1,4 @@
 /* Phần bổ sung cho VSTEP; màu và thành phần cơ bản dùng chung styles.css của Aptis. */
-:root { --brand: #0f766e; --accent: #0f766e; --soft: #e3f4f2; --softink: #0b5f59; --brand-l: #168b81; --brand-d: #0b5f59; }
-html.dark { --accent: #6fd6cb; --soft: #173f43; --softink: #9be6dd; }
 .block { display: block; }
 #app .para { margin-bottom: .8rem; }
 .card ul, .reveal ul { padding-left: 1.2rem; margin: .4rem 0 .8rem; }
@@ -30,7 +28,7 @@ a.btn { text-decoration: none; }
 .passage h2 { margin-top: 0; }
 .readSwitch { margin-bottom: .75rem; }
 .split.show-text .pane-qs, .split.show-qs .pane-text { display: none; }
-@media (min-width: 900px) {
+@media (min-width: 760px) {
   .readSwitch { display: none; }
   .split, .split.show-text, .split.show-qs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
   .split .pane-text, .split .pane-qs { display: block !important; max-height: 72vh; overflow: auto; padding-right: .3rem; }

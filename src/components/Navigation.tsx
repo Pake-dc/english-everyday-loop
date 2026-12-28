@@ -1,8 +1,11 @@
+import { activeDays, dayId } from '../activity';
 import { useEffect, useRef, useState } from 'react';
 import { FONT_LABELS, FONT_STEPS, MoonIcon, SunIcon, useFontSizeIndex } from './Icons';
 import { isDark, toggleTheme } from '../theme';
 
 const paths = {
+  calendar: 'M5 5H19Q21 5 21 7V19Q21 21 19 21H5Q3 21 3 19V7Q3 5 5 5ZM7 3V7M17 3V7M3 10H21M8 15H9M14 15H15',
+  leaf: 'M4 18C0 4 15 8 21 2C22 14 16 23 4 18ZM2 22L14 10',
   knowledge: 'M12 6C9 3 5 3 2 4V19C5 18 9 18 12 21C15 18 19 18 22 19V4C19 3 15 3 12 6ZM12 6V21',
   down: 'M6 9L12 15L18 9',
   home: 'M3 4Q3 3 4 3H9Q10 3 10 4V9Q10 10 9 10H4Q3 10 3 9ZM14 4Q14 3 15 3H20Q21 3 21 4V9Q21 10 20 10H15Q14 10 14 9ZM3 15Q3 14 4 14H9Q10 14 10 15V20Q10 21 9 21H4Q3 21 3 20ZM14 15Q14 14 15 14H20Q21 14 21 15V20Q21 21 20 21H15Q14 21 14 20Z',
@@ -37,6 +40,18 @@ export function Icon({ name, size = 20 }: { name: keyof typeof paths; size?: num
   );
 }
 
+/** Biểu tượng hai tông màu cho thanh bên và thanh tab. */
+function TabArt({name}: {name: Tab}) {
+  const paths = {
+    home: <><path fill="#ba9df7" d="M3 14Q1 12 4 10L12 3Q14 1.5 16 3L24 10Q27 12 25 14L24 15V22Q24 25 21 25H7Q4 25 4 22V15Z"/><path fill="#fff5fc" d="M14 21C6 16 11 12 14 15C17 12 22 16 14 21Z"/></>,
+    knowledge: <><path fill="#88c7fd" d="M2 7Q2 5 5 5Q10 5 14 8Q18 5 23 5Q26 5 26 7V22Q26 23 24 23Q18 22 14 25Q9 22 4 23Q2 23 2 22Z"/><path d="M14 8V24M6 11L10 12M6 15L10 16M18 12L22 11"/><path d="M19 5V14L21 12L23 13V5" fill="#ffe193"/></>,
+    mock: <><rect x="5" y="5" width="18" height="20" rx="4" fill="#ffbab8"/><rect x="10" y="2" width="8" height="6" rx="2" fill="#fff2c3"/><path d="M10 13L12 15L17 11M10 20H18"/></>,
+    res: <><path d="M7 5H3Q2 14 10 14M21 5H25Q26 14 18 14M14 17V23M9 24H19"/><path fill="#ffcf61" d="M7 4H21V10Q21 18 14 18Q7 18 7 10Z"/><path stroke="none" fill="#fff9e8" d="M14 6L15.4 9L19 9.5L16.5 12L17 15L14 13.5L11 15L11.5 12L9 9.5L12.5 9Z"/></>,
+  };
+  return <svg className="tab-art" viewBox="0 0 28 28" width="25" height="25" stroke="currentColor"
+    strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.65" fill="none" aria-hidden="true">{paths[name]}</svg>;
+}
+
 export type Tab = 'knowledge' | 'home' | 'mock' | 'res';
 
 const EXAMS = [
@@ -58,12 +73,12 @@ function CheckIcon() {
   );
 }
 
-/** Menu cài đặt gộp chung: chọn hệ thi, cỡ chữ, giao diện sáng/tối — 1 icon duy nhất trên header. */
-export function SettingsMenu({ exam }: { exam: Exam }) {
+/** Cỡ chữ và chế độ hiển thị. */
+function SettingsMenu({ dark, toggle }: { dark: boolean; toggle: () => void }) {
   const details = useRef<HTMLDetailsElement>(null);
   const summary = useRef<HTMLElement>(null);
   const [fontIdx, setFontIdx] = useFontSizeIndex();
-  const [dark, setDark] = useState(isDark);
+
 
   useEffect(() => {
     const closeOutside = (event: PointerEvent) => {
@@ -84,20 +99,6 @@ export function SettingsMenu({ exam }: { exam: Exam }) {
         <Icon name="settings" size={19} />
       </summary>
       <div className="settings-panel">
-        <p className="settings-label">Hệ thi</p>
-        <nav aria-label="Các hệ thi" className="settings-group">
-          {EXAMS.map(({ label, path }) => (
-            <a key={label} href={examRoot(exam) + path} aria-current={label === exam ? 'page' : undefined}
-              onClick={label === exam ? (event) => {
-                event.preventDefault();
-                details.current?.removeAttribute('open');
-                summary.current?.focus();
-              } : undefined}>
-              <span>{label}</span>
-              {label === exam ? <CheckIcon /> : null}
-            </a>
-          ))}
-        </nav>
         <p className="settings-label">Cỡ chữ</p>
         <div className="settings-group" role="group" aria-label="Chọn cỡ chữ">
           {FONT_STEPS.map((px, i) => (
@@ -109,11 +110,11 @@ export function SettingsMenu({ exam }: { exam: Exam }) {
         </div>
         <p className="settings-label">Giao diện</p>
         <div className="settings-group" role="group" aria-label="Chọn giao diện">
-          <button type="button" aria-pressed={!dark} onClick={() => dark && setDark(toggleTheme())}>
+          <button type="button" aria-pressed={!dark} onClick={() => dark && toggle()}>
             <span><SunIcon /> Sáng</span>
             {!dark ? <CheckIcon /> : null}
           </button>
-          <button type="button" aria-pressed={dark} onClick={() => !dark && setDark(toggleTheme())}>
+          <button type="button" aria-pressed={dark} onClick={() => !dark && toggle()}>
             <span><MoonIcon /> Tối</span>
             {dark ? <CheckIcon /> : null}
           </button>
@@ -126,8 +127,8 @@ export function SettingsMenu({ exam }: { exam: Exam }) {
 export function AppBrand({ exam, onHome }: { exam: Exam; onHome?: () => void }) {
   const logo = (
     <>
-      <img src={`${examRoot(exam)}book.svg`} width="42" height="42" alt="" />
-      <span className="brand-label">English Everyday</span>
+      <img src={`${examRoot(exam)}icon-180.png`} width="42" height="42" alt="" />
+      <span className="brand-label">English <em>Everyday</em></span>
     </>
   );
   return onHome ? (
@@ -137,29 +138,75 @@ export function AppBrand({ exam, onHome }: { exam: Exam; onHome?: () => void }) 
   ) : <div className="brand">{logo}</div>;
 }
 
-export function AppHeader({ exam, tab, onNavigate }: { exam: Exam; tab: Tab; onNavigate?: (id: Tab) => void }) {
+export function Week({date = new Date()}: {date?: Date}) {
+  const [days, setDays] = useState(activeDays);
+  useEffect(() => {
+    const read = () => setDays(activeDays());
+    window.addEventListener('ee-study', read);
+    window.addEventListener('storage', read);
+    return () => {
+      window.removeEventListener('ee-study', read);
+      window.removeEventListener('storage', read);
+    };
+  }, []);
+  const week = Array.from({length: 7}, (_, i) => {
+    const d = new Date(date);
+    d.setDate(date.getDate() - (date.getDay() + 6) % 7 + i);
+    return { id: dayId(d), name: i === 6 ? 'CN' : 'T' + (i + 2), done: days.includes(dayId(d)) };
+  });
+  const n = week.filter(x => x.done).length;
+  return <aside className="week" aria-label="Số ngày luyện tập trên thiết bị này">
+    <div className="week-title"><Icon name="sparkles" size={18}/>Tuần này</div>
+    <div className="days">{week.map(d =>
+      <span key={d.id} aria-current={d.id === dayId(date) ? 'date' : undefined}
+        title={d.done ? 'Đã luyện tập' : d.id} className={d.done ? 'studied' : ''}>
+        {d.name}<i>{d.done ? <CheckIcon/> : ''}</i>
+      </span>)}</div>
+    <p>Đã luyện tập <b>{n}/7 ngày</b></p>
+  </aside>;
+}
+
+export function AppHeader({ exam, tab, onNavigate, focus }: {
+  exam: Exam; tab: Tab; onNavigate?: (id: Tab) => void; focus?: boolean;
+}) {
+  const [dark, setDark] = useState(isDark);
+  const toggle = () => setDark(toggleTheme());
+  const [date, setDate] = useState(() => new Date());
+  useEffect(() => {
+    const id = setInterval(() => setDate(new Date()), 60000);
+    return () => clearInterval(id);
+  }, []);
   const tabs = [
-    ['knowledge', 'Kiến thức'], ['home', 'Luyện tập'], ['mock', 'Thi thử'],
-    ['res', exam === 'Aptis' ? 'CEFR Level' : 'Bậc'],
+    ['home', 'Luyện tập'], ['knowledge', 'Kiến thức'], ['mock', 'Thi thử'], ['res', 'Kết quả'],
   ] as const;
-  return (
-    <header className="site-header">
-      <div className="shell">
-        <AppBrand exam={exam} onHome={onNavigate && (() => onNavigate('home'))} />
-        {onNavigate && (
-          <nav className="main-nav" aria-label="Điều hướng chính">
-            {tabs.map(([id, label]) => (
-              <button key={id} type="button" aria-current={tab === id ? 'page' : undefined}
-                onClick={() => onNavigate(id)}>
-                <Icon name={id} size={21} /> {label}
-              </button>
-            ))}
-          </nav>
-        )}
-        <SettingsMenu exam={exam} />
-      </div>
-    </header>
-  );
+  const brand = <AppBrand exam={exam} onHome={onNavigate && (() => onNavigate('home'))} />;
+  return <header className={focus ? 'site-header focus' : 'site-header'}>
+    <div className="rail">
+      {brand}
+      {!focus && <nav className="exam-pick" aria-label="Chọn kỳ thi">
+        {EXAMS.map(({label,path}) => <a key={label} href={examRoot(exam) + path}
+          aria-current={exam === label ? 'page' : undefined}
+          onClick={exam === label ? e => e.preventDefault() : undefined}>{label}</a>)}
+      </nav>}
+      {onNavigate && <nav className="main-nav" aria-label="Điều hướng chính">
+        {tabs.map(([id, label]) => (
+          <button key={id} type="button" aria-current={tab === id ? 'page' : undefined}
+            onClick={() => onNavigate(id)}>
+            <TabArt name={id} /> {label}
+          </button>
+        ))}
+      </nav>}
+      <Week date={date}/>
+    </div>
+    <div className="shell">
+      <strong className="page-label">{tabs.find(([id]) => id === tab)?.[1]}</strong>
+      <span className="date"><Icon name="calendar" size={18}/>{date.toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'})}</span>
+      <button className="night" type="button" aria-label={dark ? 'Chế độ sáng' : 'Chế độ tối'} onClick={toggle}>
+        {dark ? <SunIcon/> : <MoonIcon/>}
+      </button>
+      <SettingsMenu dark={dark} toggle={toggle} />
+    </div>
+  </header>;
 }
 
 export function PageHeader({ title, onBack, backDisabled }: {

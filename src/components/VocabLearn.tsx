@@ -1,5 +1,6 @@
+import { study } from '../activity';
 import React, { useEffect, useMemo, useState } from 'react';
-import { PageHeader, Icon, examRoot, type Exam } from './Navigation';
+import { PageHeader, examRoot, type Exam } from './Navigation';
 import { ConfirmDialog } from './Icons';
 import { searchKey } from './TopicList';
 import { loadVocabLearn, loadVocabSynonymLinks, norm, shuf } from '../data';
@@ -316,7 +317,7 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onC
         </section>
         {saved && <button type="button" className="btn" onClick={resume}>
           Học tiếp câu {saved.qi + 1}/{saved.questions.length} · {saved.dir === 'enVi' ? 'Anh → Việt' : 'Việt → Anh'}
-          <Icon name="arrow" />
+          
         </button>}
         <h2>Chọn chiều dịch</h2>
         <div className="seg" aria-label="Chiều dịch">
@@ -335,7 +336,7 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onC
                 <b>{size} câu</b>
                 <div className="m">Trắc nghiệm</div>
               </span>
-              <Icon name="arrow" />
+              
             </button>
           ))}
         </div>
@@ -393,7 +394,7 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onC
               type="button"
               className={`opt ${cls}`}
               disabled={picked !== null}
-              onClick={() => answer(i)}
+              onClick={() => { study(); answer(i); }}
             >
               <span className="ltr">{'ABCDEF'[i]}</span>
               <span className="tx">{label}</span>
