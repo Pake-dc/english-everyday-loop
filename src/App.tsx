@@ -9,6 +9,7 @@ import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Naviga
 import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
 import { buildDevilDays, clusterById, clusterTopics, cumulativeBankIds, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type DevilDay, type GrammarLevel } from './grammarCatalog';
 import { DevilRoadmap } from './components/DevilRoadmap';
+import { decodeSyncCode, type DecodedSync } from './sync';
 import {
   addSeenIds,
   devilTaskPart,
@@ -18,6 +19,7 @@ import {
   seenIdsFor,
   DEVIL_MIX_RATIO,
   DEVIL_PASS_RATIO,
+  DEVIL_VOCAB_MIN_NEW,
   type DevilSkill,
 } from './devil';
 import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
@@ -117,6 +119,9 @@ export const App: React.FC = () => {
   // bình thường từ trang chủ (không liên quan Lộ trình).
   const [devilVocabDay, setDevilVocabDay] = useState<number | null>(null);
   const vocabLearnedBeforeRef = useRef(0);
+  // Link đồng bộ Lộ trình từ thiết bị khác (?sync=...) — hỏi xác nhận trước khi ghi đè,
+  // vì sẽ thay toàn bộ tiến độ hiện tại trên máy này.
+  const [pendingSync, setPendingSync] = useState<DecodedSync | null>(null);
   const [loading, setLoading] = useState(false);
   // Bỏ qua kết quả tải chậm nếu người dùng đã sang màn khác.
   const requestId = useRef(0);
@@ -166,6 +171,14 @@ export const App: React.FC = () => {
       .then((counts) => { if (active) setPartCounts(counts); })
       .catch(() => { if (active) setPartCounts({}); });
     return () => { active = false; };
+  }, []);
+
+  useEffect(() => {
+    const raw = new URLSearchParams(window.location.search).get('sync');
+    if (!raw) return;
+    const decoded = decodeSyncCode(raw);
+    window.history.replaceState(null, '', window.location.pathname);
+    if (decoded) setPendingSync(decoded);
   }, []);
 
   useEffect(() => {
@@ -894,10 +907,10 @@ export const App: React.FC = () => {
         }} />
         <section className="app-utils">
           <button type="button" className="card util-row" onClick={() => { setDevilOpen(true); window.scrollTo(0, 0); }}>
-            <span aria-hidden="true">🔥</span>
+            <span aria-hidden="true">🐾</span>
             <span className="grow">
-              <b>Lộ trình ma quỷ</b>
-              <div className="m">A1 → B2 trong 20 bước · lý thuyết + bài tập</div>
+              <b>Lộ trình</b>
+              <div className="m">A2 → B2 theo 7/15/30 ngày · lý thuyết + bài tập</div>
             </span>
             <Icon name="chevron" />
           </button>
@@ -1205,6 +1218,11 @@ export const App: React.FC = () => {
           />
         ) : vocabLearnOpen ? (
           <VocabLearn
+            goalHint={
+              devilVocabDay != null
+                ? `Lộ trình — Bước ${devilVocabDay}: đánh dấu "Đã thuộc" ít nhất ${DEVIL_VOCAB_MIN_NEW} từ/cụm mới trong lượt này để qua bước.`
+                : undefined
+            }
             onClose={() => {
               setVocabLearnOpen(false);
               const day = devilVocabDay;
@@ -1216,7 +1234,7 @@ export const App: React.FC = () => {
               try {
                 const raw = JSON.parse(localStorage.getItem('aptis_vocab_learn_v1') ?? 'null') as { learned?: unknown } | null;
                 const learnedNow = Array.isArray(raw?.learned) ? raw!.learned!.length : 0;
-                if (learnedNow > vocabLearnedBeforeRef.current) {
+                if (learnedNow - vocabLearnedBeforeRef.current >= DEVIL_VOCAB_MIN_NEW) {
                   let progress = loadDevilProgress();
                   progress = recordDevilTaskResult(progress, day, 'v', true);
                   saveDevilProgress(progress);
@@ -1324,6 +1342,22 @@ export const App: React.FC = () => {
         onConfirm={() => {
           setConfirmClearHist(false);
           updateState((prev) => ({ ...prev, hist: [] }));
+        }}
+      />
+      <ConfirmDialog
+        message={
+          pendingSync
+            ? `Đồng bộ tiến độ Lộ trình từ thiết bị khác (tạo lúc ${new Date(pendingSync.createdAt).toLocaleString('vi-VN')})? Việc này sẽ ghi đè tiến độ Lộ trình hiện tại trên máy này.`
+            : null
+        }
+        danger
+        onCancel={() => setPendingSync(null)}
+        onConfirm={() => {
+          if (!pendingSync) return;
+          saveDevilProgress(pendingSync.progress);
+          setPendingSync(null);
+          setDevilOpen(true);
+          setDevilReturnDay(null);
         }}
       />
     </>

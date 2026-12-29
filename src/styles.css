@@ -1115,6 +1115,28 @@ input[type="range"]:enabled { min-height: 44px; }
 .devil-theory-entry .grow { line-height: 1.5; }
 .devil-theory-entry .grow > * + * { margin-top: 2px; }
 
+.devil-track-row { text-align: left; width: 100%; gap: .75rem; margin-bottom: .6rem; }
+.devil-link-btn {
+  border: none; background: none; color: var(--accent); font: inherit; font-weight: 700;
+  padding: 0; text-decoration: underline; cursor: pointer;
+}
+.devil-sync-toggle { text-align: left; width: 100%; gap: .75rem; margin-bottom: .75rem; }
+.devil-sync-panel { gap: .5rem; margin-bottom: .75rem; }
+.devil-sync-qr { display: flex; justify-content: center; }
+.devil-sync-qr svg { width: 100%; max-width: 220px; height: auto; }
+.devil-sync-code {
+  width: 100%; font-family: ui-monospace, monospace; font-size: .72rem; line-height: 1.4;
+  padding: .5rem; border-radius: .6rem; border: 1px solid var(--line); background: var(--bg);
+  color: var(--ink); resize: vertical; word-break: break-all;
+}
+.devil-rest-row { gap: .6rem; align-items: center; opacity: .75; }
+.devil-day-group { display: flex; flex-direction: column; gap: .6rem; }
+.devil-day-group-title { font-weight: 800; color: var(--mute); font-size: .82rem; margin: .2rem 0 -.1rem .2rem; }
+.devil-vocab-hint {
+  background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: .6rem;
+  padding: .55rem .7rem; margin-bottom: .5rem;
+}
+
 .devil-lesson-row-v2 { gap: .5rem; padding: .6rem .9rem; }
 .devil-lesson-row-v2.on { border-color: var(--ok); }
 .devil-lesson-open { text-align: left; background: none; color: inherit; font-weight: 700; padding: 0; }

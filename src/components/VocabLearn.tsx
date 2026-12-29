@@ -149,7 +149,11 @@ function restoreQuiz(pool: VocabLearnEntry[], quiz?: SavedQuiz) {
   return { ...quiz, questions, wrongIds: migrateIds(quiz.wrongIds) };
 }
 
-export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onClose, exam = 'Aptis' }) => {
+export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?: string }> = ({
+  onClose,
+  exam = 'Aptis',
+  goalHint,
+}) => {
   const root = examRoot(exam);
   const [data, setData] = useState<VocabLearnData | null>(null);
   const [synonyms, setSynonyms] = useState<Record<string, string[]>>({});
@@ -305,6 +309,7 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam }> = ({ onC
     return (
       <>
         <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
+        {goalHint && <p className="m devil-vocab-hint">{goalHint}</p>}
         <section className="card wordbook">
           <div className="row">
             <div className="grow">
