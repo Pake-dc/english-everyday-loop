@@ -211,10 +211,10 @@ export const DevilRoadmap: React.FC<{
         >
           <i style={{ width: `${(doneCount / days.length) * 100}%` }} />
         </div>
-        <p className="m">
-          Đã xong {doneCount}/{days.length} bước · Nhịp học: {TRACK_INFO[progress.trackDays].title}{' '}
+        <p className="m devil-track-line">
+          <span>Đã xong {doneCount}/{days.length} bước · Nhịp học: {TRACK_INFO[progress.trackDays].title}</span>
           <button type="button" className="devil-link-btn" onClick={() => setPickingTrack(true)}>
-            Đổi
+            Đổi nhịp học
           </button>
         </p>
       </div>
