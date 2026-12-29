@@ -4,7 +4,7 @@ import { audioCtrl, mmss } from '../audio';
 import { PART_META, SKILL_NAMES } from '../data';
 import { answerProgress, grade } from '../scoring';
 import { secondsLeft, displayedSectionLeft } from '../timing';
-import type { RunState } from '../types';
+import type { RunState, SpeakingTopicItem } from '../types';
 import { ConfirmDialog } from './Icons';
 import { Icon } from './Navigation';
 import { QuestionBody } from './QuestionBody';
@@ -176,12 +176,14 @@ export const Runner: React.FC<{
     : undefined;
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
   const hasScore = typeof it.a.score === 'number';
-  // Mọi đề Viết/Nói (đề thi thật w1-w4/s1-4, w5/s5 luyện theo chủ đề, và cả
-  // wc1-wc4 Thư viện Club) đều dùng chung ô "Nhập điểm AI chấm" + khoá gợi ý
-  // theo điểm — nên cũng khoá nút "Tiếp theo" cho tới khi có điểm hợp lệ,
-  // tránh bấm lướt qua mà chưa thực sự viết/nói và nhờ AI chấm.
-  const isScoredTask = partKind === 'w' || partKind === 's';
-  const blockNext = isScoredTask && !hasScore && !run.mock;
+  // s5 (Nói tự luyện theo chủ đề) không có AI chấm điểm — "nộp bài" ở đây là tự xác nhận đã
+  // nói to từng câu (xem SpeakingTopicPractice), không phải hasScore như s1-s4.
+  const s5Done = it.t === 's5' && (it.d as SpeakingTopicItem).q.every((_, i) => it.a[String(i)] === 1);
+  // Mọi đề Viết/Nói còn lại (đề thi thật w1-w4/s1-4, và cả wc1-wc4 Thư viện Club) đều dùng
+  // chung ô "Nhập điểm AI chấm" + khoá gợi ý theo điểm — nên cũng khoá nút "Tiếp theo" cho
+  // tới khi có điểm hợp lệ, tránh bấm lướt qua mà chưa thực sự viết/nói và nhờ AI chấm.
+  const isScoredTask = (partKind === 'w' || partKind === 's') && it.t !== 's5';
+  const blockNext = it.t === 's5' ? !s5Done && !run.mock : isScoredTask && !hasScore && !run.mock;
 
   return (
     <>
@@ -276,7 +278,9 @@ export const Runner: React.FC<{
             ) : null}
             {blockNext ? (
               <p className="m" style={{ textAlign: 'center' }}>
-                Nhập điểm AI chấm ở trên để chuyển tiếp.
+                {it.t === 's5'
+                  ? 'Tick xác nhận đã nói to đủ các câu ở trên để chuyển tiếp.'
+                  : 'Nhập điểm AI chấm ở trên để chuyển tiếp.'}
               </p>
             ) : null}
             <button type="button" className="btn" disabled={blockNext} onClick={handleNext}>

@@ -64,12 +64,20 @@ export function answerProgress(items: RunItem[]) {
       count += 5;
       continue;
     }
+    // "score" (ô "Nhập điểm AI chấm") không phải 1 ô trả lời ở Thư viện Club (wc1-wc4, nhiều
+    // ô trả lời riêng, đếm ở nhánh "tasks" dưới) — bỏ qua "score" ở đó, nếu không bộ đếm sẽ
+    // tính thừa 1 khi vừa viết câu vừa nhập điểm (vd 1 câu + điểm = 2/5). Ở đề Viết/Nói thật
+    // (w1-4/s1-4, nhánh "else count++", không có ô trả lời nào khác) thì "score" CHÍNH LÀ
+    // dấu hiệu đã làm — vẫn tính như cũ.
+    let skipScore = false;
     if ('i' in data) count += data.i.length;
     else if ('q' in data && Array.isArray(data.q)) count += data.q.length;
     else if ('a' in data && Array.isArray(data.a)) count += data.a.length;
-    else if ('tasks' in data) count += data.tasks.length;
+    else if ('tasks' in data) { count += data.tasks.length; skipScore = true; }
     else count++;
-    answered += Object.values(item.a).filter((v) => typeof v === 'number' || v?.trim()).length;
+    answered += Object.entries(item.a).filter(
+      ([k, v]) => (!skipScore || k !== 'score') && (typeof v === 'number' || v?.trim())
+    ).length;
   }
   return { answered, count };
 }

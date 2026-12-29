@@ -280,7 +280,7 @@ export const ResultView: React.FC<{
 
       <br />
       <button type="button" className="btn" onClick={onGoResults}>
-        {isDevil ? 'Quay lại Lộ trình ma quỷ' : 'Xem CEFR Level'}
+        {isDevil ? 'Quay lại Lộ trình' : 'Xem CEFR Level'}
       </button>
     </>
   );

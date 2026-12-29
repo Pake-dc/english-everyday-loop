@@ -391,7 +391,15 @@ const SpeakingTimer: React.FC<{ prep: number; speak: number }> = ({ prep, speak 
   );
 };
 
-const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) => {
+/** Nói tự luyện theo chủ đề (không có AI chấm điểm) — "nộp bài" ở đây nghĩa là người học tự
+ * xác nhận đã luyện nói từng câu, không phải đạt điểm cụ thể. Mỗi câu có 1 checkbox riêng;
+ * Runner chỉ cho "Hoàn tất" khi đã tick đủ hết — xem `isS5Done` trong Runner.tsx. */
+const SpeakingTopicPractice: React.FC<{
+  data: SpeakingTopicItem;
+  answers: RunItem['a'];
+  onAnswer: (key: string, val: number | string | undefined) => void;
+  locked?: boolean;
+}> = ({ data, answers, onAnswer, locked }) => {
   const [questionIndex, setQuestionIndex] = useState(0);
   const [autoRead, setAutoRead] = useState(false);
   const [sampleLevel, setSampleLevel] = useState<'b1' | 'b2'>('b2');
@@ -424,6 +432,9 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
     setPlayError('');
   };
 
+  const practicedCount = data.q.filter((_, i) => answers[String(i)] === 1).length;
+  const practicedThis = answers[String(questionIndex)] === 1;
+
   return (
     <>
       <div className="card">
@@ -432,6 +443,7 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
         {data.img.map((src, idx) => (
           <img key={idx} className="pic" src={`${import.meta.env.VITE_MEDIA_ROOT || "./data/"}${src}`} alt={data.topic} />
         ))}
+        <p className="m" style={{ marginTop: 6 }}>Đã xác nhận luyện {practicedCount}/{data.q.length} câu</p>
       </div>
       <div className="seg" role="group" aria-label="Chọn câu nói">
         {data.q.map((_, index) => (
@@ -499,6 +511,15 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
           ) : null}
           <p>{sampleLevel === 'b1' && question.sampleB1 ? question.sampleB1 : question.sample}</p>
         </details>
+        <label className="row auto-read-toggle" style={{ marginTop: 10 }}>
+          <input
+            type="checkbox"
+            checked={practicedThis}
+            disabled={locked}
+            onChange={(event) => onAnswer(String(questionIndex), event.target.checked ? 1 : undefined)}
+          />
+          Tôi đã nói to câu trả lời cho câu này
+        </label>
       </div>
       <SpeakingTimer prep={0} speak={45} />
       <div className="why">
@@ -1128,7 +1149,7 @@ export const QuestionBody: React.FC<{
 
   if (t === 's5') {
     const d = it.d as SpeakingTopicItem;
-    return <SpeakingTopicPractice key={d.id} data={d} />;
+    return <SpeakingTopicPractice key={d.id} data={d} answers={it.a} onAnswer={onAnswer} locked={effRev} />;
   }
 
   const draft = { answers: it.a, onAnswer, locked: effRev };
