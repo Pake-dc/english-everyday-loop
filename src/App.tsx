@@ -9,6 +9,7 @@ import { AppHeader, Icon, PageHeader, Week, type Tab } from './components/Naviga
 import { TopicList, defaultSize, mixSizes, GRAMMAR_LEVEL_LABELS } from './components/TopicList';
 import { buildDevilDays, clusterById, clusterTopics, cumulativeBankIds, grammarClusterForBank, grammarGroups, resolveGrammarTopic, scopedGrammarPool, scopedGrammarPoolByBankIds, searchKey, type DevilDay, type GrammarLevel } from './grammarCatalog';
 import { DevilRoadmap } from './components/DevilRoadmap';
+import { SyncPanel } from './components/DevilSync';
 import { decodeSyncCode, type DecodedSync } from './sync';
 import {
   addSeenIds,
@@ -87,6 +88,9 @@ export const App: React.FC = () => {
   );
   const [devilOpen, setDevilOpen] = useState(false);
   const [devilReturnDay, setDevilReturnDay] = useState<number | null>(null);
+  // Đồng bộ thiết bị (mã/QR) — mở từ ⚙️ Cài đặt, ở ngoài mọi màn hình khác vì mang theo
+  // cả tiến độ Lộ trình lẫn điểm Thi thử, không chỉ riêng 1 trong 2.
+  const [syncOpen, setSyncOpen] = useState(false);
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
   const mockMode = state.mockMode ?? 'standard';
   const mockRatio = mockMode === 'standard' ? 100 : 0;
@@ -112,7 +116,7 @@ export const App: React.FC = () => {
   const [confirmClearHist, setConfirmClearHist] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
   const [pendingTheoryTopic, setPendingTheoryTopic] = useState<string | null>(null);
-  const [pendingTab, setPendingTab] = useState<Tab | null>(null);
+  const [pendingTab, setPendingTab] = useState<Tab | 'devil' | null>(null);
   const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
   // Bước nào của Lộ trình ma quỷ vừa mở màn Từ vựng (khác null) — để biết lúc đóng màn
   // có cần ghi nhận "đã học" cho đúng bước đó không, tránh ghi nhầm khi mở Từ vựng
@@ -905,16 +909,6 @@ export const App: React.FC = () => {
           if (k === 'g') patchGrammar({ entry: 'practice' });
           window.scrollTo(0, 0);
         }} />
-        <section className="app-utils">
-          <button type="button" className="card util-row" onClick={() => { setDevilOpen(true); window.scrollTo(0, 0); }}>
-            <span aria-hidden="true">🐾</span>
-            <span className="grow">
-              <b>Lộ trình</b>
-              <div className="m">A2 → B2 theo 7/15/30 ngày · lý thuyết + bài tập</div>
-            </span>
-            <Icon name="chevron" />
-          </button>
-        </section>
       </>
     );
   };
@@ -1181,7 +1175,7 @@ export const App: React.FC = () => {
   // hỏi xác nhận "Thoát bài? Bài đang làm sẽ không được lưu." trước khi rời nếu đang làm dở,
   // nên bấm nhầm sang mục khác không làm mất bài ngay lập tức.
   const showNavigation = true;
-  const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen;
+  const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen && !syncOpen;
   const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
     if (run && !run.done) setPendingTab(id);
@@ -1189,6 +1183,13 @@ export const App: React.FC = () => {
       if (grammarVisible) patchGrammar({ scroll: window.scrollY });
       if (id === 'knowledge') patchGrammar({ entry: 'knowledge' });
       goTab(id);
+    }
+  };
+  const openDevil = () => {
+    if (run && !run.done) setPendingTab('devil');
+    else {
+      setDevilOpen(true);
+      window.scrollTo(0, 0);
     }
   };
   const changeGrammarMode = (mode: 'knowledge' | 'practice') => {
@@ -1201,10 +1202,31 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <AppHeader focus={!showNavigation} exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
+      <AppHeader
+        focus={!showNavigation}
+        exam="Aptis"
+        tab={tab}
+        onNavigate={showNavigation ? navigate : undefined}
+        extraTab={showNavigation ? { label: 'Lộ trình', active: devilOpen, onClick: openDevil } : undefined}
+        onOpenSync={() => setSyncOpen(true)}
+      />
       <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
         {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
-        {devilOpen ? (
+        {syncOpen ? (
+          <>
+            <PageHeader title="Đồng bộ thiết bị" onBack={() => setSyncOpen(false)} />
+            <SyncPanel
+              progress={loadDevilProgress()}
+              hist={state.hist}
+              onImport={(decoded) => {
+                saveDevilProgress(decoded.progress);
+                if (decoded.hist) updateState((prev) => ({ ...prev, hist: decoded.hist! }));
+                // Đóng luôn Lộ trình nếu đang mở dở để lần mở lại đọc đúng dữ liệu vừa đồng bộ.
+                setDevilOpen(false);
+              }}
+            />
+          </>
+        ) : devilOpen ? (
           <DevilRoadmap
             initialStepN={devilReturnDay}
             onClose={() => { setDevilOpen(false); setDevilReturnDay(null); window.scrollTo(0, 0); }}
@@ -1331,7 +1353,10 @@ export const App: React.FC = () => {
         danger
         onCancel={() => setPendingTab(null)}
         onConfirm={() => {
-          if (pendingTab) goTab(pendingTab);
+          if (pendingTab === 'devil') {
+            setDevilOpen(true);
+            window.scrollTo(0, 0);
+          } else if (pendingTab) goTab(pendingTab);
           setPendingTab(null);
         }}
       />
@@ -1347,7 +1372,7 @@ export const App: React.FC = () => {
       <ConfirmDialog
         message={
           pendingSync
-            ? `Đồng bộ tiến độ Lộ trình từ thiết bị khác (tạo lúc ${new Date(pendingSync.createdAt).toLocaleString('vi-VN')})? Việc này sẽ ghi đè tiến độ Lộ trình hiện tại trên máy này.`
+            ? `Đồng bộ ${pendingSync.hist ? 'tiến độ Lộ trình và điểm Thi thử' : 'tiến độ Lộ trình'} từ thiết bị khác (tạo lúc ${new Date(pendingSync.createdAt).toLocaleString('vi-VN')})? Việc này sẽ ghi đè ${pendingSync.hist ? 'dữ liệu tương ứng' : 'tiến độ Lộ trình'} hiện tại trên máy này.`
             : null
         }
         danger
@@ -1355,6 +1380,7 @@ export const App: React.FC = () => {
         onConfirm={() => {
           if (!pendingSync) return;
           saveDevilProgress(pendingSync.progress);
+          if (pendingSync.hist) updateState((prev) => ({ ...prev, hist: pendingSync.hist! }));
           setPendingSync(null);
           setDevilOpen(true);
           setDevilReturnDay(null);

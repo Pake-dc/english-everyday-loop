@@ -17,7 +17,6 @@ import {
   type DevilTrackLen,
 } from '../devil';
 import { Icon, PageHeader } from './Navigation';
-import { SyncPanel } from './DevilSync';
 
 type View = { screen: 'list' } | { screen: 'step'; n: number } | { screen: 'theory'; n: number };
 
@@ -40,7 +39,6 @@ export const DevilRoadmap: React.FC<{
   const days = useMemo(() => buildDevilDays(20), []);
   const [progress, setProgress] = useState<DevilProgress>(loadDevilProgress);
   const [confirmReset, setConfirmReset] = useState(false);
-  const [syncOpen, setSyncOpen] = useState(false);
   const [pickingTrack, setPickingTrack] = useState(false);
   const [view, setView] = useState<View>(() => (initialStepN ? { screen: 'step', n: initialStepN } : { screen: 'list' }));
 
@@ -183,6 +181,10 @@ export const DevilRoadmap: React.FC<{
             {progress.trackDays === n && <Icon name="chevron" />}
           </button>
         ))}
+
+        <p className="m devil-sync-hint">
+          Đã có tiến độ ở máy khác? Vào ⚙️ Cài đặt (góc trên) để đồng bộ bằng mã/QR — không cần đăng nhập.
+        </p>
       </>
     );
   }
@@ -216,25 +218,6 @@ export const DevilRoadmap: React.FC<{
           </button>
         </p>
       </div>
-
-      <button type="button" className="card row devil-sync-toggle" onClick={() => setSyncOpen((v) => !v)}>
-        <span aria-hidden="true">📱</span>
-        <span className="grow">
-          <b>Đồng bộ thiết bị khác</b>
-          <div className="m">Dùng chung tiến độ trên điện thoại, iPad, laptop — không cần đăng nhập</div>
-        </span>
-        <Icon name="chevron" />
-      </button>
-      {syncOpen && (
-        <SyncPanel
-          progress={progress}
-          onImport={(next) => {
-            setProgress(next);
-            saveDevilProgress(next);
-            setSyncOpen(false);
-          }}
-        />
-      )}
 
       <div className="devil-list">
         {dayGroups.map((stepsInDay, dayIdx) => {

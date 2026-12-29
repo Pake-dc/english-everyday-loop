@@ -42,12 +42,17 @@ export function Icon({ name, size = 20 }: { name: keyof typeof paths; size?: num
 }
 
 /** Biểu tượng hai tông màu cho thanh bên và thanh tab. */
-function TabArt({name}: {name: Tab}) {
+function TabArt({name}: {name: Tab | 'devil'}) {
   const paths = {
     home: <><path fill="#ba9df7" d="M3 14Q1 12 4 10L12 3Q14 1.5 16 3L24 10Q27 12 25 14L24 15V22Q24 25 21 25H7Q4 25 4 22V15Z"/><path fill="#fff5fc" d="M14 21C6 16 11 12 14 15C17 12 22 16 14 21Z"/></>,
     knowledge: <><path fill="#88c7fd" d="M2 7Q2 5 5 5Q10 5 14 8Q18 5 23 5Q26 5 26 7V22Q26 23 24 23Q18 22 14 25Q9 22 4 23Q2 23 2 22Z"/><path d="M14 8V24M6 11L10 12M6 15L10 16M18 12L22 11"/><path d="M19 5V14L21 12L23 13V5" fill="#ffe193"/></>,
     mock: <><rect x="5" y="5" width="18" height="20" rx="4" fill="#ffbab8"/><rect x="10" y="2" width="8" height="6" rx="2" fill="#fff2c3"/><path d="M10 13L12 15L17 11M10 20H18"/></>,
     res: <><path d="M7 5H3Q2 14 10 14M21 5H25Q26 14 18 14M14 17V23M9 24H19"/><path fill="#ffcf61" d="M7 4H21V10Q21 18 14 18Q7 18 7 10Z"/><path stroke="none" fill="#fff9e8" d="M14 6L15.4 9L19 9.5L16.5 12L17 15L14 13.5L11 15L11.5 12L9 9.5L12.5 9Z"/></>,
+    devil: <><ellipse cx="14" cy="19" rx="8" ry="6.4" fill="#ffcf9e" stroke="none"/>
+      <ellipse cx="6" cy="10" rx="3" ry="3.6" fill="#ffcf9e" stroke="none"/>
+      <ellipse cx="13" cy="5.5" rx="3" ry="3.6" fill="#ffcf9e" stroke="none"/>
+      <ellipse cx="21" cy="7.5" rx="3" ry="3.6" fill="#ffcf9e" stroke="none"/>
+      <ellipse cx="24.5" cy="14" rx="2.6" ry="3.2" fill="#ffcf9e" stroke="none"/></>,
   };
   return <svg className="tab-art" viewBox="0 0 28 28" width="25" height="25" stroke="currentColor"
     strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.65" fill="none" aria-hidden="true">{paths[name]}</svg>;
@@ -74,8 +79,8 @@ function CheckIcon() {
   );
 }
 
-/** Cỡ chữ và chế độ hiển thị. */
-function SettingsMenu({ dark, toggle }: { dark: boolean; toggle: () => void }) {
+/** Cỡ chữ, chế độ hiển thị, và (nếu có) đồng bộ thiết bị khác. */
+function SettingsMenu({ dark, toggle, onOpenSync }: { dark: boolean; toggle: () => void; onOpenSync?: () => void }) {
   const details = useRef<HTMLDetailsElement>(null);
   const summary = useRef<HTMLElement>(null);
   const [fontIdx, setFontIdx] = useFontSizeIndex();
@@ -120,6 +125,16 @@ function SettingsMenu({ dark, toggle }: { dark: boolean; toggle: () => void }) {
             {dark ? <CheckIcon /> : null}
           </button>
         </div>
+        {onOpenSync && (
+          <>
+            <p className="settings-label">Đồng bộ</p>
+            <div className="settings-group" role="group" aria-label="Đồng bộ thiết bị">
+              <button type="button" onClick={() => { details.current?.removeAttribute('open'); onOpenSync(); }}>
+                <span>📱 Đồng bộ thiết bị khác</span>
+              </button>
+            </div>
+          </>
+        )}
       </div>
     </details>
   );
@@ -167,8 +182,14 @@ export function Week({date = new Date()}: {date?: Date}) {
   </aside>;
 }
 
-export function AppHeader({ exam, tab, onNavigate, focus }: {
+export function AppHeader({ exam, tab, onNavigate, focus, extraTab, onOpenSync }: {
   exam: Exam; tab: Tab; onNavigate?: (id: Tab) => void; focus?: boolean;
+  /** Mục điều hướng thêm ngoài 4 tab cố định (hiện chỉ dùng cho "Lộ trình" bên Aptis) —
+   * tách riêng khỏi Tab/onNavigate vì không phải lúc nào cũng gắn với 1 `tab` cụ thể. */
+  extraTab?: { label: string; active: boolean; onClick: () => void };
+  /** Mở màn đồng bộ thiết bị (mã/QR) từ mục Cài đặt — chỉ Aptis truyền vào, vì đây là nơi
+   * có cả tiến độ Lộ trình lẫn điểm Thi thử cần mang theo. */
+  onOpenSync?: () => void;
 }) {
   const [dark, setDark] = useState(isDark);
   const toggle = () => setDark(toggleTheme());
@@ -189,23 +210,28 @@ export function AppHeader({ exam, tab, onNavigate, focus }: {
           aria-current={exam === label ? 'page' : undefined}
           onClick={exam === label ? e => e.preventDefault() : undefined}>{label}</a>)}
       </nav>}
-      {onNavigate && <nav className="main-nav" aria-label="Điều hướng chính">
+      {onNavigate && <nav className={extraTab ? 'main-nav has-extra' : 'main-nav'} aria-label="Điều hướng chính">
         {tabs.map(([id, label]) => (
-          <button key={id} type="button" aria-current={tab === id ? 'page' : undefined}
+          <button key={id} type="button" aria-current={!extraTab?.active && tab === id ? 'page' : undefined}
             onClick={() => onNavigate(id)}>
             <TabArt name={id} /> {label}
           </button>
         ))}
+        {extraTab && (
+          <button type="button" aria-current={extraTab.active ? 'page' : undefined} onClick={extraTab.onClick}>
+            <TabArt name="devil" /> {extraTab.label}
+          </button>
+        )}
       </nav>}
       <Week date={date}/>
     </div>
     <div className="shell">
-      <strong className="page-label">{tabs.find(([id]) => id === tab)?.[1]}</strong>
+      <strong className="page-label">{extraTab?.active ? extraTab.label : tabs.find(([id]) => id === tab)?.[1]}</strong>
       <span className="date"><Icon name="calendar" size={18}/>{date.toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'})}</span>
       <button className="night" type="button" aria-label={dark ? 'Chế độ sáng' : 'Chế độ tối'} onClick={toggle}>
         {dark ? <SunIcon/> : <MoonIcon/>}
       </button>
-      <SettingsMenu dark={dark} toggle={toggle} />
+      <SettingsMenu dark={dark} toggle={toggle} onOpenSync={onOpenSync} />
     </div>
   </header>;
 }
