@@ -1105,8 +1105,14 @@ input[type="range"]:enabled { min-height: 44px; }
 .devil-day-row.locked { opacity: .55; }
 .devil-day-row.done { border-color: var(--ok); }
 .devil-day-row.done .devil-step { background: var(--ok); color: #fff; }
+/* Tiêu đề + 2 dòng phụ (chủ đề, tiến độ) xếp chồng sát nhau quá, khó đọc — giãn dòng
+   và thêm khoảng cách nhẹ giữa các dòng cho dễ nhìn hơn. */
+.devil-day-row .grow, .devil-task-row .grow { line-height: 1.5; }
+.devil-day-row .grow > * + * { margin-top: 2px; }
 
 .devil-theory-entry { text-align: left; width: 100%; gap: .75rem; margin-bottom: .75rem; }
+.devil-theory-entry .grow { line-height: 1.5; }
+.devil-theory-entry .grow > * + * { margin-top: 2px; }
 
 .devil-lesson-row-v2 { gap: .5rem; padding: .6rem .9rem; }
 .devil-lesson-row-v2.on { border-color: var(--ok); }

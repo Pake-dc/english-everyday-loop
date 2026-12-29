@@ -1142,10 +1142,12 @@ export const App: React.FC = () => {
     );
   };
 
-  // Lộ trình ma quỷ: giữ nguyên thanh điều hướng chính trong lúc làm/xem kết quả 1 bài
-  // kiểm tra của Lộ trình, tránh khoảng trống to vô lý ở sidebar — khác với Thi thử/
-  // Luyện tập thường (ẩn thanh nav khi đang làm bài để tập trung).
-  const showNavigation = !run || Boolean(run.devil) || (!run.mock && !run.done && tab === 'home');
+  // Giữ nguyên thanh điều hướng chính (cố định, luôn bấm được) trong lúc làm/xem kết quả
+  // bất kỳ bài luyện tập/kiểm tra nào không phải Thi thử thật (Lộ trình ma quỷ, luyện tập
+  // thường, trộn trong cụm...) — người học luôn biết đang ở đâu. navigate() đã tự hỏi xác
+  // nhận "Thoát bài?" trước khi rời nếu đang làm dở, nên bấm nhầm không mất bài ngay. Chỉ
+  // Thi thử thật (mock) mới thu gọn về chế độ tập trung, ẩn hẳn thanh nav như trước.
+  const showNavigation = !run || (!run.mock && !run.done);
   const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen;
   const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
@@ -1166,7 +1168,7 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <AppHeader focus={!!run && !run.done} exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
+      <AppHeader focus={!showNavigation} exam="Aptis" tab={tab} onNavigate={showNavigation ? navigate : undefined} />
       <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
         {run && !run.done && errMsg && <p role="alert">{errMsg}</p>}
         {devilOpen ? (
