@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
 import { answerProgress, autoScore, grade, LV, lvl, onlyG, rank, total } from '../scoring';
+import { DEVIL_PASS_RATIO } from '../devil';
 import type { HistoryEntry, RunState, SkillCode, WritingSpeakingTask } from '../types';
 import { PageHeader } from './Navigation';
 import { QuestionBody, SpeakingHints } from './QuestionBody';
@@ -20,9 +21,15 @@ export const ResultView: React.FC<{
   // Bài luyện nhanh/vừa/dài chỉ có vài câu mỗi kỹ năng (không như "Thi thử" đầy đủ
   // 162 phút) nên không đủ độ tin cậy để quy đổi ra điểm/50 hay bậc CEFR như thật.
   const isQuickMock = Boolean(h.mockId) && h.mockId !== 'full' && h.mockId !== 'short';
+  // Lộ trình ma quỷ: bài kiểm tra 1 kỹ năng duy nhất, tách bạch hoàn toàn khỏi Thi thử —
+  // không xếp hạng CEFR/thang điểm /50, chỉ cần đúng/sai theo ngưỡng ≥80% của chính nó.
+  const isDevil = Boolean(run.devil);
+  const simpleScore = isQuickMock || isDevil;
   // Thay vì quy ra thang 0-50/kỹ năng rồi cộng thành /200 (sai lệch nhiều khi mỗi
   // kỹ năng chỉ có 1-2 câu), bài luyện nhanh hiển thị thẳng số câu làm đúng thật.
   const rawAuto = autoScore(h);
+  const devilPct = isDevil && rawAuto[1] ? Math.round((rawAuto[0] / rawAuto[1]) * 100) : null;
+  const devilScored = run.devil ? run.devil.skill !== 'w' && run.devil.skill !== 's' : false;
   const r = rank(h);
   const t = total(h);
   const lastCoreSkill = h.sc.v != null ? 'v' : h.sc.g != null ? 'g' : null;
@@ -48,10 +55,18 @@ export const ResultView: React.FC<{
       <p className="m">{h.at || h.d}{h.mockMode ? ` · ${h.mockMode === 'standard' ? 'Thi thử chuẩn' : 'Thi thử trộn'}` : ''}</p>
 
       <div className="hero row">
-        {!onlyG(h) && !isQuickMock && h.mockId !== 'short' ? <span className="rank">{r || '?'}</span> : null}
+        {!onlyG(h) && !isQuickMock && !isDevil && h.mockId !== 'short' ? <span className="rank">{r || '?'}</span> : null}
         <span className="grow">
           <b>
-            {onlyG(h)
+            {isDevil
+              ? !devilScored
+                ? 'Đã nộp bài'
+                : devilPct === null
+                  ? 'Chưa chấm được'
+                  : devilPct >= DEVIL_PASS_RATIO * 100
+                    ? `Đạt · ${devilPct}%`
+                    : `Chưa đạt · ${devilPct}% (cần ≥ ${DEVIL_PASS_RATIO * 100}%)`
+              : onlyG(h)
               ? 'Ngữ pháp không xếp bậc'
               : isQuickMock
                 ? 'Số câu trả lời đúng'
@@ -63,7 +78,7 @@ export const ResultView: React.FC<{
           </b>
         </span>
         <span style={{ textAlign: 'right' }}>
-          {isQuickMock ? (
+          {simpleScore ? (
             <>
               <b style={{ fontSize: 22 }}>{rawAuto[1] ? rawAuto[0] : '–'}</b>
               <span>/{rawAuto[1]}</span>
@@ -78,13 +93,13 @@ export const ResultView: React.FC<{
         </span>
       </div>
 
-      {isQuickMock && !onlyG(h) ? (
+      {simpleScore && !onlyG(h) ? (
         <div className="why" style={{ marginBottom: 10 }}>
-          Đúng {rawAuto[0]} · Sai {autoWrong} · Bỏ trống {autoBlank} (trên tổng {rawAuto[1]} câu ở ba phần chấm tự động). Điểm Viết và Nói được ghi riêng.
+          Đúng {rawAuto[0]} · Sai {autoWrong} · Bỏ trống {autoBlank} (trên tổng {rawAuto[1]} câu{isDevil ? '' : ' ở ba phần chấm tự động'}). {isDevil ? '' : 'Điểm Viết và Nói được ghi riêng.'}
         </div>
       ) : null}
 
-      {!onlyG(h) && !isQuickMock && h.mockId !== 'short' ? (
+      {!onlyG(h) && !isQuickMock && !isDevil && h.mockId !== 'short' ? (
         <div className="ladder">
           {LV.map((l) => (
             <span key={l} className={l === r ? 'sel' : ''}>
@@ -104,12 +119,12 @@ export const ResultView: React.FC<{
             <div className="card row" style={{ flexWrap: 'wrap' }} key={k}>
               <div className="grow">
                 <b>{SKILL_NAMES[k]}</b>
-                {(!isQuickMock || !m) && <div className="m">
+                {(!simpleScore || !m) && <div className="m">
                   {m ? `Đúng ${m[0]}/${m[1]}` : v == null ? 'Chờ nhập điểm AI' : 'AI chấm'}
                 </div>}
               </div>
               <div>
-                {isQuickMock && m ? (
+                {simpleScore && m ? (
                   <>
                     <b style={{ fontSize: 22 }}>{m[0]}</b>
                     <span className="m">/{m[1]}</span>
@@ -121,12 +136,12 @@ export const ResultView: React.FC<{
                   </>
                 )}
               </div>
-              {isCore && v != null ? (
+              {isDevil ? null : isCore && v != null ? (
                 <span className="lv core">Core</span>
               ) : !isCore && !isQuickMock ? (
                 <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span>
               ) : null}
-              {k === lastCoreSkill ? (
+              {!isDevil && k === lastCoreSkill ? (
                 <p className="m core-score-note">
                   Core (Ngữ pháp + Từ vựng) không có bậc CEFR riêng. Theo quy chế Aptis, điểm Core có thể
                   được xét thêm khi một kỹ năng sát ngưỡng lên bậc. Ứng dụng hiện ghi điểm Core riêng,
@@ -232,7 +247,7 @@ export const ResultView: React.FC<{
         </>
       ) : null}
 
-      {prev.length ? (
+      {prev.length && !isDevil ? (
         <>
           <h2>Những lần trước</h2>
           {prev.map((item, idx) => {
@@ -265,7 +280,7 @@ export const ResultView: React.FC<{
 
       <br />
       <button type="button" className="btn" onClick={onGoResults}>
-        Xem CEFR Level
+        {isDevil ? 'Quay lại Lộ trình ma quỷ' : 'Xem CEFR Level'}
       </button>
     </>
   );

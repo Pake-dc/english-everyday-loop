@@ -1142,7 +1142,10 @@ export const App: React.FC = () => {
     );
   };
 
-  const showNavigation = !run || (!run.mock && !run.done && tab === 'home');
+  // Lộ trình ma quỷ: giữ nguyên thanh điều hướng chính trong lúc làm/xem kết quả 1 bài
+  // kiểm tra của Lộ trình, tránh khoảng trống to vô lý ở sidebar — khác với Thi thử/
+  // Luyện tập thường (ẩn thanh nav khi đang làm bài để tập trung).
+  const showNavigation = !run || Boolean(run.devil) || (!run.mock && !run.done && tab === 'home');
   const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen;
   const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
