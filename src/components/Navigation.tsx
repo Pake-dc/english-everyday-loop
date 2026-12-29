@@ -236,13 +236,17 @@ export function AppHeader({ exam, tab, onNavigate, focus, extraTab, onOpenSync }
   </header>;
 }
 
-export function PageHeader({ title, onBack, backDisabled }: {
+export function PageHeader({ title, onBack, backDisabled, right }: {
   title: string; onBack: () => void; backDisabled?: boolean;
+  /** Nội dung thêm ở cuối hàng tiêu đề (vd. nút "Đổi nhịp học" của Lộ trình) — tránh
+   * chèn nút hành động xuống đoạn văn bên dưới, dễ bị đè/vỡ dòng ở màn hẹp. */
+  right?: React.ReactNode;
 }) {
   return (
     <div className="top row">
       <button type="button" aria-label="Quay lại" disabled={backDisabled} onClick={onBack}><Icon name="back" /></button>
       <h1 className="grow">{title}</h1>
+      {right}
     </div>
   );
 }

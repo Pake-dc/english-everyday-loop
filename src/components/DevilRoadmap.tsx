@@ -191,7 +191,15 @@ export const DevilRoadmap: React.FC<{
 
   return (
     <>
-      <PageHeader title="Lộ trình" onBack={onClose} />
+      <PageHeader
+        title="Lộ trình"
+        onBack={onClose}
+        right={
+          <button type="button" className="devil-link-btn" onClick={() => setPickingTrack(true)}>
+            Đổi nhịp học
+          </button>
+        }
+      />
       <div className="card col devil-intro">
         <b>{allDone ? '🏆 Đã hoàn thành cả 20 bước!' : '🐾 A2 → B2 trong 20 bước'}</b>
         <p className="m">
@@ -211,11 +219,8 @@ export const DevilRoadmap: React.FC<{
         >
           <i style={{ width: `${(doneCount / days.length) * 100}%` }} />
         </div>
-        <p className="m devil-track-line">
-          <span>Đã xong {doneCount}/{days.length} bước · Nhịp học: {TRACK_INFO[progress.trackDays].title}</span>
-          <button type="button" className="devil-link-btn" onClick={() => setPickingTrack(true)}>
-            Đổi nhịp học
-          </button>
+        <p className="m">
+          Đã xong {doneCount}/{days.length} bước · Nhịp học: {TRACK_INFO[progress.trackDays].title}
         </p>
       </div>
 
