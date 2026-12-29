@@ -139,9 +139,10 @@ const AudioPlayer: React.FC<{
   it: RunItem;
   rev: boolean;
   mock: boolean;
+  devil?: boolean;
   onPlayCount?: () => void;
   onAudioFlip?: (flipped: boolean) => void;
-}> = ({ playerKey, it, rev, mock, onPlayCount, onAudioFlip }) => {
+}> = ({ playerKey, it, rev, mock, devil, onPlayCount, onAudioFlip }) => {
   const p3 = it.t === 'l3' ? it.d as ListeningP3Item : undefined;
   const flipped = Boolean(p3?.audioFlip && it.audioFlipped);
   const data = useMemo(() => {
@@ -155,7 +156,7 @@ const AudioPlayer: React.FC<{
   const audioPath = (data as { audio?: string }).audio;
   const hasRealAudio = Boolean(audioPath);
   const hasAudio = hasRealAudio || est > 0;
-  const allowTranscript = !mock || rev;
+  const allowTranscript = (!mock && !devil) || rev;
   const [pos, setPos] = useState(0);
   const [dur, setDur] = useState(est);
   const [err, setErr] = useState('');
@@ -698,6 +699,11 @@ export const QuestionBody: React.FC<{
   it: RunItem;
   rev: boolean;
   mock: boolean;
+  /** Đang làm bài kiểm tra bắt buộc của Lộ trình (có ngưỡng đạt/chưa đạt) — như Thi thử,
+   * chỉ mở Transcript/Dịch SAU khi đã "Kiểm tra đáp án", tránh đọc transcript để "qua"
+   * câu Nghe thay vì nghe thật. Luyện tập tự do (không mock, không Lộ trình) vẫn cho mở
+   * tự do để vừa nghe vừa theo dõi chữ, đúng tính năng tự học "Nghe nâng cao". */
+  devil?: boolean;
   playerKey: string;
   onAnswer: (key: string, val: number | string | undefined) => void;
   onPlaceR2?: (origIdx: number) => void;
@@ -717,6 +723,7 @@ export const QuestionBody: React.FC<{
   it,
   rev,
   mock,
+  devil,
   playerKey,
   onAnswer,
   onPlaceR2,
@@ -747,6 +754,7 @@ export const QuestionBody: React.FC<{
             it={it}
             rev={rev}
             mock={mock}
+            devil={devil}
             onPlayCount={onPlayCount}
           />
         )}
@@ -985,6 +993,7 @@ export const QuestionBody: React.FC<{
           it={it}
           rev={rev}
           mock={mock}
+          devil={devil}
           onPlayCount={onPlayCount}
         />
         {d.q.map((q, i) => {
@@ -1107,6 +1116,7 @@ export const QuestionBody: React.FC<{
           it={it}
           rev={rev}
           mock={mock}
+          devil={devil}
           onPlayCount={onPlayCount}
           onAudioFlip={effRev ? undefined : onAudioFlip}
         />

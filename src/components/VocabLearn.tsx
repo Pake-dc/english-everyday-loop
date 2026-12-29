@@ -410,9 +410,13 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
         </div>
         {picked !== null ? (
           <div className="word-actions">
+            {/* Vừa chọn sai thì không cho tự nhận "đã thuộc" ngay — phải trả lời đúng ở
+             * lượt sau (Làm lại nhóm này) mới tự đánh dấu được, tránh lẫn giữa "tự nhận
+             * biết" với "đã thực sự nhớ đúng". */}
             <button
               type="button"
               className="btn alt"
+              disabled={!isLearned && picked !== q.correctIdx}
               onClick={() => toggleLearned(q.entry.id)}
             >
               {isLearned ? '★ Đã thuộc' : '☆ Đánh dấu đã thuộc'}
@@ -421,6 +425,9 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
               {qi + 1 < questions.length ? 'Câu tiếp theo' : 'Xem kết quả'}
             </button>
           </div>
+        ) : null}
+        {picked !== null && !isLearned && picked !== q.correctIdx ? (
+          <p className="m">Vừa chọn sai nên chưa thể tự đánh dấu đã thuộc — làm lại đúng ở lượt sau để đánh dấu.</p>
         ) : null}
       </>
     );
@@ -442,6 +449,7 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
         {wrongUnique.length ? (
           <>
             <h2>Từ cần ôn lại</h2>
+            <p className="m">Vừa sai nên chưa tự đánh dấu "đã thuộc" được ở đây — bấm "Làm lại nhóm này" ở trên, trả lời đúng để đánh dấu.</p>
             {wrongUnique.map((it) => (
               <div key={it.id} className="card sec-row">
                 <span className="grow">
@@ -450,7 +458,14 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
                     ({POS_LABEL[it.pos] || it.pos}) {it.vi}
                   </div>
                 </span>
-                <button type="button" className="tag" aria-label={`Đã thuộc ${it.w}`} aria-pressed={learnedSet.has(it.id)} onClick={() => toggleLearned(it.id)}>
+                <button
+                  type="button"
+                  className="tag"
+                  aria-label={`Đã thuộc ${it.w}`}
+                  aria-pressed={learnedSet.has(it.id)}
+                  disabled={!learnedSet.has(it.id)}
+                  onClick={() => toggleLearned(it.id)}
+                >
                   {learnedSet.has(it.id) ? '★' : '☆'}
                 </button>
               </div>

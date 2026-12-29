@@ -256,6 +256,7 @@ export const Runner: React.FC<{
             topicTitle={topicTitle}
             rev={Boolean(it.checked)}
             mock={run.mock}
+            devil={Boolean(run.devil)}
             playerKey={`run_${run.s}_${run.i}_${it.d.id}`}
             onAnswer={handleAnswer}
             onPlaceR2={handlePlaceR2}
@@ -326,6 +327,7 @@ export const Runner: React.FC<{
             rev={false}
             locked
             mock={run.mock}
+            devil={Boolean(run.devil)}
             playerKey={`review_${run.s}_${reviewIdx}_${sec.items[reviewIdx].d.id}`}
             onAnswer={() => {}}
           />
