@@ -9,7 +9,7 @@ export const DEVIL_PASS_RATIO = 0.8;
  * đúng dạng đề thật (Bám sát), vừa luyện thêm nội dung mở rộng (Mở rộng). */
 export const DEVIL_MIX_RATIO = 50;
 
-export type DevilSkill = 'g' | 'r' | 'l' | 'w' | 's';
+export type DevilSkill = 'g' | 'r' | 'l' | 'w' | 's' | 'v';
 
 export const DEVIL_SKILLS: Array<{ skill: DevilSkill; label: string; scored: boolean }> = [
   { skill: 'g', label: 'Ngữ pháp', scored: true },
@@ -17,6 +17,7 @@ export const DEVIL_SKILLS: Array<{ skill: DevilSkill; label: string; scored: boo
   { skill: 'l', label: 'Nghe', scored: true },
   { skill: 'w', label: 'Viết', scored: false },
   { skill: 's', label: 'Nói', scored: false },
+  { skill: 'v', label: 'Từ vựng', scored: false },
 ];
 
 // Viết/Nói trên web này chưa có AI chấm điểm tự động (phải tự copy bài sang AI ngoài rồi

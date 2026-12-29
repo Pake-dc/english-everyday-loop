@@ -112,6 +112,11 @@ export const App: React.FC = () => {
   const [pendingTheoryTopic, setPendingTheoryTopic] = useState<string | null>(null);
   const [pendingTab, setPendingTab] = useState<Tab | null>(null);
   const [vocabLearnOpen, setVocabLearnOpen] = useState(false);
+  // Bước nào của Lộ trình ma quỷ vừa mở màn Từ vựng (khác null) — để biết lúc đóng màn
+  // có cần ghi nhận "đã học" cho đúng bước đó không, tránh ghi nhầm khi mở Từ vựng
+  // bình thường từ trang chủ (không liên quan Lộ trình).
+  const [devilVocabDay, setDevilVocabDay] = useState<number | null>(null);
+  const vocabLearnedBeforeRef = useRef(0);
   const [loading, setLoading] = useState(false);
   // Bỏ qua kết quả tải chậm nếu người dùng đã sang màn khác.
   const requestId = useRef(0);
@@ -440,6 +445,22 @@ export const App: React.FC = () => {
   // đã dùng ở các màn luyện tập khác trong app, chỉ bỏ qua bước chọn kích cỡ. Làm lại khi
   // chưa đạt sẽ ưu tiên ra câu chưa từng gặp ở những lần làm trước của chính bài đó.
   const startDevilTask = async (day: DevilDay, skill: DevilSkill) => {
+    if (skill === 'v') {
+      // Từ vựng không phải bài trắc nghiệm — mở thẳng màn học từ vựng dùng chung của app,
+      // ghi nhận "đạt" khi đóng lại nếu đã học thêm ít nhất 1 từ/cụm từ mới trong lượt này.
+      try {
+        const raw = JSON.parse(localStorage.getItem('aptis_vocab_learn_v1') ?? 'null') as { learned?: unknown } | null;
+        vocabLearnedBeforeRef.current = Array.isArray(raw?.learned) ? raw!.learned!.length : 0;
+      } catch {
+        vocabLearnedBeforeRef.current = 0;
+      }
+      setDevilOpen(false);
+      setDevilReturnDay(day.n);
+      setDevilVocabDay(day.n);
+      setVocabLearnOpen(true);
+      window.scrollTo(0, 0);
+      return;
+    }
     const id = ++requestId.current;
     setLoading(true);
     setErrMsg(null);
@@ -1142,12 +1163,11 @@ export const App: React.FC = () => {
     );
   };
 
-  // Giữ nguyên thanh điều hướng chính (cố định, luôn bấm được) trong lúc làm/xem kết quả
-  // bất kỳ bài luyện tập/kiểm tra nào không phải Thi thử thật (Lộ trình ma quỷ, luyện tập
-  // thường, trộn trong cụm...) — người học luôn biết đang ở đâu. navigate() đã tự hỏi xác
-  // nhận "Thoát bài?" trước khi rời nếu đang làm dở, nên bấm nhầm không mất bài ngay. Chỉ
-  // Thi thử thật (mock) mới thu gọn về chế độ tập trung, ẩn hẳn thanh nav như trước.
-  const showNavigation = !run || (!run.mock && !run.done);
+  // Thanh điều hướng chính luôn cố định, không ẩn trong bất kỳ hoàn cảnh nào — kể cả đang
+  // làm Thi thử thật có tính giờ — để người học luôn biết đang ở mục nào. navigate() đã tự
+  // hỏi xác nhận "Thoát bài? Bài đang làm sẽ không được lưu." trước khi rời nếu đang làm dở,
+  // nên bấm nhầm sang mục khác không làm mất bài ngay lập tức.
+  const showNavigation = true;
   const dashboard = tab === 'home' && !sk && !run && !vocabLearnOpen && !devilOpen;
   const grammarVisible = tab === 'knowledge' || (part === 'g' && tab === 'home' && !cfg);
   const navigate = (id: Tab) => {
@@ -1184,7 +1204,30 @@ export const App: React.FC = () => {
             onStartTask={(day, skill) => void startDevilTask(day, skill)}
           />
         ) : vocabLearnOpen ? (
-          <VocabLearn onClose={() => goTab('home')} />
+          <VocabLearn
+            onClose={() => {
+              setVocabLearnOpen(false);
+              const day = devilVocabDay;
+              setDevilVocabDay(null);
+              if (day == null) {
+                goTab('home');
+                return;
+              }
+              try {
+                const raw = JSON.parse(localStorage.getItem('aptis_vocab_learn_v1') ?? 'null') as { learned?: unknown } | null;
+                const learnedNow = Array.isArray(raw?.learned) ? raw!.learned!.length : 0;
+                if (learnedNow > vocabLearnedBeforeRef.current) {
+                  let progress = loadDevilProgress();
+                  progress = recordDevilTaskResult(progress, day, 'v', true);
+                  saveDevilProgress(progress);
+                }
+              } catch {
+                // không ghi nhận được thì để nguyên trạng thái cũ, không chặn người học
+              }
+              setDevilOpen(true);
+              window.scrollTo(0, 0);
+            }}
+          />
         ) : run ? (
           run.done ? (
             <ResultView

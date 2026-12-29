@@ -1084,6 +1084,7 @@ input[type="range"]:enabled { min-height: 44px; }
 .util-row b { font-size: 1rem; }
 
 .devil-intro { gap: .5rem; }
+.devil-intro p { line-height: 1.6; }
 .devil-step {
   width: 2.25rem; height: 2.25rem; border-radius: 50%;
   background: var(--bg); display: grid; place-items: center;

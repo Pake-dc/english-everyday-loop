@@ -102,15 +102,22 @@ export const DevilRoadmap: React.FC<{
           <b className="m">Bài kiểm tra bắt buộc</b>
           {DEVIL_SKILLS.map(({ skill, label, scored }) => {
             const st = progress.tasks[taskKey(day.n, skill)];
+            const isVocab = skill === 'v';
             const status = !st
               ? scored
                 ? 'Chưa làm · cần ≥ 80%'
-                : 'Chưa nộp bài'
+                : isVocab
+                  ? 'Chưa học từ mới'
+                  : 'Chưa nộp bài'
               : st.pass
                 ? scored
                   ? `Đạt · ${st.lastScorePct}%`
-                  : 'Đã nộp bài'
-                : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ 80%)`;
+                  : isVocab
+                    ? 'Đã học từ mới'
+                    : 'Đã nộp bài'
+                : isVocab
+                  ? 'Chưa học thêm từ mới nào'
+                  : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ 80%)`;
             return (
               <div key={skill} className="row devil-task-row">
                 <span className="grow">
@@ -118,7 +125,7 @@ export const DevilRoadmap: React.FC<{
                   <div className="m">{status}</div>
                 </span>
                 <button type="button" className={`btn ${st?.pass ? 'ghost' : 'alt'}`} onClick={() => onStartTask(day, skill)}>
-                  {st ? 'Làm lại' : 'Làm bài'}
+                  {isVocab ? (st?.pass ? 'Học thêm' : 'Học ngay') : st ? 'Làm lại' : 'Làm bài'}
                 </button>
               </div>
             );
@@ -136,9 +143,9 @@ export const DevilRoadmap: React.FC<{
         <p className="m">
           Mỗi bước có sẵn bài học và bài kiểm tra bắt buộc — không tự chọn được số lượng. Phải đọc xong hết
           lý thuyết, đạt từ 80% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe (được làm lại nếu chưa đạt, ra câu
-          mới không trùng lần trước), và nộp đủ bài Viết/Nói thì mới mở bước tiếp theo. Càng về sau bài Ngữ
-          pháp càng ôn gộp cả những gì đã học từ bước 1, không riêng lẻ từng bước. Không tính theo ngày thật
-          — làm được bao nhiêu bước mỗi ngày là tùy bạn.
+          mới không trùng lần trước), nộp đủ bài Viết/Nói và học thêm từ vựng mới thì mới mở bước tiếp theo.
+          Càng về sau bài Ngữ pháp càng ôn gộp cả những gì đã học từ bước 1, không riêng lẻ từng bước. Không
+          tính theo ngày thật — làm được bao nhiêu bước mỗi ngày là tùy bạn.
         </p>
         <div
           className="bar"
