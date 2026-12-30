@@ -2,12 +2,11 @@ import type { DevilDay } from './grammarCatalog';
 import type { PartCode } from './types';
 
 export const DEVIL_KEY = 'aptis_devil_v2';
-/** Ngưỡng đạt cho Ngữ pháp/Đọc/Nghe (bài có đáp án đúng/sai rõ ràng, chấm tự động). */
+/** Ngưỡng đạt cho Ngữ pháp/Đọc/Nghe/Từ vựng (bài có đáp án đúng/sai rõ ràng, chấm tự động). */
 export const DEVIL_PASS_RATIO = 0.9;
-/** Số từ/cụm từ mới tối thiểu phải học (đánh dấu "Đã thuộc") trong 1 lượt để tính đạt
- * nhiệm vụ Từ vựng của bước — không chỉ cần học 1 từ cho có, phải đủ bắt buộc như các
- * kỹ năng khác. */
-export const DEVIL_VOCAB_MIN_NEW = 5;
+/** Số câu trắc nghiệm Anh → Việt mỗi lượt kiểm tra Từ vựng của 1 bước — cố định, không
+ * tự chọn như màn "Từ vựng mỗi ngày" thường. */
+export const DEVIL_VOCAB_QUIZ_SIZE = 30;
 /** 3 mức lộ trình — cùng 20 bước/nội dung A2→B2 như nhau, chỉ khác mật độ số bước dồn
  * vào mỗi ngày (7 ngày dồn nặng nhất, 30 ngày thong thả nhất, có ngày nghỉ). */
 export const DEVIL_TRACKS = [7, 15, 30] as const;
@@ -37,7 +36,7 @@ export const DEVIL_SKILLS: Array<{ skill: DevilSkill; label: string; scored: boo
   { skill: 'l', label: 'Nghe', scored: true },
   { skill: 'w', label: 'Viết', scored: false },
   { skill: 's', label: 'Nói', scored: false },
-  { skill: 'v', label: 'Từ vựng', scored: false },
+  { skill: 'v', label: 'Từ vựng', scored: true },
 ];
 
 // Viết/Nói trên web này chưa có AI chấm điểm tự động (phải tự copy bài sang AI ngoài rồi

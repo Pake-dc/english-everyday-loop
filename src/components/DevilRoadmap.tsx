@@ -4,7 +4,6 @@ import {
   DEVIL_PASS_RATIO,
   DEVIL_SKILLS,
   DEVIL_TRACKS,
-  DEVIL_VOCAB_MIN_NEW,
   buildDayGroups,
   isDayComplete,
   isDayTheoryDone,
@@ -125,22 +124,17 @@ export const DevilRoadmap: React.FC<{
           <b className="m">Bài kiểm tra bắt buộc</b>
           {DEVIL_SKILLS.map(({ skill, label, scored }) => {
             const st = progress.tasks[taskKey(day.n, skill)];
-            const isVocab = skill === 'v';
             const status = !st
               ? scored
                 ? `Chưa làm · cần ≥ ${PASS_PCT}%`
-                : isVocab
-                  ? `Chưa học — cần ≥ ${DEVIL_VOCAB_MIN_NEW} từ mới`
-                  : 'Chưa nộp bài'
+                : 'Chưa nộp bài'
               : st.pass
                 ? scored
                   ? `Đạt · ${st.lastScorePct}%`
-                  : isVocab
-                    ? 'Đã học đủ từ mới'
-                    : 'Đã nộp bài'
-                : isVocab
-                  ? `Chưa đủ · cần ≥ ${DEVIL_VOCAB_MIN_NEW} từ mới/lượt`
-                  : `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ ${PASS_PCT}%)`;
+                  : 'Đã nộp bài'
+                : scored
+                  ? `Chưa đạt · lần gần nhất ${st.lastScorePct}% (cần ≥ ${PASS_PCT}%)`
+                  : 'Chưa nộp bài';
             return (
               <div key={skill} className="row devil-task-row">
                 <span className="grow">
@@ -148,7 +142,7 @@ export const DevilRoadmap: React.FC<{
                   <div className="m">{status}</div>
                 </span>
                 <button type="button" className={`btn ${st?.pass ? 'ghost' : 'alt'}`} onClick={() => onStartTask(day, skill)}>
-                  {isVocab ? (st?.pass ? 'Học thêm' : 'Học ngay') : st ? 'Làm lại' : 'Làm bài'}
+                  {st ? 'Làm lại' : 'Làm bài'}
                 </button>
               </div>
             );
@@ -204,10 +198,10 @@ export const DevilRoadmap: React.FC<{
         <b>{allDone ? '🏆 Đã hoàn thành cả 20 bước!' : '🐾 A2 → B2 trong 20 bước'}</b>
         <p className="m">
           Mỗi bước có sẵn bài học và bài kiểm tra bắt buộc — không tự chọn được số lượng. Phải đọc xong hết
-          lý thuyết, đạt từ {PASS_PCT}% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe (được làm lại nếu chưa đạt,
-          ra câu mới không trùng lần trước), nộp đủ bài Viết/Nói và học ít nhất {DEVIL_VOCAB_MIN_NEW} từ vựng
-          mới thì mới mở bước tiếp theo — không bài nào được bỏ qua. Càng về sau bài Ngữ pháp càng ôn gộp cả
-          những gì đã học từ bước 1, không riêng lẻ từng bước.
+          lý thuyết, đạt từ {PASS_PCT}% trở lên ở bài kiểm tra Ngữ pháp/Đọc/Nghe/Từ vựng (được làm lại nếu
+          chưa đạt, ra câu mới không trùng lần trước) và nộp đủ bài Viết/Nói thì mới mở bước tiếp theo —
+          không bài nào được bỏ qua. Càng về sau bài Ngữ pháp càng ôn gộp cả những gì đã học từ bước 1,
+          không riêng lẻ từng bước.
         </p>
         <div
           className="bar"

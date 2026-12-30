@@ -20,7 +20,6 @@ import {
   seenIdsFor,
   DEVIL_MIX_RATIO,
   DEVIL_PASS_RATIO,
-  DEVIL_VOCAB_MIN_NEW,
   type DevilSkill,
 } from './devil';
 import { useGrammarPosition, type GrammarPosition } from './grammarNavigation';
@@ -122,7 +121,6 @@ export const App: React.FC = () => {
   // có cần ghi nhận "đã học" cho đúng bước đó không, tránh ghi nhầm khi mở Từ vựng
   // bình thường từ trang chủ (không liên quan Lộ trình).
   const [devilVocabDay, setDevilVocabDay] = useState<number | null>(null);
-  const vocabLearnedBeforeRef = useRef(0);
   // Link đồng bộ Lộ trình từ thiết bị khác (?sync=...) — hỏi xác nhận trước khi ghi đè,
   // vì sẽ thay toàn bộ tiến độ hiện tại trên máy này.
   const [pendingSync, setPendingSync] = useState<DecodedSync | null>(null);
@@ -463,14 +461,9 @@ export const App: React.FC = () => {
   // chưa đạt sẽ ưu tiên ra câu chưa từng gặp ở những lần làm trước của chính bài đó.
   const startDevilTask = async (day: DevilDay, skill: DevilSkill) => {
     if (skill === 'v') {
-      // Từ vựng không phải bài trắc nghiệm — mở thẳng màn học từ vựng dùng chung của app,
-      // ghi nhận "đạt" khi đóng lại nếu đã học thêm ít nhất 1 từ/cụm từ mới trong lượt này.
-      try {
-        const raw = JSON.parse(localStorage.getItem('aptis_vocab_learn_v1') ?? 'null') as { learned?: unknown } | null;
-        vocabLearnedBeforeRef.current = Array.isArray(raw?.learned) ? raw!.learned!.length : 0;
-      } catch {
-        vocabLearnedBeforeRef.current = 0;
-      }
+      // Từ vựng là 1 bài trắc nghiệm Anh → Việt 30 câu như các kỹ năng chấm điểm khác —
+      // mở màn học từ vựng dùng chung ở devilMode, màn đó tự vào thẳng lượt và báo kết quả
+      // qua onDevilResult mỗi lần làm xong (xem bên dưới).
       setDevilOpen(false);
       setDevilReturnDay(day.n);
       setDevilVocabDay(day.n);
@@ -497,7 +490,10 @@ export const App: React.FC = () => {
       const seen = new Set(seenIdsFor(loadDevilProgress(), day.n, skill));
       const freshOwn = own.filter((d) => !seen.has(d.id));
       const freshReal = real.filter((d) => !seen.has(d.id));
-      const n = Math.min(defaultSize(t, count), count);
+      // Bài kiểm tra bắt buộc của Lộ trình cần nhiều câu hơn luyện tập thường — số câu mặc
+      // định quá ít (vd 5 câu) kết hợp ngưỡng 90% thì sai 1 câu là trượt luôn, quá khắt khe.
+      // Nhân đôi, tối thiểu 10 câu (sai 1/10 vẫn đạt ≥90%), vẫn giới hạn theo kho câu sẵn có.
+      const n = Math.min(Math.max(defaultSize(t, count) * 2, 10), count);
       // Chỉ loại câu đã gặp khi kho câu mới còn đủ cho 1 lượt; hết câu mới thì đành lặp lại
       // (còn hơn không đủ câu để làm bài) — không chặn người học vì pool nhỏ.
       const enoughFresh = freshOwn.length + freshReal.length >= n;
@@ -1240,11 +1236,16 @@ export const App: React.FC = () => {
           />
         ) : vocabLearnOpen ? (
           <VocabLearn
-            goalHint={
-              devilVocabDay != null
-                ? `Lộ trình — Bước ${devilVocabDay}: đánh dấu "Đã thuộc" ít nhất ${DEVIL_VOCAB_MIN_NEW} từ/cụm mới trong lượt này để qua bước.`
-                : undefined
-            }
+            devilMode={devilVocabDay != null}
+            onDevilResult={(correct, total) => {
+              const day = devilVocabDay;
+              if (day == null) return;
+              const pass = total > 0 && correct / total >= DEVIL_PASS_RATIO;
+              const scorePct = total ? Math.round((correct / total) * 100) : undefined;
+              let progress = loadDevilProgress();
+              progress = recordDevilTaskResult(progress, day, 'v', pass, scorePct);
+              saveDevilProgress(progress);
+            }}
             onClose={() => {
               setVocabLearnOpen(false);
               const day = devilVocabDay;
@@ -1252,17 +1253,6 @@ export const App: React.FC = () => {
               if (day == null) {
                 goTab('home');
                 return;
-              }
-              try {
-                const raw = JSON.parse(localStorage.getItem('aptis_vocab_learn_v1') ?? 'null') as { learned?: unknown } | null;
-                const learnedNow = Array.isArray(raw?.learned) ? raw!.learned!.length : 0;
-                if (learnedNow - vocabLearnedBeforeRef.current >= DEVIL_VOCAB_MIN_NEW) {
-                  let progress = loadDevilProgress();
-                  progress = recordDevilTaskResult(progress, day, 'v', true);
-                  saveDevilProgress(progress);
-                }
-              } catch {
-                // không ghi nhận được thì để nguyên trạng thái cũ, không chặn người học
               }
               setDevilOpen(true);
               window.scrollTo(0, 0);

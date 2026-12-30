@@ -5,6 +5,7 @@ import { ConfirmDialog } from './Icons';
 import { searchKey } from './TopicList';
 import { loadVocabLearn, loadVocabSynonymLinks, norm, shuf } from '../data';
 import type { VocabLearnData, VocabLearnEntry } from '../types';
+import { DEVIL_PASS_RATIO, DEVIL_VOCAB_QUIZ_SIZE } from '../devil';
 
 const STORE_KEY = 'aptis_vocab_learn_v1';
 const SIZES = [30, 50] as const;
@@ -149,10 +150,22 @@ function restoreQuiz(pool: VocabLearnEntry[], quiz?: SavedQuiz) {
   return { ...quiz, questions, wrongIds: migrateIds(quiz.wrongIds) };
 }
 
-export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?: string }> = ({
+export const VocabLearn: React.FC<{
+  onClose: () => void;
+  exam?: Exam;
+  goalHint?: string;
+  /** Mở từ bài kiểm tra bắt buộc Từ vựng của Lộ trình — vào thẳng 1 lượt trắc nghiệm
+   * Anh → Việt cố định {@link DEVIL_VOCAB_QUIZ_SIZE} câu, không cho chọn chiều dịch/số câu. */
+  devilMode?: boolean;
+  /** Gọi mỗi khi vừa làm xong 1 lượt (tới màn tổng kết) trong devilMode, để nơi gọi tự
+   * chấm đạt/chưa đạt và ghi lại kết quả — giống cách Ngữ pháp/Đọc/Nghe tự chấm. */
+  onDevilResult?: (correct: number, total: number) => void;
+}> = ({
   onClose,
   exam = 'Aptis',
   goalHint,
+  devilMode,
+  onDevilResult,
 }) => {
   const root = examRoot(exam);
   const [data, setData] = useState<VocabLearnData | null>(null);
@@ -204,6 +217,22 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
 
   useEffect(() => { saveStore(store); }, [store]);
 
+  // Lộ trình: bài Từ vựng là 1 lượt trắc nghiệm Anh → Việt cố định, không cho chọn chiều
+  // dịch/số câu — vào thẳng lượt (khôi phục lượt dở đúng dạng nếu có) ngay khi dữ liệu tải xong.
+  useEffect(() => {
+    if (!devilMode || !data || screen !== 'start') return;
+    if (saved && saved.dir === 'enVi' && saved.questions.length === DEVIL_VOCAB_QUIZ_SIZE) resume();
+    else openSize(DEVIL_VOCAB_QUIZ_SIZE, 'enVi');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [devilMode, data, screen]);
+
+  // Lộ trình: ghi nhận kết quả mỗi lần vừa làm xong 1 lượt, để nơi gọi tự chấm đạt/chưa đạt.
+  useEffect(() => {
+    if (!devilMode || screen !== 'summary' || !onDevilResult || !questions.length) return;
+    onDevilResult(questions.length - wrongIds.length, questions.length);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [devilMode, screen]);
+
   const resume = () => {
     if (!saved) return;
     setDir(saved.dir);
@@ -233,28 +262,29 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
     });
   };
 
-  const startQuizFor = (batchIds: string[]) => {
+  const startQuizFor = (batchIds: string[], useDir: Dir = dir) => {
     const items = pool.filter((x) => batchIds.includes(x.id));
-    setQuestions(buildQuestions(items, pool, dir, synonyms));
+    setQuestions(buildQuestions(items, pool, useDir, synonyms));
+    if (useDir !== dir) setDir(useDir);
     setQi(0);
     setPicked(null);
     setWrongIds([]);
     setScreen('quiz');
   };
 
-  const openSize = (size: number) => {
+  const openSize = (size: number, useDir: Dir = dir) => {
     setBatchSize(size);
     const batchIds = pickBatch(pool, learnedSet, size);
     const next = { ...store, batch: batchIds };
     setStore(next);
-    startQuizFor(batchIds);
+    startQuizFor(batchIds, useDir);
   };
 
-  const newBatch = () => {
+  const newBatch = (useDir: Dir = dir) => {
     const batchIds = pickBatch(pool, learnedSet, batchSize);
     const next = { ...store, batch: batchIds };
     setStore(next);
-    startQuizFor(batchIds);
+    startQuizFor(batchIds, useDir);
   };
 
   const retryBatch = () => {
@@ -305,6 +335,16 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
   }
 
   if (screen === 'start') {
+    if (devilMode) {
+      // Luôn tự chuyển thẳng vào lượt trắc nghiệm (xem effect ở trên) — không cho dừng ở
+      // đây để chọn chiều dịch/số câu như luyện tập thường.
+      return (
+        <>
+          <PageHeader title="Từ vựng mỗi ngày" onBack={onClose} />
+          <p className="sub">Đang chuẩn bị bộ câu hỏi…</p>
+        </>
+      );
+    }
     const learnedCount = pool.filter((x) => learnedSet.has(x.id)).length;
     return (
       <>
@@ -435,16 +475,36 @@ export const VocabLearn: React.FC<{ onClose: () => void; exam?: Exam; goalHint?:
 
   if (screen === 'summary') {
     const total = questions.length;
+    const correct = total - wrongIds.length;
+    const pct = total ? Math.round((correct / total) * 100) : 0;
+    const devilPass = devilMode && total > 0 && correct / total >= DEVIL_PASS_RATIO;
     const wrongUnique = [...new Set(wrongIds)]
       .map((id) => pool.find((x) => x.id === id))
       .filter(Boolean) as VocabLearnEntry[];
     return (
       <>
-        <PageHeader title="Từ vựng mỗi ngày" onBack={() => setScreen('start')} />
-        <div className="hero"><b>Bạn đã trả lời đúng</b><h2>{total - wrongIds.length}/{total} câu</h2></div>
+        <PageHeader title="Từ vựng mỗi ngày" onBack={devilMode ? onClose : () => setScreen('start')} />
+        <div className="hero"><b>Bạn đã trả lời đúng</b><h2>{correct}/{total} câu ({pct}%)</h2></div>
+        {devilMode ? (
+          <p className="m">
+            {devilPass
+              ? `Đạt ≥ ${Math.round(DEVIL_PASS_RATIO * 100)}% — đã qua phần Từ vựng của bước này.`
+              : `Chưa đạt (cần ≥ ${Math.round(DEVIL_PASS_RATIO * 100)}%) — bấm "Làm lại · câu mới" để thử lại.`}
+          </p>
+        ) : null}
         <div className="word-actions">
-          <button type="button" className="btn alt" onClick={retryBatch}>Làm lại nhóm này</button>
-          <button type="button" className="btn" onClick={newBatch}>Lấy nhóm từ mới</button>
+          {devilMode ? (
+            devilPass ? (
+              <button type="button" className="btn" onClick={onClose}>Quay lại Lộ trình</button>
+            ) : (
+              <button type="button" className="btn" onClick={() => newBatch('enVi')}>Làm lại · câu mới</button>
+            )
+          ) : (
+            <>
+              <button type="button" className="btn alt" onClick={retryBatch}>Làm lại nhóm này</button>
+              <button type="button" className="btn" onClick={() => newBatch()}>Lấy nhóm từ mới</button>
+            </>
+          )}
         </div>
         {wrongUnique.length ? (
           <>
