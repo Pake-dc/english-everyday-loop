@@ -56719,7 +56719,7 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Người phụ nữ hỏi trực tiếp bé gái và bé trai xem hai con đã sẵn sàng chưa: \"Are ___ ready, children?\"",
+    "q": "\"Are ___ ready, children?\"",
     "o": [
       "he",
       "she",
@@ -56734,7 +56734,7 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Người phụ nữ giới thiệu người đàn ông và muốn tiếp tục nói về chồng mình mà không nhắc lại tên: \"This is my husband. ___ is here with me today.\"",
+    "q": "\"This is my husband. ___ is here with me today.\"",
     "o": [
       "He",
       "She",
@@ -56749,7 +56749,7 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Bạn kể về công việc của bạn và chị gái: \"My sister and I work at a hotel. ___ start work at seven.\"",
+    "q": "\"My sister and I work at a hotel. ___ start work at seven.\"",
     "o": [
       "They",
       "He",
@@ -56764,7 +56764,7 @@
   },
   {
     "t": "Đại từ chủ ngữ",
-    "q": "Đồng nghiệp hỏi về máy tính xách tay mới của bạn. A: Is your new laptop good? B: Yes. ___ is very fast.",
+    "q": "A: Is your new laptop good? B: Yes. ___ is very fast.",
     "o": [
       "It",
       "He",
@@ -57244,7 +57244,7 @@
   },
   {
     "t": "To be",
-    "q": "Hai đồng nghiệp nói chuyện trước giờ họp. A: ___? B: She is in the meeting room. Chọn câu hỏi phù hợp cho chỗ trống.",
+    "q": "A: ___? B: She is in the meeting room.",
     "o": [
       "Where is Lan?",
       "Who is Lan?",
@@ -57259,7 +57259,7 @@
   },
   {
     "t": "To be",
-    "q": "Một người khách hỏi bạn về người phụ nữ trong ảnh. A: ___? B: She is my sister.",
+    "q": "A: ___? B: She is my sister.",
     "o": [
       "Where is she?",
       "Who is she?",
@@ -57274,7 +57274,7 @@
   },
   {
     "t": "To be",
-    "q": "Bạn gặp một đồng nghiệp vào buổi sáng. A: How are you today? B: I ___.",
+    "q": "A: How are you today? B: I ___.",
     "o": [
       "am fine, thanks",
       "am at home",
@@ -57289,7 +57289,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người đàn ông chỉ vào một túi ở xa phía sau quầy: \"Can I see ___ bag over there?\"",
+    "q": "\"Can I see ___ bag over there?\"",
     "o": [
       "this",
       "these",
@@ -57304,7 +57304,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người phụ nữ giới thiệu người đàn ông đang đứng sát bên mình: \"___ is my husband.\"",
+    "q": "\"___ is my husband.\"",
     "o": [
       "These",
       "Those",
@@ -57319,7 +57319,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người đàn ông chỉ một xe ở phía xa cuối bãi: \"___ is our car over there.\"",
+    "q": "\"___ is our car over there.\"",
     "o": [
       "That",
       "This",
@@ -57334,7 +57334,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người phụ nữ đang cầm một quyển sách trước mặt: \"Is ___ book yours?\"",
+    "q": "\"Is ___ book yours?\"",
     "o": [
       "that",
       "this",
@@ -57349,7 +57349,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người đàn ông chỉ hai vali ở xa trên băng chuyền: \"Are ___ bags ours?\"",
+    "q": "\"Are ___ bags ours?\"",
     "o": [
       "these",
       "this",
@@ -57364,7 +57364,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người phụ nữ cầm nhiều bút trong tay: \"___ pens are for my students.\"",
+    "q": "\"___ pens are for my students.\"",
     "o": [
       "These",
       "Those",
@@ -57379,7 +57379,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Người đàn ông chỉ nhiều nhà phía xa bên kia sông: \"___ houses over there are new.\"",
+    "q": "\"___ houses over there are new.\"",
     "o": [
       "That",
       "Those",
@@ -57394,7 +57394,7 @@
   },
   {
     "t": "This/that/these/those",
-    "q": "Bé gái và bé trai đứng sát cạnh người phụ nữ khi cô giới thiệu: \"___ are our children.\"",
+    "q": "\"___ are our children.\"",
     "o": [
       "This",
       "That",
@@ -57484,7 +57484,7 @@
   },
   {
     "t": "Danh từ số ít",
-    "q": "Trời mưa. Bạn hỏi mượn một chiếc ô ở quầy lễ tân: \"Can I borrow ___ umbrella, please?\"",
+    "q": "\"Can I borrow ___ umbrella, please?\"",
     "o": [
       "two",
       "some",
@@ -57799,7 +57799,7 @@
   },
   {
     "t": "Danh từ không đếm được",
-    "q": "Ở cửa hàng tạp hoá, bạn mua hai chai dầu ăn. A: Can I help you? B: Yes. ___, please.",
+    "q": "A: Can I help you? B: Yes. ___, please.",
     "o": [
       "Two bottles of oil",
       "Two bottle of oil",
@@ -58324,7 +58324,7 @@
   },
   {
     "t": "There is/There are",
-    "q": "Hai đồng nghiệp chuẩn bị tiếp khách. A: ___ B: Yes, there are. They're on the shelf.",
+    "q": "A: ___ B: Yes, there are. They're on the shelf.",
     "o": [
       "Are there any cups in the kitchen?",
       "Is there a cup in the kitchen?",
@@ -58744,7 +58744,7 @@
   },
   {
     "t": "Much/many",
-    "q": "Ở quầy làm thủ tục tại sân bay, nhân viên hỏi khách: \"___?\" Khách đáp: \"Two bags.\" Chọn câu hỏi phù hợp cho chỗ trống.",
+    "q": "\"___?\" \"Two bags.\"",
     "o": [
       "How much time do you have?",
       "Where are your bags?",
@@ -58759,7 +58759,7 @@
   },
   {
     "t": "Much/many",
-    "q": "Hai vợ chồng bàn chuyện mua đồ cho nhà.\nA: Can we buy a new sofa this month?\nB: Not this month. We ___.\nChọn lời đáp phù hợp cho chỗ trống.",
+    "q": "A: Can we buy a new sofa this month? B: Not this month. We ___.",
     "o": [
       "don't have much money",
       "have a lot of money",
@@ -58774,7 +58774,7 @@
   },
   {
     "t": "Much/many",
-    "q": "Đồng nghiệp hỏi về chuyến xe buýt buổi tối.\nA: Is the evening bus usually full?\nB: No. ___\nChọn lời đáp phù hợp cho chỗ trống.",
+    "q": "A: Is the evening bus usually full? B: No. ___",
     "o": [
       "There are a lot of people on it.",
       "There aren't many people on it.",
@@ -58969,7 +58969,7 @@
   },
   {
     "t": "A lot of",
-    "q": "Người nhà chuẩn bị đi mua sắm và bạn đưa tiền.\nA: ___?\nB: About 500,000 dong.\nChọn câu hỏi phù hợp cho chỗ trống.",
+    "q": "A: ___? B: About 500,000 dong.",
     "o": [
       "How much money do you need?",
       "How many tickets do you need?",
@@ -58984,7 +58984,7 @@
   },
   {
     "t": "A lot of",
-    "q": "Trong tủ lạnh chỉ còn hai ba quả cà chua. Bạn báo cho người nhà.\nWe have ___ tomatoes.",
+    "q": "We have ___ tomatoes.",
     "o": [
       "a lot of",
       "no",
@@ -58999,7 +58999,7 @@
   },
   {
     "t": "A lot of",
-    "q": "Một khách du lịch hỏi bạn về taxi gần nhà ga.\nA: Is it easy to find a taxi here?\nB: Yes, very easy. There are ___ taxis near the station.",
+    "q": "A: Is it easy to find a taxi here? B: Yes, very easy. There are ___ taxis near the station.",
     "o": [
       "not many",
       "a lot of",
@@ -59014,7 +59014,7 @@
   },
   {
     "t": "A lot of",
-    "q": "Đêm nay ngoài phố rất ồn nên bạn không ngủ được.\nThere is ___ noise outside tonight.",
+    "q": "There is ___ noise outside tonight.",
     "o": [
       "a little",
       "no",
@@ -59029,7 +59029,7 @@
   },
   {
     "t": "A lot of",
-    "q": "Minh sống ở thành phố này đã mười năm và quen rất nhiều người.\nA: Do you know many people in this city?\nB: Yes. I have ___ friends here.",
+    "q": "A: Do you know many people in this city? B: Yes. I have ___ friends here.",
     "o": [
       "a few",
       "two",
@@ -59239,7 +59239,7 @@
   },
   {
     "t": "Hiện tại đơn",
-    "q": "Ở một buổi gặp, hai người mới quen nói chuyện. A: What does your brother do? B: ___",
+    "q": "A: What does your brother do? B: ___",
     "o": [
       "He gets up at six.",
       "He plays badminton on Sundays.",
@@ -59419,7 +59419,7 @@
   },
   {
     "t": "Hiện tại tiếp diễn",
-    "q": "Một đồng nghiệp muốn hẹn gặp bạn. A: Are you free on Saturday morning? B: Sorry, ___",
+    "q": "A: Are you free on Saturday morning? B: Sorry, ___",
     "o": [
       "I am reading a good book at the moment.",
       "I am meeting my sister at ten.",
@@ -59434,7 +59434,7 @@
   },
   {
     "t": "Hiện tại tiếp diễn",
-    "q": "Hai người quen gặp lại nhau. A: Are you still working at the bank? B: Yes, but ___",
+    "q": "A: Are you still working at the bank? B: Yes, but ___",
     "o": [
       "I am working right now.",
       "I am meeting the manager tomorrow.",
@@ -59629,7 +59629,7 @@
   },
   {
     "t": "Quá khứ đơn",
-    "q": "Đồng nghiệp hỏi bạn tối qua sau giờ làm đã làm gì. A: What did you do after work yesterday? B: ___",
+    "q": "A: What did you do after work yesterday? B: ___",
     "o": [
       "I cook dinner every evening.",
       "I picked up my son, went home and cooked dinner.",
@@ -59644,7 +59644,7 @@
   },
   {
     "t": "Quá khứ đơn",
-    "q": "Hai đồng nghiệp nói chuyện về thời sinh viên. A: Did you play any sports when you were a student? B: ___",
+    "q": "A: Did you play any sports when you were a student? B: ___",
     "o": [
       "Yes. I go swimming every Saturday now.",
       "No. I was tired yesterday.",
@@ -59659,7 +59659,7 @@
   },
   {
     "t": "Quá khứ đơn",
-    "q": "Bạn gặp lại một người bạn sau kỳ nghỉ Tết. A: Where were you last week? B: ___",
+    "q": "A: Where were you last week? B: ___",
     "o": [
       "I was in Hue with my family.",
       "I usually stay at home.",
@@ -59674,7 +59674,7 @@
   },
   {
     "t": "Will",
-    "q": "Vừa biết xe buýt bị hủy, người đàn ông chọn phương án mới. I will ___ a taxi, then.",
+    "q": "I will ___ a taxi, then.",
     "o": [
       "book",
       "books",
@@ -59689,7 +59689,7 @@
   },
   {
     "t": "Will",
-    "q": "Nhìn thực đơn, người đàn ông vừa quyết định đồ uống. I will ___ a coffee, please.",
+    "q": "I will ___ a coffee, please.",
     "o": [
       "take",
       "takes",
@@ -59704,7 +59704,7 @@
   },
   {
     "t": "Will",
-    "q": "Trong buổi chia việc, người phụ nữ vừa nhận một nhiệm vụ. I will ___ the notes.",
+    "q": "I will ___ the notes.",
     "o": [
       "to write",
       "write",
@@ -59719,7 +59719,7 @@
   },
   {
     "t": "Will",
-    "q": "Vừa phát hiện hết sữa, người đàn ông quyết định đi mua. I will ___ some milk now.",
+    "q": "I will ___ some milk now.",
     "o": [
       "getting",
       "to get",
@@ -59734,7 +59734,7 @@
   },
   {
     "t": "Will",
-    "q": "Người đàn ông thấy người phụ nữ mang nhiều túi và muốn giúp. I will ___ a bag for you.",
+    "q": "I will ___ a bag for you.",
     "o": [
       "carry",
       "to carry",
@@ -59749,7 +59749,7 @@
   },
   {
     "t": "Will",
-    "q": "Nhân viên hứa gọi lại sau khi kiểm tra đơn hàng. I will ___ you back this afternoon.",
+    "q": "I will ___ you back this afternoon.",
     "o": [
       "call",
       "calls",
@@ -59764,7 +59764,7 @@
   },
   {
     "t": "Will",
-    "q": "Người phụ nữ hứa giải thích lại bài cho học viên. I will ___ it again after class.",
+    "q": "I will ___ it again after class.",
     "o": [
       "explains",
       "to explain",
@@ -59779,7 +59779,7 @@
   },
   {
     "t": "Will",
-    "q": "Người đàn ông đề nghị mở cửa khi người phụ nữ đang mang đồ. I will ___ the door for you.",
+    "q": "I will ___ the door for you.",
     "o": [
       "to open",
       "open",
@@ -59794,7 +59794,7 @@
   },
   {
     "t": "Will",
-    "q": "Nêu suy nghĩ hoặc dự đoán của người nói về tương lai. I am sure the children will ___ the trip.",
+    "q": "I am sure the children will ___ the trip.",
     "o": [
       "enjoy",
       "enjoying",
@@ -59824,7 +59824,7 @@
   },
   {
     "t": "Will",
-    "q": "Người đàn ông động viên người phụ nữ trước buổi trình bày. I am sure you will ___ well.",
+    "q": "I am sure you will ___ well.",
     "o": [
       "do",
       "doing",
@@ -59839,7 +59839,7 @@
   },
   {
     "t": "Will",
-    "q": "Nêu suy nghĩ hoặc dự đoán của người nói về tương lai. I think the shop will ___ early tomorrow.",
+    "q": "I think the shop will ___ early tomorrow.",
     "o": [
       "closes",
       "to close",
@@ -59854,7 +59854,7 @@
   },
   {
     "t": "Will",
-    "q": "Hai vợ chồng đang xem tivi thì điện thoại reo. A: Your phone is ringing. B: Oh, thanks. ___",
+    "q": "A: Your phone is ringing. B: Oh, thanks. ___",
     "o": [
       "I'll answer it.",
       "I think it will be sunny.",
@@ -59869,7 +59869,7 @@
   },
   {
     "t": "Will",
-    "q": "Trong phòng nghỉ ở văn phòng, một đồng nghiệp loay hoay với chiếc lọ. A: I can't open this jar. B: ___",
+    "q": "A: I can't open this jar. B: ___",
     "o": [
       "It will be hot tomorrow.",
       "I'll have tea, please.",
@@ -59884,7 +59884,7 @@
   },
   {
     "t": "Will",
-    "q": "Gia đình định đưa các con đi sở thú. A: Do you think the children will like the zoo? B: ___",
+    "q": "A: Do you think the children will like the zoo? B: ___",
     "o": [
       "I'll buy the tickets now.",
       "I'll have a juice, please.",
@@ -59899,7 +59899,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Người đàn ông đã chọn món súp và đang chuẩn bị nguyên liệu. I am going to ___ soup tonight.",
+    "q": "I am going to ___ soup tonight.",
     "o": [
       "to make",
       "makes",
@@ -59914,7 +59914,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Hai vợ chồng đã bàn và quyết định sơn bếp. We are going to ___ the kitchen this weekend.",
+    "q": "We are going to ___ the kitchen this weekend.",
     "o": [
       "to paint",
       "paints",
@@ -59929,7 +59929,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Người phụ nữ đã quyết định chuẩn bị trò chơi cho lớp. I am going to ___ a game for tomorrow.",
+    "q": "I am going to ___ a game for tomorrow.",
     "o": [
       "prepare",
       "preparing",
@@ -59944,7 +59944,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Chiếc cốc đang nghiêng ở mép bàn. The cup is going to ___.",
+    "q": "The cup is going to ___.",
     "o": [
       "to fall",
       "falling",
@@ -59959,7 +59959,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Tàu sắp chạy, gia đình còn cách ga quá xa. We are going to ___ the train.",
+    "q": "We are going to ___ the train.",
     "o": [
       "missing",
       "miss",
@@ -59974,7 +59974,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Điện thoại chỉ còn một phần trăm pin. The phone is going to ___ off.",
+    "q": "The phone is going to ___ off.",
     "o": [
       "turning",
       "to turn",
@@ -59989,7 +59989,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Người đàn ông mang nhiều giấy, cửa sổ mở và gió thổi mạnh. The papers are going to ___ away.",
+    "q": "The papers are going to ___ away.",
     "o": [
       "blowing",
       "blow",
@@ -60004,7 +60004,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Ở cửa hàng điện máy, một người quen thấy bạn đang xem máy tính xách tay. A: Why are you looking at these laptops? B: ___",
+    "q": "A: Why are you looking at these laptops? B: ___",
     "o": [
       "I'm going to buy one for my son.",
       "I bought one last year.",
@@ -60019,7 +60019,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Hai người đang đi đến bến xe buýt và thấy rất nhiều người đang chờ. A: Look at all those people at the bus stop! B: Yes. ___",
+    "q": "A: Look at all those people at the bus stop! B: Yes. ___",
     "o": [
       "I'm going to sell my car.",
       "The bus is going to be very full.",
@@ -60034,7 +60034,7 @@
   },
   {
     "t": "Be going to",
-    "q": "Một người bạn rủ bạn đi chơi thứ Bảy này. Bạn đã định dọn nhà cả ngày hôm đó. A: Are you free this Saturday? B: Not really. ___",
+    "q": "A: Are you free this Saturday? B: Not really. ___",
     "o": [
       "It's going to rain on Saturday.",
       "I cleaned the house last Saturday.",
@@ -60229,7 +60229,7 @@
   },
   {
     "t": "Hiện tại hoàn thành",
-    "q": "Hai đồng nghiệp bàn nơi đi du lịch. A: ___ B: Yes, twice. I love it there.",
+    "q": "A: ___ B: Yes, twice. I love it there.",
     "o": [
       "How long have you lived in Da Lat?",
       "Have you ever been to Da Lat?",
@@ -60244,7 +60244,7 @@
   },
   {
     "t": "Hiện tại hoàn thành",
-    "q": "Cả nhóm đang chờ để bắt đầu họp. A: Can we start the meeting now? B: Not yet. Minh ___.",
+    "q": "A: Can we start the meeting now? B: Not yet. Minh ___.",
     "o": [
       "has lived here for two years",
       "has been to Hue twice",
@@ -60259,7 +60259,7 @@
   },
   {
     "t": "Hiện tại hoàn thành",
-    "q": "Một người quen hỏi về công việc của anh trai bạn. A: How long has your brother worked at the hospital? B: ___",
+    "q": "A: How long has your brother worked at the hospital? B: ___",
     "o": [
       "He has just finished work.",
       "He has never been to a hospital.",
@@ -60274,7 +60274,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Khi đăng ký lớp bơi, bạn được hỏi có biết bơi không. Bạn đã biết bơi và tự bơi được. A: Can you swim? B: Yes, ___.",
+    "q": "A: Can you swim? B: Yes, ___.",
     "o": [
       "I am",
       "I do",
@@ -60289,7 +60289,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Người đàn ông hỏi chỗ được phép đỗ xe. Can I ___ here?",
+    "q": "Can I ___ here?",
     "o": [
       "parks",
       "parking",
@@ -60304,7 +60304,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Nhân viên chỉ nơi được phép ngồi. You can ___ by the window.",
+    "q": "You can ___ by the window.",
     "o": [
       "sits",
       "sit",
@@ -60319,7 +60319,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Nhân viên nhắc quy định cấm chụp ảnh. You cannot ___ photos here.",
+    "q": "You cannot ___ photos here.",
     "o": [
       "taking",
       "take",
@@ -60334,7 +60334,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Người phụ nữ xin phép mở cửa sổ trong phòng của chủ nhà. Can I ___ the window?",
+    "q": "Can I ___ the window?",
     "o": [
       "to open",
       "open",
@@ -60409,7 +60409,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Hai người mới quen nói về sở thích. A: ___ B: Yes, I can. I play every Sunday.",
+    "q": "A: ___ B: Yes, I can. I play every Sunday.",
     "o": [
       "Can I play here?",
       "Can you play tennis?",
@@ -60424,7 +60424,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Một vị khách hỏi nhân viên ngay trước buổi họp. A: ___ B: Sorry, you can't. Please turn it off in the meeting.",
+    "q": "A: ___ B: Sorry, you can't. Please turn it off in the meeting.",
     "o": [
       "Can you speak English?",
       "Can I use my phone here?",
@@ -60439,7 +60439,7 @@
   },
   {
     "t": "Can/can't",
-    "q": "Hai người nhà đang ăn tối. A: ___ B: Sure. Here's the salt.",
+    "q": "A: ___ B: Sure. Here's the salt.",
     "o": [
       "Can I cook tonight?",
       "Can you cook?",
@@ -60514,7 +60514,7 @@
   },
   {
     "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Nói một hành động bị cấm theo quy định hoặc yêu cầu an toàn. Visitors must not ___ inside.",
+    "q": "Visitors must not ___ inside.",
     "o": [
       "to smoke",
       "smokes",
@@ -60634,7 +60634,7 @@
   },
   {
     "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Hai đồng nghiệp nói về cuộc họp sáng mai. A: Is the meeting important? B: Yes. We all ___ be there at nine.",
+    "q": "A: Is the meeting important? B: Yes. We all ___ be there at nine.",
     "o": [
       "don't have to",
       "mustn't",
@@ -60649,7 +60649,7 @@
   },
   {
     "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Ở nhà hàng, một vị khách hỏi nhân viên về một cánh cửa ở phía sau. A: Is this door for customers? B: No. Customers ___ use it. It's for staff only.",
+    "q": "A: Is this door for customers? B: No. Customers ___ use it. It's for staff only.",
     "o": [
       "mustn't",
       "have to",
@@ -60664,7 +60664,7 @@
   },
   {
     "t": "Must/have to · Mustn't — Don't have to",
-    "q": "Một người hỏi nhà hàng về việc đặt bàn tối thứ Hai. A: Do we have to book a table? B: No, you ___. There are lots of empty tables on Mondays.",
+    "q": "A: Do we have to book a table? B: No, you ___. There are lots of empty tables on Mondays.",
     "o": [
       "mustn't",
       "have to",
@@ -60979,7 +60979,7 @@
   },
   {
     "t": "Would like",
-    "q": "Gọi món hoặc yêu cầu một món đồ lịch sự. We ___ four tickets, please.",
+    "q": "We ___ four tickets, please.",
     "o": [
       "would liking",
       "would to like",
@@ -61009,7 +61009,7 @@
   },
   {
     "t": "Would like",
-    "q": "Gọi món hộ người đàn ông đi cùng bạn. He ___ a sandwich, please.",
+    "q": "He ___ a sandwich, please.",
     "o": [
       "would liking",
       "would likes",
@@ -61129,7 +61129,7 @@
   },
   {
     "t": "Would like",
-    "q": "Khách vừa đến nhà bạn và ngồi xuống. A: ___ B: Yes, please. Just a little sugar.",
+    "q": "A: ___ B: Yes, please. Just a little sugar.",
     "o": [
       "Would you like some coffee?",
       "Would you like to come in?",
@@ -61144,7 +61144,7 @@
   },
   {
     "t": "Would like",
-    "q": "Ở nhà hàng, nhân viên đến bàn của bạn. A: Are you ready to order? B: Yes. ___",
+    "q": "A: Are you ready to order? B: Yes. ___",
     "o": [
       "Would you like the fish soup?",
       "I like soup.",
@@ -61159,7 +61159,7 @@
   },
   {
     "t": "Would like",
-    "q": "Một người đến quầy lễ tân của phòng tập. A: Good morning. How can I help you? B: ___ Do you have a form?",
+    "q": "A: Good morning. How can I help you? B: ___ Do you have a form?",
     "o": [
       "Would you like to join the gym?",
       "I like the gym.",
@@ -61549,7 +61549,7 @@
   },
   {
     "t": "Trạng từ chỉ cách làm",
-    "q": "Hai đồng nghiệp nói chuyện về gia đình. A: How does your husband drive? B: He ___. He never goes too fast.",
+    "q": "A: How does your husband drive? B: He ___. He never goes too fast.",
     "o": [
       "drives fast",
       "cooks well",
@@ -61564,7 +61564,7 @@
   },
   {
     "t": "Trạng từ chỉ cách làm",
-    "q": "Hai vợ chồng nói chuyện trong lúc con đang ngủ. A: The baby is sleeping. ___ B: OK. I'll be quiet.",
+    "q": "A: The baby is sleeping. ___ B: OK. I'll be quiet.",
     "o": [
       "Please talk loudly.",
       "Please talk quietly.",
@@ -61579,7 +61579,7 @@
   },
   {
     "t": "Trạng từ chỉ cách làm",
-    "q": "Một người cho đồng nghiệp xem bức tranh mình vẽ. A: Do you like my drawing? B: Yes! You ___.",
+    "q": "A: Do you like my drawing? B: Yes! You ___.",
     "o": [
       "draw slowly",
       "never draw",
@@ -61714,7 +61714,7 @@
   },
   {
     "t": "So sánh hơn",
-    "q": "Hai đồng nghiệp chọn người trình bày dự án. A: Who should present our project, Nam or Minh? B: Minh. Everyone understands him. He speaks ___ than Nam.",
+    "q": "A: Who should present our project, Nam or Minh? B: Minh. Everyone understands him. He speaks ___ than Nam.",
     "o": [
       "faster",
       "more clearly",
@@ -61729,7 +61729,7 @@
   },
   {
     "t": "So sánh hơn",
-    "q": "Hai người nhà nói về một nhà hàng mới. A: Is the new restaurant good? B: Yes, but it's ___ than our usual place. The meals cost a lot.",
+    "q": "A: Is the new restaurant good? B: Yes, but it's ___ than our usual place. The meals cost a lot.",
     "o": [
       "cheaper",
       "quieter",
@@ -61744,7 +61744,7 @@
   },
   {
     "t": "So sánh hơn",
-    "q": "Hai anh em chuẩn bị đi cắm trại. A: Which tent should we take? There are four of us. B: The green one. It's ___ than the blue one.",
+    "q": "A: Which tent should we take? There are four of us. B: The green one. It's ___ than the blue one.",
     "o": [
       "bigger",
       "smaller",
@@ -61864,7 +61864,7 @@
   },
   {
     "t": "So sánh nhất",
-    "q": "Hai đồng nghiệp nói chuyện về gia đình. A: ___? B: My wife. She always finishes her meal first.",
+    "q": "A: ___? B: My wife. She always finishes her meal first.",
     "o": [
       "Who in your family is the oldest?",
       "Who in your family eats fastest?",
@@ -61879,7 +61879,7 @@
   },
   {
     "t": "So sánh nhất",
-    "q": "Một người đang chọn mua xe đạp. A: Which of these three bikes should I buy? B: The red one. It's ___ of the three, so it's easy to carry.",
+    "q": "A: Which of these three bikes should I buy? B: The red one. It's ___ of the three, so it's easy to carry.",
     "o": [
       "the heaviest",
       "the lightest",
@@ -61894,7 +61894,7 @@
   },
   {
     "t": "So sánh nhất",
-    "q": "Ở cửa hàng điện máy, khách hỏi nhân viên. A: Which of these three washing machines should I buy? I often wash clothes at night. B: ___ You can't hear it at all.",
+    "q": "A: Which of these three washing machines should I buy? I often wash clothes at night. B: ___ You can't hear it at all.",
     "o": [
       "The white one is the cheapest.",
       "The white one is the biggest.",
@@ -62014,7 +62014,7 @@
   },
   {
     "t": "Too",
-    "q": "Đồ uống ngọt vượt mức người đàn ông thích. This drink is ___ for me.",
+    "q": "This drink is ___ for me.",
     "o": [
       "too sweetly",
       "too much sweet",
@@ -62029,7 +62029,7 @@
   },
   {
     "t": "Too",
-    "q": "Người phụ nữ không nghe kịp vì người kia nói quá nhanh. You are speaking ___ for me.",
+    "q": "You are speaking ___ for me.",
     "o": [
       "too quickness",
       "too quickly",
@@ -62044,7 +62044,7 @@
   },
   {
     "t": "Too",
-    "q": "Phòng ồn vượt mức phù hợp để dạy học. The room is ___ for a listening lesson.",
+    "q": "The room is ___ for a listening lesson.",
     "o": [
       "too noisily",
       "to noisy",
@@ -62059,7 +62059,7 @@
   },
   {
     "t": "Too",
-    "q": "Người đàn ông thấy chiếc túi nặng quá mức mình muốn mang cả ngày. This bag is ___ for a long walk.",
+    "q": "This bag is ___ for a long walk.",
     "o": [
       "to heavy",
       "too much heavy",
@@ -62254,7 +62254,7 @@
   },
   {
     "t": "Enough/not enough",
-    "q": "Hai phụ huynh nói chuyện khi chuẩn bị đi dã ngoại. A: Can your son carry this box? B: Yes, it's ___ for him to carry.",
+    "q": "A: Can your son carry this box? B: Yes, it's ___ for him to carry.",
     "o": [
       "too heavy",
       "light enough",
@@ -62269,7 +62269,7 @@
   },
   {
     "t": "Enough/not enough",
-    "q": "Hai người nhà nói chuyện trong bếp. A: Should I buy more milk? B: No, ___ for the week.",
+    "q": "A: Should I buy more milk? B: No, ___ for the week.",
     "o": [
       "we have enough milk",
       "we don't have enough milk",
@@ -62284,7 +62284,7 @@
   },
   {
     "t": "Enough/not enough",
-    "q": "Đồng nghiệp rủ bạn ăn trưa ở ngoài trời. Hôm nay trời lạnh. A: Can we eat outside today? B: No, it's ___. Let's eat inside.",
+    "q": "A: Can we eat outside today? B: No, it's ___. Let's eat inside.",
     "o": [
       "warm and sunny",
       "not warm enough",
@@ -62479,7 +62479,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bạn đặt vé máy bay và nói chuyện với nhân viên. A: What date is your flight? B: ___",
+    "q": "A: What date is your flight? B: ___",
     "o": [
       "At three.",
       "On 3 May.",
@@ -62494,7 +62494,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bạn hỏi đồng nghiệp về giờ đóng cửa của ngân hàng. A: What time does the bank close? B: It closes ___.",
+    "q": "A: What time does the bank close? B: It closes ___.",
     "o": [
       "on Monday",
       "in winter",
@@ -62509,7 +62509,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Đồng nghiệp hỏi về đám cưới của em gái bạn. A: When is your sister's wedding? B: It's ___. We still need to choose the exact date.",
+    "q": "A: When is your sister's wedding? B: It's ___. We still need to choose the exact date.",
     "o": [
       "at ten",
       "on Monday morning",
@@ -62524,7 +62524,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Tài liệu nằm trên bề mặt bàn. The worksheets are ___ the desk.",
+    "q": "The worksheets are ___ the desk.",
     "o": [
       "next to",
       "in",
@@ -62539,7 +62539,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bóng nằm phía dưới ghế. The ball is ___ the chair.",
+    "q": "The ball is ___ the chair.",
     "o": [
       "under",
       "next to",
@@ -62554,7 +62554,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bút nằm bên trong ngăn kéo. The pen is ___ the drawer.",
+    "q": "The pen is ___ the drawer.",
     "o": [
       "next to",
       "in",
@@ -62569,7 +62569,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bé trai ngồi giữa bé gái và người đàn ông. The boy is ___ the girl and the man.",
+    "q": "The boy is ___ the girl and the man.",
     "o": [
       "on",
       "in",
@@ -62584,7 +62584,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Bãi xe ở phía sau khách sạn. The parking area is ___ the hotel.",
+    "q": "The parking area is ___ the hotel.",
     "o": [
       "behind",
       "on",
@@ -62599,7 +62599,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Xe ở phía trước ngôi nhà. The car is ___ the house.",
+    "q": "The car is ___ the house.",
     "o": [
       "in",
       "in front of",
@@ -62614,7 +62614,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Các cụm thông dụng để báo đang có mặt tại điểm hẹn hoặc nơi hoạt động. The children are ___.",
+    "q": "The children are ___.",
     "o": [
       "at to school",
       "on at school",
@@ -62644,7 +62644,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Người đàn ông nhắn hỏi người phụ nữ đang ở đâu. Người phụ nữ muốn nói mình đang ở nhà. The woman: I am ___ now.",
+    "q": "The woman: I am ___ now.",
     "o": [
       "on home",
       "at to home",
@@ -62659,7 +62659,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Hai người nhà dọn bữa tối. A: Where are the plates? B: They're ___ the cupboard. Just open the door.",
+    "q": "A: Where are the plates? B: They're ___ the cupboard. Just open the door.",
     "o": [
       "in",
       "on",
@@ -62674,7 +62674,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Một người khách đến văn phòng bằng ô tô và hỏi bảo vệ. A: Where can I park? B: You can park ___ the building. There's a big space at the back.",
+    "q": "A: Where can I park? B: You can park ___ the building. There's a big space at the back.",
     "o": [
       "in front of",
       "behind",
@@ -62689,7 +62689,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Một đồng nghiệp hỏi bạn có kịp đến cuộc họp không. A: Can you come to the meeting now? B: Sorry, I'm still ___. My flight is late.",
+    "q": "A: Can you come to the meeting now? B: Sorry, I'm still ___. My flight is late.",
     "o": [
       "at the airport",
       "next to you",
@@ -62704,7 +62704,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Gia đình bắt đầu đi bộ từ khách sạn. We are walking ___ the hotel.",
+    "q": "We are walking ___ the hotel.",
     "o": [
       "from",
       "to",
@@ -62719,7 +62719,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Người phụ nữ đi bộ từ nhà đến chợ. The woman walks from home ___ the market.",
+    "q": "The woman walks from home ___ the market.",
     "o": [
       "on",
       "of",
@@ -62734,7 +62734,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Hai người xuất phát từ quán cà phê để đến ga. We are walking ___ the café to the station.",
+    "q": "We are walking ___ the café to the station.",
     "o": [
       "on",
       "from",
@@ -62749,7 +62749,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Người đàn ông đi xe đến sân bay. The man is driving ___ the airport.",
+    "q": "The man is driving ___ the airport.",
     "o": [
       "of",
       "on",
@@ -62764,7 +62764,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Các con chạy từ trong nhà ra vườn. The children are running ___ the house.",
+    "q": "The children are running ___ the house.",
     "o": [
       "out of",
       "into",
@@ -62779,7 +62779,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Người đàn ông đi từ ngoài vào bên trong cửa hàng. The man walks ___ the shop.",
+    "q": "The man walks ___ the shop.",
     "o": [
       "into",
       "out of",
@@ -62794,7 +62794,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Người phụ nữ đi từ trong lớp ra hành lang. The woman walks ___ the classroom.",
+    "q": "The woman walks ___ the classroom.",
     "o": [
       "into",
       "across",
@@ -62809,7 +62809,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Gia đình đi từ ngoài trời vào trong khách sạn. We walk ___ the hotel.",
+    "q": "We walk ___ the hotel.",
     "o": [
       "out of",
       "into",
@@ -62824,7 +62824,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Đi theo chiều dài của con phố. Walk ___ this street.",
+    "q": "Walk ___ this street.",
     "o": [
       "from",
       "into",
@@ -62839,7 +62839,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Đi xuyên qua bên trong công viên rồi ra cổng bên kia. Walk ___ the park.",
+    "q": "Walk ___ the park.",
     "o": [
       "to",
       "from",
@@ -62854,7 +62854,7 @@
   },
   {
     "t": "Giới từ",
-    "q": "Đi từ bờ này sang bờ kia qua cầu. Walk ___ the bridge.",
+    "q": "Walk ___ the bridge.",
     "o": [
       "from",
       "into",
@@ -62869,7 +62869,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Phòng vừa sáng vừa yên tĩnh. The room is bright ___ quiet.",
+    "q": "The room is bright ___ quiet.",
     "o": [
       "so",
       "because",
@@ -62884,7 +62884,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Cả bé gái lẫn bé trai đều có mặt. The girl ___ the boy are here.",
+    "q": "The girl ___ the boy are here.",
     "o": [
       "but",
       "and",
@@ -62899,7 +62899,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Cần cả bút lẫn giấy. We need pens ___ paper.",
+    "q": "We need pens ___ paper.",
     "o": [
       "because",
       "but",
@@ -62914,7 +62914,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Nhờ lấy túi rồi đặt túi cạnh cửa. Get the bags ___ put them by the door.",
+    "q": "Get the bags ___ put them by the door.",
     "o": [
       "so",
       "because",
@@ -62929,7 +62929,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Yêu cầu đọc câu hỏi rồi chọn đáp án. Read the question ___ choose an answer.",
+    "q": "Read the question ___ choose an answer.",
     "o": [
       "so",
       "because",
@@ -62944,7 +62944,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Người phụ nữ đã làm cả hai bước. The woman checked the answers ___ sent the results.",
+    "q": "The woman checked the answers ___ sent the results.",
     "o": [
       "and",
       "but",
@@ -62959,7 +62959,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Người đàn ông đã làm cả hai việc. The man packed the bags ___ put them in the car.",
+    "q": "The man packed the bags ___ put them in the car.",
     "o": [
       "and",
       "because",
@@ -62974,7 +62974,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Người phụ nữ muốn tham gia nhưng bận vào tối đó. I would like to join you, ___ I am busy tonight.",
+    "q": "I would like to join you, ___ I am busy tonight.",
     "o": [
       "but",
       "because",
@@ -62989,7 +62989,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Phòng nhỏ nhưng vẫn thoải mái. The room is small ___ comfortable.",
+    "q": "The room is small ___ comfortable.",
     "o": [
       "and",
       "so",
@@ -63004,7 +63004,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Người đàn ông biết bơi nhưng chưa biết lặn. I can swim, ___ I cannot dive.",
+    "q": "I can swim, ___ I cannot dive.",
     "o": [
       "and",
       "because",
@@ -63019,7 +63019,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Khách sạn rẻ nhưng xa ga. The hotel is cheap, ___ it is far from the station.",
+    "q": "The hotel is cheap, ___ it is far from the station.",
     "o": [
       "because",
       "but",
@@ -63034,7 +63034,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Bạn giới thiệu phòng thuê mới: phòng rộng, lại gần chỗ làm. Bạn rất hài lòng. My new room is big, ___.",
+    "q": "My new room is big, ___.",
     "o": [
       "but it's near my office",
       "and it's near my office",
@@ -63049,7 +63049,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Bạn thử một đôi giày ở cửa hàng. Giày đẹp nhưng hơi chật. A: Do you like these shoes? B: They look nice, ___.",
+    "q": "A: Do you like these shoes? B: They look nice, ___.",
     "o": [
       "and they're very comfortable",
       "and they're my size",
@@ -63109,7 +63109,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Hôm nay bạn nghỉ làm. Lý do: con bạn bị ốm. I'm not at work today ___.",
+    "q": "I'm not at work today ___.",
     "o": [
       "because my son isn't well",
       "but my son is fine",
@@ -63124,7 +63124,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Đồng nghiệp hỏi vì sao bạn gọi cho cửa hàng. Đơn hàng của bạn chưa đến. A: Why did you call the shop? B: ___",
+    "q": "A: Why did you call the shop? B: ___",
     "o": [
       "But my order arrived.",
       "Because my order didn't arrive.",
@@ -63139,7 +63139,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Quán cà phê đã đóng cửa. The café is closed, ___ let's meet at the bakery.",
+    "q": "The café is closed, ___ let's meet at the bakery.",
     "o": [
       "because",
       "or",
@@ -63154,7 +63154,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Có 10 học viên mà chỉ có 8 ghế. We have ten students, ___ we need two more chairs.",
+    "q": "We have ten students, ___ we need two more chairs.",
     "o": [
       "so",
       "and",
@@ -63169,7 +63169,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Hết sữa rồi. There is no milk, ___ the man will buy some.",
+    "q": "There is no milk, ___ the man will buy some.",
     "o": [
       "because",
       "or",
@@ -63184,7 +63184,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Điện thoại của bạn sắp hết pin. Bạn sẽ sạc ngay. My phone battery is low, ___.",
+    "q": "My phone battery is low, ___.",
     "o": [
       "because I'll charge it now",
       "so I'll charge it now",
@@ -63199,7 +63199,7 @@
   },
   {
     "t": "Từ nối/Liên từ",
-    "q": "Hai đồng nghiệp cần in tài liệu gấp. A: The printer isn't working. B: OK, ___",
+    "q": "A: The printer isn't working. B: OK, ___",
     "o": [
       "because it's working well.",
       "so let's use the one in the next room.",
@@ -63334,7 +63334,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Hai đồng nghiệp nói chuyện về giấc ngủ. A: What do you do if you can't sleep? B: If I can't sleep, I ___.",
+    "q": "A: What do you do if you can't sleep? B: If I can't sleep, I ___.",
     "o": [
       "read a book",
       "read a book last night",
@@ -63349,7 +63349,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Đồng nghiệp hỏi vì sao màn hình máy tính tự tắt. A: Why did the screen go black? B: Don't worry. ___",
+    "q": "A: Why did the screen go black? B: Don't worry. ___",
     "o": [
       "If I'm tired, I turn it off.",
       "If it's late, I go to bed.",
@@ -63364,7 +63364,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Một người hàng xóm hỏi bạn đi làm bằng gì. A: Do you take the bus to work? B: Usually, yes. But ___, I drive.",
+    "q": "A: Do you take the bus to work? B: Usually, yes. But ___, I drive.",
     "o": [
       "if the bus comes on time",
       "if I'm late",
@@ -63559,7 +63559,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Hai người nhà chuẩn bị đi đón khách ở ga. A: What will we do if the train is late? B: ___",
+    "q": "A: What will we do if the train is late? B: ___",
     "o": [
       "We take a bus every day.",
       "We'll have dinner at the station café.",
@@ -63574,7 +63574,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Đồng nghiệp chưa biết dùng ứng dụng mới của công ty. A: I don't know how to use this app. B: Don't worry. If you send me your question, ___.",
+    "q": "A: I don't know how to use this app. B: Don't worry. If you send me your question, ___.",
     "o": [
       "I helped you yesterday",
       "you'll lose your phone",
@@ -63589,7 +63589,7 @@
   },
   {
     "t": "Câu điều kiện",
-    "q": "Một người bạn muốn để xe đạp trước cửa hàng. Bạn nhắc người bạn khóa xe và cảnh báo điều có thể xảy ra. A: Can I leave my bike outside the shop? B: Lock it. If you don't lock it, ___.",
+    "q": "A: Can I leave my bike outside the shop? B: Lock it. If you don't lock it, ___.",
     "o": [
       "it will be safe",
       "someone will take it",
