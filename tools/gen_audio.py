@@ -17,6 +17,7 @@ import asyncio
 import json
 import os
 import pathlib
+import re
 import subprocess
 import tempfile
 
@@ -48,6 +49,50 @@ ITEM_CONCURRENCY = 4
 
 semaphore = asyncio.Semaphore(CONCURRENCY)
 item_semaphore = asyncio.Semaphore(ITEM_CONCURRENCY)
+
+# Một vài bài "script" 1 người của Listening Part 1 thật ra chép lại cả đoạn hội thoại 2
+# người (có nhãn người nói như "Man:"/"Woman:"/"M:"/"W:"/"Shop Assistant:"...) — nếu đọc cả
+# đoạn bằng 1 giọng sẽ không phân biệt được ai đang nói. Tách theo nhãn và xen kẽ giọng.
+SPEAKER_LABEL_RE = re.compile(r"\b(Man|Woman|Shop Assistant|Police Officers?|Professor|M|W):\s*")
+_KNOWN_GENDER_VOICE = {"Man": VOICE_MAN, "M": VOICE_MAN, "Woman": VOICE_WOMAN, "W": VOICE_WOMAN}
+
+
+def _speaker_key(label: str) -> str:
+    """Số ít/số nhiều không nhất quán trong script gốc (vd "Police Officer" và
+    "Police Officers" cùng chỉ 1 người) — gộp về 1 khoá để không bị tính thành 2 người
+    và gán nhầm giọng khác nhau cho cùng 1 nhân vật."""
+    return label[:-1] if label.endswith("s") and label not in ("Man", "Woman") else label
+
+
+def split_script_by_speaker(script: str) -> list[tuple[str, str]] | None:
+    """Trả về [(voice, text)] nếu script có ≥2 người nói phân biệt, ngược lại None
+    (giữ nguyên hành vi 1 giọng cho các bài 1 người nói như trước)."""
+    matches = list(SPEAKER_LABEL_RE.finditer(script))
+    labels = {m.group(1) for m in matches}
+    keys = {_speaker_key(label) for label in labels}
+    if len(keys) < 2:
+        return None
+    voice_by_key: dict[str, str] = {}
+    unused = [VOICE_MAN, VOICE_WOMAN]
+    for label in labels:
+        if label in _KNOWN_GENDER_VOICE:
+            key = _speaker_key(label)
+            v = _KNOWN_GENDER_VOICE[label]
+            voice_by_key[key] = v
+            if v in unused:
+                unused.remove(v)
+    for key in keys:
+        if key not in voice_by_key:
+            voice_by_key[key] = unused.pop(0) if unused else VOICE_WOMAN
+    turns = []
+    for i, m in enumerate(matches):
+        label = m.group(1)
+        start = m.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(script)
+        text = script[start:end].strip()
+        if text:
+            turns.append((voice_by_key[_speaker_key(label)], f"{label}: {text}"))
+    return turns
 
 
 async def tts_to_mp3(text: str, voice: str, out_path: pathlib.Path, rate: str = RATE) -> list[dict]:
@@ -163,14 +208,17 @@ async def process_p1():
     for i, item in enumerate(items):
         if not item.get("script"):
             continue
-        voice = VOICE_WOMAN if i % 2 == 0 else VOICE_MAN
+        multi = split_script_by_speaker(item["script"])
+        lines = multi if multi is not None else [
+            (VOICE_WOMAN if i % 2 == 0 else VOICE_MAN, item["script"])
+        ]
         out = AUDIO_DIR / f"{item['id']}.m4a"
         words_out = WORDS_DIR / f"{item['id']}.json"
-        tasks.append(build_and_log("l1: " + item["id"], [(voice, item["script"])], out, words_out))
+        tasks.append(build_and_log("l1: " + item["id"], lines, out, words_out))
         out_slow = AUDIO_DIR / f"{item['id']}_slow.m4a"
         words_out_slow = WORDS_DIR / f"{item['id']}_slow.json"
         tasks.append(build_and_log(
-            "l1 chậm: " + item["id"], [(voice, item["script"])], out_slow, words_out_slow, RATE_SLOW
+            "l1 chậm: " + item["id"], lines, out_slow, words_out_slow, RATE_SLOW
         ))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
