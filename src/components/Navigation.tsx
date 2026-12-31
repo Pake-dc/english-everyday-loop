@@ -199,9 +199,18 @@ export function AppHeader({ exam, tab, onNavigate, focus, extraTab, onOpenSync }
     return () => clearInterval(id);
   }, []);
   const tabs = [
-    ['home', 'Luyện tập'], ['knowledge', 'Kiến thức'], ['mock', 'Thi thử'], ['res', 'Kết quả'],
+    ['home', 'Luyện tập'], ['knowledge', 'Kiến thức'], ['mock', 'Thi Thử'], ['res', 'Bậc CEFR'],
   ] as const;
   const brand = <AppBrand exam={exam} onHome={onNavigate && (() => onNavigate('home'))} />;
+  // Thứ tự hiển thị: Luyện tập · Tiến độ (Lộ trình) · Kiến thức · Thi Thử · Bậc CEFR —
+  // "Tiến độ" chèn ngay sau "Luyện tập" thay vì luôn nằm cuối cùng như trước.
+  const items: Array<{ id: Tab | 'devil'; label: string; active: boolean; onClick: () => void }> = [];
+  for (const [id, label] of tabs) {
+    items.push({ id, label, active: !extraTab?.active && tab === id, onClick: () => onNavigate!(id) });
+    if (id === 'home' && extraTab) {
+      items.push({ id: 'devil', label: extraTab.label, active: extraTab.active, onClick: extraTab.onClick });
+    }
+  }
   return <header className={focus ? 'site-header focus' : 'site-header'}>
     <div className="rail">
       {brand}
@@ -211,22 +220,16 @@ export function AppHeader({ exam, tab, onNavigate, focus, extraTab, onOpenSync }
           onClick={exam === label ? e => e.preventDefault() : undefined}>{label}</a>)}
       </nav>}
       {onNavigate && <nav className={extraTab ? 'main-nav has-extra' : 'main-nav'} aria-label="Điều hướng chính">
-        {tabs.map(([id, label]) => (
-          <button key={id} type="button" aria-current={!extraTab?.active && tab === id ? 'page' : undefined}
-            onClick={() => onNavigate(id)}>
+        {items.map(({ id, label, active, onClick }) => (
+          <button key={id} type="button" aria-current={active ? 'page' : undefined} onClick={onClick}>
             <TabArt name={id} /> {label}
           </button>
         ))}
-        {extraTab && (
-          <button type="button" aria-current={extraTab.active ? 'page' : undefined} onClick={extraTab.onClick}>
-            <TabArt name="devil" /> {extraTab.label}
-          </button>
-        )}
       </nav>}
       <Week date={date}/>
     </div>
     <div className="shell">
-      <strong className="page-label">{extraTab?.active ? extraTab.label : tabs.find(([id]) => id === tab)?.[1]}</strong>
+      <strong className="page-label">{items.find(it => it.active)?.label ?? tabs.find(([id]) => id === tab)?.[1]}</strong>
       <span className="date"><Icon name="calendar" size={18}/>{date.toLocaleDateString('vi-VN', {weekday:'long',day:'numeric',month:'long'})}</span>
       <button className="night" type="button" aria-label={dark ? 'Chế độ sáng' : 'Chế độ tối'} onClick={toggle}>
         {dark ? <SunIcon/> : <MoonIcon/>}

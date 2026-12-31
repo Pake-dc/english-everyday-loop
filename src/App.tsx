@@ -1203,7 +1203,7 @@ export const App: React.FC = () => {
         exam="Aptis"
         tab={tab}
         onNavigate={showNavigation ? navigate : undefined}
-        extraTab={showNavigation ? { label: 'Lộ trình', active: devilOpen, onClick: openDevil } : undefined}
+        extraTab={showNavigation ? { label: 'Tiến độ', active: devilOpen, onClick: openDevil } : undefined}
         onOpenSync={() => setSyncOpen(true)}
       />
       <main id="app" data-tab={tab} className={dashboard ? 'dashboard' : undefined}>
